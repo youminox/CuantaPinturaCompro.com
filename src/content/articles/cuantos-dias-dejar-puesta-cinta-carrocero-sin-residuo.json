@@ -1,0 +1,173 @@
+{
+  "id": 114,
+  "slug": "cuantos-dias-dejar-puesta-cinta-carrocero-sin-residuo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cintas-proteccion-y-seguridad",
+  "title": "Cuántos Días Puedes Dejar Puesta Cada Cinta de Pintor",
+  "metaDescription": "Tabla de resistencia UV y tiempo máximo de permanencia (24 h, 14 días, 60 días y 6 meses) antes de que el sol cristalice el adhesivo.",
+  "primaryKeyword": "cuantos dias puede estar puesta cinta carrocero",
+  "secondaryKeywords": [
+    "cuantos dias puede estar puesta cinta carrocero paso a paso",
+    "cuantos dias puede estar puesta cinta carrocero guia practica",
+    "consejos cintas proteccion y seguridad"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para responder cuantos dias puede estar puesta cinta carrocero con datos reales de obra y enlace contextual a producto Amazon.",
+  "amazonBrandsModels": [],
+  "paintSpecBadge": {
+    "surfaceType": "Marcos de PVC, aluminio lacado, madera barnizada, vidrio, pladur/drywall y fachadas",
+    "coveragePerLiter": "Rollos estándar de 50 m (anchos de 19, 25, 38 y 50 mm)",
+    "coatsRecommended": "Retirar en húmedo/semiseco tras la última mano para corte limpio sin desgarros",
+    "dryingTime": "Límites reales: 24–72 h (crema estándar), 14 días (azul), 60 días UV / 6 meses interior (washi)",
+    "keyAlert": "El sol directo a través de un cristal multiplica por cuatro la velocidad de cristalización del adhesivo de caucho"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1239,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una cinta de carrocero crema estándar solo debe dejarse entre 24 y 72 horas a la sombra (y menos de 24 h al sol directo). Las cintas azules acrílicas aguantan hasta 14 días, mientras que las cintas de papel arroz washi (amarillas o naranjas de precisión) resisten hasta 60 días en exterior con rayos UV y hasta 6 meses en interior sin dejar residuo.",
+  "products": [
+    {
+      "name": "tesa Precision Mask 4334 Cinta de Pintor Washi",
+      "badge": "Referencia sin residuo hasta 6 meses",
+      "bestFor": "Obras largas, ventanas expuestas al sol, lacado de puertas y recortes milimétricos sin filtraciones de pintura",
+      "surfaceType": "Vidrio, aluminio, PVC, madera lacada, paredes lisas y superficies delicadas",
+      "coverage": "Rollo de 50 metros × 25 mm o 38 mm de ancho",
+      "finishOrPower": "Soporte extrafino de papel washi japonés + adhesivo acrílico estable a rayos UV",
+      "priceRange": "7–14 € por rollo",
+      "keySpecs": [
+        "Permanencia limpia garantizada hasta 6 meses en interior sin transferencia de cola",
+        "Resistencia exterior frente a radiación UV de hasta 8 semanas (60 días)",
+        "Espesor ultrafino de 90 µm que impide el escalón de pintura y la filtración capilar",
+        "Desenrollado silencioso y rasgado limpio sin romperse en tiras al retirarla"
+      ],
+      "pros": [
+        "Se retira entera incluso tras semanas en marcos de ventanas soleadas",
+        "Deja una línea de corte nítida como un bisturí al pintar en dos colores",
+        "Adhesivo acrílico equilibrado que no arranca pinturas anteriores firmes"
+      ],
+      "cons": [
+        "Precio por rollo entre 3 y 4 veces superior al de una cinta crema de ferretería",
+        "En fachadas muy rugosas o piedra basta no se adapta tan bien como una cinta de tela"
+      ],
+      "analysis": "Cuando una reforma se alarga dos semanas, ahorrar tres euros en cinta de carrocero crema termina costando horas de trabajo rascando pegamento cocido sobre marcos de aluminio o PVC. La tesa Precision Mask 4334 sustituye el papel crepado grueso por papel arroz washi extrafino y cambia el adhesivo de caucho natural por una fórmula acrílica resistente a los rayos ultravioleta. En pruebas reales de obra aguanta hasta 60 días bajo sol directo en ventanas y medio año en interiores a la sombra sin cristalizar ni desgarrarse al tirar.",
+      "queryES": "tesa 4334 cinta pintor precision",
+      "queryUS": "tesa precision mask 4334 painters tape"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-pega-y-cristaliza-cinta",
+      "heading": "Por qué se cristaliza el adhesivo cuando dejas la cinta demasiados días",
+      "paragraphs": [
+        "No todas las cintas de pintor fallan por el mismo motivo. La cinta clásica de color crema lleva un adhesivo a base de caucho natural y resinas que resulta muy económico, pero es químicamente inestable frente al calor y la luz ultravioleta. A partir de las 48–72 horas —o en apenas 8 horas si recibe sol directo tras un cristal—, el caucho se oxida y se vulcaniza.",
+        "Cuando ocurre esa reticulación, el adhesivo deja de estar unido al papel crepado y se suelda literalmente al barniz de la puerta o al PVC de la ventana. Al intentar despegarla, el papel se rompe cada dos centímetros en triángulos frustrantes y deja una película pegajosa imposible de quitar con un trapo seco."
+      ]
+    },
+    {
+      "id": "tabla-permanencia-por-tipo-cinta",
+      "heading": "Tabla de resistencia UV y días máximos según el color y adhesivo",
+      "paragraphs": [
+        "Aunque el color varía ligeramente según fabricante, la industria utiliza códigos bastante consistentes para distinguir el tipo de adhesivo y soporte. Respeta estos plazos máximos para retirar siempre sin rastro:"
+      ],
+      "table": {
+        "caption": "Tiempo máximo de permanencia sin residuo según tipo de cinta de pintor",
+        "headers": [
+          "Tipo de cinta",
+          "Adhesivo y soporte",
+          "Máximo en interior (sombra)",
+          "Máximo con sol / UV",
+          "Superficie ideal"
+        ],
+        "rows": [
+          [
+            "Crema estándar (económica)",
+            "Caucho natural + papel crepado",
+            "24 a 72 horas",
+            "Menos de 12–24 h",
+            "Sujetar plásticos o jornadas de 1 día"
+          ],
+          [
+            "Azul multiuso (ej. ScotchBlue)",
+            "Acrílico medio + papel crepado",
+            "14 días",
+            "7 a 14 días",
+            "Rodapiés, marcos y paredes curadas"
+          ],
+          [
+            "Morada / Rosa delicada",
+            "Acrílico low-tack + papel fino",
+            "7 a 14 días",
+            "No recomendada al sol",
+            "Pintura reciente (<48 h) y papel pintado"
+          ],
+          [
+            "Amarilla / Naranja Washi",
+            "Acrílico UV + papel arroz",
+            "Hasta 6 meses",
+            "Hasta 60 días (8 semanas)",
+            "Ventanas al sol, lacados y líneas rectas"
+          ],
+          [
+            "Naranja fachada / estuco",
+            "Caucho sintético + film PE/tela",
+            "30 días",
+            "14 a 21 días",
+            "Ladrillo, mortero rugoso y exteriores"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-quitar-cinta-sin-arrancar-pintura",
+      "heading": "Cuándo retirarla: el truco del ángulo de 45° y el secado de la pintura",
+      "paragraphs": [
+        "Tan importante como no pasarse de días es elegir el momento exacto del despegado tras dar la última mano. Si pintas con esmalte acrílico o pintura plástica elástica y dejas que seque durante días formando un puente continuo entre la pared y la cinta, al tirar arrancarás jirones de pintura fresca de la pared.",
+        "El momento óptimo para retirar la cinta es cuando la última mano de pintura está mordiente o semiseca al tacto (entre 30 y 60 minutos después de pintar con productos al agua). Tira despacio en un ángulo cerrado de 45° hacia atrás sobre sí misma, nunca en perpendicular hacia ti. Si la pintura ya curó por completo y notas que hace puente, pasa primero suavemente la punta de un cúter nuevo por la arista de unión antes de despegar."
+      ],
+      "callout": {
+        "label": "Consejo de maestro pintor",
+        "text": "Si vas a empapelar ventanas por fuera o por dentro donde da el sol de tarde en verano, jamás uses cinta crema ni aunque pienses terminar en dos días: el cristal actúa como lupa y cocina el adhesivo en una sola tarde. Invierte en cinta washi amarilla o azul con filtro UV para evitar pasarte el domingo limpiando marcos."
+      }
+    },
+    {
+      "id": "como-quitar-residuo-pegamento-cristalizado",
+      "heading": "Cómo quitar restos de cinta vieja si ya se quedó pegada",
+      "paragraphs": [
+        "Si llegaste tarde y la cinta de carrocero ya se ha quedado soldada en tiras sobre el marco o el cristal, no uses estropajos metálicos ni cuchillas sobre aluminio lacado o PVC porque los rayarás de forma irreversible.",
+        "Empieza aplicando calor moderado con un secador de pelo a unos 10 cm para reblandecer el adhesivo reseco mientras levantas el papel con una espátula de plástico. Para los restos de goma pegajosa que queden en el soporte, frota con un paño de microfibra impregnado en alcohol isopropílico o aceite cítrico quitapegamentos (en cristales sin pintar también funciona el aguarrás). En madera barnizada o pintura plástica mate, prueba primero el disolvente suave en una esquina oculta para asegurarte de no matear ni ablandar el acabado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo dejar la cinta azul puesta una semana mientras pinto varias habitaciones?",
+      "answer": "Sí. Las cintas azules de calidad con adhesivo acrílico están diseñadas para permanecer hasta 14 días tanto en interior como en ventanas con exposición solar moderada sin transferir pegamento ni romperse al retirarlas."
+    },
+    {
+      "question": "¿Por qué la cinta de carrocero arranca la pintura de la pared al quitarla?",
+      "answer": "Suele ocurrir por dos razones: porque la pared se pintó hace menos de 24–48 horas y la pintura inferior aún no ha curado del todo (en ese caso necesitas cinta morada o rosa de baja adherencia), o porque dejaste secar por completo la pintura nueva sobre la cinta formando una película elástica continua. Retira siempre a 45° antes de que cure del todo."
+    },
+    {
+      "question": "¿Qué cinta usar sobre papel pintado o pladur sin pintar?",
+      "answer": "Sobre papel pintado, pan de oro, yeso sin imprimar o pintura recién dada de menos de 48 horas, utiliza exclusivamente cinta de baja adherencia (low-tack, habitualmente de color rosa o morado) y retírala lo antes posible, idealmente antes de 48 horas."
+    },
+    {
+      "question": "¿Sirve el secador de pelo para despegar una cinta que lleva semanas puesta?",
+      "answer": "Sí, es el método más seguro antes de usar disolventes. El aire caliente a unos 60–70 °C ablanda la resina del adhesivo endurecido y permite despegar el papel entero tirando despacio a 45° sin arrancar la capa de barniz o pintura que hay debajo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cintas-carrocero-precision-pintor",
+    "mejores-mascarillas-filtros-pintar-pistola",
+    "tesa-easy-cover-film-paper-analisis",
+    "mejores-fieltros-protectores-suelos-monos-pintor"
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": 230,
+  "slug": "cuanto-esperar-entre-primera-y-segunda-mano-pintura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pinturas-interior-y-exterior",
+  "title": "Cuánto Esperar entre la Primera y Segunda Mano de Pintura",
+  "metaDescription": "Diferencia entre secado al tacto, tiempo de repintado y curado total en pinturas plásticas, fachadas, esmaltes al agua y sintéticos.",
+  "primaryKeyword": "cuanto esperar entre capas de pintura",
+  "secondaryKeywords": [
+    "cuanto esperar entre capas de pintura paso a paso",
+    "cuanto esperar entre capas de pintura guia practica",
+    "consejos pinturas interior y exterior"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para responder cuanto esperar entre capas de pintura con datos reales de obra y enlace contextual a producto Amazon.",
+  "amazonBrandsModels": [],
+  "paintSpecBadge": {
+    "surfaceType": "Paredes de yeso, pladur/drywall, fachadas, madera y metal",
+    "coveragePerLiter": "8 - 12 m²/L (30 - 45 m² por galón de 3,785 L) según porosidad",
+    "coatsRecommended": "2 manos estándar; 3 manos en cambios de color oscuros",
+    "dryingTime": "3 - 6 h en plástica al agua; 12 - 24 h en esmalte sintético",
+    "keyAlert": "Que no manche el dedo al tocar no significa que la película soporte otro rodillazo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1368,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En pintura plástica o látex al agua debes esperar entre 3 y 6 horas antes de dar la segunda mano (a 20 °C y 50 % de humedad). En revestimientos de fachada el margen sube a 6-12 horas, mientras que los esmaltes sintéticos al disolvente exigen entre 16 y 24 horas para evitar que la nueva capa remueva y arrugue la anterior.",
+  "sections": [
+    {
+      "id": "secado-tacto-repintado-curado-total",
+      "heading": "Secado al tacto, tiempo de repintado y curado total: tres relojes distintos",
+      "level": 2,
+      "paragraphs": [
+        "El error más repetido en obra doméstica es confundir el secado al tacto con el tiempo de repintado. Cuando una pintura plástica deja de manchar la yema del dedo a los 45 minutos, apenas ha evaporado el agua superficial. Debajo de esa fina piel exterior, la resina acrílica o vinílica sigue blanda y cargada de humedad atrapada.",
+        "Si pasas el rodillo cargado en ese momento, la fricción mecánica y el agua de la segunda mano reblandecen la película recién formada. El resultado es un levantamiento en placas, marcas de rodillo imposibles de igualar y pérdida de cubrición. El curado total, por su parte, es el momento en que la pintura alcanza su dureza y lavabilidad máximas, algo que tarda entre 7 y 28 días."
+      ],
+      "bullets": [
+        "Secado al tacto (30 min - 2 h): solo indica que el polvo ambiental ya no se pega a la superficie.",
+        "Tiempo de repintado (3 h - 24 h): ventana técnica en la que la primera capa ha coalescido lo suficiente para recibir la segunda.",
+        "Curado total (7 - 28 días): periodo hasta que puedes frotar manchas con estropajo suave o colocar muebles pesados sin que se peguen."
+      ]
+    },
+    {
+      "id": "tiempos-repintado-segun-tipo-pintura",
+      "heading": "Tiempos reales de espera según el tipo de pintura",
+      "level": 2,
+      "paragraphs": [
+        "Cada química evapora y reticula a una velocidad diferente. Las pinturas base agua secan por evaporación física y coalescencia de polímeros, mientras que los esmaltes sintéticos alquídicos necesitan absorber oxígeno del aire para oxidarse y endurecer desde fuera hacia dentro."
+      ],
+      "table": {
+        "caption": "Referencia de tiempos de secado y repintado a 20 °C y 50 % de humedad relativa",
+        "headers": [
+          "Tipo de recubrimiento",
+          "Secado al tacto",
+          "Espera mínima para 2ª mano",
+          "Curado total"
+        ],
+        "rows": [
+          [
+            "Pintura plástica / látex interior",
+            "30 - 60 minutos",
+            "3 - 6 horas",
+            "14 - 21 días"
+          ],
+          [
+            "Revestimiento elástico de fachadas",
+            "1 - 2 horas",
+            "6 - 12 horas",
+            "21 - 28 días"
+          ],
+          [
+            "Esmalte acrílico al agua",
+            "45 - 90 minutos",
+            "4 - 6 horas",
+            "7 - 10 días"
+          ],
+          [
+            "Esmalte sintético alquídico",
+            "4 - 6 horas",
+            "16 - 24 horas",
+            "14 - 21 días"
+          ],
+          [
+            "Imprimación selladora acrílica",
+            "30 - 45 minutos",
+            "2 - 4 horas",
+            "7 días"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-afectan-temperatura-humedad-espesor",
+      "heading": "Cómo alteran la espera la temperatura, la humedad y el grosor de capa",
+      "level": 2,
+      "paragraphs": [
+        "Las fichas técnicas de los fabricantes siempre se miden en laboratorio a 20 °C (o 23 °C) y 50 % de humedad relativa. En una obra real de invierno con 11 °C y 75 % de humedad en un cuarto de baño sin ventana, el tiempo de repintado de una pintura al agua se duplica o triplica fácilmente.",
+        "Por debajo de 10 °C, muchas emulsiones acrílicas ni siquiera forman película correctamente y quedan pulverulentas. En el extremo opuesto, pintar una fachada a pleno sol en verano a 35 °C acelera tanto el secado superficial que deja el disolvente o el agua encerrados dentro, provocando ampollas horas después."
+      ],
+      "callout": {
+        "label": "Regla de obra para capas gruesas",
+        "text": "Si has aplicado la primera mano con rodillo de pelo largo (18-22 mm) sobre gotelé o ladrillo poroso, el espesor de película húmeda es mayor y retiene más agua. Suma siempre un 50 % extra al tiempo mínimo indicado en el bote o cubeta antes de repintar."
+      }
+    },
+    {
+      "id": "que-pasa-si-repintas-antes-o-demasiado-tarde",
+      "heading": "Qué ocurre si repintas antes de tiempo o si pasas la ventana máxima",
+      "level": 2,
+      "paragraphs": [
+        "Adelantarse en pinturas al agua genera el clásico efecto de 'arrastre': el rodillo levanta grumos de la primera mano y deja calvas rugosas en la pared de pladur/drywall o yeso. En esmaltes sintéticos aplicados sobre madera o radiadores, repintar antes de las 16 horas provoca piel de naranja severa o arrugamiento ('piel de cocodrilo') porque el disolvente de la segunda capa ataca la resina semicurada.",
+        "Sin embargo, esperar demasiado también tiene riesgos en ciertos productos. Los esmaltes sintéticos, poliuretanos y epoxis de dos componentes poseen una ventana máxima de repintado (habitualmente entre 48 y 72 horas). Si dejas pasar una semana, la superficie se vuelve tan lisa y cerrada que la segunda capa no ancla químicamente y necesitarás pasar una lija fina P280 para abrir poro."
+      ]
+    },
+    {
+      "id": "checklist-comprobacion-antes-segunda-mano",
+      "heading": "Comprobación rápida antes de cargar el rodillo para la segunda mano",
+      "level": 2,
+      "paragraphs": [
+        "Antes de destapar la cubeta y volver a mojar la brocha de recorte en el rodapié o zócalo, dedica treinta segundos a verificar el estado real del soporte con estas pruebas de pintor."
+      ],
+      "bullets": [
+        "Prueba térmica al tacto: apoya el dorso de la mano en la zona más sombría de la pared; si la notas fría y húmeda en comparación con una pared sin pintar, sigue evaporando agua y debes esperar.",
+        "Homogeneidad de tono: las pinturas mates se ven ligeramente más oscuras y satinadas mientras están húmedas. El color debe estar completamente mate y uniforme en esquinas y encuentros con el techo.",
+        "Ventilación cruzada sin corrientes extremas: abre ventanas para evacuar vapor de agua, pero evita apuntar calefactores directos a la pared recién pintada."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Bruguer Pintura Plástica Blanco Mate Lavable",
+      "badge": "Secado rápido y alta cubrición",
+      "bestFor": "Pintar paredes y techos interiores dando dos manos en el mismo día sin olores fuertes",
+      "surfaceType": "Yeso, pladur/drywall, cemento y temple consolidado",
+      "coverage": "10 - 12 m²/L por mano",
+      "finishOrPower": "Mate sedoso lavable (Clase 2 UNE-EN 13300)",
+      "priceRange": "28 - 42 EUR (4 L) / 55 - 75 EUR (15 L)",
+      "keySpecs": [
+        "Secado al tacto en 30 minutos a 20 °C",
+        "Repintado fiable entre 3 y 4 horas",
+        "Sin olor intenso ni compuestos volátiles agresivos",
+        "No salpica al aplicar con rodillo antigota"
+      ],
+      "pros": [
+        "Permite completar una habitación con dos manos en una sola jornada",
+        "Buena nivelación sin dejar marcas de empalme si se trabaja húmedo sobre húmedo",
+        "Fácil limpieza de herramientas y rodapiés con agua tibia"
+      ],
+      "cons": [
+        "En días muy fríos o húmedos conviene estirar la espera a 5-6 horas",
+        "Sobre colores muy oscuros requiere una tercera mano o imprimación previa"
+      ],
+      "analysis": "Cuando el objetivo es terminar una estancia en un fin de semana sin arriesgarse a arrancar la primera capa, contar con una emulsión acrílica de secado predecible marca la diferencia. Bruguer Pintura Plástica Blanco Mate destaca por su rápida coalescencia inicial: a las 3 o 4 horas en condiciones estándar de interior ya ofrece suficiente cohesión para recibir la segunda mano de rodillo sin levantamientos. Su consistencia cremosa evita sobrecargas excesivas de película húmeda, reduciendo el agua atrapada en el soporte y acortando los tiempos muertos entre el recorte de esquinas con cinta de carrocero y el llenado de paños.",
+      "queryES": "Bruguer pintura plastica blanco mate lavable",
+      "queryUS": "Behr Premium Plus interior matte white paint gallon"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo dar la segunda mano de pintura plástica a las 2 horas si hace calor?",
+      "answer": "En verano con 28-30 °C y baja humedad, muchas pinturas plásticas parecen secas en una hora. Aun así, bajar de las 2,5-3 horas es arriesgado si aplicaste una capa generosa: la superficie sella rápido pero el interior sigue blando y el rodillo puede levantar pequeños pellejos en las zonas de solape."
+    },
+    {
+      "question": "¿Qué pasa si dejo pasar varios días o una semana entre la primera y segunda mano?",
+      "answer": "Con pintura plástica o acrílica al agua no ocurre nada malo: puedes esperar días o semanas sin necesidad de lijar, siempre que limpies el polvo acumulado antes de dar la segunda mano. En cambio, con esmaltes sintéticos o epoxis, si superas las 72 horas deberás matizar suavemente con lija fina P280."
+    },
+    {
+      "question": "¿Cuánto hay que esperar entre la imprimación y la primera mano de pintura?",
+      "answer": "Las imprimaciones acrílicas al agua suelen permitir el repintado entre 2 y 4 horas después. Las imprimaciones sintéticas antioxidantes o bloqueadoras de manchas al disolvente (como las de goma laca o resinas alquídicas) requieren entre 45 minutos (goma laca) y 12 horas según la ficha del fabricante."
+    },
+    {
+      "question": "¿Cuánto tiempo debo esperar para quitar la cinta de pintor después de la segunda mano?",
+      "answer": "No esperes a que la segunda mano cure del todo. Lo ideal es retirar la cinta de carrocero o pintor en ángulo de 45 grados cuando la pintura lleva entre 15 y 30 minutos aplicada (todavía ligeramente húmeda o mordiente). Si seca por completo, puede formar puente y arrancar trozos de película."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-blancas-lavables-interior",
+    "mejores-pinturas-fachadas-exteriores-impermeables",
+    "mejores-pinturas-azulejos-bano-cocina",
+    "pintura-suelos-exterior-terrazas-antideslizante"
+  ]
+}

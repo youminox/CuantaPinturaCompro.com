@@ -1,0 +1,187 @@
+{
+  "id": 276,
+  "slug": "colores-fachada-exterior-menos-decoloran-sol",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pinturas-interior-y-exterior",
+  "title": "Colores de Fachada Exterior que Menos Se Decoloran al Sol",
+  "metaDescription": "Pigmentos inorgánicos minerales frente a tintes orgánicos intensos: qué tonos soportan años de radiación UV y reducen el calor interior.",
+  "primaryKeyword": "colores fachada exterior que no se decoloran sol",
+  "secondaryKeywords": [
+    "colores fachada exterior que no se decoloran sol paso a paso",
+    "colores fachada exterior que no se decoloran sol guia practica",
+    "consejos pinturas interior y exterior"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para responder colores fachada exterior que no se decoloran sol con datos reales de obra y enlace contextual a producto Amazon.",
+  "amazonBrandsModels": [],
+  "paintSpecBadge": {
+    "surfaceType": "Fachadas de mortero monocapa, ladrillo, hormigón y revocos minerales",
+    "coveragePerLiter": "6 - 9 m²/L por mano (22 - 34 m²/galón de 3,785 L) según rugosidad del revoco",
+    "coatsRecommended": "2 manos de revestimiento acrílico puro o siloxánico + fijador en soportes caleados",
+    "dryingTime": "4 - 6 h entre manos; curado completo frente a lluvia en 24 - 48 h",
+    "keyAlert": "Evita colores con índice de reflectancia solar (LRV) menor de 35 en fachadas orientadas al sur u oeste para prevenir fisuras térmicas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1308,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los colores de fachada exterior que menos se decoloran al sol son los formulados con pigmentos inorgánicos minerales: blancos rotos, arena, piedra caliza, ocres suaves, tierras siena y grises minerales. Por el contrario, los azules vivos, rojos intensos, naranjas y verdes oscuros emplean tintes orgánicos que la radiación ultravioleta degrada en 2 o 4 años.",
+  "sections": [
+    {
+      "id": "pigmentos-inorganicos-vs-organicos",
+      "heading": "Por qué unos colores aguantan 12 años al sol y otros palidecen en dos veranos",
+      "level": 2,
+      "paragraphs": [
+        "La resistencia de una fachada al sol no depende solo de la calidad de la resina (acrílica, siloxánica o al silicato), sino de la química del pigmento que da el color. Cuando un tono vivo —como un azul cobalto, un rojo teja saturado o un amarillo limón— se expone a la radiación ultravioleta directa, los enlaces moleculares de sus tintes orgánicos se rompen por fotooxidación y el color pierde saturación o blanquea.",
+        "En cambio, los colores basados en pigmentos inorgánicos naturales y óxidos metálicos (dióxido de titanio, óxido de hierro amarillo, óxido de hierro rojo, siena natural y negro de óxido) tienen estructuras cristalinas estables. El sol puede calentar la pared a 60 °C cada tarde de agosto y el tono permanecerá prácticamente idéntico durante una década."
+      ],
+      "bullets": [
+        "Blancos rotos, hueso y piedra: llevan dióxido de titanio y trazas mínimas de óxidos, con degradación casi imperceptible.",
+        "Ocres, arenas, beige y terracotas suaves: basados en óxidos de hierro, los pigmentos más estables en exteriores.",
+        "Gris cemento, gris pizarra claro y topo: mezclas de blanco titanio con negro de óxido o sombra tostada, muy resistentes al UV.",
+        "Rojos intensos, fucsias, azules eléctricos y verdes vibrantes: alto contenido de pasta orgánica; alto riesgo de decoloración desigual."
+      ]
+    },
+    {
+      "id": "tabla-estabilidad-uv-y-lrv",
+      "heading": "Tabla de resistencia UV, LRV y calentamiento por familia cromática",
+      "level": 2,
+      "paragraphs": [
+        "Además de la decoloración, en fachadas soleadas hay que vigilar el LRV (Valor de Reflectancia de Luz, de 0 a 100). Los colores oscuros absorben radiación infrarroja y disparan la temperatura superficial del revoco, provocando dilataciones que agrietan la pintura y desprenden el mortero."
+      ],
+      "table": {
+        "caption": "Comportamiento real de colores exteriores frente al sol y el calor",
+        "headers": [
+          "Familia de color",
+          "Tipo de pigmento habitual",
+          "Estabilidad UV esperada",
+          "LRV orientativo",
+          "Riesgo de estrés térmico"
+        ],
+        "rows": [
+          [
+            "Blanco roto / Marfil / Piedra",
+            "Inorgánico (Titanio + óxido leve)",
+            "Muy alta (10 - 15 años)",
+            "75 - 88",
+            "Mínimo: refleja el calor solar"
+          ],
+          [
+            "Arena / Ocre / Tierra suave",
+            "Inorgánico (Óxidos de hierro)",
+            "Muy alta (10 - 12 años)",
+            "50 - 70",
+            "Bajo: apto para fachadas sur y oeste"
+          ],
+          [
+            "Gris perla / Topo claro",
+            "Inorgánico mineral",
+            "Alta (8 - 12 años)",
+            "45 - 65",
+            "Bajo-medio"
+          ],
+          [
+            "Rojo teja / Terracota intenso",
+            "Mixto (Óxido + orgánico)",
+            "Media (5 - 7 años)",
+            "20 - 35",
+            "Medio-alto si da sol directo"
+          ],
+          [
+            "Azul vivo / Verde intenso / Antracita",
+            "Orgánico o negro carbón alto",
+            "Baja-media (2 - 5 años)",
+            "8 - 25",
+            "Alto: microfisuras y caleo rápido"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "efecto-caleo-y-diferencia-entre-resinas",
+      "heading": "El caleo: cuando el problema no es el pigmento sino la resina quemada",
+      "level": 2,
+      "paragraphs": [
+        "Muchas veces el propietario cree que su fachada azul o verde se ha decolorado, pero al pasar la mano nota un polvo blanco en los dedos. Ese fenómeno se llama caleo o entizado: la radiación UV ha destruido el ligante plástico superficial de una pintura acrílica económica y ha dejado sueltas las cargas minerales (carbonato cálcico) junto con el pigmento.",
+        "Para evitar tanto el caleo como la pérdida de color en casas muy expuestas al sol en España, México o zonas costeras, conviene elegir un revestimiento 100 % acrílico puro, una pintura al siloxano o un revestimiento al silicato. Estas resinas no amarillean bajo los rayos UV y mantienen el pigmento encapsulado durante más años."
+      ],
+      "callout": {
+        "label": "Regla de oro para fachadas con orientación sur u oeste",
+        "text": "Si quieres un color con carácter sin sufrir decoloración ni grietas por calor, elige un tono de la carta de colores minerales para exteriores con LRV superior a 40. En zócalos o recercados de ventanas pequeños sí puedes permitirte tonos más oscuros sin comprometer el paño principal."
+      }
+    },
+    {
+      "id": "como-elegir-y-probar-color-exterior",
+      "heading": "Cómo probar el color en obra antes de comprar los botes o cubetas",
+      "level": 2,
+      "paragraphs": [
+        "La luz exterior del mediodía multiplica la luminosidad de cualquier muestra entre un 20 % y un 30 % respecto a verla en interior bajo luz artificial. Un blanco puro en una fachada orientada al sur puede llegar a deslumbrar en verano, mientras que un gris piedra que parecía oscuro en la carta se verá casi blanco a pleno sol.",
+        "Antes de encargar 15 o 30 litros (4 a 8 galones) de revestimiento tintado, compra un bote de muestra de 500 ml o 1 litro y pinta un cuadrado de 1 × 1 metro en la pared más soleada y otro en la más sombría. Obsérvalo a las 9:00, a las 14:00 y al atardecer durante dos días completos antes de tomar la decisión definitiva."
+      ]
+    },
+    {
+      "id": "preparacion-previa-para-no-perder-color",
+      "heading": "Preparación del soporte para que el color quede uniforme y sin manchas",
+      "level": 2,
+      "paragraphs": [
+        "Incluso el mejor pigmento mineral parecerá desigual si el muro absorbe de forma irregular. Antes de pintar, limpia el polvo, moho y eflorescencias salinas con hidrolimpiadora o cepillo de púas y aplica un fijador acrílico penetrante si la pintura vieja suelta polvo.",
+        "Respeta siempre la dilución máxima del fabricante (habitualmente un 10 % de agua en la primera mano y 0–5 % en la segunda) y pinta paños completos de esquina a esquina sin parar a mitad de pared bajo el sol directo para evitar marcas de empalme más oscuras."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Bruguer Fachadas Revestimiento Liso",
+      "badge": "Alta estabilidad UV en colores minerales",
+      "bestFor": "Fachadas expuestas al sol intenso buscando tonos blancos rotos, arena o piedra duraderos",
+      "surfaceType": "Mortero, cemento, ladrillo, monocapa y hormigón exterior",
+      "coverage": "7 - 10 m²/L por mano",
+      "finishOrPower": "Mate mineral liso impermeable y transpirable",
+      "priceRange": "32 € - 48 € (4 L) / 95 € - 125 € (15 L)",
+      "keySpecs": [
+        "Resina acrílica pura formulada con pigmentos inorgánicos resistentes al UV",
+        "Efecto impermeable al agua de lluvia con permeabilidad al vapor de agua",
+        "Conservación del color con protección antimoho y antiverdín"
+      ],
+      "pros": [
+        "Excelente resistencia al caleo y a la decoloración en tonos piedra, arena y blanco roto",
+        "Buena cubrición en dos manos sin descolgar en revocos verticales",
+        "Compatible con fijadores acrílicos estándar sobre fachadas pintadas anteriormente"
+      ],
+      "cons": [
+        "Su carta lista al uso se centra en tonos clásicos; colores intensos requieren sistema tintométrico",
+        "No puentea fisuras estructurales activas sin malla de refuerzo previa"
+      ],
+      "analysis": "Bruguer Fachadas Revestimiento Liso es una apuesta segura cuando buscas que la fachada mantenga el tono limpio durante años sin entrar en presupuestos de siloxanos industriales. Su formulación con resina acrílica de alta resistencia UV evita el entizado prematuro típico de los revestimientos plásticos baratos, y su gama de blancos rotos, piedra y arenas utiliza pigmentos minerales estables que no viran al amarillento ni pierden uniformidad en las caras sur y oeste.",
+      "queryES": "Bruguer Fachadas revestimiento liso exterior 15L",
+      "queryUS": "Sherwin Williams Duration exterior satin paint gallon"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El blanco puro de fachada se amarillea o se ensucia más que el blanco roto?",
+      "answer": "Las buenas pinturas acrílicas o siloxánicas de fachada no amarillean por el sol. Sin embargo, el blanco puro refleja tanta luz que resalta mucho más el polvo atmosférico y las chorreras bajo las cornisas. Un blanco roto o tono piedra suave disimula mejor la suciedad urbana y resulta mucho más descansado a la vista."
+    },
+    {
+      "question": "¿Qué colores absorben más calor y pueden agrietar la pintura exterior?",
+      "answer": "Todos los colores muy oscuros o saturados (negro antracita, marrón chocolate, azul marino o rojo muy oscuro) tienen un LRV por debajo de 25 y superan fácilmente los 65 °C al sol. Ese choque térmico dilata el mortero y provoca microfisuras o ampollas, especialmente sobre aislamientos SATE o monocapa."
+    },
+    {
+      "question": "¿Dura más el color en una pintura al siloxano que en una acrílica?",
+      "answer": "Sí. Las pinturas al siloxano o silicona combinan resinas minerales e hidrofugantes que resisten mejor la radiación ultravioleta y repelen el polvo con la lluvia. Si tu fachada recibe sol extremo todo el año o está cerca del mar, un siloxano en tonos minerales puede alargar la vida estética entre un 30 % y un 40 % más."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-blancas-lavables-interior",
+    "mejores-pinturas-fachadas-exteriores-impermeables",
+    "mejores-pinturas-azulejos-bano-cocina",
+    "bruguer-ultra-resist-vs-titan-una-capa"
+  ]
+}

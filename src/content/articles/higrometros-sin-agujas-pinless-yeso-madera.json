@@ -1,0 +1,293 @@
+{
+  "id": 171,
+  "slug": "higrometros-sin-agujas-pinless-yeso-madera",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "medidores-escaleras-y-calculo",
+  "title": "Higrómetros Sin Agujas (Pinless) para Paredes",
+  "metaDescription": "Comparamos medidores de humedad no destructivos por radiofrecuencia (Klein Tools ET140, General Tools MMD7NP, Trotec BM31) que no dejan marcas.",
+  "primaryKeyword": "higrometro pared sin agujas pinless",
+  "secondaryKeywords": [
+    "higrometro pared sin agujas pinless amazon",
+    "higrometro pared sin agujas pinless opiniones",
+    "comparativa higrometro pared sin agujas pinless",
+    "guia medidores escaleras y calculo"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "11 min de lectura",
+  "wordCount": 2150,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Yeso, pladur/drywall, mortero de cemento, ladrillo y madera",
+    "coveragePerLiter": "Escaneo no destructivo de 15 a 40 mm de profundidad según modelo",
+    "coatsRecommended": "Medir en 5 puntos por paño antes de aplicar imprimación o pintura",
+    "dryingTime": "Lectura instantánea en menos de 2 segundos sin perforar el soporte",
+    "keyAlert": "No apoyes el sensor cerca de tornillos de pladur, esquineros metálicos o tuberías de cobre: el metal dispara falsos positivos al 99 %"
+  },
+  "directAnswer": "Un higrómetro sin agujas (pinless) mide la humedad interna de paredes de yeso, pladur/drywall, hormigón y madera mediante ondas electromagnéticas o capacitivas sin dejar agujeros. Para un pintor, los mejores modelos ofrecen profundidad de lectura de 19–40 mm, selector de densidad de material y alarma acústica; destacan el Klein Tools ET140 por su precisión en obra y el Trotec BM31 como estándar europeo en albañilería.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores higrómetros sin agujas (pinless) para pintura y obra",
+    "headers": [
+      "Modelo",
+      "Tecnología y profundidad",
+      "Materiales calibrados",
+      "Rango y pantalla",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Klein Tools ET140 Pinless",
+        "EMF inductiva hasta 19 mm (3/4\")",
+        "Drywall/pladur, mampostería, madera blanda y dura",
+        "0–100 % relativo, LCD retroiluminada + gráfico de barras",
+        "Pintores profesionales y control en pladur/yeso"
+      ],
+      [
+        "General Tools MMD7NP",
+        "Sensor inductivo esquinero hasta 19 mm",
+        "Drywall, mampostería, madera blanda y madera dura",
+        "0–99,9 % relativo, pantalla tricolor verde/ámbar/rojo",
+        "Detectar fugas en esquinas y marcos de ventana"
+      ],
+      [
+        "Trotec BM31",
+        "Dieléctrica (bola) de 5 a 40 mm",
+        "Yeso, hormigón, solera, madera (valores relativos 0–100)",
+        "Dígitos 0–100 + escala Min/Max y retención Hold",
+        "Diagnóstico profundo en muros gruesos y fachadas"
+      ],
+      [
+        "Brennenstuhl MD",
+        "Sensor capacitivo de placa trasera",
+        "Hormigón, ladrillo, yeso y madera (indicador relativo)",
+        "LCD con gráfico de barras y alerta acústica",
+        "Uso doméstico rápido antes de empapelar o pintar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Klein Tools ET140 Pinless",
+      "badge": "Mejor para pintores y pladur",
+      "bestFor": "Verificar si un tabique de yeso, pladur/drywall o madera está listo para recibir imprimación",
+      "surfaceType": "Pladur/drywall, yeso proyectado, mampostería y madera",
+      "coverage": "Profundidad de detección hasta 19 mm (3/4 de pulgada)",
+      "finishOrPower": "Pila de 9 V incluida, autoapagado a los 10 minutos",
+      "priceRange": "50–70 € / $45–65 USD",
+      "keySpecs": [
+        "Cuatro modos dedicados: drywall, masonry (mampostería), softwood y hardwood",
+        "Pantalla LCD de alto contraste con lectura numérica y barra gráfica",
+        "Botón Hold para bloquear la lectura en techos o zonas altas sin visibilidad"
+      ],
+      "pros": [
+        "Carcasa engomada muy robusta resistente a caídas en obra desde 2 metros",
+        "Permite escanear un paño completo de 10 m² en menos de un minuto sin marcar la pared",
+        "Diferencia bien entre pladur húmedo y mampostería densa gracias a sus 4 curvas"
+      ],
+      "cons": [
+        "Profundidad máxima de 19 mm: en muros muy gruesos no detecta agua a 4 cm",
+        "La placa trasera exige apoyar el medidor sobre una superficie razonablemente plana"
+      ],
+      "analysis": "El Klein Tools ET140 se ha convertido en el medidor de cabecera para cuadrillas de pintura y tabiquería seca. Su sensor inductivo trasero evalúa los primeros 19 mm del soporte, justo la zona crítica donde ancla la imprimación y donde la humedad residual provoca ampollas en esmaltes y pinturas plásticas. Al contar con un selector específico para pladur/drywall y otro para mampostería, evita el error típico de interpretar un bloque de hormigón sano como si estuviera empapado. El botón Hold es especialmente práctico cuando subes a una escalera para comprobar una mancha antigua en el techo del baño y necesitas bajar para leer el dato con claridad.",
+      "queryES": "Klein Tools ET140 medidor humedad sin agujas",
+      "queryUS": "Klein Tools ET140 pinless moisture meter"
+    },
+    {
+      "name": "General Tools MMD7NP",
+      "badge": "Mejor relación calidad-precio",
+      "bestFor": "Localizar filtraciones detrás de rodapiés/zócalos, esquinas y marcos de ventanas",
+      "surfaceType": "Drywall/pladur, mampostería, madera blanda y dura",
+      "coverage": "Lectura no destructiva hasta 19 mm de profundidad",
+      "finishOrPower": "Pila de 9 V, alarma acústica con pitido progresivo",
+      "priceRange": "40–55 € / $38–50 USD",
+      "keySpecs": [
+        "Sensor angular en la parte superior diseñado para entrar en rincones y encuentros",
+        "Pantalla retroiluminada que cambia de color (verde, amarillo, rojo) según riesgo",
+        "Calibración automática al encenderlo al aire libre"
+      ],
+      "pros": [
+        "Muy intuitivo gracias al código semáforo y la alarma sonora al cruzar zonas húmedas",
+        "Alcanza rincones entre pared y techo donde otros medidores planos no apoyan bien",
+        "Ligero y cómodo para llevar en el bolsillo del pantalón de trabajo"
+      ],
+      "cons": [
+        "Acabado plástico más sencillo que el de Klein Tools o Trotec",
+        "Sensible a clavos ocultos bajo masilla si se desliza muy rápido"
+      ],
+      "analysis": "El General Tools MMD7NP resuelve un problema cotidiano del pintor: diagnosticar si una junta entre techo y pared o el encuentro tras un rodapié sigue activo antes de gastar tiempo en masillar y pintar. Su ventaja física frente a otros medidores pinless planos es la ubicación del sensor en el borde superior, permitiendo deslizarlo pegado a molduras, jambas de puertas y rincones estrechos. Aunque la lectura es relativa y requiere calibración al aire al encenderlo (tarda dos segundos), su semáforo visual permite trazar en pocos segundos el mapa exacto de hasta dónde ha subido la humedad por capilaridad.",
+      "queryES": "General Tools MMD7NP medidor humedad sin agujas",
+      "queryUS": "General Tools MMD7NP pinless moisture meter"
+    },
+    {
+      "name": "Trotec BM31",
+      "badge": "Estándar profesional en albañilería",
+      "bestFor": "Muros gruesos de ladrillo, revocos irregulares, soleras y fachadas antes de impermeabilizar",
+      "surfaceType": "Yeso, cemento, ladrillo, gotelé, piedra natural y madera",
+      "coverage": "Penetración dieléctrica profunda de 5 a 40 mm",
+      "finishOrPower": "Pila de 9 V, diseño alemán con cabezal esférico",
+      "priceRange": "75–95 € / $80–100 USD",
+      "keySpecs": [
+        "Cabezal esférico que mide sin necesidad de apoyar una placa plana",
+        "Profundidad de detección de hasta 40 mm para detectar humedad atrapada en el núcleo",
+        "Registro automático de valores mínimo y máximo durante el barrido"
+      ],
+      "pros": [
+        "Funciona perfectamente sobre paredes con gotelé, picado o revoco rugoso",
+        "Alcanza el doble de profundidad que los medidores de placa convencionales",
+        "Lectura muy estable y repetible en ladrillo y hormigón armado"
+      ],
+      "cons": [
+        "No tiene selector por tipo de material: muestra un índice relativo de 0 a 100",
+        "Precio superior al de los modelos básicos para bricolaje"
+      ],
+      "analysis": "Cuando trabajas sobre paredes con textura de gotelé, piedra vista o mortero rústico, los higrómetros de placa trasera plana pierden contacto con el soporte y arrojan lecturas erráticas. El Trotec BM31 soluciona esto con un electrodo esférico capacitivo que solo necesita tocar un punto de la superficie y penetra hasta 40 mm en el interior del muro. Eso lo convierte en la herramienta idónea para comprobar si un revoco exterior o una solera de garaje que vas a pintar con epoxi sigue reteniendo agua en capas profundas, aunque la cara superficial parezca seca al tacto.",
+      "queryES": "Trotec BM31 medidor humedad",
+      "queryUS": "Trotec BM31 moisture indicator"
+    },
+    {
+      "name": "Brennenstuhl MD",
+      "badge": "Opción económica de entrada",
+      "bestFor": "Comprobaciones puntuales en reformas domésticas y leña o carpintería básica",
+      "surfaceType": "Paredes de yeso, mortero, ladrillo y madera",
+      "coverage": "Escaneo superficial no destructivo (~15 mm)",
+      "finishOrPower": "Pila de 9 V, aviso visual de 10 niveles",
+      "priceRange": "25–38 € / $28–42 USD",
+      "keySpecs": [
+        "Indicador digital combinado con barra de 10 segmentos de humedad",
+        "Función de retención de datos y aviso acústico configurable",
+        "Tamaño compacto con tapa protectora para almacenamiento"
+      ],
+      "pros": [
+        "Muy económico para tenerlo en la caja de herramientas doméstica",
+        "Sencillo de usar sin menús complejos ni tablas técnicas",
+        "No deja marcas en paredes ya pintadas de colores oscuros"
+      ],
+      "cons": [
+        "Menor precisión absoluta en comparación con Klein Tools o Trotec",
+        "Escasa documentación de curvas de calibración por densidad de madera"
+      ],
+      "analysis": "El Brennenstuhl MD es una alternativa práctica si solo necesitas confirmar de forma orientativa si una pared tras una reparación de fontanería ha terminado de secar antes de aplicar una imprimación antimanchas y dos manos de pintura plástica. No ofrece la profundidad de 40 mm del Trotec BM31 ni las curvas específicas para drywall del Klein Tools ET140, pero cumple con soltura al comparar una zona seca de la habitación frente a la zona afectada: si ambas marcan el mismo índice relativo bajo, puedes pintar con tranquilidad.",
+      "queryES": "Brennenstuhl MD detector humedad",
+      "queryUS": "Brennenstuhl moisture detector pinless"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-un-higrometro-pinless",
+      "heading": "Cómo mide la humedad un higrómetro sin agujas y por qué no siempre da porcentaje real",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los medidores de clavijas (pin-type) que clavan dos electrodos metálicos para medir la resistencia eléctrica entre ambos puntos, un higrómetro pinless emite un campo electromagnético de baja frecuencia hacia el interior de la pared o la madera. Como el agua tiene una constante dieléctrica muchísimo más alta que el yeso, el ladrillo o la celulosa, cualquier presencia de humedad altera la señal devuelta al sensor.",
+        "Es fundamental entender que, en materiales de construcción como yeso, ladrillo u hormigón, estos aparatos muestran un índice relativo (habitualmente de 0 a 100) y no un porcentaje gravimétrico exacto de agua como haría una prueba destructiva de carburo cálcico. Sin embargo, para el pintor profesional eso es más que suficiente: basta con tomar una lectura de referencia en un paño sano y seco de la misma habitación y compararla con la zona reparada o sospechosa."
+      ],
+      "callout": {
+        "label": "Truco de obra para evitar falsos positivos",
+        "text": "Un higrómetro pinless detecta cualquier material conductor, no solo agua. Si pasas el sensor sobre un perfil metálico de pladur, un tornillo masillado, una malla de fibra con aluminio o un cable eléctrico empotrado, el marcador saltará al máximo. Haz siempre dos pasadas desplazadas 5 cm para confirmar si es humedad extensa o un objeto metálico lineal."
+      }
+    },
+    {
+      "id": "umbrales-criticos-antes-de-pintar",
+      "heading": "Valores límite de humedad en yeso, hormigón y madera antes de pintar",
+      "level": 2,
+      "paragraphs": [
+        "Pintar sobre un soporte aparentemente seco al tacto pero húmedo por dentro encierra el vapor de agua bajo la película acrílica o epoxi, generando bolsas, eflorescencias salinas y manchas amarillas. Utiliza esta tabla de referencia cuando uses tu medidor pinless en obra:"
+      ],
+      "table": {
+        "caption": "Umbrales de humedad recomendados según soporte antes de aplicar imprimación o pintura",
+        "headers": [
+          "Soporte",
+          "Zona seca segura",
+          "Precaución (esperar / usar pintura transpirable)",
+          "Peligro (prohibido pintar)"
+        ],
+        "rows": [
+          [
+            "Pladur / Drywall nuevo",
+            "< 0,5 % (índice < 15)",
+            "0,5 – 1,0 % (índice 15–25)",
+            "> 1,0 % (índice > 25)"
+          ],
+          [
+            "Yeso o escayola de obra",
+            "< 1,0 % (índice < 20)",
+            "1,0 – 2,0 % (índice 20–35)",
+            "> 2,0 % (índice > 35)"
+          ],
+          [
+            "Solera u hormigón (epoxi)",
+            "< 3,0 % (índice < 35)",
+            "3,0 – 4,5 % (solo epoxi base agua)",
+            "> 4,5 % (riesgo de delaminación)"
+          ],
+          [
+            "Madera interior (puertas/tarima)",
+            "8 – 12 %",
+            "12 – 16 % (solo lasur poro abierto)",
+            "> 16 % (desaconsejado lacar)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "placa-plana-vs-sensor-esferico",
+      "heading": "Sensor de placa plana frente a cabezal esférico: cuál conviene según tus paredes",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la categoría pinless existen dos geometrías de sensor claramente diferenciadas. Los modelos de placa trasera plana (como el Klein Tools ET140 o el General Tools MMD7NP) ofrecen curvas calibradas por tipo de material (pladur, mampostería, maderas duras y blandas) y son imbatibles en paredes lisas de yeso laminado o tableros de madera cepillada.",
+        "Por el contrario, los modelos de cabezal esférico capacitivo (como el Trotec BM31) requieren un único punto de contacto, penetran hasta 40 mm y mantienen la precisión sobre gotelé, mortero monocapa rústico o juntas de ladrillo. Además, la esfera permite deslizar el aparato suavemente sin rayar acabados satinados delicados."
+      ]
+    },
+    {
+      "id": "protocolo-correcto-de-medicion",
+      "heading": "Protocolo de medición en 4 pasos antes de abrir el bote de pintura",
+      "level": 2,
+      "paragraphs": [
+        "Para obtener lecturas fiables y no desperdiciar pintura ni mano de obra, sigue siempre la misma rutina:"
+      ],
+      "bullets": [
+        "Calibra al aire: enciende el medidor sujetándolo por la base, lejos de paredes y metales, durante 3 segundos.",
+        "Toma una línea base seca: mide una pared interior de la misma planta sin tuberías cercanas para conocer el valor normal del edificio.",
+        "Mapea en cuadrícula: escanea desde la zona seca hacia el foco de humedad haciendo marcas suaves con cinta de carrocero/pintor para delimitar el perímetro real del agua.",
+        "Repite a las 48 horas: tras usar deshumidificador o ventilación cruzada, comprueba si el índice desciende de forma constante antes de imprimar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: en qué fijarse al elegir un higrómetro pinless para pintura",
+    "paragraphs": [
+      "El primer criterio técnico es la profundidad de lectura. Para paredes interiores de pladur/drywall o carpintería de madera, un rango de 15 a 19 mm es ideal porque evalúa exactamente la capa donde penetra la imprimación y evita leer objetos detrás del tabique. Si trabajas en reformas con muros de ladrillo macizo, soleras de garaje o revocos gruesos de fachada, busca un cabezal esférico que alcance entre 30 y 40 mm para detectar bolsas de humedad profundas.",
+      "El segundo factor decisivo es la presencia de selector de material y función Hold. Un bloque de hormigón seco tiene mayor densidad dieléctrica que una placa de pladur seca; sin selector de material, un aparato sencillo puede alarmarte sin motivo real. Por último, la función Hold resulta indispensable en obra: te permite apoyar el medidor en lo alto de un techo desde una escalera, pulsar el botón, bajar con seguridad y leer la cifra exacta sin forzar la postura."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un higrómetro sin agujas funciona a través de papel pintado o azulejos?",
+      "answer": "Sí, puede detectar humedad detrás de papel pintado vinílico o azulejos cerámicos siempre que la capa no supere los 15–20 mm y no contenga láminas metálicas. En azulejos, recuerda tomar primero una lectura de referencia sobre un azulejo de la misma pared que sepas con certeza que está seco."
+    },
+    {
+      "question": "¿Por qué mi medidor pinless marca 100 % en una pared que parece seca?",
+      "answer": "La causa más habitual es la presencia de metal justo debajo del sensor: montantes galvanizados de pladur, esquineros de aluminio, tornillos ocultos o tuberías. También puede ocurrir si la pared tiene pintura con pigmentos metálicos o si has apoyado el dedo detrás de la zona del sensor."
+    },
+    {
+      "question": "¿Es mejor un higrómetro pinless o uno con agujas para pintar?",
+      "answer": "Para pintura de paredes ya terminadas o rehabilitaciones, el pinless es muy superior porque no perfora el yeso ni obliga a masillar y lijar después. El medidor de agujas solo compensa si necesitas medir madera estructural en bruto o confirmar la humedad exacta de la superficie tras un lijado profundo."
+    },
+    {
+      "question": "¿Qué humedad máxima permite la pintura epoxi en un suelo de hormigón?",
+      "answer": "La mayoría de resinas epoxi al disolvente o 100 % sólidos exigen una humedad residual inferior al 4 % en peso (y ausencia de presión hidrostática negativa). Si tu higrómetro pinless indica valores elevados en solera, haz la prueba del plástico sellado 24 horas antes de aplicar."
+    }
+  ],
+  "relatedSlugs": [
+    "como-medir-humedad-residual-pared-porcentaje-pintar",
+    "cuantos-rollos-cinta-carrocero-plastico-comprar-casa",
+    "cuanta-pintura-imprimacion-fachada-exterior-100-200-m2",
+    "cuanta-pintura-necesito-puertas-madera-marcos-rodapies"
+  ]
+}

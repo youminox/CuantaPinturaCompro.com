@@ -1,0 +1,183 @@
+{
+  "id": 90,
+  "slug": "diferencia-barniz-y-lasur-madera-exterior-sol",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "esmaltes-madera-metal-y-muebles",
+  "title": "Barniz vs Lasur en Madera Exterior: Por Qué Uno Se Pela",
+  "metaDescription": "Cómo funciona el lasur a poro abierto frente a la película rígida del barniz bajo lluvia y sol intenso, y cómo mantener pérgolas sin decapar.",
+  "primaryKeyword": "diferencia entre barniz y lasur madera exterior",
+  "secondaryKeywords": [
+    "diferencia entre barniz y lasur madera exterior paso a paso",
+    "diferencia entre barniz y lasur madera exterior guia practica",
+    "consejos esmaltes madera metal y muebles"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1463,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Madera exterior (pérgolas, vigas, celosías y mobiliario)",
+    "coveragePerLiter": "10–14 m²/L (38–53 m² por galón de 3,785 L)",
+    "coatsRecommended": "2–3 manos a veta seguida",
+    "dryingTime": "2–4 h al tacto (base agua) / 6–12 h repintado",
+    "keyAlert": "Nunca apliques lasur sobre un barniz cerrado existente sin decapar antes; no penetrará en la fibra."
+  },
+  "directAnswer": "La diferencia fundamental es que el barniz crea una película plástica rígida sobre la madera que acaba agrietándose y pelándose con los cambios de temperatura, mientras que el lasur penetra en la fibra dejando el poro abierto. Al permitir que la madera respire y expulse la humedad en forma de vapor, el lasur se erosiona de forma gradual sin descascarillarse.",
+  "sections": [
+    {
+      "id": "fisica-pelicula-cerrada-vs-poro-abierto",
+      "heading": "Película cerrada vs. poro abierto: la física detrás del pelado",
+      "level": 2,
+      "paragraphs": [
+        "La madera maciza expuesta a la intemperie es un material higroscópico vivo. En invierno absorbe humedad ambiental y se dilata; en verano, bajo el sol directo de media tarde, pierde esa agua y se contrae varios milímetros por metro lineal. Este movimiento cíclico es el enemigo número uno de cualquier recubrimiento.",
+        "El barniz tradicional —incluso los formulados con resinas de poliuretano o yate— forma una capa continua y sellada por encima de la fibra. Mientras es nueva, esa película es elástica y repele el agua líquida. Sin embargo, la radiación ultravioleta (UV) oxida las resinas en uno o dos años, volviendo el film quebradizo. En cuanto aparece una microfisura cerca de una testa o un nudo, el agua de lluvia se cuela por capilaridad debajo del barniz, la madera se hincha y empuja la película hacia fuera en forma de ampollas y escamas.",
+        "El lasur funciona por impregnación, no por recubrimiento superficial. Sus resinas alquídicas o acrílicas de partícula ultrafina se introducen en los vasos de la madera sin taponar el poro. Esto permite que la madera regule su humedad interna —transpiración al vapor de agua— sin generar presión hidrostática contra la capa protectora. Por eso el lasur jamás se pela: simplemente se va gastando con el sol y la lluvia."
+      ],
+      "callout": {
+        "label": "Regla de obra exterior",
+        "text": "Cuanto más oscuro es el pigmento del lasur (teca, nogal, roble medio), mayor es la cantidad de óxidos de hierro transparentes que bloquean los rayos UV. Un lasur completamente incoloro en exterior pleno sol se degrada hasta tres veces más rápido que uno pigmentado."
+      }
+    },
+    {
+      "id": "comparativa-tecnica-barniz-lasur",
+      "heading": "Comparativa técnica: barniz marino frente a lasur al agua",
+      "level": 2,
+      "paragraphs": [
+        "Antes de elegir bote o cubeta para una pérgola, un porche o unas contraventanas, conviene comparar el comportamiento real de ambos sistemas en obra nueva y en mantenimiento a medio plazo."
+      ],
+      "table": {
+        "caption": "Comportamiento de barniz exterior vs. lasur a poro abierto",
+        "headers": [
+          "Criterio técnico",
+          "Barniz exterior (película)",
+          "Lasur protector (poro abierto)"
+        ],
+        "rows": [
+          [
+            "Mecanismo de anclaje",
+            "Capa superficial continua sobre la fibra",
+            "Impregnación profunda dentro del poro"
+          ],
+          [
+            "Degradación por sol y lluvia",
+            "Se agrieta, ampolla y se pela en escamas",
+            "Erosión uniforme y mateado progresivo"
+          ],
+          [
+            "Mantenimiento a los 2–4 años",
+            "Lijado total o decapado químico obligatorio",
+            "Limpieza suave y 1 mano directa encima"
+          ],
+          [
+            "Rendimiento medio por mano",
+            "10–12 m²/L (38–45 m²/galón)",
+            "12–15 m²/L (45–56 m²/galón)"
+          ],
+          [
+            "Acabado visual y tacto",
+            "Brillante o satinado plástico, tapa la veta",
+            "Mate o satinado sedoso, mantiene relieve natural"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-sigue-teniendo-sentido-barniz",
+      "heading": "Cuándo sigue teniendo sentido usar barniz en lugar de lasur",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el lasur gana por goleada en pérgolas, vallas, revestimientos de fachada y vigas expuestas al sol, existen escenarios concretos donde el barniz sigue siendo la opción adecuada.",
+        "Si necesitas una barrera física contra el roce mecánico intenso, arañazos o grasa —por ejemplo en la tapa de una mesa de comedor exterior bajo techo, pasamanos muy transitados o embarcaciones con inmersión continua—, un barniz de poliuretano alifático bicomponente ofrece una dureza superficial que el lasur no alcanza. También es preferible en carpintería interior (puertas, rodapiés o zócalos) donde no hay radiación UV directa ni cambios bruscos de humedad."
+      ],
+      "bullets": [
+        "Mesas exteriores cubiertas que sufren derrames de vino, aceite o café: el barniz sella frente a manchas.",
+        "Zonas costeras con salitre constante sobre madera noble estable: el barniz marino con filtro UV resiste mejor el lavado salino si se repasa cada año.",
+        "Madera ya barnizada en buen estado donde no quieres decapar: solo puedes repintar con otro barniz compatible tras matizar con lija de grano 240."
+      ]
+    },
+    {
+      "id": "pasos-aplicar-lasur-madera-exterior",
+      "heading": "Cómo aplicar lasur paso a paso y mantener sin decapar",
+      "level": 2,
+      "paragraphs": [
+        "El éxito de un lasur depende casi por completo de la preparación del soporte. Si la madera es nueva y viene cepillada de fábrica con el poro muy cerrado, conviene abrirlo pasando una lija de grano 120 a favor de la veta para mejorar la absorción.",
+        "En maderas resinosas como el pino o el abeto en exterior, aplica primero una mano de fondo protector fungicida e insecticida incoloro si el lasur elegido no incorpora biocidas. Remueve bien el envase desde el fondo sin agitarlo bruscamente para no generar burbujas."
+      ],
+      "bullets": [
+        "Paso 1: Asegura que la madera tenga menos de un 15 % de humedad interna y no esté caliente al tacto por el sol directo.",
+        "Paso 2: Aplica la primera mano con brocha de cerdas sintéticas largas, estirando bien el producto en la dirección de la veta sin dejar charcos.",
+        "Paso 3: Insiste en las testas (los cortes transversales de vigas y listones), que absorben hasta cinco veces más producto y humedad.",
+        "Paso 4: Deja secar entre 4 y 6 horas, pasa una esponja abrasiva fina (grano 280) solo para tumbar el repelo levantado por el agua y aplica la segunda mano."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-pasar-barniz-a-lasur",
+      "heading": "El error más caro: aplicar lasur encima de un barniz viejo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos propietarios intentan cambiar de sistema cuando ven que su pérgola barnizada empieza a pelarse: lijan un poco por encima y dan dos manos de lasur pensando que así frenarán el deterioro. A los cuatro meses, el lasur se desprende arrastrando el barniz inferior.",
+        "Para pasar de barniz a lasur es obligatorio retirar el 100 % de la película antigua mediante lijado mecánico (grano 80 seguido de 120) o decapante en gel, hasta llegar a la madera virgen porosa. Si al mojar la madera con unas gotas de agua estas no se oscurecen ni se absorben en diez segundos, el poro sigue sellado y el lasur no podrá anclarse."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Xylazel Lasur Protector Madera Exterior (Mate/Satinado)",
+      "badge": "Estándar profesional en pérgolas",
+      "bestFor": "Vigas, pérgolas, vallas y mobiliario de jardín expuestos a sol intenso y lluvia",
+      "surfaceType": "Maderas macizas de coníferas y frondosas en exterior",
+      "coverage": "12–14 m²/L (45–53 m² por galón de 3,785 L)",
+      "finishOrPower": "Acabado satinado sedoso a poro abierto con filtros UV",
+      "priceRange": "22 € – 38 € (según formato 0,75 L o 2,5 L)",
+      "keySpecs": [
+        "Base agua de bajo olor y secado rápido (2–4 h)",
+        "Formulación microporosa que no se cuartea ni se pela",
+        "Hidrorepelente con protección frente a radiación solar UV"
+      ],
+      "pros": [
+        "Mantenimiento directo sin lijar ni decapar en renovaciones futuras",
+        "Realza la veta natural sin crear aspecto plastificado",
+        "Disponible en tonos roble, teca, nogal y pino con alta estabilidad de color"
+      ],
+      "cons": [
+        "Requiere madera completamente virgen o decapada si antes llevaba barniz",
+        "En maderas tropicales muy grasas conviene desengrasar con disolvente antes"
+      ],
+      "analysis": "Xylazel Lasur Protector es una referencia fiable cuando buscas proteger madera estructural al aire libre sin condenarte a lijar toda la pérgola cada tres veranos. Su emulsión acrílica penetra con facilidad en pino tratado, abeto y maderas laminadas, dejando una barrera hidrofóbica que repele la lluvia mientras deja escapar la humedad residual del interior. El rendimiento real en madera cepillada ronda los 12 m² por litro en la primera mano y sube hasta 14 m²/L en la segunda. Conviene aplicarlo a la sombra, evitando horas centrales de calor para que el producto penetre antes de evaporarse el agua.",
+      "queryES": "Xylazel Lasur Protector Madera Exterior",
+      "queryUS": "exterior wood stain penetrating UV protection"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos años dura el lasur en madera exterior a pleno sol?",
+      "answer": "En orientaciones sur u oeste con sol intenso y lluvia directa, un lasur pigmentado de buena calidad dura entre 3 y 5 años antes de pedir una mano de refresco. En zonas cubiertas o porches con menos radiación UV directa puede superar los 6 o 7 años en perfecto estado sin perder adherencia."
+    },
+    {
+      "question": "¿Puedo usar lasur incoloro para no cambiar el color original de la madera?",
+      "answer": "En exteriores expuestos al sol no es recomendable. El lasur incoloro carece de pigmentos minerales que absorban los rayos ultravioleta, por lo que la madera acabará agrisándose bajo la capa protectora en menos de un año. Si quieres conservar el tono claro natural, elige al menos un tono pino suave o roble claro con filtro UV."
+    },
+    {
+      "question": "¿Qué diferencia hay entre aceite para madera (teca) y lasur?",
+      "answer": "El aceite de teca nutre la fibra en profundidad sin formar película, pero se lava con la lluvia y exige reaplicación cada 6 o 12 meses en muebles de jardín. El lasur incorpora resinas protectoras y filtros UV de mayor duración, espaciando el mantenimiento varios años sin necesidad de aceitar cada temporada."
+    },
+    {
+      "question": "¿Cuántos litros de lasur necesito para una pérgola de 20 m²?",
+      "answer": "Calculando la superficie desarrollada de vigas, pilares y cabios (aproximadamente 25 a 30 m² de madera vista en una pérgola estándar de 20 m² en planta) y dos manos a 12 m²/L, necesitarás entre 4 y 5 litros de lasur (algo más de 1 galón de 3,785 L)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-chalk-paint-muebles",
+    "mejores-esmaltes-antioxido-hierro-metal",
+    "mejores-lasures-barnices-madera-exterior",
+    "mejores-esmaltes-al-agua-puertas-madera"
+  ]
+}

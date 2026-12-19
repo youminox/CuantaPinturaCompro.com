@@ -1,0 +1,175 @@
+{
+  "id": 278,
+  "slug": "por-que-se-cuartea-pintura-piel-cocodrilo-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "humedades-imprimaciones-e-impermeabilizantes",
+  "title": "Por Qué Se Cuartea la Pintura (Piel de Cocodrilo)",
+  "metaDescription": "Incompatibilidad entre pintura al agua sobre esmalte brillante, exceso de espesor o secado forzado al sol, y cómo sanear el soporte.",
+  "primaryKeyword": "por que se cuartea la pintura pared madera",
+  "secondaryKeywords": [
+    "por que se cuartea la pintura pared madera paso a paso",
+    "por que se cuartea la pintura pared madera guia practica",
+    "consejos humedades imprimaciones e impermeabilizantes"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para responder por que se cuartea la pintura pared madera con datos reales de obra y enlace contextual a producto Amazon.",
+  "amazonBrandsModels": [],
+  "paintSpecBadge": {
+    "surfaceType": "Paredes de yeso/temple, puertas de madera lacada, muebles y fachadas al sol",
+    "coveragePerLiter": "Imprimación adherente: 10 - 12 m²/L por mano (38 - 45 m²/galón de 3,785 L)",
+    "coatsRecommended": "1 mano de imprimación puente de unión + 2 manos finas de acabado",
+    "dryingTime": "Respetar 4 - 6 h entre capas (o 16 h si hay esmalte sintético debajo)",
+    "keyAlert": "No pintes nunca pintura plástica o esmalte al agua directo sobre un esmalte sintético brillante sin lijar e imprimar antes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1295,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La pintura se cuartea formando grietas en patrón de piel de cocodrilo cuando la capa superior se contrae o seca mucho más rápido que la capa inferior. Las tres causas más habituales son pintar encima de un soporte brillante o sintético sin lijar ni imprimar, aplicar capas demasiado gruesas, o repintar antes de que seque la mano anterior.",
+  "sections": [
+    {
+      "id": "mecanica-del-cuarteado-piel-cocodrilo",
+      "heading": "La física del cuarteado: por qué la pintura se abre como barro seco",
+      "level": 2,
+      "paragraphs": [
+        "El fenómeno conocido en oficio como piel de cocodrilo (alligatoring) aparece cuando existe una tensión mecánica opuesta entre dos películas de pintura. Al evaporarse el agua o el disolvente, la capa nueva se encoge ligeramente para formar su película sólida. Si la capa que está debajo sigue blanda, resbaladiza o tiene una elasticidad distinta, no acompaña ese movimiento y la superficie se rompe en islas poligonales.",
+        "También ocurre en paredes interiores cuando se aplica pintura plástica rígida sobre un temple antiguo muy grueso o sobre capas viejas de cola. La pintura plástica tira hacia fuera al secar y arranca el temple débil en escamas."
+      ],
+      "bullets": [
+        "Incompatibilidad química o de brillo: pintura al agua sobre esmalte sintético brillante o barniz poliuretano.",
+        "Repintado prematuro: dar la segunda mano cuando la primera solo está seca al tacto pero aún retiene disolvente.",
+        "Exceso de espesor o secado forzado: aplicar manos cargadas bajo sol directo o frente a un calefactor de obra."
+      ]
+    },
+    {
+      "id": "tabla-diagnostico-causa-solucion",
+      "heading": "Diagnóstico rápido según el aspecto de la grieta y el soporte",
+      "level": 2,
+      "paragraphs": [
+        "No todas las grietas se arreglan igual. Antes de sacar la espátula, observa si el cuarteado llega hasta el material base (yeso o madera) o solo afecta a la última capa de pintura."
+      ],
+      "table": {
+        "caption": "Guía de diagnóstico del cuarteado en pared y madera",
+        "headers": [
+          "Soporte afectado",
+          "Aspecto del fallo",
+          "Causa más probable",
+          "Solución definitiva"
+        ],
+        "rows": [
+          [
+            "Puerta o mueble de madera",
+            "Islas abiertas dejando ver el barniz o esmalte viejo",
+            "Pintura al agua sobre sintético brillante sin lijar",
+            "Decapar/lijar, imprimación todoterreno y 2 manos finas"
+          ],
+          [
+            "Pared interior antigua",
+            "Escamas gruesas que caen al pasar el rodillo",
+            "Pintura plástica sobre temple sin fijar o exceso de capas",
+            "Rascar zonas sueltas, fijador penetrante, emplastecer y pintar"
+          ],
+          [
+            "Fachada o barandilla al sol",
+            "Grietas finas en zonas de sol directo",
+            "Mano demasiado gruesa secada al sol a más de 30 °C",
+            "Lijar hasta nivelar, pintar a la sombra en capas finas"
+          ],
+          [
+            "Pared con masilla reciente",
+            "Fisuras en forma de tela de araña sobre parches",
+            "Pintar antes de que fragüe el aguaplast o sin imprimar",
+            "Lijar el parche, sellar con imprimación y dar 2 manos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-reparar-pintura-cuarteada-paso-a-paso",
+      "heading": "Cómo sanear una superficie con piel de cocodrilo para que no vuelva a abrirse",
+      "level": 2,
+      "paragraphs": [
+        "Pintar encima directamente para intentar tapar las grietas es perder tiempo y dinero: la nueva mano copiará el relieve roto y volverá a abrirse en semanas. La reparación exige eliminar la capa inestable y restablecer un puente de adherencia firme.",
+        "En madera o metal, pasa una espátula por las zonas levantadas y lija con grano 120–150 hasta matar todo el brillo y suavizar los escalones entre islas. Si el cuarteado es profundo, aplica una masilla fina de carrocero o emplaste para madera en dos pasadas delgadas y lija con grano 220 hasta dejarlo al ras.",
+        "En paredes de yeso, rasca todo lo que suene hueco o se despegue con facilidad, cepilla el polvo y aplica una mano de fijador acrílico o imprimación selladora. Una vez seco el fijador, iguala el escalón con aguaplast de acabado fino, lija suave y aspira el polvo antes de pintar."
+      ],
+      "callout": {
+        "label": "Prueba rápida de la cinta antes de repintar",
+        "text": "Si dudas de si la pintura vieja aguantará, pega un trozo de cinta de carrocero apretando fuerte con la uña y tira de golpe en ángulo de 45°. Si la cinta arranca trozos de pintura, tienes que rascar e imprimar; si sale limpia, basta con lijar suavemente y limpiar el polvo."
+      }
+    },
+    {
+      "id": "papel-imprimacion-todoterreno",
+      "heading": "Por qué una imprimación puente de unión evita el 90 % de los cuarteados",
+      "level": 2,
+      "paragraphs": [
+        "Cuando cambias de naturaleza de pintura —por ejemplo, pasar de un viejo esmalte al disolvente en una puerta a un esmalte acrílico al agua— o cuando pintas sobre maderas resinosas y barnices cerrados, el lijado manual por sí solo no siempre basta en molduras y recovecos.",
+        "Una imprimación multisuperficie (al agua de alta adherencia o al disolvente/goma laca en casos críticos) actúa como capa intermedia neutra: muerde químicamente el soporte antiguo y ofrece un anclaje mate y microporoso perfecto para que la pintura final no patine ni se contraiga en falso."
+      ]
+    },
+    {
+      "id": "reglas-aplicacion-capas-finas",
+      "heading": "Reglas de aplicación en obra para evitar tensiones de secado",
+      "level": 2,
+      "paragraphs": [
+        "Respeta siempre la regla de capas finas: dos manos delgadas de 80–100 micras húmedas curan de dentro hacia fuera de forma uniforme y alcanzan mucha mayor dureza que una sola mano cargada a tope intentando ahorrar tiempo.",
+        "Vigila también el ambiente. Nunca pintes fachadas o ventanas de madera recibiendo sol directo de verano: la película superficial forma piel en cinco minutos mientras debajo sigue húmeda, creando arrugas y grietas en cuestión de horas. Trabaja siempre siguiendo la sombra y respetando los tiempos de repintado de la ficha técnica."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Aguaplast Todo Terreno Imprimación",
+      "badge": "Puente de unión multisuperficie",
+      "bestFor": "Sellar soportes difíciles (esmaltes viejos, madera barnizada, PVC y parches) antes de pintar",
+      "surfaceType": "Madera, melamina, hierro, aluminio, azulejo, yeso y pinturas antiguas",
+      "coverage": "10 - 12 m²/L por mano",
+      "finishOrPower": "Imprimación adherente blanca mate al agua de secado rápido",
+      "priceRange": "18 € - 26 € (750 ml) / 42 € - 58 € (2,5 L)",
+      "keySpecs": [
+        "Fórmula acrílica de alta adherencia sobre superficies no porosas sin brillo extremo",
+        "Repintable al agua o al disolvente tras 4 - 6 horas de secado",
+        "Sin olor fuerte y limpieza de brochas y rodillos con agua"
+      ],
+      "pros": [
+        "Evita el rechazo y el cuarteado al pasar de esmaltes antiguos a pinturas al agua",
+        "Crea un fondo blanco mate homogéneo que reduce el número de manos de acabado",
+        "Se lija con facilidad si necesitas dejar un tacto ultrafino en puertas o muebles"
+      ],
+      "cons": [
+        "No sustituye al raspado previo si la pintura vieja ya está desconchada o hueca",
+        "En manchas muy rebeldes de nicotina, taninos o humedad seca conviene goma laca o sintética"
+      ],
+      "analysis": "Aguaplast Todo Terreno es la solución más práctica en obra doméstica cuando saneas una puerta, un mueble o una pared donde la pintura anterior se ha cuarteado por falta de agarre. Tras eliminar las escamas sueltas y matar el brillo con lija de grano medio, una sola mano de esta imprimación sella la transición entre el soporte antiguo y los parches de masilla, dejando una base mate uniforme lista para recibir cualquier esmalte acrílico o pintura plástica sin que vuelva a abrirse.",
+      "queryES": "Aguaplast Todo Terreno imprimacion adherente",
+      "queryUS": "Zinsser Bulls Eye 1-2-3 primer gallon"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se cuartea la pintura justo donde he dado masilla para tapar un agujero?",
+      "answer": "Suele ocurrir por dos motivos: o bien pintaste antes de que el emplaste estuviera completamente seco por dentro, o bien el parche chupó el agua de la pintura de golpe dejando la película sin ligante. Lija el parche, sella con una mano de imprimación o pintura muy diluida y vuelve a dar dos manos."
+    },
+    {
+      "question": "¿Se puede arreglar la piel de cocodrilo lijando sin decapar del todo?",
+      "answer": "Solo si las grietas son superficiales y las islas están firmemente pegadas al soporte (lo puedes comprobar con la prueba de la cinta de carrocero). En ese caso, lija hasta igualar el relieve, aplica imprimación todo terreno y repinta en capas finas. Si se levanta con la espátula, hay que retirar hasta llegar a firme."
+    },
+    {
+      "question": "¿Cuántas horas debo esperar entre la primera y la segunda mano para que no se cuartee?",
+      "answer": "En pinturas plásticas al agua con clima templado (20 °C y 50 % de humedad), espera un mínimo de 4 a 6 horas. En esmaltes sintéticos al disolvente, aunque parezcan secos al tacto a las 4 horas, debes esperar entre 16 y 24 horas antes de dar la segunda mano para no ablandar la capa inferior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-antimoho-anticondensacion",
+    "mejores-impermeabilizantes-terrazas-caucho-liquido",
+    "zinsser-bin-imprimacion-goma-laca-analisis",
+    "mejores-impermeabilizantes-selladores-sika-paredes"
+  ]
+}

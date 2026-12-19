@@ -1,0 +1,189 @@
+{
+  "id": 240,
+  "slug": "como-lijar-entre-manos-esmalte-barniz-tacto-sedoso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lijadoras-decapadores-y-preparacion",
+  "title": "Cómo Lijar Suavemente Entre Capas para un Tacto Sedoso",
+  "metaDescription": "Qué es el repelo de la madera con productos al agua y cómo pasar lija P320–P400 a mano sin comerse las aristas.",
+  "primaryKeyword": "como lijar entre capas de barniz o esmalte",
+  "secondaryKeywords": [
+    "como lijar entre capas de barniz o esmalte paso a paso",
+    "como lijar entre capas de barniz o esmalte guia practica",
+    "consejos lijadoras decapadores y preparacion"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "8 min de lectura",
+  "wordCount": 1679,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Madera barnizada, lacada o esmaltada",
+    "coveragePerLiter": "1 hoja / esponja cada 4–6 m²",
+    "coatsRecommended": "Lijado suave tras 1.ª y 2.ª mano",
+    "dryingTime": "Esperar 4–6 h (al agua) o 12–24 h (sintético)",
+    "keyAlert": "No presionar en cantos vivos ni usar grano menor de P280"
+  },
+  "directAnswer": "Para lograr un tacto sedoso al lijar entre capas de barniz o esmalte, espera a que la mano anterior esté completamente seca al tacto y al lijado, y pasa a mano una esponja abrasiva o lija flexible de grano P320 a P400 siguiendo siempre la dirección de la veta. Aplica presión mínima, evita los cantos vivos y retira el polvo con paño atrapapolvo antes de repintar.",
+  "sections": [
+    {
+      "id": "por-que-aparece-el-repelo-y-aspereza",
+      "heading": "Por qué se siente áspera la primera mano: el repelo de la madera y las motas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando aplicas la primera mano de barniz o esmalte al agua sobre madera desnuda, las fibras microscópicas que quedaron aplastadas durante el lijado previo absorben humedad, se hinchan y se levantan como pequeños pelos rígidos. En el oficio llamamos a este fenómeno el repelo de la madera. Si aplicas la segunda capa directamente encima sin abatir esas fibras endurecidas por la resina, el acabado final quedará rasposo al tacto aunque el brillo parezca uniforme.",
+        "Incluso sobre superficies no porosas como melamina imprimada, puertas lacadas o metal esmaltado, la primera capa atrapa micropartículas de polvo en suspensión, burbujas diminutas del rodillo de espuma o crestas de brocha. El lijado intermedio —también llamado matizado suave o asentado— cumple dos funciones técnicas: nivelar esos picos microscópicos y crear un microanclaje mecánico para que la siguiente mano muerda con firmeza."
+      ],
+      "bullets": [
+        "Productos acrílicos y poliuretanos al agua: levantan mucho más repelo en la primera mano que los sintéticos al disolvente.",
+        "Barnices y esmaltes sintéticos (alquidálicos): generan menos repelo en madera, pero secan más lento y atrapan más polvo ambiental.",
+        "Maderas de poro abierto (roble, fresno, castaño): requieren un asentado más cuidadoso entre las dos primeras manos que maderas cerradas como el haya o el pino."
+      ]
+    },
+    {
+      "id": "elegir-grano-lija-y-soporte",
+      "heading": "Qué grano de lija y soporte usar en cada capa sin comerse el recubrimiento",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual en bricolaje es utilizar un grano demasiado agresivo —como P150 o P180— entre manos de acabado. Un grano grueso abre surcos profundos que la siguiente capa de esmalte o barniz no logra rellenar, dejando marcas visibles a contraluz y debilitando el espesor de película seca.",
+        "Trabaja siempre a mano. Una lijadora orbital o excéntrica, por suave que sea su órbita, puede atravesar el recubrimiento en décimas de segundo, especialmente en molduras y bordes. Las esponjas abrasivas de espuma blanda (tipo Softback) o los rollos con respaldo de esponja se adaptan a las curvas sin concentrar la presión en un punto."
+      ],
+      "table": {
+        "caption": "Guía de granos abrasivos según el tipo de capa y producto",
+        "headers": [
+          "Fase del trabajo",
+          "Grano recomendado",
+          "Soporte ideal",
+          "Objetivo técnico"
+        ],
+        "rows": [
+          [
+            "Tras imprimación o tapaporos al agua",
+            "P240 – P280",
+            "Taco semirrígido o esponja media",
+            "Cortar el repelo inicial y nivelar el poro"
+          ],
+          [
+            "Entre 1.ª y 2.ª mano de barniz/esmalte",
+            "P320 – P400",
+            "Esponja abrasiva superfina (a mano)",
+            "Matizar sin rayar y eliminar motas de polvo"
+          ],
+          [
+            "Entre 2.ª y 3.ª mano (acabado satinado/brillo)",
+            "P400 – P600",
+            "Estropajo sintético gris (Mirlon) o P400",
+            "Tacto sedoso de alta gama sin velar el brillo"
+          ],
+          [
+            "Lacas y barnices de poliuretano de alto brillo",
+            "P600 – P800 al agua",
+            "Lija al agua sobre taco de goma",
+            "Nivelado ultrafino antes de la mano final"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-paso-a-paso-sin-comerse-aristas",
+      "heading": "Técnica paso a paso para lijar entre capas sin comerse las aristas",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar la superficie con la lija, haz la prueba de la uña o del polvillo: si al pasar una esquina de lija P320 el residuo sale como un polvo seco, fino y blanquecino, la película está curada para lijar. Si la lija se emboza formando bolitas gomosas o chicle, la pintura sigue blanda por dentro; detenerse de inmediato evita arrancar tiras completas de esmalte.",
+        "Divide la pieza mentalmente en paños manejables. Desliza la esponja abrasiva únicamente con el peso de la mano abierta, sin apretar con las yemas de los dedos. En puertas, rodapiés o zócalos y tableros de madera maciza, sigue siempre la dirección de la veta para que cualquier microarañazo quede camuflado en el dibujo natural."
+      ],
+      "bullets": [
+        "Protege los cantos vivos: no pases la lija cabalgando sobre las esquinas de muebles o molduras. Lija la cara plana hasta un centímetro antes del borde y pasa una caricia tangencial muy ligera en la arista.",
+        "Usa iluminación rasante: coloca un foco LED o aprovecha la luz lateral de una ventana para ver cuándo el brillo uniforme se convierte en un velo mate homogéneo.",
+        "No busques borrar el color: bastan dos o tres pasadas suaves por zona. En cuanto la superficie pierda el brillo espejo y se sienta lisa al pasar el dorso de la mano, deja de lijar.",
+        "Sopla o aspira el polvo primero y remata con un paño atrapapolvo (tack cloth) o una bayeta de microfibra ligeramente humedecida en agua si usas productos acrílicos."
+      ],
+      "callout": {
+        "label": "Consejo de maestro pintor",
+        "text": "Nunca uses lana de acero 0000 entre capas de barnices o esmaltes al agua. Los restos microscópicos de acero se oxidan al entrar en contacto con la humedad del producto acrílico y generan puntos negros o manchas de óxido bajo la película en cuestión de horas. Sustitúyela siempre por estropajo abrasivo sintético de nailon gris (tipo Scotch-Brite Ultra Fine o Mirka Mirlon)."
+      }
+    },
+    {
+      "id": "errores-frecuentes-al-matizar",
+      "heading": "Errores habituales que arruinan un acabado de tacto sedoso",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más costoso en tiempo es lijar antes de que evapore el agua o el disolvente retenido en el fondo de la capa. Aunque el fabricante indique «repintado a las 2 horas», en días húmedos o con temperaturas por debajo de 15 °C la resina necesita entre 5 y 8 horas para endurecer lo suficiente como para pulverizarse bajo el abrasivo sin empastarse.",
+        "Otro tropiezo clásico consiste en limpiar el polvillo con un trapo seco de algodón viejo o con disolvente inadecuado. El trapo seco solo desplaza el polvo por electricidad estática y lo vuelve a depositar en cuanto acercas el rodillo; el aguarrás o el disolvente universal sobre un esmalte acrílico recién lijado reblandece la película y provoca cuarteamientos."
+      ],
+      "bullets": [
+        "Lijar en círculos sobre madera barnizada: deja marcas en espiral muy visibles bajo barnices transparentes o tintados.",
+        "Reutilizar hojas embozadas: una lija saturada de resina arrastra grumos duros y raya el esmalte fresco.",
+        "Olvidar los recovecos de molduras: si no matizas el interior de los cuarterones de una puerta, la capa siguiente puede pelarse con un simple golpe de llave."
+      ]
+    },
+    {
+      "id": "cuantas-capas-lijar-y-cuando-parar",
+      "heading": "En cuántas manos hay que lijar y cuál debe quedar intacta",
+      "level": 2,
+      "paragraphs": [
+        "En un esquema estándar de tres manos —imprimación más dos capas de acabado, o tres de barniz— se lija suavemente después de la primera y después de la segunda mano. La última capa no se lija nunca, salvo que estés realizando un lacado profesional de alto brillo con pulido posterior a máquina y pastas abrasivas.",
+        "Si tras aplicar la última mano notas alguna mota puntual de polvo atrapada en el esmalte seco, espera 48 horas a que cure bien, pásale con extrema delicadeza un trocito de lija al agua P1000 humedecida solo sobre la mota y aplica una mano final muy fina diluida según ficha técnica (habitualmente un 5 % de agua o disolvente) para fundir la zona."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "3M Esponja Abrasiva Softback Superfine (P320–P400)",
+      "badge": "Estándar de taller",
+      "bestFor": "Matizado suave a mano entre capas de esmalte, laca y barniz sin marcar aristas",
+      "surfaceType": "Madera barnizada, puertas lacadas, molduras y metal esmaltado",
+      "coverage": "Rendimiento aproximado de 4 a 6 m² por esponja",
+      "finishOrPower": "Grano Superfine equivalente a P320–P400 sobre espuma flexible",
+      "priceRange": "12 € – 22 € (pack de varias unidades)",
+      "keySpecs": [
+        "Soporte de espuma poliuretano de 5 mm altamente conformable",
+        "Mineral de óxido de aluminio de corte uniforme y baja saturación",
+        "Apta para lijado en seco o en húmedo (lavable bajo el grifo)",
+        "Medidas aproximadas 115 x 140 mm fáciles de sujetar sin taco"
+      ],
+      "pros": [
+        "Distribuye la presión de los dedos evitando comerse cantos vivos y molduras",
+        "No se cuartea ni deja marcas de pliegue como el papel de lija convencional",
+        "Se puede enjuagar con agua para recuperar el corte en esmaltes acrílicos"
+      ],
+      "cons": [
+        "No sirve para decapar pintura vieja ni para nivelar masilla gruesa",
+        "El precio por unidad es superior al de un pliego de lija de papel"
+      ],
+      "analysis": "En el día a día de obra, la esponja 3M Softback Superfine marca la diferencia entre un mueble con marcas de dedos en las esquinas y un acabado sedoso uniforme. Su espuma de alta densidad amortigua cualquier exceso de fuerza puntual, lo que permite matizar marcos de puertas, cuarterones y patas torneadas con total seguridad. Además, al admitir limpieza con agua, evita que los residuos gomosos de barnices acrílicos inutilicen el abrasivo a los dos minutos de uso.",
+      "queryES": "3M esponja abrasiva softback superfine P320 P400",
+      "queryUS": "3M softback sanding sponge superfine 320 400"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar la misma lija P320 para esmalte al agua y esmalte sintético?",
+      "answer": "Sí, el grano P320 a P400 sirve para ambos tipos de recubrimiento. La única diferencia práctica es el tiempo de espera antes de lijar: el esmalte al agua suele permitir un asentado suave a las 4 o 6 horas en condiciones normales, mientras que un esmalte sintético alquidálico necesita entre 12 y 24 horas para no embozar el abrasivo."
+    },
+    {
+      "question": "¿Qué hago si sin querer me he comido el esmalte en una esquina al lijar?",
+      "answer": "No intentes disimularlo solo con la última mano si el contraste de color es fuerte (por ejemplo, madera oscura o imprimación gris asomando bajo laca blanca). Limpia el polvo, aplica un retoque fino con brocha pequeña solo sobre el canto pelado, deja secar, asienta muy suave con P400 y da entonces la mano general."
+    },
+    {
+      "question": "¿Es obligatorio lijar entre capas si el bote dice «sin necesidad de lijado»?",
+      "answer": "Para que la nueva capa no se despegue por adherencia química dentro de la ventana de repintado del fabricante, no siempre es obligatorio. Sin embargo, para conseguir un tacto sedoso real y eliminar el repelo o las motas de polvo ambiental, una pasada muy ligera con P320–P400 sigue siendo indispensable."
+    },
+    {
+      "question": "¿Es mejor lijar en seco o en húmedo entre manos de barniz?",
+      "answer": "Para uso doméstico y reforma rápida, el lijado en seco con esponja P320–P400 o estropajo gris es más limpio y te permite ver de inmediato dónde has matizado gracias al polvillo blanco. El lijado al agua con P600–P800 se reserva casi exclusivamente para acabados de alto brillo o lacados de ebanistería muy curados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lijadoras-pared-techo-jirafa",
+    "mejores-masillas-alisar-paredes-quitar-gotele",
+    "mejores-masillas-aguaplast-beissier-cual-usar",
+    "quitapinturas-decapantes-gel-sin-cloruro-metileno"
+  ]
+}

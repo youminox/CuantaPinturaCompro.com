@@ -1,0 +1,176 @@
+{
+  "id": 216,
+  "slug": "como-pintar-sotano-bodega-muro-transpirable-silicato",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "humedades-imprimaciones-e-impermeabilizantes",
+  "title": "Cómo Pintar un Sótano o Bodega con Pintura Transpirable",
+  "metaDescription": "Por qué las pinturas plásticas estancas se caen a placas en sótanos y ventajas de las pinturas minerales al silicato y cal hidráulica.",
+  "primaryKeyword": "como pintar sotano muro humedad transpirable",
+  "secondaryKeywords": [
+    "como pintar sotano muro humedad transpirable paso a paso",
+    "como pintar sotano muro humedad transpirable guia practica",
+    "consejos humedades imprimaciones e impermeabilizantes"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1331,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Muros enterrados de hormigón, ladrillo, bloque y mortero de cal sin yeso",
+    "coveragePerLiter": "5 a 7 m² por litro y mano (19 a 26 m² por galón de 3,785 L)",
+    "coatsRecommended": "2 manos (primera diluida al 10-15 % con fijador silicato o agua)",
+    "dryingTime": "Repintado: 12 horas | Mineralización completa: 7 días",
+    "keyAlert": "No aplicar silicato potásico sobre pintura plástica vieja ni sobre yeso puro sin puente mineral"
+  },
+  "directAnswer": "Para pintar un sótano o bodega con humedad de capilaridad nunca uses pintura plástica acrílica estándar, porque forma una película estanca que el vapor empuja desde dentro hasta despegarla en placas. La solución duradera es sanear el muro hasta el soporte mineral y aplicar una pintura transpirable al silicato potásico o cal hidráulica (clase V1 según UNE-EN 1062-1).",
+  "sections": [
+    {
+      "id": "por-que-se-cae-pintura-plastica-sotanos",
+      "heading": "Por qué la pintura plástica se abomba y cae a placas en muros enterrados",
+      "level": 2,
+      "paragraphs": [
+        "Un muro de sótano o bodega está en contacto directo con la tierra húmeda del exterior. Aunque no veas agua chorreando, el hormigón, el ladrillo y el mortero absorben humedad del terreno por capilaridad y buscan evaporarla hacia el interior más seco y cálido.",
+        "Cuando aplicas una pintura plástica convencional o un esmalte impermeable por el lado interior, creas una bolsa de plástico pegada a la pared. El vapor de agua queda atrapado detrás de esa película, genera presión osmótica junto con las sales minerales disueltas (eflorescencias de salitre) y termina formando burbujas que se desprenden a tiras en menos de un año."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "Busca siempre el valor Sd de resistencia a la difusión del vapor de agua. Una pintura mineral al silicato tiene un Sd inferior a 0,02 metros (clase V1 máxima transpirabilidad), frente a 0,30-1,50 metros de muchas pinturas plásticas lavables."
+      }
+    },
+    {
+      "id": "silicato-vs-cal-vs-plastica-tabla",
+      "heading": "Silicato potásico vs. pintura a la cal vs. plástica transpirable",
+      "level": 2,
+      "paragraphs": [
+        "No todas las etiquetas que dicen transpirable ofrecen el mismo paso de vapor ni la misma resistencia al moho en un sótano frío. La diferencia radica en si la pintura forma película superficial o se integra químicamente en el soporte."
+      ],
+      "table": {
+        "caption": "Comparativa técnica de recubrimientos para sótanos y bodegas",
+        "headers": [
+          "Tipo de pintura",
+          "Mecanismo de unión",
+          "Transpirabilidad (Valor Sd)",
+          "Resistencia al moho (pH)",
+          "Durabilidad en sótano"
+        ],
+        "rows": [
+          [
+            "Pintura al silicato potásico",
+            "Silicificación química con el soporte",
+            "Muy alta (Sd < 0,02 m)",
+            "Natural sin biocidas (pH 11-12)",
+            "15 a 25 años sin descascarillar"
+          ],
+          [
+            "Pintura de cal hidráulica / aérea",
+            "Carbonatación lenta con CO₂",
+            "Muy alta (Sd < 0,03 m)",
+            "Muy alta (pH 12 alcalino)",
+            "8 a 15 años (requiere repasos)"
+          ],
+          [
+            "Plástica mate transpirable",
+            "Adhesión física por película porosa",
+            "Media (Sd 0,10 - 0,25 m)",
+            "Media (depende de aditivos)",
+            "3 a 6 años si hay capilaridad"
+          ],
+          [
+            "Pintura plástica satinada / esmalte",
+            "Película cerrada impermeable",
+            "Muy baja (Sd > 0,80 m)",
+            "Baja bajo condensación",
+            "Falla en 6 a 18 meses"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-saber-si-es-capilaridad-o-filtracion",
+      "heading": "Diagnóstico previo: capilaridad, condensación o filtración activa",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un solo bote de pintura, pega un cuadrado de plástico transparente de 40 x 40 cm sobre la pared limpia y sella los cuatro bordes con cinta de pintor durante 48 horas. Esta prueba sencilla evita gastar dinero en el producto equivocado.",
+        "Si aparece agua en la cara exterior del plástico (la que da a la habitación), tienes condensación por pared fría y poca ventilación. Si la humedad o las gotas aparecen entre la pared y el plástico, existe humedad ascendente o presión desde el terreno. Si brota agua líquida constante por juntas o grietas, ninguna pintura transpirable bastará por sí sola: primero debes sellar la vía de agua con mortero hidráulico de obturación rápida."
+      ]
+    },
+    {
+      "id": "paso-a-paso-pintar-sotano-silicato",
+      "heading": "Paso a paso para pintar el sótano con pintura mineral al silicato",
+      "level": 2,
+      "paragraphs": [
+        "La pintura al silicato no se pega por adhesión mecánica como el látex: reacciona químicamente con los silicatos del mortero, el ladrillo o el hormigón (proceso llamado petrificación o silicificación). Por eso la preparación del soporte determina el éxito de la obra."
+      ],
+      "bullets": [
+        "Raspa y elimina el 100 % de la pintura plástica antigua, yesos descompuestos y salitre blanco con cepillo de púas metálicas o hidrolavadora controlada.",
+        "Si el muro tiene agujeros o zonas disgregadas, repara únicamente con mortero macroporoso transpirable a base de cal o cemento sin aditivos acrílicos.",
+        "Aplica una mano de imprimación o fijador mineral al silicato diluido según ficha técnica para igualar la absorción del ladrillo o cemento.",
+        "Da la primera mano de pintura al silicato diluida entre un 10 % y un 15 % con su propio diluyente mineral (o agua limpia si lo indica el fabricante) usando brocha de fachadas o rodillo de pelo medio de 12-14 mm.",
+        "Espera mínimo 12 horas de secado con ventilación suave y aplica la segunda mano pura o diluida al 5 %.",
+        "Protege cristales, carpintería de aluminio y suelos antes de empezar: las salpicaduras de silicato atacan el vidrio y dejan marcas imposibles de borrar si se secan."
+      ]
+    },
+    {
+      "id": "ventilacion-y-calculo-de-pintura",
+      "heading": "Cálculo de litros y control de humedad ambiental tras pintar",
+      "level": 2,
+      "paragraphs": [
+        "Los soportes minerales de sótano suelen ser más rugosos y absorbentes que el pladur o drywall de una vivienda. Mientras una pared lisa rinde 10 m²/L, un muro de bloque visto o mortero rústico consume entre 5 y 7 m² por litro y mano (unos 19 a 26 m² por galón de 3,785 L).",
+        "Para una bodega de 40 m² de pared a dos manos necesitarás entre 12 y 16 litros (cubeta estándar de 15 L o 4 galones). Una vez terminada la obra, mantén una ventilación cruzada o un deshumidificador ajustado al 55-60 % de humedad relativa para que el muro respire sin generar olor a cerrado."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Keim Biosil Pintura Mineral al Silicato Interior",
+      "badge": "Estándar profesional transpirable",
+      "bestFor": "Sótanos, bodegas, muros de piedra o ladrillo con humedad leve y zonas propensas al moho",
+      "keySpecs": [
+        "Pintura mineral al sol-silicato de potasio certificada sin conservantes ni disolventes",
+        "Permeabilidad máxima al vapor de agua (Sd < 0,01 m, clase V1)",
+        "Alcalinidad natural que inhibe la aparición de hongos y moho sin biocidas tóxicos",
+        "Rendimiento aproximado de 6 a 8 m²/L por mano sobre soporte mineral liso o fino"
+      ],
+      "pros": [
+        "Se petrifica con el muro formando un recubrimiento mineral que no se pela ni forma ampollas",
+        "Totalmente inodora y apta para bodegas de alimentos o estancias habitables",
+        "Acabado blanco mate mineral muy luminoso que refleja bien la luz artificial en sótanos"
+      ],
+      "cons": [
+        "Precio por cubo claramente superior al de una pintura plástica convencional",
+        "Exige retirar por completo cualquier resto de pintura acrílica previa para que funcione"
+      ],
+      "analysis": "Keim es el fabricante que inventó la pintura al silicato en el siglo XIX, y su gama Biosil para interiores sigue siendo la referencia técnica cuando un sótano o bodega sufre humedad residual o condensación. A diferencia de las pinturas llamadas transpirables de base acrílica, aquí no hay resina plástica que forme película cerrada: el ligante mineral penetra en el poro del mortero o ladrillo y cristaliza con él. Eso permite que el muro siga evacuando vapor de agua sin que la pintura se abombe, mientras su pH alcalino frena el crecimiento de moho negro en las esquinas frías. Es cierto que exige trabajar con orden: debes sanear el soporte hasta llegar al mineral desnudo y tapar bien cristales o metales para evitar manchas alcalinas. Pero una vez aplicada en dos manos, te olvidas de repintar el sótano cada dos inviernos.",
+      "queryES": "Keim Biosil pintura silicato interior",
+      "queryUS": "Keim mineral silicate breathable interior basement paint"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo aplicar pintura al silicato encima de pintura plástica antigua?",
+      "answer": "No directamente. El silicato necesita contacto con un soporte mineral (hormigón, ladrillo, mortero o piedra) para producir la reacción de silicificación. Si lo aplicas sobre pintura plástica o esmalte viejo, no penetrará y acabará cuarteándose. Debes decapar, raspar o usar una imprimación puente mineral específica con carga de cuarzo."
+    },
+    {
+      "question": "¿Qué diferencia hay entre pintar un sótano con cal o con silicato?",
+      "answer": "Ambas son minerales, alcalinas y muy transpirables. La pintura a la cal es más económica y tradicional, ideal para bodegas rústicas, pero tiende a caleo superficial (mancha la ropa si te rozas) y requiere repasos más frecuentes. El silicato potásico queda duro, no mancha al roce y dura muchos años."
+    },
+    {
+      "question": "¿La pintura transpirable detiene el agua que entra a chorro por una pared?",
+      "answer": "No. Una pintura transpirable deja salir el vapor de agua para que no se acumule presión detrás de la pintura, pero no frena una filtración líquida bajo presión hidrostática. Si entra agua líquida cuando llueve, primero debes impermeabilizar desde el exterior o aplicar un mortero obturador a contrapresión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-antimoho-anticondensacion",
+    "mejores-impermeabilizantes-terrazas-caucho-liquido",
+    "zinsser-bin-imprimacion-goma-laca-analisis",
+    "pintura-bituminosa-asfaltica-muros-enterrados"
+  ]
+}

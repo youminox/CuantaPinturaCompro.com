@@ -1,0 +1,170 @@
+{
+  "id": 206,
+  "slug": "como-evitar-efecto-marco-hatbanding-brocha-y-rodillo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodillos-brochas-y-extensores",
+  "title": "Cómo Evitar el Efecto Marco (Hatbanding) en Paredes",
+  "metaDescription": "Por qué la franja recortada con brocha brilla o cubre distinto al centro con rodillo y cómo acercar el rodillo en húmedo.",
+  "primaryKeyword": "efecto marco pintura bordes distintos al centro",
+  "secondaryKeywords": [
+    "efecto marco pintura bordes distintos al centro paso a paso",
+    "efecto marco pintura bordes distintos al centro guia practica",
+    "consejos rodillos brochas y extensores"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para responder efecto marco pintura bordes distintos al centro con datos reales de obra y enlace contextual a producto Amazon.",
+  "amazonBrandsModels": [],
+  "paintSpecBadge": {
+    "surfaceType": "Paredes de yeso, pladur/drywall y techos interiores",
+    "coveragePerLiter": "10 - 12 m²/L (según absorción del soporte)",
+    "coatsRecommended": "2 manos (recorte + paño en húmedo)",
+    "dryingTime": "10 - 15 min de borde húmedo; 4 h repintado",
+    "keyAlert": "Nunca recortes toda la habitación antes de empezar a rodar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1288,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El efecto marco o hatbanding aparece cuando el perímetro recortado con brocha refleja la luz de forma distinta al centro pintado con rodillo. Ocurre por dos causas: aplicar distinto espesor de película entre brocha y rodillo, y dejar secar el recorte antes de pasar el rodillo encima. Se evita recortando pared por pared y difuminando el borde en húmedo con un mini-rodillo.",
+  "products": [
+    {
+      "name": "Purdy Clearcut Glide Brocha Angular 63 mm",
+      "badge": "Herramienta recomendada para recorte",
+      "bestFor": "Recortes limpios sin acumular exceso de pintura junto a techos y rodapiés",
+      "surfaceType": "Paredes interiores, pladur/drywall, carpintería y molduras",
+      "coverage": "Permite franjas finas de 4 - 5 cm sin cordón de pintura",
+      "finishOrPower": "Filamento sintético Tynex/Orel de corte angular",
+      "priceRange": "18 € - 25 €",
+      "keySpecs": [
+        "Cerdas rígidas de alta recuperación para líneas rectas sin cinta de carrocero",
+        "Descarga progresiva que evita el exceso de micraje en el borde",
+        "Mango ergonómico de madera dura resistente a lavados frecuentes",
+        "Compatible con pinturas plásticas mate, satinadas y esmaltes al agua"
+      ],
+      "pros": [
+        "Reduce drásticamente el escalón de pintura entre el recorte y el rodillo",
+        "Mantiene la punta afilada tras decenas de usos si se limpia bien",
+        "Permite recortar más rápido para llegar con el rodillo aún en húmedo"
+      ],
+      "cons": [
+        "Precio más alto que una brocha económica de bricolaje",
+        "Requiere técnica de descarga en el borde de la cubeta para no gotear"
+      ],
+      "analysis": "Gran parte del efecto marco nace de usar brochas blandas de pelo barato que obligan a repasar tres veces para tapar, dejando una capa gruesa y estriada en los bordes. La Purdy Clearcut Glide de 63 mm (2,5 pulgadas) mantiene una firmeza ideal en la punta biselada: deposita una película fina, continua y fácil de difuminar hacia el interior del paño. Al soltar la pintura de manera uniforme en una sola pasada, acorta el tiempo de recorte por pared y te permite entrar con el rodillo principal antes de que el perímetro empiece a tirar.",
+      "queryES": "Purdy Clearcut Glide brocha angular 63mm",
+      "queryUS": "Purdy Clearcut Glide angled sash brush 2.5 inch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-efecto-marco",
+      "heading": "Por qué brilla o cambia de tono el borde respecto al centro",
+      "level": 2,
+      "paragraphs": [
+        "Cuando miras una pared recién pintada con luz rasante de una ventana y notas una banda más oscura, más clara o ligeramente más brillante alrededor del techo, esquinas y rodapié (zócalo), estás viendo el efecto marco o hatbanding. Aunque la pintura salga del mismo bote o cubeta, la brocha y el rodillo depositan la película de forma físicamente distinta.",
+        "Una brocha suele dejar entre 40 y 60 micras húmedas en franjas estrechas, orientando las partículas mateantes de sílice y carbonato en una sola dirección. Un rodillo de microfibra o antigoteo deposita entre 70 y 100 micras con un micro-texturizado punteado que dispersa la luz de otra manera. Si además recortas toda la habitación primero y pasas el rodillo una hora después, cuando el rodillo pisa el borde ya seco del recorte se crea una doble capa local con distinto brillo y absorción."
+      ]
+    },
+    {
+      "id": "causas-principales-tabla",
+      "heading": "Diagnóstico rápido: causas reales del efecto marco",
+      "level": 2,
+      "paragraphs": [
+        "Antes de volver a dar otra mano completa, identifica cuál de estos cuatro fallos técnicos ha provocado la diferencia óptica en tu pared."
+      ],
+      "table": {
+        "caption": "Causas técnicas del hatbanding y cómo corregir cada una",
+        "headers": [
+          "Síntoma visual",
+          "Causa física",
+          "Solución en obra"
+        ],
+        "rows": [
+          [
+            "Borde más brillante que el centro",
+            "Pintura sin diluir en brocha + doble pasada al solapar con rodillo seco",
+            "Trabajar pared por pared en húmedo y diluir igual todo el lote"
+          ],
+          [
+            "Borde más oscuro o cubriente",
+            "La brocha depositó más espesor que un rodillo demasiado estirado",
+            "Cargar más el rodillo y pasar mini-rodillo sobre el recorte"
+          ],
+          [
+            "Borde más claro o traslúcido",
+            "Brocha demasiado apretada contra el muro que barre el pigmento",
+            "Usar brocha angular suave sin presionar y duplicar la pasada suave"
+          ],
+          [
+            "Marca de transición lineal",
+            "Corte seco entre la franja de brocha y el paño de rodillo",
+            "Acercar el rodillo grande a 2 cm o igualar textura con rodillo de 10 cm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-recorte-en-humedo",
+      "heading": "Paso a paso para recortar y rodar manteniendo el borde húmedo",
+      "level": 2,
+      "paragraphs": [
+        "El secreto de los pintores profesionales no es tener un pulso sobrehumano, sino organizar el orden de trabajo para que la pintura de la brocha y la del rodillo se fusionen mientras ambas siguen húmedas."
+      ],
+      "bullets": [
+        "Prepara la mezcla completa en una cubeta amplia con la misma dilución (normalmente entre 5 % y 10 % de agua para pinturas plásticas mate o satinadas) y remueve bien; nunca uses pintura pura del bote para recortar y pintura aguada en la bandeja del rodillo.",
+        "Recorta una sola pared completa (techo, esquinas y rodapié), manteniendo una franja estrecha de unos 4 a 5 cm y descargando el sobrante hacia el centro de la pared.",
+        "Si la pared es muy larga o hace calor (más de 24 °C), divide el paño en tramos verticales de 2 metros: recorta el tramo superior e inferior y rueda inmediatamente antes de avanzar.",
+        "Acerca el rodillo grande todo lo posible a las esquinas y techos (a 1 o 2 cm del límite) para borrar el trazo de la brocha.",
+        "En zonas estrechas donde no entra el rodillo de 22 cm (encima de marcos de puertas o tras radiadores), repasa suavemente el recorte recién dado con un mini-rodillo de 10 cm del mismo pelo que el rodillo grande."
+      ],
+      "callout": {
+        "label": "Truco del mini-rodillo",
+        "text": "Pasar un mini-rodillo de microfibra ligeramente cargado a 1 cm del techo justo después de recortar con brocha iguala el punteado de la textura y elimina el 90 % de los problemas de hatbanding en pinturas mate lavables o satinadas."
+      }
+    },
+    {
+      "id": "influencia-pintura-y-soporte",
+      "heading": "Qué pinturas y paredes sufren más el efecto marco",
+      "level": 2,
+      "paragraphs": [
+        "El problema es mucho más visible en colores oscuros o intensos (azules noche, grises antracita, verdes botella) y en pinturas con acabado satinado o cáscara de huevo (eggshell), donde cualquier variación de espesor altera la reflexión especular de la luz.",
+        "También ocurre con frecuencia sobre pladur o drywall nuevo sin imprimar: el papel celulósico y la pasta de juntas absorben el ligante de la primera mano de forma desigual. Si aplicas antes una imprimación selladora al agua y das siempre dos manos completas respetando tiempos de secado de 4 horas entre capas, la absorción se estabiliza y el perímetro queda indistinguible del centro."
+      ]
+    },
+    {
+      "id": "como-corregirlo-si-ya-seco",
+      "heading": "Cómo arreglar una pared que ya tiene efecto marco seco",
+      "level": 2,
+      "paragraphs": [
+        "Si terminaste la habitación y al día siguiente notas el marco alrededor del techo, no intentes repasar solo los bordes con brocha porque agravarás el escalón de brillo. Lija suavemente la línea de transición con una esponja abrasiva grano 220 para matar el reborde acumulado, limpia el polvo con un paño atrapapolvo y aplica una última mano general muy uniforme pared por pared, acercando un mini-rodillo de pelo similar al del rodillo principal hasta el límite del techo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué ocurre más el efecto marco con pintura satinada que con mate profundo?",
+      "answer": "Las pinturas satinadas y cáscara de huevo contienen mayor proporción de resina brillante y reflejan la luz de forma direccional. Cualquier diferencia de micraje o de textura entre las cerdas de la brocha y el pelo del rodillo cambia el ángulo de reflejo, haciendo mucho más evidente la franja perimetral."
+    },
+    {
+      "question": "¿Sirve usar cinta de carrocero para evitar el efecto marco?",
+      "answer": "La cinta de carrocero o pintor ayuda a proteger molduras y techos, pero por sí sola no evita el efecto marco. De hecho, si aplicas mucha pintura sobre el borde de la cinta con brocha y dejas que seque antes de rodar el centro, la marca seguirá apareciendo al retirar la cinta."
+    },
+    {
+      "question": "¿Puedo usar un rodillo de espuma para igualar el recorte de la brocha?",
+      "answer": "No es recomendable si el centro de la pared lo estás pintando con rodillo de microfibra o lana. La espuma deja un acabado demasiado liso y puede generar microburbujas en pinturas plásticas al agua. Usa siempre un mini-rodillo de 10 cm con el mismo tejido y longitud de pelo que tu rodillo principal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rodillos-antigoteo-paredes-techos",
+    "mejores-brochas-profesionales-recorte-lacado",
+    "recortadores-pintura-ruedas-techos-esquinas-rodapies",
+    "rodillos-pelo-largo-fachadas-rugosas-gotele"
+  ]
+}

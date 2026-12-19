@@ -1,0 +1,172 @@
+{
+  "id": 214,
+  "slug": "orden-correcto-pintar-habitacion-techo-paredes-puertas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pinturas-interior-y-exterior",
+  "title": "Orden Correcto para Pintar una Habitación Completa",
+  "metaDescription": "Secuencia profesional paso a paso (preparación, techo, recortes, paredes, puertas y rodapiés) para no manchar superficies ya terminadas.",
+  "primaryKeyword": "orden correcto para pintar una habitacion",
+  "secondaryKeywords": [
+    "orden correcto para pintar una habitacion paso a paso",
+    "orden correcto para pintar una habitacion guia practica",
+    "consejos pinturas interior y exterior"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1448,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Vivienda completa: techo, paredes, marcos, puertas y rodapiés/zócalos",
+    "coveragePerLiter": "Regla de gravedad: siempre de arriba hacia abajo y de lo mate a lo satinado",
+    "coatsRecommended": "2 manos en techo y paredes (respetando repintado de 4–6 horas)",
+    "dryingTime": "Retirar cinta de carrocero en semi-húmedo (15–30 min tras la última mano)",
+    "keyAlert": "Nunca pintes las paredes antes que el techo: las micro-salpicaduras del rodillo arruinan el color"
+  },
+  "directAnswer": "El orden correcto para pintar una habitación completa sigue siempre la regla de arriba hacia abajo: primero despeja, repara grietas, lija y encinta; segundo pinta el techo completo (recorte + rodillo); tercero pinta las paredes (recorte + rodillo en húmedo); y por último esmalta puertas, marcos y rodapiés o zócalos. Pintar la carpintería al final protege el suelo y facilita limpiar o recortar sobre la pared ya seca.",
+  "products": [
+    {
+      "name": "tesa Precision Mask 4334 Cinta de Pintor Papel Washi (38 mm)",
+      "badge": "Clave para recortes limpios",
+      "bestFor": "Proteger marcos de puertas, rodapiés/zócalos y delimitar el encuentro limpio entre techo y pared",
+      "keySpecs": [
+        "Soporte ultrafino de papel arroz (Washi) que impide filtraciones de pintura bajo el borde",
+        "Adhesivo acrílico equilibrado: resiste hasta 5 meses en interior sin dejar residuos de cola",
+        "Válida para pinturas al agua, esmaltes acrílicos y superficies delicadas ya pintadas"
+      ],
+      "pros": [
+        "Deja líneas rectas de navaja al separar el techo blanco de una pared de color",
+        "No arranca la pintura vieja de puertas lacadas ni yeso al despegarla",
+        "Permite encintar toda la habitación el primer día sin miedo a que se seque el pegamento"
+      ],
+      "cons": [
+        "Precio superior al de la cinta crepé amarilla básica de supermercado",
+        "Sobre paredes con gotelé muy pronunciado requiere presionar el borde con espátula o sellar con acrílico"
+      ],
+      "analysis": "Respetar el orden de pintado sirve de poco si al final usas cinta crepé barata que deja colarse la pintura por debajo o arranca trozos del esmalte al despegarla. La tesa 4334 de papel Washi resuelve el punto más delicado de la secuencia: la transición entre paredes, marcos y rodapiés. Gracias a su soporte plano sin arrugas, el borde sella por capilaridad y bloquea el paso de pintura plástica fluida. Además, como soporta semanas pegada sin cristalizar el adhesivo, puedes encintar puertas y zócalos durante la fase de preparación y retirarla limpiamente al terminar todas las manos.",
+      "queryES": "tesa Precision Mask 4334 cinta carrocero pintor",
+      "queryUS": "tesa Precision Mask 4334 painters tape washi"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fase-1-preparacion-y-reparacion",
+      "heading": "Fase 1: Despejar, reparar masilla, lijar y encintar (el 50 % del resultado)",
+      "paragraphs": [
+        "Antes de abrir un solo bote de pintura, vacía la habitación todo lo posible o agrupa los muebles en el centro cubiertos con plástico fino. Retira con destornillador los embellecedores de enchufes e interruptores, descuelga lámparas de techo o bájalas por el cable cubriéndolas con una bolsa, y protege el suelo con cartón ondulado o lona antideslizante fijada con cinta al rodapié.",
+        "A continuación, repara agujeros de tacos y fisuras con masilla o aguaplast, deja secar según el fabricante y lija con grano 180–220 para igualar. Pasa un cepillo o aspirador por paredes y esquinas para eliminar el polvo del lijado y limpia manchas de grasa con agua y jabón suave. Solo cuando la superficie está seca y limpia debes colocar la cinta de pintor sobre marcos, ventanas y zócalos."
+      ]
+    },
+    {
+      "id": "tabla-secuencia-completa-habitacion",
+      "heading": "Secuencia cronológica exacta y tiempos de espera entre fases",
+      "paragraphs": [
+        "Saltarse el orden lógico obliga a repasar zonas ya terminadas por culpa de la niebla invisible que suelta todo rodillo al girar. La siguiente tabla resume la hoja de ruta que siguen los pintores profesionales en obra."
+      ],
+      "table": {
+        "caption": "Orden profesional de pintado en una habitación estándar de 12–18 m²",
+        "headers": [
+          "Paso",
+          "Superficie / Tarea",
+          "Herramienta principal",
+          "Tiempo de espera antes del siguiente paso"
+        ],
+        "rows": [
+          [
+            "1",
+            "Preparación, emplastecido, lijado y encintado",
+            "Espátula, taco lija P180, cinta Washi, cartón suelo",
+            "Secado total de masilla (2 – 6 horas según espesor)"
+          ],
+          [
+            "2",
+            "Imprimación (solo en pladur/drywall nuevo o manchas)",
+            "Brocha recorte + rodillo pelo corto",
+            "4 – 6 horas (según ficha técnica)"
+          ],
+          [
+            "3",
+            "Techo completo (2 manos: recorte + rodillo)",
+            "Paletina angular + rodillo 22 cm con alargador",
+            "4 horas entre manos · 2 horas antes de paredes"
+          ],
+          [
+            "4",
+            "Paredes (2 manos: recorte + rodillo en húmedo)",
+            "Brocha/paletina + rodillo antigota 10–12 mm",
+            "4 – 6 horas entre manos · 24 h antes de encintar encima"
+          ],
+          [
+            "5",
+            "Puertas, marcos, ventanas y rodapiés/zócalos",
+            "Brocha sintética fina + mini-rodillo flocado/velour",
+            "Retirar cinta en semi-húmedo; curado total 48–72 h"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fase-2-por-que-empezar-por-el-techo",
+      "heading": "Fase 2: Pintar el techo primero para evitar micro-salpicaduras",
+      "paragraphs": [
+        "Incluso los mejores rodillos antigota generan una llovizna microscópica por fuerza centrífuga al rodar sobre tu cabeza. Si pintaras las paredes primero en un tono gris o beige y luego pintaras el techo de blanco, esas microgotas blancas caerían sobre la pared terminada dejándola moteada.",
+        "Empieza recortando con brocha todo el perímetro del techo unos 5–8 cm bajando ligeramente (1 cm) sobre la parte superior de la pared si no vas a poner moldura; luego, al pintar la pared, cubrirás esa línea de blanco sin esfuerzo. Pinta el techo con el rodillo siempre en dirección a la luz natural de la ventana principal y cruza las pasadas en húmedo para evitar marcas de empalme."
+      ],
+      "callout": {
+        "label": "Regla de oro del recorte húmedo sobre húmedo",
+        "text": "No recortes las cuatro paredes de la habitación y luego pases el rodillo una hora después: el recorte seco y el rodillo fresco reflejan la luz de forma distinta (efecto marco o hatbanding). Recorta una sola pared y pasa inmediatamente el rodillo sobre ella mientras el recorte sigue húmedo."
+      }
+    },
+    {
+      "id": "fase-3-paredes-sin-marcas-de-rodillo",
+      "heading": "Fase 3: Paredes de arriba a abajo y mantenimiento de borde húmedo",
+      "paragraphs": [
+        "Una vez seco el techo, delimita el encuentro superior con cinta de precisión si el color de la pared es oscuro o contrasta mucho con el blanco del techo. Trabaja pared por pared: recorta primero la esquina superior, los laterales y el entorno de cajas de mecanismos y radiadores, y sin dejar que seque pasa el rodillo en paños verticales de unos 80 cm de ancho.",
+        "Descarga siempre el rodillo en el centro del paño, sube hasta arriba y baja hasta el rodapié con presión uniforme, dando una última pasada suave de arriba hacia abajo en la misma dirección para peinar la textura. Cuando apliques la segunda mano, repite el mismo proceso."
+      ],
+      "bullets": [
+        "Si vas a cambiar de pared y necesitas descansar, envuelve el rodillo y la brocha en plástico o film de cocina para que no se forme piel seca en las cerdas.",
+        "Retira la cinta del encuentro techo-pared en cuanto termines la última mano de esa pared, tirando en ángulo de 45 grados mientras la pintura aún está tierna."
+      ]
+    },
+    {
+      "id": "fase-4-puertas-marcos-y-rodapies",
+      "heading": "Fase 4: Puertas, marcos y rodapiés al final (el debate clásico)",
+      "paragraphs": [
+        "Algunas personas prefieren pintar marcos y rodapiés antes que las paredes porque les resulta más cómodo encintar la madera que la pared. Sin embargo, en obra profesional la carpintería y los zócalos casi siempre se dejan para el final por dos razones prácticas: primero, la pintura plástica de las paredes salpica inevitablemente sobre el borde superior del rodapié y sobre las molduras; segundo, si lijas masilla o limpias el polvo del techo, la suciedad cae sobre el zócalo.",
+        "Además, un esmalte acrílico o sintético satinado sobre el rodapié se limpia mal si recibe gotas de pintura mate de pared, mientras que una pequeña mancha de esmalte sobre una pared ya curada se retoca o se evita fácilmente encintando la pared con cinta Washi de baja adherencia (esperando al menos 24 horas tras la última mano de pared). Si el rodapié es de madera barnizada y no lo vas a pintar, basta con mantenerlo encintado desde la Fase 1 y retirar la cinta al acabar las paredes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo hay que esperar después de pintar el techo para empezar con las paredes?",
+      "answer": "En condiciones normales de temperatura (20 °C) y ventilación, espera al menos 2 a 4 horas tras la segunda mano del techo antes de pasar el rodillo por las paredes. Si necesitas pegar cinta de pintor sobre el techo ya pintado para hacer un corte perfecto de color, espera un mínimo de 12 a 24 horas y usa cinta Washi de baja adherencia."
+    },
+    {
+      "question": "¿Se pintan primero los marcos y puertas o las paredes?",
+      "answer": "Lo más recomendable es pintar techos primero, luego paredes y dejar puertas, marcos y rodapiés para el final. Así evitas que las salpicaduras de pintura plástica caigan sobre el esmalte limpio de la carpintería y aprovechas para tapar cualquier pequeño fallo del recorte anterior."
+    },
+    {
+      "question": "¿Cuándo hay que quitar la cinta de carrocero para que no se levante la pintura?",
+      "answer": "El momento ideal es cuando la última mano de pintura está semi-húmeda al tacto (entre 15 y 30 minutos después de terminar el paño). Si dejas secar la pintura por completo sobre la cinta durante días, forma un puente plástico rígido que puede desgarrar la película de la pared al tirar."
+    },
+    {
+      "question": "¿Es obligatorio dar imprimación antes de pintar una habitación?",
+      "answer": "Solo es obligatorio si las paredes son de yeso o pladur/drywall nuevo sin pintar, si hay manchas de humedad, nicotina o rotulador, o si vas a pasar de un color muy oscuro a blanco puro. Sobre una pared ya pintada en buen estado y limpia, basta con lijar suavemente y aplicar dos manos de pintura plástica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-blancas-lavables-interior",
+    "mejores-pinturas-fachadas-exteriores-impermeables",
+    "mejores-pinturas-azulejos-bano-cocina",
+    "pintura-elastica-antigrietas-fachadas-fisuras"
+  ]
+}

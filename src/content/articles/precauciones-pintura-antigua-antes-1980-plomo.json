@@ -1,0 +1,173 @@
+{
+  "id": 144,
+  "slug": "precauciones-pintura-antigua-antes-1980-plomo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lijadoras-decapadores-y-preparacion",
+  "title": "Pintura Antigua Anterior a 1980: Precauciones con el Plomo",
+  "metaDescription": "Por qué jamás debes lijar en seco ni superar 450 °C al decapar carpintería antigua, kits de test rápido y encapsulado seguro.",
+  "primaryKeyword": "como saber si pintura antigua tiene plomo precauciones",
+  "secondaryKeywords": [
+    "como saber si pintura antigua tiene plomo precauciones paso a paso",
+    "como saber si pintura antigua tiene plomo precauciones guia practica",
+    "consejos lijadoras decapadores y preparacion"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1205,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Carpintería de madera, rejas metálicas y paredes anteriores a 1980",
+    "coveragePerLiter": "8–10 m²/L (imprimación encapsulante)",
+    "coatsRecommended": "2 manos de sellado o decapado químico",
+    "dryingTime": "2–6 h según encapsulante",
+    "keyAlert": "Prohibido lijar en seco o usar decapador por encima de 450 °C: libera polvo y vapores tóxicos de plomo."
+  },
+  "directAnswer": "Para saber si una pintura anterior a 1980 contiene plomo debes realizar un corte en V hasta las capas base y aplicar un test reactivo de rodizonato sódico o enviar una muestra a laboratorio. Si da positivo, jamás lijes en seco ni decapes por encima de 450 °C; opta por encapsulado o decapado químico húmedo.",
+  "sections": [
+    {
+      "id": "por-que-pintura-antes-1980-lleva-plomo",
+      "heading": "Dónde se esconde el plomo en viviendas anteriores a 1980",
+      "level": 2,
+      "paragraphs": [
+        "Hasta finales de los años setenta (1978 en Estados Unidos y principios de los ochenta en Europa), el carbonato básico de plomo (albayalde) y el minio de plomo eran ingredientes habituales en esmaltes y pinturas de alta resistencia. Aportaban una cubrición excepcional, secado rápido y protección anticorrosiva frente a la humedad.",
+        "El riesgo actual no suele estar en la capa superficial que ves hoy, sino en las capas inferiores enterradas bajo cinco o seis repintados posteriores. Es especialmente frecuente encontrar plomo en marcos de puertas, zócalos o rodapiés de madera, barandillas metálicas, radiadores de hierro fundido y contraventanas antiguas."
+      ]
+    },
+    {
+      "id": "como-comprobar-plomo-test-rapido",
+      "heading": "Cómo confirmar si hay plomo sin adivinar a ojo",
+      "level": 2,
+      "paragraphs": [
+        "Es imposible detectar el plomo por el color o el brillo de la pintura, aunque la presencia de un cuarteado fino en forma de 'piel de cocodrilo' en esmaltes antiguos es un indicio clásico. Para salir de dudas antes de meter una lijadora eléctrica, realiza una prueba física directa:"
+      ],
+      "bullets": [
+        "Haz una pequeña incisión limpia en forma de V con un cúter afilado atravesando todas las capas hasta llegar a la madera o yeso original, para que el reactivo toque la pintura más antigua.",
+        "Aplica un hisopo de test rápido (basado en rodizonato sódico o sulfuro): si vira a rosa intenso o rojo en 30 segundos, hay presencia positiva de plomo.",
+        "En caso de duda en reformas integrales o si el color de fondo oscurece la lectura, envía una escama de 2x2 cm a un laboratorio de higiene industrial."
+      ]
+    },
+    {
+      "id": "metodos-permitidos-vs-prohibidos-tabla",
+      "heading": "Qué está prohibido y qué es seguro al trabajar sobre pintura con plomo",
+      "level": 2,
+      "paragraphs": [
+        "El plomo intacto bajo una capa firme de pintura moderna no resulta peligroso mientras no se desprenda. El problema grave ocurre al convertir esa película sólida en polvo fino respirable o en humo metálico que se deposita en muebles, suelos y pulmones.",
+        "Esta tabla resume el nivel de riesgo de cada técnica de preparación habitual en obra:"
+      ],
+      "table": {
+        "caption": "Evaluación de seguridad de métodos de saneado sobre pintura con plomo",
+        "headers": [
+          "Método de trabajo",
+          "Riesgo de dispersión",
+          "Veredicto técnico"
+        ],
+        "rows": [
+          [
+            "Lijado en seco con máquina orbital o jirafa",
+            "Extremo (nube de polvo microscópico)",
+            "Prohibido: contamina toda la vivienda"
+          ],
+          [
+            "Decapador térmico >450 °C o soplete",
+            "Extremo (vaporiza el plomo metálico)",
+            "Prohibido: inhalación tóxica inmediata"
+          ],
+          [
+            "Lijado húmedo manual + aspirador HEPA H13",
+            "Bajo (el agua atrapa la partícula)",
+            "Seguro para matizar sin levantar polvo"
+          ],
+          [
+            "Decapante químico en gel sin cloruro de metileno",
+            "Muy bajo (residuo pastoso húmedo)",
+            "Recomendado para retirar capas en madera"
+          ],
+          [
+            "Imprimación encapsulante + pintura nueva",
+            "Nulo si el soporte está firme",
+            "La opción más segura y rápida"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "decapado-seguro-limite-450c-y-encapsulado",
+      "heading": "El límite térmico de los 450 °C y el encapsulado inteligente",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas retirar esmalte antiguo de una puerta o ventana con plomo, nunca utilices una pistola de aire caliente a máxima potencia (600 °C) ni un soplete de gas. A partir de unos 450 °C el plomo contenido en el pigmento comienza a volatilizarse en humos invisibles altamente tóxicos. Si usas decapador térmico regulable o infrarrojos, mantente siempre por debajo de 350–400 °C solo para ablandar la resina sin quemarla.",
+        "Aun así, la alternativa más inteligente cuando la pintura antigua está bien adherida es no arrancarla: se limpia en húmedo, se sella con una imprimación bloqueadora o encapsulante específica de alto espesor y se pinta encima."
+      ],
+      "callout": {
+        "label": "Regla de oro en obra",
+        "text": "Si la carpintería antigua no se está desconchando, encapsular es más seguro que decapar. Solo retira la pintura en zonas de fricción (cantos de puertas o ventanas que rozan al abrir) donde el roce diario generaría polvo."
+      }
+    },
+    {
+      "id": "limpieza-final-y-epis",
+      "heading": "EPIs obligatorios y limpieza tras el saneado",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a rascar escamas sueltas o aplicar decapante en gel sobre pintura con plomo, sella la habitación con plástico grueso en puertas y suelos, apaga la climatización y trabaja con mascarilla certificada con filtros P3 (o P100 en EE. UU. y Latinoamérica), gafas cerradas, guantes de nitrilo y mono desechable.",
+        "Al terminar, jamás barras en seco ni uses una aspiradora doméstica normal (devolvería el polvo de plomo al aire por el filtro trasero). Recoge los restos húmedos con papel resistente, pasa bayetas húmedas desechables por todas las superficies horizontales y guarda todo el residuo en bolsas dobles selladas para llevarlo a un punto limpio autorizado."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Kit de Detección Rápida de Plomo en Pintura (Test Hisopos Reactivos)",
+      "badge": "Imprescindible Antes de Lijar",
+      "bestFor": "Comprobar en 30 segundos si marcos, puertas o paredes anteriores a 1980 contienen plomo",
+      "keySpecs": [
+        "Hisopos reactivos con solución de rodizonato sódico",
+        "Lectura visual inmediata por cambio de color (rojo/rosa = positivo)",
+        "Válido sobre madera pintada, metal, yeso y escayola",
+        "Formato multiprueba (entre 8 y 30 bastoncillos según envase)"
+      ],
+      "pros": [
+        "Evita el riesgo de empezar a lijar en seco a ciegas en pisos antiguos",
+        "Resultado instantáneo sin esperar días a un laboratorio",
+        "Permite testar varias estancias (puertas, rodapiés y radiadores) por poco coste"
+      ],
+      "cons": [
+        "En pinturas de color rojo o marrón oscuro puede costar distinguir el viraje de color",
+        "Requiere raspar un pequeño corte hasta la capa base para no testar solo la última mano"
+      ],
+      "analysis": "Antes de enchufar una lijadora orbital en una vivienda construida antes de 1980, gastar unos euros en un kit de detección rápida de plomo es la medida de seguridad más rentable de toda la reforma. Basta con hacer una pequeña muesca diagonal con cúter hasta alcanzar las capas inferiores de imprimación y frotar el hisopo humedecido durante 30 segundos. Si el bastoncillo vira hacia rosa o rojo, sabrás al instante que debes aparcar el lijado en seco y pasar a decapante químico húmedo o imprimación encapsulante.",
+      "queryES": "kit test plomo pintura hisopos",
+      "queryUS": "3M LeadCheck instant lead test swabs"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es peligroso vivir en una casa que tiene pintura con plomo en las puertas?",
+      "answer": "No mientras la pintura esté en buen estado, intacta y cubierta por manos posteriores de pintura sin plomo. El peligro aparece cuando la pintura se descascarilla, se agrieta en polvo o se lija sin protección, especialmente si hay niños pequeños o mujeres embarazadas en la vivienda."
+    },
+    {
+      "question": "¿Puedo usar una lijadora con bolsa recogepolvo normal si la pintura tiene plomo?",
+      "answer": "No. Las bolsas de papel o tela de las lijadoras domésticas dejan escapar las partículas submicrónicas de plomo directamente al ambiente. Solo debes trabajar con métodos húmedos o herramientas conectadas a un aspirador industrial certificado HEPA clase H13."
+    },
+    {
+      "question": "¿Sirve una mascarilla quirúrgica o FFP2 para lijar o decapar pintura con plomo?",
+      "answer": "Una mascarilla quirúrgica no ofrece protección real frente a polvo fino de plomo. Como mínimo se exige protección respiratoria P3 (equivalente a N100/P100) con buen ajuste facial, y filtros combinados A2P3 si además vas a emplear decapantes químicos con vapores."
+    },
+    {
+      "question": "¿Qué pintura se usa para encapsular pintura antigua con plomo?",
+      "answer": "Debes aplicar una imprimación selladora de alta adherencia y espesor (al agua o al disolvente, según el soporte) formulada para bloquear capas antiguas, seguida de dos manos de esmalte acrílico o pintura plástica lavable para proteger la superficie frente a futuros roces."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lijadoras-pared-techo-jirafa",
+    "mejores-masillas-alisar-paredes-quitar-gotele",
+    "aguaplast-renovacion-quitar-gotele-analisis",
+    "mirka-abranet-malla-lijado-sin-polvo-analisis"
+  ]
+}

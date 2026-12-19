@@ -1,0 +1,175 @@
+{
+  "id": 188,
+  "slug": "cuando-hacer-back-rolling-rodillo-detras-airless",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pistolas-de-pintar-y-equipos-airless",
+  "title": "Back-Rolling con Airless: Cuándo Pasar el Rodillo Detrás",
+  "metaDescription": "Por qué los pintores profesionales pasan un rodillo ligero justo tras rociar sobre pladur nuevo, ladrillo o fachadas porosas.",
+  "primaryKeyword": "que es back rolling pintar con airless",
+  "secondaryKeywords": [
+    "que es back rolling pintar con airless paso a paso",
+    "que es back rolling pintar con airless guia practica",
+    "consejos pistolas de pintar y equipos airless"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1275,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Pladur/drywall nuevo, revocos minerales, ladrillo cara vista, hormigón y fachadas porosas",
+    "coveragePerLiter": "Mejora el anclaje mecánico y unifica el espesor (6–10 m²/L en poroso; 23–38 m²/galón)",
+    "coatsRecommended": "Obligatorio en la 1ª mano (imprimación/selladora); opcional en 2ª mano según textura deseada",
+    "dryingTime": "Ventana crítica de repaso: 30 a 90 segundos tras pulverizar (antes de que empiece a tirar)",
+    "keyAlert": "Si pasas el rodillo cuando la pintura ya ha empezado a formar piel superficial, arrancarás el recubrimiento y dejarás marcas"
+  },
+  "directAnswer": "El back-rolling consiste en pasar un rodillo ligeramente humedecido inmediatamente detrás de la pistola airless (en los primeros 30 a 90 segundos mientras la pintura sigue húmeda). Sirve para forzar la entrada del ligante dentro de los poros abiertos de pladur nuevo, ladrillo o fachadas rugosas, igualar el espesor de película y unificar la textura para que futuros retoques con rodillo no se noten.",
+  "sections": [
+    {
+      "id": "que-es-back-rolling-y-fisica-adherencia",
+      "heading": "Qué es el back-rolling y por qué la pistola airless sola falla en soportes porosos",
+      "level": 2,
+      "paragraphs": [
+        "Una máquina airless atomiza la pintura a 120–200 bares y la proyecta en forma de abanico fino sobre la pared. Aunque parezca que la presión «clava» la pintura en el muro, en realidad ocurre lo contrario en superficies porosas o con polvo microscópico: las gotas aterrizan suavemente sobre las crestas del poro y tienden un puente superficial por tensión superficial, dejando bolsas de aire microscópicas debajo.",
+        "Cuando esa película seca, cualquier golpe, cinta de carrocero o humedad futura puede levantar escamas enteras por falta de anclaje mecánico real. Al pasar un rodillo detrás (back-rolling) con presión suave y uniforme, rompes la tensión superficial, expulsas el aire atrapado y empujas la imprimación o pintura al interior de cada capilar del yeso o mortero."
+      ]
+    },
+    {
+      "id": "superficies-donde-es-obligatorio",
+      "heading": "En qué superficies es obligatorio hacer back-rolling (y con qué rodillo)",
+      "level": 2,
+      "paragraphs": [
+        "No todas las paredes necesitan el mismo tratamiento. El criterio profesional divide el trabajo según la porosidad del soporte y la mano que estás aplicando (selladora frente a acabado)."
+      ],
+      "table": {
+        "caption": "Guía de decisión de back-rolling según soporte y fase de obra",
+        "headers": [
+          "Superficie / Soporte",
+          "¿Back-rolling necesario?",
+          "Pelo de rodillo recomendado",
+          "Beneficio técnico principal"
+        ],
+        "rows": [
+          [
+            "Pladur / drywall nuevo (1ª mano)",
+            "Sí, obligatorio",
+            "Microfibra 10–12 mm",
+            "Sella el cartón y disimula la transición con la pasta de juntas"
+          ],
+          [
+            "Fachada rugosa, mortero o monocapa",
+            "Sí, en ambas manos",
+            "Poliamida / hilo 18–22 mm",
+            "Llena oquedades y evita sombras desde ángulos rasantes de sol"
+          ],
+          [
+            "Ladrillo visto o bloque de hormigón",
+            "Sí, obligatorio",
+            "Poliamida 18 mm (o esponja)",
+            "Fuerza la pintura en llagas y poros para impermeabilizar"
+          ],
+          [
+            "Pared lisa ya pintada (repintado)",
+            "Opcional (solo 1ª mano)",
+            "Microfibra 10 mm",
+            "Unifica punteado fino por si luego retocas con rodillo"
+          ],
+          [
+            "Puertas, armarios o muebles con laca",
+            "No, prohibido",
+            "Ninguno (solo pulverizado)",
+            "El rodillo destruiría el nivelado liso de la boquilla fina FFLP"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-no-conviene-pasar-el-rodillo",
+      "heading": "Cuándo NO debes pasar el rodillo detrás del airless",
+      "level": 2,
+      "paragraphs": [
+        "El back-rolling tiene una segunda función muy práctica en interiores: imitar el ligero punteado de cáscara de naranja fina de un rodillo tradicional. Así, si dentro de un año un niño mancha la pared del pasillo y haces un retoque localizado con un rodillito pequeño, el parche se camufla con la textura general (algo imposible sobre un acabado 100 % liso de pistola).",
+        "Sin embargo, nunca debes hacer back-rolling cuando buscas un acabado lacado industrial en carpintería de madera, puertas de paso, radiadores o muebles de cocina pulverizados con boquillas de acabado fino (FFLP). En esos casos, el rodillo introduce microburbujas de aire y deja marcas de pelo que arruinan la nivelación espejo del esmalte."
+      ],
+      "callout": {
+        "label": "Truco para fachadas al sol",
+        "text": "Si trabajas en exterior con viento seco o calor, reduce el tamaño del paño a 1 metro de ancho antes de pasar el rodillo. En menos de 60 segundos la pintura plástica exterior empieza a tirar; si repasas tarde, el rodillo levantará grumos de película semi-curada."
+      }
+    },
+    {
+      "id": "como-coordinar-pistola-y-rodillo-sin-marcas",
+      "heading": "Cómo coordinar pistola y rodillo paso a paso sin dejar empalmes",
+      "level": 2,
+      "paragraphs": [
+        "La técnica funciona mejor en pareja: un operario avanza pulverizando franjas verticales de 1 a 1,2 metros de ancho con solape del 50 %, y el segundo compañero viene medio metro por detrás pasando el rodillo en vertical de techo a rodapié/zócalo.",
+        "Si trabajas solo, rocía un paño de máximo 1,5 metros de ancho, bloquea el gatillo de la pistola y toma de inmediato el rodillo montado en un alargador telescópico. Es fundamental pre-humedecer el rodillo con un poco de pintura en la cubeta antes de empezar: si entras a la pared con el rodillo completamente seco, absorberá la mitad de la mano recién rociada en el primer metro y dejará calvas.",
+        "Aplica una presión ligera, casi el propio peso del rodillo, haciendo pasadas largas y continuas de arriba abajo sin apretar las puntas para no marcar los bordes."
+      ]
+    },
+    {
+      "id": "eleccion-de-rodillo-y-alargador",
+      "heading": "Qué rodillo y boquilla usar para equilibrar caudal y textura",
+      "level": 2,
+      "paragraphs": [
+        "Para hacer back-rolling eficiente sobre pladur/drywall o yeso fino, evita los rodillos baratos de espuma o lana que sueltan pelusa. Necesitas un rodillo de microfibra antigota de 22–23 cm con pelo de 10 a 12 mm montado sobre un bastidor rígido que no flexe en el extremo.",
+        "En cuanto a la pistola airless, usa boquillas 515 o 517 para pintura plástica de pared (abanico de 25 cm y orificio de 0,015\"–0,017\"). Ese caudal aporta el espesor húmedo justo para que el rodillo deslice suave sin arrastrar pintura seca."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Wooster Rodillo Pro/Doo-Z FTP 23 cm + Bastidor Sherlock",
+      "badge": "Estándar profesional para back-rolling",
+      "bestFor": "Repasar detrás de pistola airless sobre pladur, yeso liso y fachadas semifinas",
+      "keySpecs": [
+        "Tejido sintético de alta densidad sin desprendimiento de fibras (shed-resistant)",
+        "Disponible en pelo de 10 mm (3/8\") para interiores lisos y 13–19 mm para rugosos",
+        "Bastidor Sherlock con cojinete interno suave y rosca compatible con alargadores",
+        "Ancho estándar de 23 cm (9 pulgadas) que cubre el ancho de paño con mínimas pasadas"
+      ],
+      "pros": [
+        "No deja pelusas ni marcas de costura sobre pintura recién atomizada con airless",
+        "El núcleo de polipropileno resiste lavados repetidos con agua o disolventes sin ablandarse",
+        "Gira de forma fluida incluso ejerciendo presión mínima sobre la pared"
+      ],
+      "cons": [
+        "El bastidor y el recambio suelen venderse por separado según el distribuidor",
+        "Para monocapa muy grueso en exterior conviene elegir la versión de pelo de 19 mm (3/4\")"
+      ],
+      "analysis": "Al hacer back-rolling detrás de un equipo airless, el rodillo no carga pintura desde una cubeta cada diez segundos: trabaja casi en continuo sobre película húmeda, lo que castiga muchísimo los rodillos económicos cuyos tejidos se aplastan o sueltan hilos. La serie Pro/Doo-Z FTP de Wooster combinada con el bastidor Sherlock mantiene la recuperación elástica del pelo durante cientos de metros cuadrados, deslizando sin patinar y dejando un micro-punteado uniforme y discreto que iguala perfectamente las juntas del pladur.",
+      "queryES": "Wooster rodillo Pro Doo Z Sherlock 23 cm",
+      "queryUS": "Wooster Pro Doo Z FTP roller frame Sherlock"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El back-rolling gasta más pintura que pintar solo con airless?",
+      "answer": "Gasta prácticamente lo mismo o apenas un 5–10 % más en soportes muy absorbentes, porque parte de la imprimación penetra en el poro del ladrillo o pladur en lugar de quedarse en la superficie. A cambio, evitas tener que dar una tercera mano por falta de cubrición o desprendimientos futuros."
+    },
+    {
+      "question": "¿Puedo hacer back-rolling si estoy pintando yo solo con el airless?",
+      "answer": "Sí, pero debes trabajar en paños estrechos de 1 a 1,5 metros de ancho para que no pasen más de 60 segundos entre que sueltas el gatillo y pasas el rodillo. Ten el rodillo ya montado en el alargador apoyado junto a ti dentro de un cubo para no perder tiempo."
+    },
+    {
+      "question": "¿Es necesario hacer back-rolling también en la segunda mano de pintura?",
+      "answer": "Depende del acabado que busques. Si ya hiciste back-rolling en la primera mano de imprimación o fondo, la pared está sellada; puedes pulverizar la segunda mano sin rodar para lograr un acabado ultra liso, o volver a rodar suave si quieres mantener la textura tradicional de rodillo para facilitar futuros retoques."
+    },
+    {
+      "question": "¿Por qué me quedan líneas marcadas en los bordes del rodillo al repasar?",
+      "answer": "Ocurre por dos motivos: o estás apretando demasiado un extremo del bastidor, o la pintura rociada ya ha empezado a secar antes de pasar el rodillo. Humedece bien el rodillo antes de empezar, reduce el ancho del paño y pasa el rodillo con presión muy ligera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pistolas-de-pintar-electricas",
+    "mejores-maquinas-pintar-airless",
+    "bosch-pfs-5000-e-opiniones-analisis",
+    "wagner-control-pro-250-m-analisis"
+  ]
+}

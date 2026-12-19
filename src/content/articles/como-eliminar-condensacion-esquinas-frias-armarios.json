@@ -1,0 +1,171 @@
+{
+  "id": 136,
+  "slug": "como-eliminar-condensacion-esquinas-frias-armarios",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "humedades-imprimaciones-e-impermeabilizantes",
+  "title": "Condensación en Esquinas Frías y Detrás de Armarios",
+  "metaDescription": "Causas de los puentes térmicos en fachadas mal aisladas y cómo combinar ventilación higrométrica con pintura térmica anticondensación.",
+  "primaryKeyword": "como quitar humedad condensacion esquinas frias",
+  "secondaryKeywords": [
+    "como quitar humedad condensacion esquinas frias paso a paso",
+    "como quitar humedad condensacion esquinas frias guia practica",
+    "consejos humedades imprimaciones e impermeabilizantes"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1222,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Paredes interiores frías, puentes térmicos, techos de dormitorios y trasera de armarios",
+    "coveragePerLiter": "4–6 m²/L por mano en pinturas térmicas con microesferas (espesor alto)",
+    "coatsRecommended": "2–3 manos para crear barrera térmica superficial efectiva",
+    "dryingTime": "4–6 horas entre manos; curado completo en 48 horas con ventilación",
+    "keyAlert": "Nunca rasques ni lijes el moho en seco: esparcirás millones de esporas por toda la habitación; desinfecta siempre en húmedo primero"
+  },
+  "directAnswer": "La condensación en esquinas frías y detrás de armarios aparece cuando el aire cálido y húmedo de la vivienda choca contra un puente térmico por debajo del punto de rocío (normalmente 11–13 °C). Para eliminarla de forma duradera hay que desinfectar el moho en húmedo, aplicar pintura térmica con microesferas huecas que eleve la temperatura superficial de la pared y separar los muebles 5–8 cm del muro.",
+  "sections": [
+    {
+      "id": "por-que-condensa-esquinas-armarios",
+      "heading": "Por qué aparece justo en esquinas altas y detrás de los armarios",
+      "level": 2,
+      "paragraphs": [
+        "En una habitación normalmente calefactada a 20 °C y con una humedad relativa del 65 %, el vapor de agua invisible que generamos al respirar, ducharnos o tender dentro de casa busca siempre el punto más frío para volver a estado líquido. Ese fenómeno se llama alcanzar el punto de rocío.",
+        "Las esquinas exteriores coinciden casi siempre con pilares de hormigón armado o frentes de forjado que rompen el aislamiento de la fachada (puentes térmicos). Además, detrás de un armario pegado a la pared exterior no circula el aire caliente de la calefacción: la pared queda helada como una nevera y el moho negro (Aspergillus y Cladosporium) encuentra agua líquida y oscuridad para proliferar en cuestión de semanas."
+      ],
+      "callout": {
+        "label": "Diagnóstico rápido en 10 segundos",
+        "text": "Pega un cuadrado de papel de aluminio con cinta de carrocero/pintor sobre la mancha fría y déjalo 24 horas. Si las gotas de agua aparecen en la cara exterior del aluminio (hacia la habitación), es condensación ambiental. Si aparecen por detrás (entre pared y aluminio), tienes filtración de fachada o rotura de tubería."
+      }
+    },
+    {
+      "id": "tabla-punto-rocio",
+      "heading": "A qué temperatura empieza a sudar tu pared (tabla de punto de rocío)",
+      "level": 2,
+      "paragraphs": [
+        "Medir con un higrómetro digital de 10 euros te dirá exactamente cuánto margen tienes antes de que la esquina vuelva a mojarse. Si la superficie del pilar cae por debajo de la temperatura indicada en la tabla, condensará aunque la pintura sea nueva."
+      ],
+      "table": {
+        "caption": "Temperatura crítica del muro (punto de rocío) según ambiente interior",
+        "headers": [
+          "Temperatura ambiente",
+          "Humedad relativa 50 %",
+          "Humedad relativa 65 %",
+          "Humedad relativa 75 %"
+        ],
+        "rows": [
+          [
+            "18 °C",
+            "7,3 °C",
+            "11,3 °C",
+            "13,5 °C"
+          ],
+          [
+            "20 °C",
+            "9,3 °C",
+            "13,2 °C",
+            "15,4 °C"
+          ],
+          [
+            "22 °C",
+            "11,1 °C",
+            "15,1 °C",
+            "17,4 °C"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-limpieza-sin-esporas",
+      "heading": "Paso 1: desinfección biocida sin dispersar esporas",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir ningún bote de pintura hay que matar la raíz del hongo. Jamás pases un trapo seco ni un cepillo duro sobre la mancha negra, porque liberarás una nube invisible de esporas que contaminará colchones, cortinas y el resto de paredes.",
+        "Pulveriza una solución fungicida específica o una mezcla de lejía doméstica al 20 % en agua fría (o agua oxigenada al 3 % si te preocupa el olor), deja actuar 15–20 minutos y retira los restos con bayeta húmeda desechable. Aclara con agua limpia y deja secar el soporte por completo con ventilación cruzada o un ventilador apuntando al rincón."
+      ],
+      "bullets": [
+        "Usa mascarilla FFP2/N95 y guantes de nitrilo durante la limpieza.",
+        "No mezcles nunca lejía con amoniaco ni con limpiadores ácidos.",
+        "Si la pintura antigua está abombada o se cae a tiras, ráscala en húmedo y sella con imprimación fijadora."
+      ]
+    },
+    {
+      "id": "pintura-termica-anticondensacion",
+      "heading": "Paso 2: cómo funciona la pintura térmica con microesferas",
+      "level": 2,
+      "paragraphs": [
+        "Pintar encima con una pintura plástica normal o incluso con una pintura antimoho estándar solo retrasa el problema unos meses: el biocida acaba agotándose si la pared sigue mojándose cada invierno. Aquí es donde marca la diferencia una pintura térmica anticondensación formulada con microesferas huecas de vidrio o cerámica.",
+        "Al aplicar dos o tres manos cargadas (con un rendimiento bajo de unos 4 a 6 m²/L), esas millones de cápsulas huecas crean una microcámara aislante que rompe el choque térmico y eleva entre 2 °C y 4 °C la temperatura superficial del muro. Esa pequeña ganancia basta muchas veces para sacar la esquina fuera de la zona de punto de rocío, manteniendo la pared seca al tacto."
+      ]
+    },
+    {
+      "id": "ventilacion-y-separacion-muebles",
+      "heading": "Paso 3: hábitos de ventilación y separación física del mobiliario",
+      "level": 2,
+      "paragraphs": [
+        "Ninguna pintura hace milagros si mantienes la humedad interior por encima del 70 % de forma continua. Ventila 10 minutos cada mañana creando corriente cruzada (las ventanas abiertas de par en par renuevan el aire sin enfriar los muros, al contrario que dejarlas en oscilo todo el día).",
+        "En los armarios situados contra paredes frías, sepáralos entre 5 y 8 cm del muro usando topes traseros en el rodapié/zócalo y, si el problema es persistente, perfora discretamente cuatro o seis rejillas circulares de ventilación en el tablero trasero para que el aire de la estancia circule y no quede estancado."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Bruguer Pintura Térmica Anticondensación Blanco Mate",
+      "badge": "Solución recomendada",
+      "bestFor": "Esquinas frías, pilares de hormigón, techos de baño y paredes tras armarios",
+      "surfaceType": "Yeso, cemento, pladur/drywall y pintura plástica firme",
+      "coverage": "5 – 6 m²/L por mano (aplicar 2–3 manos sin diluir en exceso)",
+      "finishOrPower": "Blanco mate rugoso suave (microesferas) | Base agua sin olor fuerte",
+      "priceRange": "35 – 55 EUR / USD (4 L)",
+      "keySpecs": [
+        "Formulada con microesferas huecas aislantes que reducen el puente térmico superficial",
+        "Incorpora conservante antimoho de película para frenar la reaparición de hongos",
+        "Transpirable al vapor de agua y lavable una vez curada",
+        "Aplicable con rodillo de pelo medio-corto sin aplastar el relieve aislante"
+      ],
+      "pros": [
+        "Eleva la temperatura al tacto de la pared fría y evita la formación de gotas",
+        "Fácil aplicación al agua, secado rápido entre manos (4–6 horas)",
+        "Disimula pequeñas irregularidades de la pared gracias a su textura mineral mate"
+      ],
+      "cons": [
+        "Rinde la mitad de metros cuadrados por litro que una pintura plástica convencional",
+        "El acabado es ligeramente más áspero al tacto debido a las microesferas"
+      ],
+      "analysis": "La pintura térmica anticondensación de Bruguer combina dos barreras en un solo producto: microesferas huecas que reducen la conductividad térmica superficial del yeso y un escudo antimoho que impide la germinación de esporas. Para que funcione de verdad en una esquina fría o detrás de un armario, no la estires como si fuera una pintura blanca normal ni la diluyas más de un 5 %. Da al menos dos manos generosas (tres en pilares muy fríos) dejando secar 6 horas entre ellas para construir el espesor aislante necesario.",
+      "queryES": "Bruguer pintura termica anticondensacion 4L",
+      "queryUS": "insulating thermal additive anti condensation paint"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve la pintura térmica anticondensación para paredes con filtraciones de lluvia?",
+      "answer": "No. La pintura anticondensación actúa exclusivamente frente a la humedad ambiental interior que condensa sobre paredes frías. Si el agua entra desde el exterior por grietas en la fachada o jardineras mal impermeabilizadas, empujará y acabará levantando cualquier pintura interior que pongas encima."
+    },
+    {
+      "question": "¿Puedo aplicar pintura plástica normal encima de la pintura térmica?",
+      "answer": "No es recomendable, porque cubrirías las microesferas con una película plástica densa que reduce su capacidad de aislamiento superficial y sella la transpirabilidad. Si quieres un color distinto al blanco, elige una pintura térmica tintable o deja las esquinas críticas en blanco mate."
+    },
+    {
+      "question": "¿Cuánto hay que separar un armario de una pared exterior fría?",
+      "answer": "Lo ideal es dejar una cámara libre de entre 5 y 8 centímetros entre la trasera del mueble y la pared, evitando además tapar los laterales por completo para que exista tiro de aire vertical. En dormitorios muy húmedos ayuda colocar un deshumidificador ajustado al 55 %."
+    },
+    {
+      "question": "¿La lejía elimina el moho para siempre?",
+      "answer": "La lejía mata el hongo superficial visible en el momento, pero no cambia la temperatura de la pared ni la humedad de la habitación. Si no aplicas después una pintura térmica o mejoras la ventilación y separación de muebles, el moho volverá a salir en el siguiente invierno."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-antimoho-anticondensacion",
+    "mejores-impermeabilizantes-terrazas-caucho-liquido",
+    "zinsser-bin-imprimacion-goma-laca-analisis",
+    "sikamur-injectocream-100-capilaridad-analisis"
+  ]
+}

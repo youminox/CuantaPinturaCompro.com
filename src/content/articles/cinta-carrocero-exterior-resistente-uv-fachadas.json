@@ -1,0 +1,284 @@
+{
+  "id": 169,
+  "slug": "cinta-carrocero-exterior-resistente-uv-fachadas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "cintas-proteccion-y-seguridad",
+  "title": "Cintas de Carrocero para Exterior Resistentes UV",
+  "metaDescription": "Ranking de cintas de pintor azul y washi exterior (Tesa 4440, 3M ScotchBlue Exterior 2097, FrogTape Exterior) que no dejan goma pegajosa al sol.",
+  "primaryKeyword": "cinta carrocero exterior resistente rayos uv",
+  "secondaryKeywords": [
+    "cinta carrocero exterior resistente rayos uv amazon",
+    "cinta carrocero exterior resistente rayos uv opiniones",
+    "comparativa cinta carrocero exterior resistente rayos uv",
+    "guia cintas proteccion y seguridad"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "11 min de lectura",
+  "wordCount": 2281,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Carpintería exterior de aluminio/PVC, cristales, vierteaguas, piedra y fachadas",
+    "coveragePerLiter": "Rollos habituales de 24–50 mm × 41–50 m según fabricante",
+    "coatsRecommended": "Presión firme con espátula plástica en el borde antes de aplicar revestimiento",
+    "dryingTime": "Retirada limpia garantizada entre 7 y 180 días al sol según modelo",
+    "keyAlert": "Jamás dejes cinta de carrocero beige estándar al sol en cristales o aluminio lacado: el adhesivo de caucho natural se vulcaniza en 24–48 horas y deja goma pegada casi imposible de limpiar"
+  },
+  "directAnswer": "Para proteger ventanas, perfiles de aluminio y fachadas expuestas al sol directo sin que el adhesivo se cristalice, las mejores opciones son las cintas washi con adhesivo acrílico estabilizado como Tesa Precision Exterior 4440 (hasta 26 semanas) o Kip 3808 UV Exterior (hasta 6 semanas) para líneas ultrafinas, y 3M ScotchBlue Exterior 2097 si necesitas un soporte azul más grueso sobre superficies ligeramente rugosas.",
+  "comparisonTable": {
+    "caption": "Comparativa de cintas de pintor exteriores resistentes a radiación ultravioleta",
+    "headers": [
+      "Modelo",
+      "Tipo de soporte",
+      "Resistencia UV declarada",
+      "Adhesivo",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Tesa Precision Exterior 4440",
+        "Papel washi extrafino azul",
+        "Hasta 26 semanas (6 meses)",
+        "Acrílico resistente a la intemperie",
+        "8 – 14 € (rollo 50 m)"
+      ],
+      [
+        "3M ScotchBlue Exterior 2097",
+        "Papel crepado azul medio",
+        "Hasta 7–14 días al sol directo",
+        "Acrílico sintético alta resistencia",
+        "7 – 12 USD / €"
+      ],
+      [
+        "FrogTape Exterior (Azul/Verde UV)",
+        "Papel tratado con PaintBlock",
+        "Hasta 7 días en exterior (UV)",
+        "Acrílico de agarre medio-alto",
+        "9 – 15 USD / €"
+      ],
+      [
+        "Kip 3808 UV Exterior",
+        "Papel washi japonés estabilizado",
+        "Hasta 6 semanas (42 días)",
+        "Acrílico de retirada limpia",
+        "7 – 11 € (rollo 50 m)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tesa Precision Exterior 4440",
+      "badge": "Máxima duración al sol y perfil de corte perfecto",
+      "bestFor": "Obras de fachada largas, marcos de aluminio/PVC, barandillas y lacados exteriores",
+      "surfaceType": "Vidrio, aluminio anodizado, PVC, madera barnizada y revoques finos",
+      "coverage": "Rollo estándar de 50 m en anchos de 25, 38 y 50 mm",
+      "finishOrPower": "Soporte de papel washi extrafino (0,10 mm) resistente a desgarros",
+      "priceRange": "8 – 14 € por rollo de 50 m",
+      "keySpecs": [
+        "Resistencia a los rayos UV de hasta 26 semanas en exterior",
+        "Adhesivo acrílico libre de disolventes que no transfiere residuos",
+        "Espesor total de 0,10 mm que evita escalones gruesos de pintura",
+        "Resistencia a la tracción de 35 N/cm; no se rompe al tirar"
+      ],
+      "pros": [
+        "Aguanta meses enteros bajo sol intenso y lluvia sin cristalizarse sobre el cristal",
+        "El papel washi sella por completo e impide que se cuele pintura acrílica o siloxano",
+        "Se despega de una pieza tras terminar el andamio sin dejar halos pegajosos"
+      ],
+      "cons": [
+        "En piedra muy rugosa o ladrillo caravista rústico le cuesta copiar los valles profundos",
+        "Coste superior a las cintas crepadas azules convencionales"
+      ],
+      "analysis": "La Tesa Precision Exterior 4440 (inconfundible por su papel washi azul) es la cinta de referencia en rehabilitación de fachadas y carpintería exterior. Mientras que una cinta de papel crepado normal se cuece en un par de tardes de verano sobre un perfil de aluminio oscuro o un cristal al sur, su adhesivo acrílico estabilizado soporta hasta 26 semanas de intemperie manteniendo la retirada limpia. Además, su soporte de papel japonés es tan delgado y compacto que bloquea los microporos del borde: cuando aplicas revestimiento elástico de fachada o esmalte exterior, obtienes un recorte recto sin dientes de sierra ni sangrado lateral. Es la opción más rentable cuando el trabajo de fachada se alarga varias semanas entre imprimación, plastes exteriores y dos manos de acabado.",
+      "queryES": "Tesa Precision Exterior 4440 cinta carrocero azul",
+      "queryUS": "Tesa 4440 outdoor precision masking tape"
+    },
+    {
+      "name": "3M ScotchBlue Exterior 2097",
+      "badge": "Mejor agarre sobre molduras y superficies con ligera textura",
+      "bestFor": "Pintado de contraventanas, aleros, fachadas de estuco fino y carpintería exterior",
+      "surfaceType": "Madera exterior, vinilo, metal pintado, vidrio y cemento liso",
+      "coverage": "Rollo de 41,1 m a 54,8 m (45–60 yardas) según formato",
+      "finishOrPower": "Papel crepado azul de grosor medio con adhesivo acrílico UV",
+      "priceRange": "7 – 12 USD / €",
+      "keySpecs": [
+        "Retirada limpia garantizada tras 7 a 14 días de exposición solar directa",
+        "Soporte crepado ligeramente elástico que acompaña curvas y esquinas",
+        "Resistente a la humedad nocturna y rocío sin despegarse los bordes",
+        "Compatible con pinturas al agua, revestimientos acrílicos y esmaltes sintéticos"
+      ],
+      "pros": [
+        "Se adapta mejor que el washi plano a molduras curvas y madera con veta marcada",
+        "Buena adherencia inicial incluso con brisa o temperaturas frescas",
+        "Muy fácil de rasgar a mano con precisión al encintar en escalera"
+      ],
+      "cons": [
+        "Ventana de retirada más corta (máximo 1–2 semanas) frente a las washi de 6–26 semanas",
+        "El borde crepado deja un escalón algo más grueso si aplicas capas muy cargadas"
+      ],
+      "analysis": "La 3M ScotchBlue Exterior 2097 (equivalente en catálogo norteamericano y de exportación a las versiones ScotchBlue Multi-Surface UV) está pensada para trabajos rápidos de fin de semana o de una semana en exteriores donde hay madera con veta, canalones curvos o zócalos de cemento fino. Al contar con un soporte de papel crepado en lugar de washi plano, tiene un punto extra de elasticidad que permite apretarla dentro de pequeños rebajes y esquinas redondeadas sin que se levante por tensión. Su adhesivo acrílico resiste la radiación UV durante 7 a 14 días sin transferir goma al aluminio ni al vidrio, siempre que respetes ese plazo y no la dejes olvidada todo el verano. Para pintar puertas exteriores, pérgolas o marcos de ventana en dos o tres días, ofrece un equilibrio excelente entre rapidez de colocación y limpieza al retirar.",
+      "queryES": "3M ScotchBlue cinta pintor azul exterior",
+      "queryUS": "3M ScotchBlue 2097 outdoor masking tape"
+    },
+    {
+      "name": "FrogTape Exterior",
+      "badge": "Borde sellado contra filtraciones en pinturas muy fluidas",
+      "bestFor": "Recortes nítidos en ventanas, vierteaguas metálicos y puertas exteriores",
+      "surfaceType": "Vidrio, PVC, aluminio lacado, madera imprimada y metal",
+      "coverage": "Rollo estándar de 41,1 m × 24 / 36 / 48 mm",
+      "finishOrPower": "Tecnología PaintBlock® activada por humedad sobre soporte resistente UV",
+      "priceRange": "9 – 15 USD / €",
+      "keySpecs": [
+        "Microbarrera polímera PaintBlock® que gelifica al contacto con pintura al agua",
+        "Resistencia exterior frente a rayos UV durante al menos 7 días",
+        "Viene en envase plástico rígido que protege el canto del polvo de obra",
+        "Adhesivo acrílico de agarre firme frente a viento ligero"
+      ],
+      "pros": [
+        "Bloquea prácticamente al 100 % las filtraciones de pintura acrílica líquida",
+        "La caja protectora evita que el borde del rollo se abolle en la caja de herramientas",
+        "Corte muy limpio al usar pintura de fachada o esmalte al agua"
+      ],
+      "cons": [
+        "La tecnología PaintBlock® solo reacciona con pinturas base agua, no con esmaltes sintéticos",
+        "No está diseñada para permanecer más de 7–10 días bajo sol extremo de verano"
+      ],
+      "analysis": "Cuando pintas el marco exterior de una ventana con esmalte al agua o aplicas un revestimiento de fachada fluido, basta una mínima vibración en la mano o un poro en el aluminio para que la pintura se cuele por debajo de la cinta. FrogTape resuelve esto recubriendo los cantos del rollo con un polímero superabsorbente (PaintBlock) que, al tocar el agua de la pintura, se hincha formando una microjunta de gel impenetrable. En su versión apta para exterior con adhesivo resistente a UV, combina ese sellado quirúrgico con una aguante de al menos una semana al aire libre sin dejar restos pegajosos. Un detalle muy valorado por los pintores es su bote de plástico duro: en obra exterior, un rollo que cae al suelo con arena queda inutilizable en los cantos, y esta caja mantiene los bordes intactos hasta el último metro.",
+      "queryES": "FrogTape cinta pintor exterior azul",
+      "queryUS": "FrogTape Multi-Surface UV outdoor painter tape"
+    },
+    {
+      "name": "Kip 3808 UV Exterior",
+      "badge": "Alternativa profesional washi con gran relación calidad-precio",
+      "bestFor": "Fachadas pintadas con revestimiento elástico, PVC y carpintería de obra",
+      "surfaceType": "Cristal, PVC blanco, aluminio, piedra pulida y madera exterior",
+      "coverage": "Rollo de 50 m en anchos de 24, 30, 36 y 48 mm",
+      "finishOrPower": "Papel washi japonés fino impregnado resistente al agua y UV",
+      "priceRange": "7 – 11 € por rollo de 50 m",
+      "keySpecs": [
+        "Resistencia certificada hasta 6 semanas (42 días) en exterior",
+        "Adhesivo acrílico de alta resistencia al envejecimiento térmico",
+        "Soporte repelente al agua que no se reblandece con lluvia ligera",
+        "Espesor reducido de ~0,09 mm para recortes de precisión"
+      ],
+      "pros": [
+        "Precio más contenido por metro que Tesa 4440 con calidad de papel washi muy cercana",
+        "No se deshilacha ni se rompe en tiras al despegarla tras varias semanas",
+        "Excelente comportamiento sobre marcos de PVC blanco sin manchar el plástico"
+      ],
+      "cons": [
+        "Menor disponibilidad en grandes superficies domésticas; más habitual online o almacén profesional",
+        "En superficies muy frías (<5 °C) conviene frotar el borde con trapo para activar el acrílico"
+      ],
+      "analysis": "Kip es una marca alemana muy extendida entre fachadistas profesionales y el modelo 3808 UV Exterior es uno de los rollos más equilibrados del mercado. Fabricado sobre papel washi de fibra fina resistente a la humedad, soporta hasta seis semanas de exposición directa al sol y cambios de temperatura día-noche sin que el adhesivo acrílico se endurezca ni migre hacia el soporte. Sobre perfiles de PVC blanco —donde las cintas baratas suelen dejar una sombra amarillenta imposible de quitar sin disolventes que dañan el plástico— se retira limpia y de un solo tirón. Si vas a encintar toda una casa unifamiliar o una terraza con barandillas y necesitas varios rollos de 36 o 48 mm sin disparar el presupuesto, Kip 3808 ofrece prestaciones prácticamente idénticas a las gamas top a un coste por metro muy competitivo.",
+      "queryES": "Kip 3808 cinta carrocero exterior UV washi",
+      "queryUS": "Kip 3808 UV outdoor washi masking tape"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cinta-normal-se-pega-al-sol",
+      "heading": "Por qué la cinta de carrocero beige normal se suelda al cristal con el sol",
+      "level": 2,
+      "paragraphs": [
+        "La cinta de pintor clásica de color crema o beige utiliza un adhesivo a base de caucho natural y resinas taquificantes. En interiores frescos funciona bien durante 24–48 horas, pero bajo radiación ultravioleta (UV) y calor superior a 30 °C en un cristal o marco de aluminio, las cadenas de caucho sufren un proceso de oxidación y reticulación.",
+        "En la práctica, el adhesivo se vulcaniza literalmente sobre la superficie mientras el papel crepado superior se reseca y se vuelve quebradizo. Cuando vas a retirarla el fin de semana siguiente, el papel se rompe cada dos centímetros y la goma queda fundida como una costra dura que solo sale con cuchilla rascacristales y disolvente.",
+        "Las cintas exteriores auténticas sustituyen el caucho natural por adhesivos acrílicos estabilizados frente a los rayos UV, montados sobre soportes de papel washi (fibra larga japonesa muy compacta) o papel crepado azul tratado para repeler la humedad del rocío."
+      ],
+      "callout": {
+        "label": "Precaución crítica en PVC y aluminio lacado",
+        "text": "Incluso con cinta UV de alta gama, nunca la dejes puesta más tiempo del indicado por el fabricante en perfiles oscuros expuestos al sol de mediodía (que alcanzan 60–70 °C en verano). Si la obra se retrasa semanas, retira la cinta antigua antes de que venza su plazo y vuelve a encintar para la mano final."
+      }
+    },
+    {
+      "id": "washi-vs-crepado-azul-en-fachadas",
+      "heading": "Papel washi exterior frente a cinta azul crepada: cuál elegir según el soporte",
+      "level": 2,
+      "paragraphs": [
+        "No todas las cintas azules de exterior son iguales. Distinguir entre un soporte washi plano y un soporte crepado te ahorrará filtraciones de pintura o cintas despegadas por el viento:"
+      ],
+      "bullets": [
+        "Elige papel washi UV (Tesa 4440 o Kip 3808) cuando protejas cristales, aluminio anodizado, PVC liso o vierteaguas metálicos y necesites dejar la cinta puesta de 2 a 26 semanas con recortes milimétricos.",
+        "Elige papel crepado azul UV (3M 2097 o FrogTape Exterior) cuando trabajes en plazos cortos de 3 a 10 días sobre madera exterior con veta, molduras curvas o revoques finos donde el papel plano washi no copia bien las irregularidades.",
+        "Si proteges fachadas muy rugosas (tiroleda, monocapa raspado o ladrillo visto), ninguna cinta fina sellará los huecos profundos por sí sola: usa cinta de tela americana/duct tape para fachada o cinta acrílica de polietileno grueso en la zona rugosa y remata con película protectora."
+      ]
+    },
+    {
+      "id": "tabla-tiempos-temperatura-retirada",
+      "heading": "Cómo colocar y retirar la cinta exterior para no arrancar pintura",
+      "level": 2,
+      "paragraphs": [
+        "La adherencia y la retirada limpia dependen tanto de la temperatura de la superficie como del ángulo de tirón."
+      ],
+      "table": {
+        "caption": "Buenas prácticas de colocación y retirada en exterior según condiciones de obra",
+        "headers": [
+          "Situación en fachada",
+          "Riesgo principal",
+          "Acción correcta"
+        ],
+        "rows": [
+          [
+            "Soporte con polvo de obra o salitre",
+            "La cinta se despega con el viento",
+            "Pasar trapo seco/húmedo y dejar secar antes de encintar"
+          ],
+          [
+            "Revestimiento elástico grueso de fachada",
+            "Puenteo de pintura seca al retirar",
+            "Retirar la cinta en húmedo o cortar el borde con cúter antes"
+          ],
+          [
+            "Retirada tras varios días al sol",
+            "Tirones bruscos que levantan laca previa",
+            "Tirar despacio a 45° hacia atrás, nunca perpendicular a 90°"
+          ],
+          [
+            "Lluvia prevista durante la obra",
+            "Hinchado del papel crepado normal",
+            "Usar papel washi hidrofugado y presionar bien el canto con espátula"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave para comprar cinta de pintor exterior sin errores",
+    "paragraphs": [
+      "Lo primero que debes verificar en la ficha del producto es la resistencia UV expresada en días o semanas reales. Si vas a pintar una fachada completa con andamio o varios paños en días alternos, descarta las cintas exteriores de 7 días y ve directo a una washi certificada para 6 semanas (Kip 3808) o 26 semanas (Tesa 4440).",
+      "En segundo lugar, elige el ancho adecuado al tipo de brocha o rodillo que vayas a usar. Para recortar con brocha fina junto a cristales, 24–25 mm es suficiente; si vas a pasar el rodillo de fachada directamente cerca de marcos de ventana o vierteaguas, sube a 38 mm o 48–50 mm para tener margen de seguridad contra salpicaduras.",
+      "Por último, recuerda que la cinta exterior protege mejor cuando sellas su borde con el dedo o una espátula plástica plana nada más pegarla. En exteriores con sol y viento, ese gesto elimina microcanales de aire por donde se colaría tanto la lluvia como la pintura líquida."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos días aguanta puesta la cinta azul de exterior sin dejar pegamento?",
+      "answer": "Depende del modelo y del adhesivo: las cintas crepadas azules estándar (como 3M ScotchBlue Exterior) aguantan entre 7 y 14 días al sol directo, mientras que las cintas de papel washi UV profesionales llegan a 6 semanas (Kip 3808) o hasta 26 semanas (Tesa 4440)."
+    },
+    {
+      "question": "¿Sirve la cinta de carrocero azul para pegar plásticos en fachadas rugosas?",
+      "answer": "En revoques lisos o finos sí, pero sobre monocapa raspado o ladrillo rústico el adhesivo acrílico de papel no tiene suficiente masa para rellenar los valles. Para sujetar plásticos cubretodo en fachadas muy rugosas es mejor usar cinta de tejido/plastificada específica de fachadista."
+    },
+    {
+      "question": "¿Cuándo conviene retirar la cinta al pintar una fachada con revestimiento elástico?",
+      "answer": "Si has aplicado una capa gruesa de revestimiento impermeable o pintura pétrea, retira la cinta cuando la última mano aún esté ligeramente húmeda al tacto (entre 15 y 30 minutos después de pintar), tirando a 45°. Si la dejas secar del todo, el revestimiento elástico formará un puente continuo y podría desgarrarse al despegar."
+    },
+    {
+      "question": "¿Cómo quitar restos de cinta vieja si ya se quemó al sol en un cristal?",
+      "answer": "En vidrio puedes humedecer el residuo con alcohol isopropílico o aceite mineral (o limpiador cítrico de adhesivos) durante 10 minutos y raspar suavemente en ángulo plano con una cuchilla rascacristales nueva. En aluminio lacado o PVC evita las cuchillas metálicas y usa rasqueta de plástico con aceite templado."
+    }
+  ],
+  "relatedSlugs": [
+    "que-significan-etiquetas-cov-voc-certificacion-a-plus",
+    "cuanto-tiempo-ventilar-habitacion-recien-pintada-dormir",
+    "como-quitar-pegamento-seco-cinta-carrocero-vieja",
+    "cuantos-dias-dejar-puesta-cinta-carrocero-sin-residuo"
+  ]
+}

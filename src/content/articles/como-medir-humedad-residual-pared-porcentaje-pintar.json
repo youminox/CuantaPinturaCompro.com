@@ -1,0 +1,180 @@
+{
+  "id": 164,
+  "slug": "como-medir-humedad-residual-pared-porcentaje-pintar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-escaleras-y-calculo",
+  "title": "Porcentaje Máximo de Humedad en Pared Antes de Pintar",
+  "metaDescription": "Umbrales seguros en yeso, mortero y madera medidos con higrómetro de agujas o pinless para garantizar adherencia sin ampollas.",
+  "primaryKeyword": "porcentaje humedad maximo pared para pintar",
+  "secondaryKeywords": [
+    "porcentaje humedad maximo pared para pintar paso a paso",
+    "porcentaje humedad maximo pared para pintar guia practica",
+    "consejos medidores escaleras y calculo"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1372,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Paredes de yeso nuevo, pladur/drywall, mortero de cemento, ladrillo y madera antes de pintar",
+    "coveragePerLiter": "El exceso de humedad (>4 % en obra) reduce la adherencia y anula la garantía de cualquier pintura",
+    "coatsRecommended": "Medir en 4–6 puntos por pared (base, centro y esquinas) antes de imprimar",
+    "dryingTime": "28 días de fraguado habitual en mortero nuevo; 7–15 días en yeso proyectado",
+    "keyAlert": "Una pared seca al tacto por fuera puede superar el 5 % de humedad interna a 1 cm de profundidad y reventar la pintura en ampollas al salir el sol"
+  },
+  "directAnswer": "El porcentaje máximo de humedad residual para pintar con seguridad depende del soporte y del método de lectura: en yeso y pladur/drywall debe estar por debajo del 1–1,5 % (escala de obra), en mortero de cemento u hormigón curado por debajo del 3–4 %, y en madera interior entre el 8 % y el 12 % (hasta 15 % en exterior). Si se superan estos umbrales, la presión de vapor despega la película.",
+  "sections": [
+    {
+      "id": "por-que-no-basta-tocar-la-pared",
+      "heading": "Por qué tocar la pared con la mano engaña siempre en obra nueva",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más costosos en reformas ocurre cuando el albañil termina un lucido de yeso o un parche de mortero, pasan cinco días y, al pasar la mano, la pared se siente seca y fría pero sin tacto mojado. Sin embargo, el secado de un revoco avanza desde la superficie hacia el interior: los primeros 2 milímetros pueden estar secos mientras el núcleo conserva un 6 % de agua libre.",
+        "Si sellas esa pared prematuramente con una pintura plástica acrílica o un esmalte de baja transpirabilidad, el agua atrapada intenta salir en forma de vapor en cuanto suben la calefacción o la temperatura exterior. Esa presión hidrostática rompe la película fresca generando ampollas llenas de agua, eflorescencias salinas blancas (salitre) y manchas amarillentas irregulares."
+      ],
+      "callout": {
+        "label": "Regla de pH en mortero fresco",
+        "text": "En revocos de cemento nuevo, además de bajar del 4 % de humedad, espera un mínimo de 28 días de curado para que la alcalinidad superficial (pH >12) descienda, o aplica primero una imprimación acrílica resistente a los álcalis."
+      }
+    },
+    {
+      "id": "tabla-umbrales-humedad-materiales",
+      "heading": "Umbrales máximos de humedad por material antes de imprimar o pintar",
+      "level": 2,
+      "paragraphs": [
+        "Cada material de construcción tiene una porosidad y una capacidad de retención de agua distinta. La siguiente tabla resume los límites aceptados en ficha técnica por los principales fabricantes de recubrimientos para garantizar adherencia sin ampollamiento."
+      ],
+      "table": {
+        "caption": "Porcentaje máximo admisible de humedad residual según soporte",
+        "headers": [
+          "Soporte / Material",
+          "Humedad máx. segura",
+          "Tiempo orientativo de secado",
+          "Riesgo si pintas por encima del límite"
+        ],
+        "rows": [
+          [
+            "Yeso / Escayola / Plaste de alisar",
+            "≤ 1,0 % – 1,5 %",
+            "7 a 15 días (según espesor)",
+            "Reblandecimiento del yeso, cercos amarillos y descuelgue"
+          ],
+          [
+            "Pladur / Drywall (placa de cartón-yeso)",
+            "≤ 1,0 % (juntas ≤ 1,5 %)",
+            "24 a 48 h en pasta de juntas",
+            "Ampollas en el papel o marcado de cintas"
+          ],
+          [
+            "Mortero de cemento / Hormigón",
+            "≤ 3,0 % – 4,0 %",
+            "28 días de fraguado completo",
+            "Saponificación de resinas y salitre blanco"
+          ],
+          [
+            "Ladrillo cerámico / Mampostería",
+            "≤ 2,5 % – 3,5 %",
+            "15 a 30 días tras lluvia o fuga",
+            "Desconchado por ciclos de vapor y heladas"
+          ],
+          [
+            "Madera interior (puertas, rodapiés)",
+            "8 % – 12 %",
+            "Aclimatada 48–72 h en la estancia",
+            "Grietas por contracción y burbujas en barniz"
+          ],
+          [
+            "Madera exterior (pérgolas, vallas)",
+            "12 % – 15 %",
+            "48–72 h sin lluvia tras lavado",
+            "Falta de penetración del lasur o descascarillado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "higrometro-agujas-vs-pinless",
+      "heading": "Higrómetro de agujas (pines) vs. medidor sin agujas (pinless)",
+      "level": 2,
+      "paragraphs": [
+        "Para medir la pared con criterio necesitas entender qué lee exactamente tu aparato, porque un medidor barato mal interpretado puede dar falsas alarmas."
+      ],
+      "bullets": [
+        "Medidor de agujas (resistivo/conductivo): clava dos puntas metálicas unos 3–5 mm y mide la resistencia eléctrica entre ellas. Es muy preciso en madera y yeso desnudo, pero deja dos microagujeros y puede dar lecturas artificialmente altas si el muro contiene sales minerales conductoras o malla metálica detrás.",
+        "Medidor sin agujas (pinless / capacitivo): apoya una placa sensora plana sobre la pared y proyecta un campo electromagnético de hasta 20–40 mm de profundidad sin dañar el acabado. Es el más rápido para rastrear fugas en paredes ya pintadas o alicatadas, aunque ofrece una escala relativa que conviene calibrar contra un punto seco de la misma habitación.",
+        "Higrómetro ambiental (no sirve para paredes): mide la humedad relativa del aire (HR %), no el agua dentro del ladrillo o yeso. Para pintar con pintura al agua, el aire debe estar idealmente entre el 40 % y el 65 % de HR."
+      ]
+    },
+    {
+      "id": "como-medir-paso-a-paso-en-obra",
+      "heading": "Dónde y cómo hacer las lecturas para detectar bolsas de agua ocultas",
+      "level": 2,
+      "paragraphs": [
+        "No hagas una sola medición en el centro de la pared. La humedad por capilaridad se acumula siempre en los primeros 40–60 cm desde el suelo junto a los rodapiés/zócalos, mientras que las filtraciones de cubierta o bajantes aparecen en esquinas superiores y contornos de ventanas.",
+        "Toma primero una lectura de referencia en una pared interior seca de la misma vivienda para conocer la línea base de tu medidor. Después mide en cuadrícula cada 50 cm en la zona sospechosa y anota los puntos donde el porcentaje suba más de un 1 % respecto a la referencia. Si trabajas con higrómetro de agujas sobre una pared ya pintada con pintura plástica aislante, recuerda que las puntas deben atravesar la película hasta tocar el yeso o mortero."
+      ]
+    },
+    {
+      "id": "prueba-plastico-astm-sin-medidor",
+      "heading": "La prueba casera del plástico transparente si no tienes higrómetro",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas una verificación de emergencia antes de pintar un sótano, garaje o pared recién reparada y no dispones de medidor electrónico, utiliza el ensayo cualitativo basado en la norma ASTM D4263. Corta un cuadrado de plástico transparente (film de cocina grueso o bolsa de obra) de 45 x 45 cm y pégalo por los cuatro bordes directamente contra la pared usando cinta americana o cinta de pintor bien sellada sin dejar rendijas.",
+        "Déjalo puesto entre 16 y 24 horas en la zona más fría o baja de la estancia. Si al retirarlo observas gotitas de condensación en la cara interna del plástico o la pared debajo se ve más oscura que el resto, hay migración activa de humedad y es imposible pintar con acabados convencionales hasta resolver el origen o aplicar un mortero impermeabilizante a contrapresión."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Brennenstuhl MD Medidor de Humedad Digital para Madera y Materiales",
+      "badge": "Medición directa fiable",
+      "bestFor": "Comprobar de forma rápida si el yeso, mortero, ladrillo o madera han bajado del umbral seguro antes de pintar",
+      "keySpecs": [
+        "Rango de medición: 5–50 % en madera y 1,5–33 % en materiales de obra",
+        "Electrodos de acero de precisión con capuchón protector y función de autocomprobación",
+        "Pantalla LCD retroiluminada con función Hold para zonas oscuras",
+        "Carcasa ergonómica robusta con apagado automático tras 3 minutos"
+      ],
+      "pros": [
+        "Lectura instantánea con una sola mano en zócalos, techos y carpintería",
+        "Incluye escala diferenciada para madera y para materiales de construcción",
+        "Precio muy contenido frente a medidores capacitivos profesionales"
+      ],
+      "cons": [
+        "Deja dos pequeñas marcas de aguja de ~2 mm si mides sobre paredes ya lucidas",
+        "Funciona con pila de 9 V (conviene tener repuesto en obra)"
+      ],
+      "analysis": "El Brennenstuhl MD es un clásico entre pintores y reformistas porque va directo al grano sin menús complejos: retiras la tapa protectora, seleccionas el modo de material de construcción o madera, presionas las dos agujas en el soporte y obtienes el porcentaje exacto en pantalla. Resulta especialmente útil para comparar la parte baja de una pared con sospecha de capilaridad frente a la zona alta seca, y para verificar que las maderas exteriores (vallas, pérgolas o marcos) han bajado del 15 % tras la lluvia antes de dar lasur o esmalte. La función Hold te permite clavar las puntas en un rincón estrecho detrás de un radiador y leer la cifra cómodamente después.",
+      "queryES": "Brennenstuhl MD medidor humedad madera paredes",
+      "queryUS": "Brennenstuhl Moisture Detector MD"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar pintura antihumedad si la pared marca un 6 % de humedad?",
+      "answer": "Las pinturas impermeabilizantes o transpirables al silicato/plástico antihumedad soportan algo más de vapor puntual que una pintura convencional, pero ninguna pintura decorativa aguanta un soporte empapado (>5–6 %) con presión de agua activa. Primero debes cortar la filtración o aplicar un mortero osmótico impermeabilizante."
+    },
+    {
+      "question": "¿Un deshumidificador acelera el secado de la pared antes de pintar?",
+      "answer": "Sí, combinar un deshumidificador eléctrico con ventilación controlada reduce drásticamente el tiempo de secado en yeso y pasta de juntas en invierno. Aun así, en morteros de cemento nuevos no debes acelerar demasiado las primeras 48 horas para no provocar fisuras por retracción."
+    },
+    {
+      "question": "¿Qué porcentaje de humedad ambiental es ideal el día que pinto?",
+      "answer": "El rango óptimo de humedad relativa del aire (HR) para pintar interiores es entre el 40 % y el 65 %, con temperaturas de 15 °C a 25 °C. Por encima del 80 % de humedad ambiental, la pintura al agua tarda el doble en secar y pierde nivelación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-metros-cuadrados-pintura",
+    "werner-ap-20-plataforma-plegable-analisis",
+    "hailo-l60-escalera-aluminio-bandeja-analisis",
+    "brennenstuhl-md-medidor-humedad-pared-analisis"
+  ]
+}

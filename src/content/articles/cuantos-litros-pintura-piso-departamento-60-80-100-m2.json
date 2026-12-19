@@ -1,0 +1,183 @@
+{
+  "id": 57,
+  "slug": "cuantos-litros-pintura-piso-departamento-60-80-100-m2",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-escaleras-y-calculo",
+  "title": "Cuántos Litros de Pintura Lleva un Piso de 60, 80 y 100 m²",
+  "metaDescription": "Tabla real de conversión de metros de planta a metros pintables de paredes y techos en viviendas estándar de España y Latinoamérica.",
+  "primaryKeyword": "cuantos litros pintura piso 60 80 100 m2",
+  "secondaryKeywords": [
+    "cuantos litros pintura piso 60 80 100 m2 paso a paso",
+    "cuantos litros pintura piso 60 80 100 m2 guia practica",
+    "consejos medidores escaleras y calculo"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1231,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Paredes interiores de yeso, pladur/drywall y techos de vivienda",
+    "coveragePerLiter": "Rendimiento real estándar: 10 m²/L por mano (38 m² por galón de 3,785 L)",
+    "coatsRecommended": "2 manos de acabado (3 manos si pasas de color oscuro a blanco)",
+    "dryingTime": "Repintado entre manos: 4 horas en pintura plástica al agua",
+    "keyAlert": "Multiplica los m² útiles del piso por 2,6–2,8 para obtener los m² reales de pared"
+  },
+  "directAnswer": "A dos manos con pintura plástica estándar (10 m²/L), un piso de 60 m² necesita unos 32 L para paredes y 12 L para techos; uno de 80 m² lleva unos 42 L en paredes y 16 L en techos; y uno de 100 m² requiere unos 52 L en paredes y 20 L en techos (aproximadamente 14, 15 y 19 galones de 3,785 L en total).",
+  "sections": [
+    {
+      "id": "por-que-metros-suelo-no-son-metros-pintura",
+      "heading": "Por qué nunca debes calcular la pintura usando los m² del suelo",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al comprar pintura para una vivienda completa es mirar la etiqueta del bote ('cubre 150 m²') y pensar que un bote de 15 litros alcanza para pintar un departamento de 80 m². Esa cifra de la etiqueta se refiere a metros cuadrados de pared o techo en una sola mano, no a metros cuadrados de planta.",
+        "En una vivienda estándar de España o Latinoamérica con techos de 2,50 a 2,65 metros de altura, cada metro cuadrado de suelo genera entre 2,5 y 2,9 metros cuadrados de superficie neta de paredes (ya descontando puertas y ventanas), además del propio metro cuadrado de techo. Es decir, la superficie total pintable suele ser entre 3,5 y 3,9 veces los metros útiles del piso."
+      ],
+      "callout": {
+        "label": "Fórmula rápida de bolsillo",
+        "text": "Para viviendas con distribución normal (pasillo y 2–3 dormitorios) y altura de 2,60 m: Superficie neta de paredes ≈ m² de suelo × 2,65. Si la distribución es muy diáfana tipo loft, usa × 2,2."
+      }
+    },
+    {
+      "id": "tabla-maestra-pisos-60-80-100-m2",
+      "heading": "Tabla real de litros y galones para pisos de 60, 80, 100 y 120 m²",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente tabla calcula el consumo real aplicando un rendimiento conservador de obra de 10 m² por litro y mano, dando siempre 2 manos completas e incluyendo un 5–10 % de margen para recortes con brocha y retoques. Si pintas paredes y techos del mismo blanco mate, puedes sumar ambos totales y comprar cubetas grandes de 15 L o 19 L para ahorrar."
+      ],
+      "table": {
+        "caption": "Consumo estimado de pintura plástica (2 manos a 10 m²/L) según tamaño del piso",
+        "headers": [
+          "Tamaño útil del piso",
+          "Paredes netas estimadas",
+          "Litros paredes (2 manos)",
+          "Litros techos (2 manos)",
+          "Compra recomendada (España / Latam)"
+        ],
+        "rows": [
+          [
+            "60 m² (1–2 dorm.)",
+            "~160 m²",
+            "32 litros",
+            "12 litros",
+            "3 cubetas de 15 L / 12 galones (3×4 gal)"
+          ],
+          [
+            "80 m² (2–3 dorm.)",
+            "~210 m²",
+            "42 litros",
+            "16 litros",
+            "4 cubetas de 15 L / 15–16 galones"
+          ],
+          [
+            "100 m² (3 dorm.)",
+            "~265 m²",
+            "53 litros",
+            "20 litros",
+            "5 cubetas de 15 L / 4 cubetas de 19 L"
+          ],
+          [
+            "120 m² (4 dorm.)",
+            "~320 m²",
+            "64 litros",
+            "24 litros",
+            "6 cubetas de 15 L / 5 cubetas de 19 L"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "desglose-por-estancia-si-pintas-por-partes",
+      "heading": "Desglose por habitaciones si prefieres comprar por colores o zonas",
+      "level": 2,
+      "paragraphs": [
+        "Rara vez se pinta todo el piso del mismo acabado: blanco mate en techos, plástica lavable en salón y dormitorios, y pintura antihumedad en baños y cocina.",
+        "Como referencia rápida de obra, un dormitorio de 10 m² lleva unos 5,5 litros en paredes a 2 manos; uno principal de 14 m² ronda los 7 litros; y un salón de 24 m² consume entre 11 y 13 litros."
+      ],
+      "bullets": [
+        "En baños y cocinas con azulejos hasta el techo, solo necesitas calcular el techo (entre 0,8 y 1,5 litros por estancia a 2 manos).",
+        "En pasillos y recibidores con muchas puertas, los marcos reducen área, pero los recortes frecuentes aumentan ligeramente el gasto.",
+        "Compra un bote de 4 L o 1 galón (3,785 L) por cada habitación mediana si cada dormitorio lleva un tono distinto."
+      ]
+    },
+    {
+      "id": "factores-que-aumentan-el-consumo-real",
+      "heading": "Cuatro factores que disparan el gasto hasta un 35 % sobre la tabla",
+      "level": 2,
+      "paragraphs": [
+        "Las cifras anteriores parten de pared lisa ya pintada en tono claro. Revisa si tu vivienda cumple alguna condición que exija sumar pintura adicional.",
+        "El gotelé aumenta la superficie entre un 30 % y un 40 %, pasando un piso de 80 m² de 42 a casi 56 litros. Los techos altos de 3,00 a 3,30 m añaden un 20 % extra en cada tabique."
+      ],
+      "bullets": [
+        "Cambio drástico de color: pasar de rojo, azul marino o gris antracita a blanco requiere 3 manos (suma un 45 % más de pintura o 1 mano de imprimación cubriente).",
+        "Paredes nuevas de yeso proyectado o pladur sin pintar: absorben mucho la primera mano si no aplicas antes un fijador acrílico o sellador al agua.",
+        "Pintura de gama baja muy diluida: aunque la cubeta sea más barata, su bajo contenido en dióxido de titanio te obligará a dar 3 o 4 manos para no dejar sombras."
+      ]
+    },
+    {
+      "id": "como-afinar-el-calculo-antes-de-comprar",
+      "heading": "Cómo afinar el cálculo exacto en 10 minutos antes de ir a comprar",
+      "level": 2,
+      "paragraphs": [
+        "La tabla por metros de planta sirve para presupuestar, pero si encargas pintura tintométrica (sin devolución), mide el perímetro real de cada estancia.",
+        "Con un medidor láser recorres el piso en diez minutos disparando largo, ancho y altura sin escalera, descuentas huecos grandes y evitas que sobre una cubeta entera en el trastero."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Bosch GLM 40 Medidor Láser de Distancia 40 m",
+      "badge": "Cálculo rápido en piso",
+      "bestFor": "Medir habitaciones y techos de un piso completo en 10 minutos con precisión milimétrica",
+      "surfaceType": "Interiores de viviendas, locales y obras",
+      "coverage": "Alcance de 0,15 a 40 metros · precisión ±1,5 mm",
+      "finishOrPower": "Cálculo automático de superficie (m²) y volumen",
+      "priceRange": "75 € – 95 € / 80 – 100 USD",
+      "keySpecs": [
+        "Función directa de cálculo de superficie multiplicando dos mediciones consecutivas",
+        "Memoria interna de las últimas 10 mediciones para anotar sin papel en cada cuarto",
+        "Pantalla retroiluminada de 3 líneas legible en pasillos y cuartos sin bombilla",
+        "Protección IP54 frente a polvo de obra y salpicaduras ligeras"
+      ],
+      "pros": [
+        "Mide alturas de techo de 2,60 a 3,50 m al instante sin subir a una escalera",
+        "Cabe en el bolsillo del pantalón y pesa menos de 100 gramos",
+        "Evita comprar cubetas de más en pinturas tintométricas sin devolución"
+      ],
+      "cons": [
+        "El láser rojo pierde visibilidad en terrazas a pleno sol del mediodía",
+        "No incluye conectividad Bluetooth (para eso hace falta el GLM 50-27)"
+      ],
+      "analysis": "Si vas a pintar un piso de 60, 80 o 100 m² y quieres pasar de la estimación orientativa al litro exacto, el Bosch GLM 40 amortiza su coste evitando comprar una sola cubeta de 15 litros equivocada. Mide perímetros y alturas en segundos con una mano y calcula áreas automáticamente.",
+      "queryES": "Bosch GLM 40 medidor laser",
+      "queryUS": "Bosch GLM 40 laser measure"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos botes de 15 litros necesito para pintar un piso de 80 m² solo por dentro?",
+      "answer": "Para un piso de 80 m² en paredes y techos a dos manos necesitarás unos 58 litros en total, es decir, cuatro botes de 15 litros (60 L). Si solo vas a pintar las paredes y dejas los techos sin tocar, te bastará con tres botes de 15 litros (45 L)."
+    },
+    {
+      "question": "¿Es mejor comprar cubetas grandes de 15 L / 19 L o botes de 4 L / galones?",
+      "answer": "Siempre que uses el mismo color en varias estancias, el formato grande de 15 litros (España) o cubeta de 19 litros / 5 galones (Latam) reduce el precio por litro entre un 25 % y un 40 % frente a los envases de 4 litros o 1 galón."
+    },
+    {
+      "question": "¿Qué porcentaje de pintura conviene añadir de margen por si acaso?",
+      "answer": "Añade siempre un 10 % adicional sobre el cálculo neto si la pared es lisa y un 15 % si es la primera vez que pintas o cambias de color. Ese pequeño sobrante evita tener que volver a la tienda por falta de medio litro y sirve para guardar un tarro de retoques futuros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-metros-cuadrados-pintura",
+    "bosch-glm-50-27-cg-medidor-laser-analisis",
+    "leica-disto-d2-medidor-laser-analisis",
+    "como-calcular-metros-cuadrados-paredes-techo-descontando-huecos"
+  ]
+}

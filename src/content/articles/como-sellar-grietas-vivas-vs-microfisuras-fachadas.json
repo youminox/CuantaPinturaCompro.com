@@ -1,0 +1,172 @@
+{
+  "id": 184,
+  "slug": "como-sellar-grietas-vivas-vs-microfisuras-fachadas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "humedades-imprimaciones-e-impermeabilizantes",
+  "title": "Grietas Vivas vs Microfisuras en Fachadas: Cómo Sellar",
+  "metaDescription": "Cómo abrir en V una fisura, elegir masilla de poliuretano flexible o malla armada y evitar que el agua vuelva a entrar tras pintar.",
+  "primaryKeyword": "como reparar grietas fachada antes de pintar",
+  "secondaryKeywords": [
+    "como reparar grietas fachada antes de pintar paso a paso",
+    "como reparar grietas fachada antes de pintar guia practica",
+    "consejos humedades imprimaciones e impermeabilizantes"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1373,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Fachadas de mortero, cemento, monocapa y ladrillo enfoscado",
+    "coveragePerLiter": "Revestimiento elástico antifisuras: 4–6 m²/L (15–23 m²/galón de 3,785 L)",
+    "coatsRecommended": "1 mano de imprimación fijadora + 2 manos cruzadas de revestimiento",
+    "dryingTime": "24 h de curado en masilla de poliuretano antes de pintar encima",
+    "keyAlert": "Rellenar una grieta viva con mortero rígido o aguaplast estándar hace que vuelva a abrirse en el primer cambio de estación"
+  },
+  "directAnswer": "Las microfisuras estáticas (<0,5 mm) causadas por retracción superficial del mortero se sellan puenteándolas con imprimación fijadora y revestimiento elástico antifisuras o malla fina. En cambio, las grietas vivas (>1–2 mm) que dilatan por cambios térmicos o asentamiento deben abrirse en V, limpiarse a fondo, sellarse con masilla elástica de poliuretano pintable (como Sikaflex) y cubrirse con pintura elástica de fachadas.",
+  "sections": [
+    {
+      "id": "diferencia-grieta-viva-y-microfisura",
+      "heading": "Cómo distinguir una microfisura superficial de una grieta viva antes de pintar",
+      "level": 2,
+      "paragraphs": [
+        "No todas las líneas que ves en una fachada requieren el mismo tratamiento. Las microfisuras en telaraña o mapa (habitualmente menores de 0,5 milímetros de ancho) suelen deberse a una retracción rápida del revoco o a envejecimiento de la pintura antigua. Afectan solo a la piel exterior, no atraviesan el muro y prácticamente no cambian de anchura entre invierno y verano.",
+        "Las grietas vivas o dinámicas superan 1 o 2 milímetros, a menudo dibujan trayectorias escalonadas siguiendo juntas de ladrillo o encuentros entre pilares de hormigón y tabique, y se abren y cierran cada día con el sol y el frío nocturno. Si dudas de si una grieta sigue moviéndose, pega un pequeño testigo de yeso o cinta de carrocero/pintor bien tensada cruzándola y obsérvalo dos semanas: si el testigo parte o se arruga, es una grieta viva y cualquier masilla rígida volverá a rajarse."
+      ]
+    },
+    {
+      "id": "tabla-sistemas-sellado-fachada",
+      "heading": "Qué sistema de reparación usar según el ancho y movimiento de la fisura",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el material de relleno equivocado es la razón número uno por la que vuelve a entrar agua tras gastar dinero en pintura de fachada. Usa esta tabla técnica para decidir el sistema adecuado:"
+      ],
+      "table": {
+        "caption": "Elección de sellador y pintura según el tipo de fisura en fachada",
+        "headers": [
+          "Tipo y ancho de abertura",
+          "Comportamiento",
+          "Preparación mecánica",
+          "Material de sellado y pintura"
+        ],
+        "rows": [
+          [
+            "Microfisuras (<0,5 mm)",
+            "Estáticas (retracción superficial)",
+            "Cepillado y lavado a presión",
+            "Fijador acrílico + revestimiento elástico antifisuras (2 manos)"
+          ],
+          [
+            "Fisura media (0,5 – 2 mm)",
+            "Movimiento térmico leve",
+            "Abrir ligeramente en V con rascador",
+            "Masilla acrílica elástica exterior o puente con malla de fibra"
+          ],
+          [
+            "Grieta viva (2 – 10 mm)",
+            "Dinámica (dilatación o asentamiento)",
+            "Abrir en V (mín. 6×6 mm) y aspirar",
+            "Imprimación + masilla de poliuretano pintable (PU) + malla"
+          ],
+          [
+            "Grieta estructural (>10 mm)",
+            "Activa / problema de cimentación",
+            "Revisión técnica previa obligatoria",
+            "Cosido con grapas o inyección antes de revocar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-abrir-en-v-y-sellar-grieta-viva",
+      "heading": "Paso a paso: cómo abrir en V y sellar una grieta viva para que no vuelva a abrirse",
+      "level": 2,
+      "paragraphs": [
+        "Si intentas meter masilla con la espátula sobre una grieta cerrada y estrecha, el sellador se queda solo en la superficie como una tirita fina y se despega en cuanto llueve. Para lograr un sellado duradero en exterior sigue estos pasos:"
+      ],
+      "bullets": [
+        "Paso 1. Abre la grieta en forma de V: usa una rasqueta triangular de carburo, un cincel fino o un disco fino de diamante en amoladora para ensanchar el labio exterior hasta unos 6–8 mm de ancho y profundidad. Esto elimina bordes débiles y da espacio al cordón elástico para estirarse sin romperse.",
+        "Paso 2. Retira el polvo por completo: el poliuretano no pega sobre polvo de cemento. Cepilla con brocha seca y sopla con aire comprimido o aspira el fondo de la V.",
+        "Paso 3. Si la grieta es muy profunda (>10 mm), introduce un cordón celular de espuma (fondo de junta): evita que la masilla se pegue al fondo y permite que trabaje únicamente adherida a las dos paredes laterales de la V.",
+        "Paso 4. Aplica un cordón continuo de masilla de poliuretano pintable: presiona con pistola de calafateo rellenando de abajo arriba para no dejar bolsas de aire y alisa con el dedo humedecido en agua jabonosa o espátula curva.",
+        "Paso 5. Respeta el tiempo de curado: deja polimerizar el poliuretano al menos 24 horas antes de aplicar encima el revestimiento elástico de fachadas."
+      ],
+      "callout": {
+        "label": "Cuidado con las siliconas ácidas o neutras",
+        "text": "Jamás uses silicona de baño o acristalamiento en una grieta de fachada que vayas a pintar: la pintura acrílica o el revestimiento elástico se abrirán en cráteres sobre la silicona y nunca agarrarán. Utiliza únicamente masilla de poliuretano o polímero MS etiquetada expresamente como pintable."
+      }
+    },
+    {
+      "id": "cuando-armar-con-malla-fibra-vidrio",
+      "heading": "Cuándo reforzar la reparación con malla de fibra de vidrio",
+      "level": 2,
+      "paragraphs": [
+        "En paños soleados donde varias fisuras se cruzan o en encuentros conflictivos entre un pilar de hormigón y una pared de ladrillo, la masilla sola puede marcarse ligeramente a contraluz o volver a fisurar por un lateral. En esos puntos críticos, la solución definitiva es armar el revestimiento con malla de fibra de vidrio antialcalina de 50 a 110 g/m².",
+        "Para instalarla sin que quede un escalón visible, aplica una mano generosa de revestimiento elástico o mortero acrílico flexible en una franja de 20 cm centrada sobre la grieta ya sellada, incrusta la malla con una llana limpia mientras está húmedo y vuelve a cubrirla con otra capa peinando los bordes hacia fuera. Al pintar toda la fachada con dos manos de revestimiento elástico, la reparación queda invisible y absorbe los movimientos estacionales."
+      ]
+    },
+    {
+      "id": "elegir-pintura-exterior-tras-sellado",
+      "heading": "Qué pintura aplicar encima para proteger el sellado del sol y la lluvia",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve sellar bien una grieta viva con poliuretano si luego cubres toda la fachada con una pintura plástica rígida económica: esa película rígida volverá a cuartearse justo encima del cordón flexible cuando la masilla estire en verano. Tras el saneado y una mano de fijador acrílico al agua o al disolvente sobre zonas polvorientas, utiliza un revestimiento acrílico elástico (antifisuras) o al siloxano de buena elongación, capaz de acompañar micro-movimientos sin perder impermeabilidad al agua de lluvia."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Sikaflex-11 FC+ Masilla Adhesiva y Selladora de Poliuretano",
+      "badge": "Estándar profesional para grietas vivas",
+      "bestFor": "Sellar grietas dinámicas en fachadas de hormigón, mortero y ladrillo antes de pintar",
+      "keySpecs": [
+        "Poliuretano monocomponente elástico con capacidad de movimiento del ±25 %",
+        "100 % pintable una vez curado con pinturas acrílicas y revestimientos al agua",
+        "Alta resistencia a intemperie, rayos UV y ciclos de lluvia-helada"
+      ],
+      "pros": [
+        "No descuelga en grietas verticales ni techo gracias a su consistencia tixotrópica",
+        "Adhiere sin imprimación sobre la mayoría de morteros secos y limpios",
+        "Permanece flexible durante años sin encoger ni agrietarse al sol"
+      ],
+      "cons": [
+        "Requiere pistola de calafateo robusta por su alta densidad en climas fríos",
+        "No es lijable: conviene dejar el cordón bien alisado y enrasado en fresco"
+      ],
+      "analysis": "Sikaflex-11 FC+ es la referencia más utilizada por pintores y albañiles para resolver grietas vivas en exterior sin recurrir a masillas acrílicas baratas que se cuartean al segundo invierno. Su base de poliuretano absorbe la dilatación térmica entre ladrillo y hormigón manteniendo la estanqueidad frente al agua de lluvia, y admite pintura de fachada encima tras 24 horas de curado.",
+      "queryES": "Sikaflex 11 FC masilla poliuretano gris blanco",
+      "queryUS": "Sikaflex 11 FC polyurethane sealant paintable"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo tapar una grieta exterior con cemento blanco o aguaplast de exterior?",
+      "answer": "Solo si es un golpe, un agujero de taco o una oquedad totalmente estática. Si la grieta recorre la pared por dilatación térmica o asentamiento, el cemento o la masilla rígida en polvo no tienen elasticidad y volverán a partirse exactamente por la misma línea en pocos meses."
+    },
+    {
+      "question": "¿Se puede lijar la masilla de poliuretano después de secar?",
+      "answer": "No. Al ser un elastómero gomoso, la lija se emboza y arranca trozos en lugar de rebajarla. Por eso es fundamental dejar el cordón ligeramente hundido (1 mm por debajo del nivel de la pared) o bien alisado con espátula húmeda antes de que forme piel, para que la textura del rodillo al pintar disimule la unión."
+    },
+    {
+      "question": "¿Cuánto tiempo debo esperar para pintar encima del sellador de poliuretano?",
+      "answer": "En condiciones normales (20 °C y humedad media), conviene esperar al menos 24 horas para que cure la piel y los primeros milímetros de espesor antes de aplicar pintura al agua. Si la grieta era muy profunda y el tiempo es frío o húmedo, espera 48 horas para evitar que la pintura fresca se cuartee sobre el cordón blando."
+    },
+    {
+      "question": "¿Qué hago si la grieta de la fachada ya tiene humedad y manchas verdes de moho?",
+      "answer": "Primero limpia el moho con limpiador fungicida o agua con lejía diluida, aclara y deja secar varios días con buen tiempo antes de sellar. Nunca encierres agua dentro de una grieta con poliuretano, ya que la presión del vapor al calentarse la fachada acabará despegando el cordón y formando ampollas en la pintura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-antimoho-anticondensacion",
+    "mejores-impermeabilizantes-terrazas-caucho-liquido",
+    "zinsser-bin-imprimacion-goma-laca-analisis",
+    "aguaplast-todo-terreno-imprimacion-analisis"
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": 116,
+  "slug": "cuanta-pintura-necesito-puertas-madera-marcos-rodapies",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-escaleras-y-calculo",
+  "title": "Cuánta Pintura Lleva Cada Puerta, Marco y Rodapié",
+  "metaDescription": "Cálculo exacto por hoja de puerta (dos caras + cantos + marco ≈ 4,2 m²) y metros lineales de zócalo para comprar el esmalte justo.",
+  "primaryKeyword": "cuanta pintura necesito para pintar una puerta",
+  "secondaryKeywords": [
+    "cuanta pintura necesito para pintar una puerta paso a paso",
+    "cuanta pintura necesito para pintar una puerta guia practica",
+    "consejos medidores escaleras y calculo"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1425,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Puertas de madera maciza, chapadas (sapelly/roble), marcos y rodapiés/zócalos",
+    "coveragePerLiter": "10–12 m²/L por mano en esmalte acrílico o sintético (38–45 m²/galón de 3,785 L)",
+    "coatsRecommended": "1 mano de imprimación selladora + 2 manos de esmalte (o 3 de acabado en cambio oscuro a blanco)",
+    "dryingTime": "4–6 horas entre manos en esmalte al agua; 12–24 horas en esmalte sintético",
+    "keyAlert": "Una puerta completa (2 caras + cantos + marco) suma ~4,2 m² por mano: un bote de 750 ml alcanza para 1 puerta a dos manos, nunca para 3"
+  },
+  "directAnswer": "Cada puerta interior estándar con sus dos caras, cantos, marco y tapajuntas suma alrededor de 4,2 m² por mano. Como necesitas al menos dos manos de esmalte (8,4 m² totales) y el rendimiento medio es de 10–12 m²/L, cada puerta consume entre 0,70 y 0,85 litros de pintura; para el rodapié o zócalo calcula 1 m² por cada 10 metros lineales.",
+  "sections": [
+    {
+      "id": "desglose-superficie-puerta-completa",
+      "heading": "Desglose real de una puerta interior: por qué suma 4,2 m²",
+      "level": 2,
+      "paragraphs": [
+        "El fallo clásico al comprar esmalte para puertas es mirar la hoja por un solo lado y pensar que mide poco más de un metro y medio cuadrado. En realidad, cuando pintas o lacas una puerta de paso estándar de 82 × 203 cm, trabajas sobre cuatro bloques de superficie distintos que casi triplican esa cifra inicial.",
+        "Al sumar las dos caras principales (1,66 m² × 2 = 3,32 m²), los cuatro cantos o perfiles laterales de 3,5 a 4 cm de grosor (0,20 m²) y el conjunto de marco más tapajuntas por ambos lados del tabique (0,68 m²), obtienes exactamente 4,20 m² reales por cada mano. Si además la puerta tiene cuarterones, molduras profundas o vidrieras con junquillos, conviene añadir un 15 % extra de superficie equivalente por los recovecos."
+      ],
+      "callout": {
+        "label": "Regla rápida de almacén",
+        "text": "Cuenta 0,75 litros de esmalte por cada puerta completa a dos manos, y 1 litro completo por puerta si vas a pasar de madera oscura (sapelly, nogal o wengué) a blanco puro."
+      }
+    },
+    {
+      "id": "tabla-consumo-puertas-y-zocalos",
+      "heading": "Tabla de cálculo según número de puertas y rodapiés",
+      "level": 2,
+      "paragraphs": [
+        "Para que no te quedes a medias con la última hoja ni compres un bote grande que acabe secándose en el trastero, esta tabla cruza la superficie acumulada de puertas estándar (4,2 m²/mano) con un rendimiento conservador de 11 m²/L (aproximadamente 41 m² por galón de 3,785 L) aplicando dos manos de acabado."
+      ],
+      "table": {
+        "caption": "Litros y envases recomendados para puertas, marcos y zócalos a 2 manos",
+        "headers": [
+          "Proyecto completo",
+          "Superficie por mano",
+          "Superficie total (2 manos)",
+          "Litros necesarios",
+          "Envase recomendado"
+        ],
+        "rows": [
+          [
+            "1 puerta completa + marco",
+            "4,2 m²",
+            "8,4 m²",
+            "0,76 L",
+            "1 bote de 750 ml (justo) o 1 L"
+          ],
+          [
+            "3 puertas + marcos",
+            "12,6 m²",
+            "25,2 m²",
+            "2,30 L",
+            "1 bote de 2,5 L (o 3/4 de galón)"
+          ],
+          [
+            "6 puertas + marcos (piso medio)",
+            "25,2 m²",
+            "50,4 m²",
+            "4,60 L",
+            "2 botes de 2,5 L (o 1 cubeta de 4–5 L)"
+          ],
+          [
+            "8 puertas + 50 m de rodapié (8 cm)",
+            "38,1 m²",
+            "76,2 m²",
+            "6,95 L",
+            "1 bote de 5 L + 1 bote de 2,5 L (≈ 2 galones)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-calcular-rodapies-zocalos",
+      "heading": "Cómo calcular los metros lineales de rodapié o zócalo",
+      "level": 2,
+      "paragraphs": [
+        "El rodapié (llamado zócalo en gran parte de Latinoamérica) se mide en metros lineales y no por habitaciones. Suma el perímetro de cada estancia que vas a renovar y réstale el ancho de las puertas de paso (unos 0,85 m por hueco). En un piso estándar de 75 a 85 m² suelen salir entre 45 y 65 metros lineales de rodapié.",
+        "Multiplica esos metros lineales por la altura real del perfil incluyendo el bisel superior: un rodapié habitual de 8 cm más 1 cm de canto suma 0,09 m de ancho. Así, 50 metros lineales equivalen a 50 × 0,09 = 4,5 m² por mano (9 m² a dos manos), lo que consume apenas 0,8 litros adicionales de esmalte. No obstante, al trabajar cerca del suelo con brocha o minirrodillo se gasta ligeramente más por los recortes contra la cinta de carrocero/pintor, así que redondea siempre a 1 litro por cada 50 metros lineales."
+      ]
+    },
+    {
+      "id": "imprimacion-y-cambio-de-color",
+      "heading": "El factor invisible: cuánta imprimación necesitas aparte",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a pintar puertas ya lacadas en blanco que solo están amarilleadas o rozadas, basta con un lijado suave de grano 240 para abrir poro y dos manos directas de esmalte. Pero si las puertas son de madera barnizada (sapelly, pino, roble) o melamina lisa, saltarte la imprimación todoterreno provoca que la pintura se pele al primer golpe de llave o aspiradora.",
+        "La imprimación selladora rinde prácticamente igual que el esmalte: unos 10 a 12 m²/L, aunque se aplica una sola mano uniforme antes del acabado. Para 6 puertas completas (25,2 m²) necesitarás aproximadamente 2,2 litros de imprimación, es decir, un envase de 2,5 litros o un par de botes de 750 ml más uno pequeño si vas muy justo. Invertir en esa capa previa reduce además el consumo de esmalte final porque sella los taninos y unifica el fondo."
+      ],
+      "bullets": [
+        "Madera oscura barnizada a blanco: 1 mano de imprimación bloqueadora de taninos + 2 o 3 manos de esmalte.",
+        "Puerta blanca ya pintada en buen estado: 2 manos directas de esmalte satinado o mate.",
+        "Puerta de entrada exterior o baño con vapor: elige esmalte poliuretano al agua para resistir roce y humedad."
+      ]
+    },
+    {
+      "id": "herramienta-que-cambia-el-rendimiento",
+      "heading": "Brocha, rodillo de espuma o flocado: cómo cambia el gasto",
+      "level": 2,
+      "paragraphs": [
+        "La herramienta elegida modifica el consumo real hasta en un 20 %. Un minirrodillo de espuma de alta densidad o de terciopelo flocado de 10–11 cm deposita capas finas y niveladas de unas 40–50 micras en las hojas lisas, acercándose al rendimiento máximo de 12 m²/L del fabricante y dejando un acabado similar al lacado.",
+        "Por el contrario, aplicar todo con brocha de cerda gruesa o rodillo de pelo medio deja más relieve, obliga a cargar más producto para evitar marcas de empalme y baja el rendimiento a unos 9 m²/L. Lo más eficiente en obra es recortar marcos, tapajuntas y molduras con una brocha angular sintética de 35–50 mm y planchar las caras grandes de la hoja con minirrodillo flocado o de espuma poro cero."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Bruguer Esmalte Acrílico al Agua Multisuperficie Blanco Satinado (750 ml / 2,5 L)",
+      "badge": "Acabado sin amarilleo",
+      "bestFor": "Lacar puertas de madera, marcos y rodapiés en interior sin olor fuerte ni amarilleamiento con el tiempo",
+      "surfaceType": "Madera barnizada o pintada, melamina (con imprimación previa), metal y PVC",
+      "coverage": "10–12 m²/L por mano (un bote de 2,5 L cubre 3 puertas completas a 2 manos)",
+      "finishOrPower": "Esmalte acrílico-poliuretano al agua · Acabado satinado lavable",
+      "priceRange": "18 € – 42 € según formato",
+      "keySpecs": [
+        "Secado rápido al tacto en 30 minutos y repintado entre 4 y 6 horas",
+        "Fórmula no amarilleante ideal para carpintería blanca en zonas con poca luz",
+        "Limpieza directa de brochas y minirrodillos con agua y jabón",
+        "Disponible en formatos de 750 ml (1 puerta) y 2,5 L (hasta 3 puertas)"
+      ],
+      "pros": [
+        "Nivela muy bien aplicado con minirrodillo flocado o de espuma de alta densidad",
+        "Apenas desprende olor, permitiendo dormir en la vivienda la misma noche",
+        "Buena resistencia al roce cotidiano de manillas, llaves y golpes de fregona en el zócalo"
+      ],
+      "cons": [
+        "En maderas ricas en taninos (roble o castaño) requiere imprimación selladora previa para evitar manchas amarillas",
+        "Si se aplica con ambiente muy seco (>28 °C) seca rápido y exige no repasar zonas ya estiradas"
+      ],
+      "analysis": "Este esmalte al agua de Bruguer es uno de los más equilibrados para calcular con precisión la pintura de puertas y rodapiés en casa. Al ofrecer un rendimiento real cercano a los 11 m²/L y una viscosidad pensada para rodar bien con minirrodillo de espuma o flocado, permite planificar exactamente un bote de 750 ml por puerta o un envase de 2,5 litros por cada tres puertas completas sin sorpresas. Frente a los esmaltes sintéticos al disolvente, no amarillea detrás de los muebles ni deja olor persistente durante días, y su tiempo de repintado de 4 a 6 horas permite dar dos manos en la misma jornada.",
+      "queryES": "bruguer esmalte acrilico blanco satinado 2.5l",
+      "queryUS": "waterborne satin cabinet door trim enamel paint white"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Me alcanza un bote de 750 ml para pintar dos puertas?",
+      "answer": "No para pintarlas completas a dos manos. Dos puertas estándar con ambas caras, cantos y marcos suman 16,8 m² totales en dos manos, lo que exige alrededor de 1,5 litros de esmalte. Un bote de 750 ml solo te dará para una puerta completa a dos manos o para dos hojas pintadas por una sola cara."
+    },
+    {
+      "question": "¿Cuánta pintura necesito para una puerta si solo pinto una cara?",
+      "answer": "Si únicamente pintas la cara interior (por ejemplo, para igualar el color de una habitación) más sus cantos visibles, la superficie baja a unos 1,85 m² por mano (3,7 m² en dos manos). Con unos 350–400 ml de esmalte tendrás suficiente, por lo que un envase pequeño de 500 ml o 750 ml te sobrará para retoques."
+    },
+    {
+      "question": "¿Se gasta más pintura en puertas con cuarterones o molduras?",
+      "answer": "Sí, entre un 15 % y un 25 % más que en una puerta lisa. Los rehundidos de los cuarterones aumentan el desarrollo real de la superficie y obligan a recortar con brocha en las aristas, donde se deposita una película algo más gruesa que con el rodillo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-metros-cuadrados-pintura",
+    "mejores-plataformas-trabajo-plegables-andamios",
+    "mejores-escaleras-aluminio-bandeja-pintar-casa",
+    "mejores-medidores-humedad-paredes-antes-pintar"
+  ]
+}

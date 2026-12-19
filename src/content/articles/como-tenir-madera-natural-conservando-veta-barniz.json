@@ -1,0 +1,174 @@
+{
+  "id": 234,
+  "slug": "como-tenir-madera-natural-conservando-veta-barniz",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "esmaltes-madera-metal-y-muebles",
+  "title": "Cómo Teñir Madera Natural Conservando la Veta Vista",
+  "metaDescription": "Diferencia entre tinte al agua, al alcohol y al disolvente, cómo evitar manchas desiguales en pino y sellado posterior con barniz transparente.",
+  "primaryKeyword": "como tenir madera natural antes de barnizar",
+  "secondaryKeywords": [
+    "como tenir madera natural antes de barnizar paso a paso",
+    "como tenir madera natural antes de barnizar guia practica",
+    "consejos esmaltes madera metal y muebles"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para responder como tenir madera natural antes de barnizar con datos reales de obra y enlace contextual a producto Amazon.",
+  "amazonBrandsModels": [],
+  "paintSpecBadge": {
+    "surfaceType": "Madera maciza virgen o decapada (pino, roble, haya, abeto, fresno)",
+    "coveragePerLiter": "12 - 18 m²/L según absorción de la especie de madera",
+    "coatsRecommended": "1 - 2 manos de tinte + 2 manos de barniz transparente protector",
+    "dryingTime": "2 - 4 h (tinte al agua) | 12 - 24 h (tinte al disolvente/aceite)",
+    "keyAlert": "El tinte da color pero NO protege la madera: siempre exige barniz o aceite encima"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1343,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para teñir madera natural sin tapar la veta debes lijar progresivamente hasta grano P180-P220 en el sentido de las fibras, aplicar un acondicionador previo si es madera blanda como el pino, extender el tinte con muñequilla o brocha retirando el sobrante con trapo a los 5 minutos y sellar después con dos manos de barniz transparente.",
+  "sections": [
+    {
+      "id": "tinte-vs-barniz-tinte-y-lasur",
+      "heading": "Por qué teñir primero y barnizar después supera al barniz con color",
+      "level": 2,
+      "paragraphs": [
+        "Muchos aficionados compran barniz tintado ('barniz color roble' o 'nogal') buscando ahorrar un paso, pero el resultado suele decepcionar. El barniz con pigmento forma una película coloreada encima de la madera: si das una mano gruesa en una esquina o repites pasadas, el color se oscurece a parches y acaba velando la nitidez del dibujo natural de la veta.",
+        "En cambio, un tinte puro penetra directamente dentro de las fibras abiertas sin formar película superficial. Las zonas blandas de primavera absorben más tinte que los anillos duros de verano, resaltando el contraste natural de la madera. Una vez logrado el tono exacto, el barniz transparente incoloro aporta la protección frente a roces, agua y manchas."
+      ]
+    },
+    {
+      "id": "tipos-de-tinte-agua-alcohol-disolvente",
+      "heading": "Tinte al agua, al alcohol o al disolvente: cuál conviene en cada trabajo",
+      "level": 2,
+      "paragraphs": [
+        "La base química del tinte determina cuánto tiempo tienes para igualar el color antes de que marque empalmes y si levanta o no el repelo de la madera."
+      ],
+      "table": {
+        "caption": "Comparativa técnica de tintes para madera natural",
+        "headers": [
+          "Tipo de tinte",
+          "Tiempo de trabajo",
+          "Repelo de fibra",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "Tinte al agua (acrílico/anilina)",
+            "Medio (5 - 10 min)",
+            "Sí (exige humedecer y lijar antes)",
+            "Muebles de interior, juguetes, bricolaje sin olores"
+          ],
+          [
+            "Tinte al disolvente / aceite",
+            "Largo (10 - 20 min)",
+            "Nulo (deja la fibra tumbada)",
+            "Mesas grandes, tableros, maderas difíciles sin empalmes"
+          ],
+          [
+            "Tinte al alcohol",
+            "Muy corto (segundos)",
+            "Bajo",
+            "Restauración clásica, gomalaca y retoques puntuales"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-evitar-manchas-en-pino-y-abeto",
+      "heading": "El problema de las manchas en pino y cómo evitarlo con acondicionador",
+      "level": 2,
+      "paragraphs": [
+        "Las maderas frondosas de poro uniforme como el roble, el fresno o el haya absorben el tinte de manera predecible. Sin embargo, las coníferas blandas como el pino o el abeto alternan zonas muy porosas con bolsas resinosas cerradas. Si aplicas un tinte oscuro directamente sobre pino lijado, aparecerán ronchas oscuras imposibles de corregir.",
+        "La solución profesional tiene dos pasos sencillos: en primer lugar, no lijes el pino demasiado fino antes de teñir (termina en P150 o P180, nunca en P320, porque cerrarías el poro de forma irregular). En segundo lugar, aplica antes un acondicionador pre-tinte (o una mano muy diluida de tapaporos/goma laca al 10 %) que iguale parcialmente la succión de las fibras blandas."
+      ],
+      "callout": {
+        "label": "Truco del repelo antes del tinte al agua",
+        "text": "Si vas a usar tinte al agua, pasa un trapo ligeramente humedecido con agua limpia por toda la madera virgen, deja secar 1 hora y lija suavemente las fibras erizadas con lija P220 nueva. Así evitarás que el tinte levante pelusa áspera cuando ya tenga color."
+      }
+    },
+    {
+      "id": "paso-a-paso-aplicacion-y-retirada-exceso",
+      "heading": "Aplicación paso a paso y sellado final con barniz transparente",
+      "level": 2,
+      "paragraphs": [
+        "Trabaja siempre pieza por pieza (primero patas, luego faldones y por último el sobre de la mesa) para no dejar cortes secos en medio de un tablero."
+      ],
+      "bullets": [
+        "1. Lijado y limpieza: lija siempre en dirección longitudinal a la veta (nunca en círculos) y aspira el serrín con cepillo suave o trapo atrapapolvo.",
+        "2. Carga generosa en el sentido de la veta: aplica el tinte con brocha ancha, esponja o muñequilla de algodón cubriendo toda la cara de la pieza sin detenerte.",
+        "3. Igualado con trapo limpio: a los 3-5 minutos (antes de que seque del todo), pasa un trapo de algodón que no suelte pelusa siguiendo la veta para retirar el exceso no absorbido. Este gesto es el que deja la veta cristalina.",
+        "4. Ajuste de intensidad: si quieres un tono más profundo, espera el secado completo (2-4 h en tinte al agua) y da una segunda mano ligera antes de barnizar.",
+        "5. Sellado protector: aplica 2 manos de barniz transparente al agua (poliuretano mate o satinado para no amarillear) o barniz sintético, lijando suavemente con P320 entre capas para un tacto sedoso."
+      ]
+    },
+    {
+      "id": "compatibilidad-entre-tinte-y-barniz",
+      "heading": "Compatibilidad química entre tinte y barniz: cuidado al mezclar bases",
+      "level": 2,
+      "paragraphs": [
+        "Una duda frecuente es si se puede barnizar al agua encima de un tinte al disolvente o viceversa. La regla general es segura siempre que respetes los tiempos de evaporación completa: un tinte al agua seco durante 4-6 horas admite tanto barniz al agua como barniz sintético o de poliuretano al disolvente.",
+        "El caso delicado es el inverso: si aplicas un tinte al aceite o al disolvente y barnizas encima con poliuretano al agua antes de que pasen 24-48 horas, el disolvente residual puede provocar falta de adherencia o manchas blanquecinas ('velado') en el barniz al agua. Cuando uses barniz al agua mate, la pareja más rápida y libre de sorpresas es un tinte al agua de buena calidad."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Xylazel Tinte para Madera al Agua",
+      "badge": "Veta nítida sin olor",
+      "bestFor": "Teñir muebles de pino, roble o haya en interior conservando el dibujo natural antes de barnizar",
+      "surfaceType": "Madera maciza virgen o completamente decapada y lijada",
+      "coverage": "12 - 16 m²/L por mano (según absorción)",
+      "finishOrPower": "Colorante hidrosoluble de secado rápido y alta transparencia",
+      "priceRange": "9 - 16 EUR / USD (250 ml / 750 ml)",
+      "keySpecs": [
+        "Base agua sin olores molestos ni disolventes inflamables",
+        "Secado rápido en 2-3 horas para poder barnizar en el mismo día",
+        "Colores miscibles entre sí (roble, nogal, cerezo, wengué, pino)",
+        "Compatible con barnices al agua, sintéticos y ceras naturales"
+      ],
+      "pros": [
+        "Permite graduar la intensidad mezclando tonos o diluyendo con agua",
+        "Limpieza inmediata de brochas y manos con agua y jabón",
+        "Mantiene la transparencia de la veta incluso en maderas claras"
+      ],
+      "cons": [
+        "Levanta ligeramente el repelo de la fibra si no se humedece y lija antes",
+        "Requiere trabajar con ritmo en tableros grandes para no solapar bordes secos"
+      ],
+      "analysis": "Xylazel Tinte para Madera al Agua es una opción muy práctica para renovar mesas, estanterías o puertas de madera maciza en casa sin llenar la vivienda de vapores de aguarrás. Al ser una fórmula puramente tintórea sin resinas filmógenas, penetra en el poro resaltando los anillos de crecimiento en lugar de cubrirlos con una capa opaca. Su punto fuerte frente a los tintes al alcohol es que concede unos minutos valiosos para pasar el trapo de algodón e igualar el color en tableros anchos. Recuerda hacer siempre una prueba previa en la parte trasera del mueble, porque el tono húmedo siempre parece un punto más oscuro que tras el barnizado mate final.",
+      "queryES": "Xylazel tinte para madera al agua",
+      "queryUS": "Minwax Water Based Wood Stain"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede teñir una madera que ya está barnizada sin lijar del todo?",
+      "answer": "No con un tinte penetrante. El barniz antiguo sella el poro e impide que el tinte entre en la fibra, haciendo que resbale a manchones. Para teñir y conservar la veta vista debes decaparlo o lijarlo hasta llegar a la madera natural limpia. Si no quieres lijar a fondo, tendrías que usar un barniz tinte o lasur opaco."
+    },
+    {
+      "question": "¿Cómo puedo aclarar un tinte que ha quedado demasiado oscuro?",
+      "answer": "Si el tinte es al agua y acabas de aplicarlo, pasa inmediatamente un trapo humedecido en agua tibia en el sentido de la veta para arrastrar parte del pigmento. Si ya secó por completo, la única manera limpia de bajar el tono es lijar suavemente con grano P180-P220 hasta recuperar parte del color original de la madera."
+    },
+    {
+      "question": "¿Es obligatorio barnizar después de teñir la madera?",
+      "answer": "Sí, salvo que apliques cera o aceite protector en muebles de muy poco uso. El tinte solo aporta colorante dentro de la fibra, pero no ofrece ninguna barrera contra el agua, el sudor de las manos, los arañazos ni los rayos UV. Si limpias una madera teñida sin barnizar con un paño húmedo, destiñe."
+    },
+    {
+      "question": "¿Cuántas manos de barniz hay que dar encima del tinte?",
+      "answer": "Lo recomendable en muebles y mesas es aplicar dos manos de barniz transparente (tres en encimeras o mesas de comedor con mucho trote). En la primera mano sobre el tinte al agua, evita frotar en exceso con la brocha para no arrastrar pigmento y lija suavemente con grano P320 antes de dar la segunda mano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-chalk-paint-muebles",
+    "mejores-esmaltes-antioxido-hierro-metal",
+    "pintura-spray-acrilica-secado-rapido-bricolaje",
+    "aceite-teca-vs-lasur-muebles-jardin-tarimas"
+  ]
+}

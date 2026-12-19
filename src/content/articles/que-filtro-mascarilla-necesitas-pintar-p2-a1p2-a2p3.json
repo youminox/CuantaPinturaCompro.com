@@ -1,0 +1,179 @@
+{
+  "id": 66,
+  "slug": "que-filtro-mascarilla-necesitas-pintar-p2-a1p2-a2p3",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cintas-proteccion-y-seguridad",
+  "title": "Qué Filtro de Mascarilla Necesitas para Pintar (P2 vs A2P3)",
+  "metaDescription": "Guía de códigos de color europeos (marrón A para vapores orgánicos, blanco P para niebla y polvo) según si usas pintura al agua, spray o epoxi.",
+  "primaryKeyword": "que filtro mascarilla usar para pintar",
+  "secondaryKeywords": [
+    "que filtro mascarilla usar para pintar paso a paso",
+    "que filtro mascarilla usar para pintar guia practica",
+    "consejos cintas proteccion y seguridad"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1491,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Protección respiratoria para brocha, rodillo, lijado, spray y pistola airless/HVLP",
+    "coveragePerLiter": "No aplica (vida útil de cartucho A1/A2: 20–40 h según saturación de COV)",
+    "coatsRecommended": "Prefiltro P2/P3 obligatorio al pulverizar + cartucho marrón A1 o A2 para disolventes",
+    "dryingTime": "Sustituir filtros P al notar resistencia al respirar y A al percibir olor a disolvente",
+    "keyAlert": "Una mascarilla FFP2 blanca NO frena los vapores tóxicos de barnices, sprays ni pinturas epoxi"
+  },
+  "directAnswer": "Usa un filtro de partículas P2 o FFP2 solo si lijas yeso o aplicas pintura plástica al agua a rodillo en una habitación ventilada. Si pulverizas con pistola o spray, aplicas esmaltes sintéticos, barnices al disolvente o resinas epoxi, necesitas un filtro combinado A1P2 o A2P3 (banda marrón + banda blanca) que bloquee tanto la niebla de pintura como los vapores orgánicos.",
+  "sections": [
+    {
+      "id": "diferencia-entre-particulas-y-vapores",
+      "heading": "Por qué una mascarilla contra el polvo no te protege de los vapores de pintura",
+      "level": 2,
+      "paragraphs": [
+        "El error más peligroso al pintar en interiores es ponerse una mascarilla desechable FFP2 o N95 pensando que sirve para todo. Las mascarillas de partículas funcionan como un colador electrostático microscópico: atrapan sólidos y gotitas líquidas suspendidas en el aire (polvo de lijar pladur/drywall, niebla de pintura pulverizada), pero dejan pasar libremente los gases y moléculas de disolventes.",
+        "Cuando aplicas un esmalte sintético, un aerosol, un barniz poliuretano o una pintura epoxi de dos componentes, los compuestos orgánicos volátiles (COV) como el xileno, el tolueno o la acetona atraviesan una mascarilla FFP2 sin encontrar resistencia. Para frenar esos gases hace falta carbón activo tratado, presente únicamente en los cartuchos químicos."
+      ],
+      "callout": {
+        "label": "Advertencia de seguridad",
+        "text": "Si hueles a aguarrás, disolvente o laca a través de tu mascarilla, el filtro no está reteniendo los vapores orgánicos o el cartucho de carbón activo ya está saturado. Sal a ventilar y cambia de protección."
+      }
+    },
+    {
+      "id": "codigos-color-europeos-en-14387",
+      "heading": "Cómo leer los códigos de color y números europeos (P2, A1P2, A2P3)",
+      "level": 2,
+      "paragraphs": [
+        "La normativa europea EN 14387 estandariza los filtros mediante letras, colores y niveles numéricos para que identifiques al instante qué bloquea cada cartucho. En trabajos de pintura y renovación doméstica o profesional, las dos familias fundamentales son la banda marrón (A) y la banda blanca (P).",
+        "La letra A (color marrón) indica protección contra gases y vapores orgánicos con punto de ebullición superior a 65 °C, que engloba prácticamente todos los disolventes de esmaltes, imprimaciones antioxidantes, lacas y aerosoles. La letra P (color blanco) indica filtración de partículas sólidas y aerosoles líquidos (niebla de pistola). El número que acompaña a cada letra marca la capacidad o eficiencia: nivel 1 es baja capacidad de gas, nivel 2 es media (el estándar para pintar), y en partículas P2 retiene al menos el 94% mientras P3 supera el 99,95%."
+      ],
+      "table": {
+        "caption": "Guía rápida de filtros según el trabajo de pintura y tipo de recubrimiento",
+        "headers": [
+          "Trabajo / Pintura",
+          "Riesgo principal",
+          "Filtro recomendado",
+          "Código de color"
+        ],
+        "rows": [
+          [
+            "Lijar masilla, yeso o pintura vieja sin plomo",
+            "Polvo fino en suspensión",
+            "FFP2 / P2",
+            "Blanco"
+          ],
+          [
+            "Pintura plástica al agua a rodillo (con ventilación)",
+            "Salpicaduras leves y bajo COV",
+            "Ninguno o FFP2 (si hay polvo)",
+            "Blanco"
+          ],
+          [
+            "Pintura plástica al agua con pistola airless/HVLP",
+            "Niebla densa de gotículas",
+            "P2 o P3 (o A1P2 en interior)",
+            "Blanco (o Marrón + Blanco)"
+          ],
+          [
+            "Esmaltes sintéticos, spray o barniz a brocha",
+            "Vapores orgánicos (COV)",
+            "A1P2 o A2P2",
+            "Marrón + Blanco"
+          ],
+          [
+            "Epoxi 2K, poliuretano disolvente o pistola laca",
+            "Vapores tóxicos + niebla fina",
+            "A2P3",
+            "Marrón + Blanco"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-basta-p2-y-cuando-subir-a-a2p3",
+      "heading": "Cuándo basta un P2 y cuándo necesitas subir a A1P2 o A2P3",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a lijar paredes de pladur/drywall con jirafa o taco manual antes de pintar, un filtro P2 (o mascarilla FFP2 con válvula de exhalación para no empañar las gafas) es suficiente, salvo que lijes madera tratada, barnices antiguos con sospecha de plomo o moho negro; en esos casos debes subir a P3.",
+        "Al pasar a pintura líquida, la herramienta manda. Aplicar pintura al agua con rodillo apenas genera aerosol respirable, pero proyectarla con pistola HVLP o airless llena la estancia de microgotas de resina acrílica que se pegan a los alvéolos si no llevas al menos un P2 bien ajustado. Y en cuanto entra en juego cualquier disolvente (sintético, clorocaucho, poliuretano, spray acrílico en aerosol o epoxi de suelos), el salto a A1P2 o A2P3 es innegociable."
+      ],
+      "bullets": [
+        "A1P2: ideal para pintar puertas, rejas o muebles en espacios medianamente ventilados durante sesiones cortas (1 a 3 horas) con esmaltes sintéticos o sprays puntuales.",
+        "A2P3: la elección correcta para interiores cerrados, cabinas improvisadas, aplicación de barnices de poliuretano, resinas epoxi bicomponente o jornadas largas con pistola."
+      ]
+    },
+    {
+      "id": "por-que-importa-el-orden-del-prefiltro",
+      "heading": "Cómo montar el prefiltro blanco sobre el cartucho marrón correctamente",
+      "level": 2,
+      "paragraphs": [
+        "En las mascarillas reutilizables de media cara (como las series 6000 o 7500 de 3M con bayoneta), el sistema suele ser modular: un cartucho trapezoidal marrón de carbón activo (A1 o A2) al que se acopla encima una almohadilla blanca (P2 o P3) sujeta con un retén de plástico transparente.",
+        "Esa almohadilla blanca actúa como primera barrera física. Si pulverizas pintura sin poner el prefiltro P2/P3 delante del cartucho de carbón activo, la niebla húmeda de resina tapona los microporos del carbón en menos de veinte minutos y arruina un cartucho caro. Cuando notes que cuesta inhalar aire al pintar con pistola, cambia solo las almohadillas blancas manteniendo el cartucho marrón si todavía no percibes olor a disolvente."
+      ]
+    },
+    {
+      "id": "mantenimiento-sellado-y-caducidad",
+      "heading": "Ajuste facial, barba y cuándo tirar los cartuchos de carbón activo",
+      "level": 2,
+      "paragraphs": [
+        "El mejor filtro A2P3 del mercado no sirve de nada si el aire entra por los laterales de la nariz o la barbilla. Con barba de varios días, la silicona de la media máscara no sella y aspirarás aire contaminado por el hueco de menor resistencia. Haz siempre la prueba de estanqueidad antes de empezar: tapa con las palmas las entradas de los filtros e inhala suavemente; la máscara debe pegarse a la cara sin dejar entrar aire.",
+        "Además, el carbón activo no caduca solo mientras pintas: sigue absorbiendo humedad y gases ambientales si dejas la mascarilla colgada en el taller o trastero. Guarda siempre los cartuchos A1 o A2 dentro de una bolsa hermética tipo zip nada más terminar la jornada. Un juego de filtros A2 bien guardado puede durar entre 20 y 40 horas reales de trabajo; en cuanto notes el más mínimo olor dulce o químico a través de la máscara, toca sustituirlos."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "3M 6200 Kit Mascarilla Media Cara con Filtros A2P3 (6055 + 5935)",
+      "badge": "Estándar de pintor profesional",
+      "bestFor": "Pintar con pistola HVLP/airless, lacar con disolvente, aplicar epoxi y lijar sin respirar vapores ni niebla",
+      "keySpecs": [
+        "Media máscara reutilizable serie 6000 (talla M estándar) con conexión de bayoneta",
+        "Incluye par de cartuchos 6055 A2 (vapores orgánicos) + prefiltros 5935 P3 R",
+        "Válvula de exhalación inferior que reduce calor y evita empañar gafas de seguridad",
+        "Repuestos universales fáciles de comprar por separado (filtros P2, P3 o A1/A2)"
+      ],
+      "pros": [
+        "Protección completa contra gases orgánicos y partículas ultrafinas en un solo kit",
+        "Arnés ligero y cómodo para llevar durante varias horas sin fatiga cervical",
+        "A largo plazo resulta mucho más económica que gastar mascarillas desechables cada tarde"
+      ],
+      "cons": [
+        "No sella de forma hermética sobre barba poblada (requiere afeitado en la zona de apoyo)",
+        "Los cartuchos A2 deben guardarse en bolsa cerrada para no agotarse con la humedad"
+      ],
+      "analysis": "La media máscara 3M 6200 combinada con cartuchos 6055 (A2) y prefiltros 5935 (P3) es el estándar indiscutible en talleres de carpintería, pintura decorativa y aplicación industrial ligera. Frente a las mascarillas desechables con carbón activo integrado, ofrece un ajuste facial muy superior gracias a su cuerpo elastomérico flexible y permite cambiar por separado las almohadillas blancas P3 cuando se colmatan de niebla de pintura o polvo de lijado, alargando la vida útil del cartucho marrón de carbón activo. Su sistema de bayoneta de un cuarto de giro asegura que nunca montes un filtro torcido.",
+      "queryES": "3M 6200 mascarilla filtros 6055 5935 A2P3 pintar",
+      "queryUS": "3M 6200 half facepiece respirator 6001 5P71 paint spray"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve una mascarilla FFP2 para pintar con spray o esmalte sintético?",
+      "answer": "No. Una mascarilla FFP2 solo filtra partículas sólidas y gotas grandes, pero deja pasar el 100% de los gases y vapores orgánicos de los disolventes y propelentes del spray. Para pintar con aerosol o esmalte sintético necesitas una mascarilla con filtro de carbón activo clasificado como A1P2 o A2P3."
+    },
+    {
+      "question": "¿Qué diferencia hay entre un filtro A1P2 y un A2P3?",
+      "answer": "La diferencia está en la capacidad del carbón activo y en la eficiencia frente a partículas. El A1P2 retiene vapores orgánicos en concentraciones bajas-medias y el 94% de partículas; el A2P3 tiene mayor carga de carbón activo para soportar más horas o concentraciones altas en interiores y filtra el 99,95% de nieblas tóxicas y polvo fino."
+    },
+    {
+      "question": "¿Se pueden lavar los filtros de una mascarilla de pintar?",
+      "answer": "Nunca laves ni soples con aire comprimido los filtros P2/P3 ni los cartuchos de carbón activo A1/A2. El agua destruye la carga electrostática del tejido filtrante y satura el carbón activo al instante. Limpia únicamente el cuerpo de silicona de la mascarilla con agua tibia y jabón neutro tras retirar los filtros."
+    },
+    {
+      "question": "¿Qué filtro necesito si solo voy a pintar paredes con pintura plástica al agua?",
+      "answer": "Si aplicas pintura plástica al agua con rodillo y brocha manteniendo las ventanas abiertas, no es obligatorio llevar filtro químico porque su emisión de COV es mínima. En cambio, si aplicas esa misma pintura al agua con pistola airless o HVLP, sí debes usar al menos un filtro P2 o A1P2 para no inhalar la niebla acrílica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cintas-carrocero-precision-pintor",
+    "mejores-mascarillas-filtros-pintar-pistola",
+    "tesa-precision-mask-4334-amarilla-analisis",
+    "frogtape-multi-surface-verde-paintblock-analisis"
+  ]
+}

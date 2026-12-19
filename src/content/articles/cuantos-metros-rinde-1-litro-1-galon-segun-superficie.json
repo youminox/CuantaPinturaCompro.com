@@ -1,0 +1,217 @@
+{
+  "id": 59,
+  "slug": "cuantos-metros-rinde-1-litro-1-galon-segun-superficie",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-escaleras-y-calculo",
+  "title": "Cuántos m² Rinde 1 Litro y 1 Galón Según la Superficie",
+  "metaDescription": "Tabla realista de rendimiento por mano en pared lisa, pladur nuevo, yeso, gotelé, ladrillo visto, madera, metal y terrazas.",
+  "primaryKeyword": "cuantos metros rinde un litro galon pintura",
+  "secondaryKeywords": [
+    "cuantos metros rinde un litro galon pintura paso a paso",
+    "cuantos metros rinde un litro galon pintura guia practica",
+    "consejos medidores escaleras y calculo"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1431,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Pared lisa, pladur, yeso, gotelé, ladrillo, madera, metal y terraza",
+    "coveragePerLiter": "4 a 13 m²/L por mano (15 a 49 m²/galón)",
+    "coatsRecommended": "2 manos de acabado (+1 de imprimación en soporte virgen)",
+    "dryingTime": "4 a 6 horas entre manos según humedad ambiente",
+    "keyAlert": "El rendimiento del envase siempre es teórico sobre soporte liso y sellado"
+  },
+  "directAnswer": "Un litro de pintura plástica estándar rinde entre 9 y 12 m² por mano en pared lisa ya pintada, lo que equivale a 34–45 m² por galón (3,785 L). Sin embargo, en yeso nuevo o pladur sin sellar cae a 6–8 m²/L, en gotelé a 5–7 m²/L y en ladrillo visto poroso apenas alcanza 4–5 m²/L por mano.",
+  "sections": [
+    {
+      "id": "rendimiento-teorico-vs-practico",
+      "heading": "Rendimiento teórico del bote frente al rendimiento real en obra",
+      "level": 2,
+      "paragraphs": [
+        "Cuando lees en la etiqueta de una cubeta que el producto rinde 12 m² por litro, ese dato no es una promesa falsa, sino una medición de laboratorio hecha sobre una lámina lisa, sellada y no absorbente con un espesor de película húmeda controlado.",
+        "En una vivienda real intervienen cuatro variables que reducen esa cifra entre un 15 % y un 45 %: la porosidad del soporte, el relieve de la textura, el tipo de herramienta (rodillo de pelo largo frente a pelo corto) y el cambio de color. Cubrir un rojo intenso con blanco exige cargar más pintura por metro cuadrado que repintar un blanco sobre blanco."
+      ],
+      "callout": {
+        "label": "Regla de maestro pintor",
+        "text": "Para presupuestos rápidos en interiores normales (pared lisa ya pintada), calcula siempre 9 m² por litro y mano (34 m² por galón) en lugar de los 12 m²/L optimistas del fabricante. En dos manos, un bote de 15 litros cubre unos 67 m² de pared netos sin sustos."
+      }
+    },
+    {
+      "id": "tabla-rendimiento-por-superficie",
+      "heading": "Tabla realista de rendimiento por mano según el tipo de superficie",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente tabla recoge rendimientos reales medidos en obra para una sola mano de pintura adecuada a cada soporte, expresados tanto en metros cuadrados por litro como en metros cuadrados por galón estadounidense (3,785 litros)."
+      ],
+      "table": {
+        "caption": "Rendimiento práctico por mano (1 litro vs 1 galón de 3,785 L)",
+        "headers": [
+          "Superficie",
+          "m² por Litro (1 mano)",
+          "m² por Galón (1 mano)",
+          "Pérdida por absorción / relieve"
+        ],
+        "rows": [
+          [
+            "Pared lisa ya pintada (mate o satinado)",
+            "9 – 12 m²/L",
+            "34 – 45 m²/gal",
+            "Mínima (0 – 10 %)"
+          ],
+          [
+            "Pladur / drywall nuevo (sin imprimar)",
+            "6 – 8 m²/L",
+            "23 – 30 m²/gal",
+            "Alta en primera mano (30 – 40 %)"
+          ],
+          [
+            "Yeso proyectado o escayola nueva",
+            "5 – 7 m²/L",
+            "19 – 26 m²/gal",
+            "Muy alta (35 – 45 %)"
+          ],
+          [
+            "Gotelé fino o picado suave",
+            "6 – 8 m²/L",
+            "23 – 30 m²/gal",
+            "Media-alta por mayor área desarrollada (25 %)"
+          ],
+          [
+            "Gotelé grueso o temple rugoso",
+            "4,5 – 6 m²/L",
+            "17 – 23 m²/gal",
+            "Muy alta por relieve (40 – 50 %)"
+          ],
+          [
+            "Ladrillo visto o bloque de hormigón",
+            "4 – 5,5 m²/L",
+            "15 – 21 m²/gal",
+            "Extrema por porosidad y juntas (50 %)"
+          ],
+          [
+            "Madera cepillada o barnizada (esmalte)",
+            "10 – 13 m²/L",
+            "38 – 49 m²/gal",
+            "Baja si está sellada (5 – 10 %)"
+          ],
+          [
+            "Metal / hierro imprimado (esmalte)",
+            "11 – 14 m²/L",
+            "42 – 53 m²/gal",
+            "Nula (superficie no porosa)"
+          ],
+          [
+            "Terraza de hormigón o rasilla porosa",
+            "5 – 7 m²/L",
+            "19 – 26 m²/gal",
+            "Alta en primera capa impermeabilizante (35 %)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "factores-que-alteran-consumo",
+      "heading": "Por qué se dispara el gasto de pintura sin que te des cuenta",
+      "level": 2,
+      "paragraphs": [
+        "La absorción desigual es el mayor ladrón de litros. En una pared de pladur o drywall sin imprimación selladora, el cartón absorbe el agua de la emulsión plástica al instante mientras las juntas encintadas con masilla chupan a un ritmo distinto. El resultado es un mayor gasto en la primera mano y ráfagas de brillo diferente.",
+        "La herramienta también manda: un rodillo antigota de 10–12 mm deposita una película uniforme sobre pared lisa, mientras que un rodillo de lana de 18–22 mm para fachadas retiene mucha más carga en sus fibras y consume hasta un 20 % adicional en la bandeja y al estirar el material."
+      ],
+      "bullets": [
+        "Dilución incorrecta: añadir más agua de la indicada (habitualmente 5–15 % en primera mano) reduce el poder cubriente y obliga a dar una tercera mano completa.",
+        "Temperatura y corriente de aire: pintar por encima de 28 °C acelera el secado superficial e impide estirar bien la pintura, dejando capas más gruesas.",
+        "Cambios drásticos de tono: pasar de azul marino, terracota o verde oscuro a blanco puro suele requerir una mano extra o una imprimación opaca previa."
+      ]
+    },
+    {
+      "id": "formula-calculo-dos-manos",
+      "heading": "Fórmula paso a paso para calcular litros y galones para 2 manos",
+      "level": 2,
+      "paragraphs": [
+        "Para no quedarte corto a mitad de paño ni comprar cubetas de sobra que acaban secándose en el trastero, aplica esta fórmula sencilla de cuatro pasos:"
+      ],
+      "bullets": [
+        "1. Calcula los m² reales de paredes y techos (largo × ancho para techos; perímetro × altura menos el área de ventanas y puertas grandes).",
+        "2. Multiplica los m² netos por el número de manos previstas (normalmente 2).",
+        "3. Divide el total de m² entre el rendimiento práctico de la tabla anterior según tu superficie.",
+        "4. Suma un 10 % de margen de seguridad para recortes con brocha, merma en cubeta y futuros retoques."
+      ],
+      "paragraphs_extra": [],
+      "callout": {
+        "label": "Ejemplo numérico real",
+        "text": "Salón de 55 m² netos de pared lisa ya pintada a 2 manos: 55 × 2 = 110 m² totales. Dividido entre 10 m²/L = 11 litros. Con un 10 % de margen necesitas 12,1 litros (un bote de 12–15 L en España, o 3,2 galones —es decir, 3 galones y 1 cuarto de galón en formato americano—)."
+      }
+    },
+    {
+      "id": "medicion-exacta-antes-de-comprar",
+      "heading": "Cómo medir la habitación en dos minutos sin errores de cinta métrica",
+      "level": 2,
+      "paragraphs": [
+        "Un error de 20 centímetros en la altura de un piso completo o el olvido de un pasillo se traduce fácilmente en 15 m² mal calculados. Medir con flexómetro solo funciona bien si alguien sujeta el extremo, y aun así es lento en techos altos.",
+        "Con un medidor láser compacto tomas ancho, largo y altura en segundos desde una esquina, sumas superficies automáticamente y reduces el error por debajo de dos milímetros antes de acercarte a la tienda de pinturas."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Bosch GLM 40 Medidor Láser de Distancias",
+      "badge": "Herramienta clave para calcular m²",
+      "bestFor": "Medir paredes, techos y fachadas en segundos antes de calcular litros o galones",
+      "surfaceType": "Interiores y exteriores cubiertos (hasta 40 m)",
+      "coverage": "Alcance 0,15 – 40 m con cálculo automático de área y volumen",
+      "finishOrPower": "Precisión ± 1,5 mm · Protección IP54 polvo/salpicaduras",
+      "priceRange": "75 – 95 € / $79 – $99",
+      "keySpecs": [
+        "Función integrada de cálculo automático de m² y m³",
+        "Memoria interna de las últimas 10 mediciones",
+        "Pantalla retroiluminada de lectura rápida en habitaciones sin luz",
+        "Carcasa compacta resistente a golpes de obra (IP54)"
+      ],
+      "pros": [
+        "Calcula metros cuadrados de pared en dos clics sin calculadora",
+        "Precisión profesional de ±1,5 mm hasta 40 metros",
+        "Cabe en el bolsillo del pantalón de trabajo"
+      ],
+      "cons": [
+        "En exterior con sol directo muy fuerte cuesta ver el punto rojo sin tarjeta receptora",
+        "No incluye inclinómetro digital para cubiertas inclinadas"
+      ],
+      "analysis": "Antes de discutir si una pintura rinde 9 u 11 m² por litro, el primer cuello de botella está en saber cuántos metros cuadrados reales tiene tu vivienda. El Bosch GLM 40 resuelve ese paso en menos de tres minutos por estancia gracias a su modo de cálculo de superficie y suma de paredes. Apuntas del suelo al techo, mides el perímetro y obtienes la cifra exacta para multiplicar por el número de manos. Su carcasa IP54 aguanta polvo de lijado y salpicaduras habituales en reforma, y la memoria de 10 lecturas evita ir apuntando números en trozos de cartón.",
+      "queryES": "Bosch GLM 40 medidor laser",
+      "queryUS": "Bosch GLM40-14 laser distance measure"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos metros cuadrados rinde un bote de 15 litros de pintura plástica?",
+      "answer": "En pared lisa ya pintada y aplicando dos manos, un bote de 15 litros rinde entre 65 y 80 m² de pared real (130 a 160 m² a una sola mano). Si pintas sobre gotelé grueso o yeso nuevo sin imprimación previa, el rendimiento real bajará a unos 40–55 m² terminados a dos manos."
+    },
+    {
+      "question": "¿A cuántos litros equivale exactamente 1 galón de pintura?",
+      "answer": "El galón estadounidense estándar que se comercializa en Latinoamérica y Norteamérica equivale exactamente a 3,785 litros. Por lo tanto, un cubo de 5 galones contiene 18,92 litros y cubre aproximadamente entre 170 y 210 m² a una mano en pared lisa interior."
+    },
+    {
+      "question": "¿La imprimación selladora rinde los mismos metros que la pintura de acabado?",
+      "answer": "Depende de la porosidad del soporte. Sobre cartón yeso (pladur) nuevo o yeso absorbente, la imprimación penetrante suele rendir menos que la pintura final, entre 6 y 9 m²/L, porque su función es saturar el poro abierto. Una vez sellado el soporte, las dos manos de pintura plástica sí alcanzan 10–12 m²/L."
+    },
+    {
+      "question": "¿Por qué gasta más pintura un color oscuro o intenso?",
+      "answer": "Las bases tintométricas profundas (neutras o transparentes) contienen menos dióxido de titanio blanco, que es el pigmento que aporta mayor opacidad. Por ello cubren peor en la primera pasada y obligan a dar dos manos bien cargadas o incluso una tercera mano, reduciendo el rendimiento efectivo por metro cuadrado terminado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-metros-cuadrados-pintura",
+    "bosch-glm-50-27-cg-medidor-laser-analisis",
+    "leica-disto-d2-medidor-laser-analisis",
+    "como-calcular-metros-cuadrados-paredes-techo-descontando-huecos"
+  ]
+}

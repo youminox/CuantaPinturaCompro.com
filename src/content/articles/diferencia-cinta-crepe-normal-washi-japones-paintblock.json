@@ -1,0 +1,185 @@
+{
+  "id": 55,
+  "slug": "diferencia-cinta-crepe-normal-washi-japones-paintblock",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cintas-proteccion-y-seguridad",
+  "title": "Cinta Crepé, Washi Japonés o PaintBlock: Diferencias",
+  "metaDescription": "Por qué la cinta crepé blanca barata deja bordes dentados y pegamento, y cuándo se amortiza el papel de arroz washi en 5 minutos.",
+  "primaryKeyword": "diferencia cinta carrocero crepe washi paintblock",
+  "secondaryKeywords": [
+    "diferencia cinta carrocero crepe washi paintblock paso a paso",
+    "diferencia cinta carrocero crepe washi paintblock guia practica",
+    "consejos cintas proteccion y seguridad"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1241,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Paredes lisas, pladur/drywall, carpintería, vidrio y fachadas",
+    "coveragePerLiter": "Grosor: Crepé 125–140 µm · Washi 85–95 µm · PaintBlock 110 µm",
+    "coatsRecommended": "Crepé: máximo 24 h · Washi: hasta 6 meses · PaintBlock: hasta 21 días",
+    "dryingTime": "Retirar en húmedo/mordiente para los tres tipos",
+    "keyAlert": "La cinta crepé beige con adhesivo de caucho deja residuos al sol en menos de 48 h"
+  },
+  "directAnswer": "La cinta crepé normal usa papel grueso arrugado (130 micras) y adhesivo de caucho económico que deja bordes dentados y pegamento si pasa de 24–48 horas. La cinta washi japonesa emplea papel de arroz ultrafino (90 micras) con adhesivo acrílico UV que logra cortes rectos sin escalón. La cinta PaintBlock añade un polímero que gelifica al tocar pintura al agua.",
+  "sections": [
+    {
+      "id": "cinta-crepe-normal-donde-sirve-y-donde-falla",
+      "heading": "Cinta crepé beige tradicional: para qué sirve y por qué arruina los recortes",
+      "level": 2,
+      "paragraphs": [
+        "La cinta de carrocero blanca o beige de ferretería está pensada originalmente para sujetar papel protector, plásticos cubretodo y cartones en el suelo, no para hacer líneas de precisión entre dos colores. Su soporte es papel crepé con microarrugas elásticas que permiten curvarla ligeramente, pero esa misma rugosidad crea un borde irregular por donde se filtra la pintura.",
+        "Además, casi todas las cintas crepé baratas montan adhesivo de caucho natural o resina sintética sensible al calor. Si pintas una habitación en verano o cerca de una ventana soleada, el caucho se degrada, se transfiere al rodapié o al aluminio y te obliga a perder media hora frotando con disolvente para limpiar los restos."
+      ],
+      "callout": {
+        "label": "Cuándo sí usar cinta crepé normal",
+        "text": "Úsala exclusivamente para fijar plásticos de protección en muebles, sujetar papel con cinta en el suelo o tapar enchufes durante menos de un día. Nunca la uses como guía de corte en cambios de color."
+      }
+    },
+    {
+      "id": "papel-arroz-washi-japones-precision",
+      "heading": "Cinta washi japonesa: el secreto del papel de arroz ultrafino",
+      "level": 2,
+      "paragraphs": [
+        "Las cintas profesionales amarillas, rosas o azules de gama alta utilizan papel washi japonés fabricado con fibras largas de morera o arroz. Su espesor ronda las 85 a 95 micras, casi un 35 % más fino que el crepé convencional. Al ser tan delgado y completamente liso en sus bordes, la pintura no forma un escalón grueso al secar ni se cuela por canales arrugados.",
+        "Su segunda ventaja decisiva es el adhesivo acrílico estable frente a los rayos UV. Puedes dejarla pegada en el marco de una ventana durante semanas sin que se reseque ni arranque la laca de una puerta al despegarla. A cambio, es menos elástica que el crepé y no sirve para trazar curvas cerradas sin hacer pequeños pliegues."
+      ]
+    },
+    {
+      "id": "tecnologia-paintblock-polimero-reactivo",
+      "heading": "Cinta con tecnología PaintBlock: barrera química frente al sangrado",
+      "level": 2,
+      "paragraphs": [
+        "Las cintas con PaintBlock (como la gama verde y amarilla de FrogTape) combinan un soporte de papel crepé fino o semiliso con un tratamiento químico en ambos cantos. Ese tratamiento contiene un polímero superabsorbente similar al usado en materiales sanitarios que, en contacto con el agua de la pintura plástica o látex, se hincha en milisegundos formando un sello de gel impermeable.",
+        "Es la opción más cómoda para pintores aficionados y profesionales que buscan velocidad en paredes lisas de pladur o drywall sin dar una mano previa de sellado. Sin embargo, si trabajas con esmaltes sintéticos al disolvente, aceite o goma laca, el polímero no reacciona y su comportamiento vuelve a ser el de una buena cinta crepé fina."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-tecnica-tres-cintas",
+      "heading": "Comparativa técnica: grosor, adhesivo, días de permanencia y acabado",
+      "level": 2,
+      "paragraphs": [
+        "Para elegir sin pagar de más ni arriesgar el acabado, conviene comparar los cuatro parámetros técnicos que determinan el comportamiento real en pared: espesor del soporte, tipo de cola, resistencia al sol y compatibilidad con disolventes."
+      ],
+      "table": {
+        "caption": "Diferencias técnicas entre cinta crepé, washi japonés y PaintBlock",
+        "headers": [
+          "Característica técnica",
+          "Cinta crepé estándar",
+          "Washi japonés (ej. Tesa 4334)",
+          "PaintBlock (ej. FrogTape)"
+        ],
+        "rows": [
+          [
+            "Grosor aproximado",
+            "125 – 145 micras",
+            "85 – 95 micras (ultrafina)",
+            "110 – 120 micras"
+          ],
+          [
+            "Tipo de adhesivo",
+            "Caucho natural / sintético",
+            "Acrílico resistente a UV",
+            "Acrílico + polímero en bordes"
+          ],
+          [
+            "Permanencia limpia interior",
+            "12 a 24 horas máximo",
+            "Hasta 4–6 meses",
+            "Hasta 21 días (7 días delicada)"
+          ],
+          [
+            "Resistencia en exterior/sol",
+            "Mala (deja goma en 24 h)",
+            "Excelente (hasta 8 semanas)",
+            "Media (hasta 7 días al sol)"
+          ],
+          [
+            "Compatibilidad con disolventes",
+            "Baja (se reblandece)",
+            "Alta (agua y sintéticos)",
+            "Solo reactiva en base agua"
+          ],
+          [
+            "Acabado de línea",
+            "Dentado si no se sella",
+            "Recto de navaja",
+            "Recto de navaja en base agua"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-se-amortiza-pagar-el-triple-por-rollo",
+      "heading": "Por qué un rollo de 9 € se amortiza en cinco minutos frente a uno de 2 €",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia entre un rollo crepé de 2 € y uno washi o PaintBlock de 8 a 11 € frena a muchos compradores, pero un rollo de 50 metros alcanza para dos habitaciones.",
+        "Si la cinta barata deja que se cuele pintura o arranca esmalte del marco, reparar el fallo entre lijado, masilla y retoque te costará una o dos horas extra y un parche visible a contraluz."
+      ],
+      "bullets": [
+        "Combina ambas en obra: usa cinta washi o PaintBlock en los primeros centímetros de corte y cinta crepé normal encima para sujetar plásticos cubretodo.",
+        "En papel pintado o pintura recién aplicada (menos de 7 días), utiliza siempre cinta washi de baja adherencia (rosa o morada) para no arrancar el soporte.",
+        "Para curvas o arcos decorativos donde el washi se arruga, usa cinta crepé azul de adherencia media."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "3M ScotchBlue Cinta de Pintor Multi-Superficies 2090",
+      "badge": "Equilibrio multiuso",
+      "bestFor": "Protección versátil en paredes, zócalos, vidrio y metal con retirada limpia hasta 14 días",
+      "surfaceType": "Paredes pintadas, molduras de madera, metal y cristales",
+      "coverage": "Rollo de 50 m × 24 mm o 48 mm",
+      "finishOrPower": "Papel crepé fino tratado + adhesivo acrílico de adherencia media",
+      "priceRange": "5 € – 9 € / 6 – 10 USD por rollo",
+      "keySpecs": [
+        "Soporte azul resistente a la humedad y a los rayos UV hasta 14 días",
+        "Adhesivo acrílico de fuerza media que no deja residuos en cristales ni marcos",
+        "Flexible para adaptarse ligeramente a molduras y rodapiés con relieve",
+        "Apta tanto para pintura plástica al agua como para esmaltes ligeros"
+      ],
+      "pros": [
+        "Mucho más económica que el washi puro y sin los problemas de goma del crepé blanco",
+        "Resiste bien la luz solar directa en ventanas durante dos semanas",
+        "Fácil de cortar a mano y de colocar en tramos largos sin que se doble"
+      ],
+      "cons": [
+        "No tiene la delgadez extrema del papel washi para cortes ultrafinos sin sellar",
+        "En gotelé grueso sigue requiriendo sellado previo para evitar filtraciones"
+      ],
+      "analysis": "La 3M ScotchBlue 2090 ocupa el punto intermedio perfecto si buscas dar el salto desde la cinta crepé blanca sin pagar el sobrecoste del washi japonés en toda la casa. Aguanta dos semanas puesta incluso al sol sin dejar pegamento y ofrece un control fiable en zócalos, marcos y carpintería general.",
+      "queryES": "3M ScotchBlue cinta pintor 2090",
+      "queryUS": "3M ScotchBlue original painters tape 2090"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es mejor para pintar rayas geométricas en una pared lisa: washi o PaintBlock?",
+      "answer": "Ambas ofrecen un resultado excelente en pared lisa con pintura plástica al agua. La cinta PaintBlock te ahorra el paso de sellar si no quieres preparar pintura base, mientras que la cinta washi amarilla o rosa resulta algo más segura si la pared acaba de pintarse hace pocos días y temes que el adhesivo levante la base."
+    },
+    {
+      "question": "¿Por qué la cinta washi no sirve bien para hacer curvas cerradas?",
+      "answer": "Porque el papel de arroz washi tiene fibras largas muy resistentes a la tracción pero sin micropliegues elásticos. Si intentas curvarlo en un arco de radio pequeño, el borde exterior se tensa y el interior se arruga, levantándose de la pared. Para curvas usa cinta crepé flexible o cinta vinílica fina de perfilado."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la cinta azul y la cinta rosa o morada?",
+      "answer": "El color suele indicar el nivel de adherencia y el tiempo de permanencia. La cinta azul es de adherencia media multiusos (ideal para zócalos, puertas curadas y ventanas), mientras que la rosa o morada es de baja adherencia específica para superficies delicadas como papel pintado, pladur recién pintado o yeso frágil."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cintas-carrocero-precision-pintor",
+    "mejores-mascarillas-filtros-pintar-pistola",
+    "tesa-precision-mask-4334-amarilla-analisis",
+    "frogtape-multi-surface-verde-paintblock-analisis"
+  ]
+}

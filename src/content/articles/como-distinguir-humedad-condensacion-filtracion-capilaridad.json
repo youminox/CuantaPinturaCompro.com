@@ -1,0 +1,172 @@
+{
+  "id": 37,
+  "slug": "como-distinguir-humedad-condensacion-filtracion-capilaridad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "humedades-imprimaciones-e-impermeabilizantes",
+  "title": "Humedad por Condensación, Filtración o Capilaridad: Guía",
+  "metaDescription": "Test doméstico del papel de aluminio y signos visuales para diagnosticar el origen exacto de la humedad antes de gastar en pintura.",
+  "primaryKeyword": "diferencia humedad condensacion filtracion capilaridad",
+  "secondaryKeywords": [
+    "diferencia humedad condensacion filtracion capilaridad paso a paso",
+    "diferencia humedad condensacion filtracion capilaridad guia practica",
+    "consejos humedades imprimaciones e impermeabilizantes"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para responder diferencia humedad condensacion filtracion capilaridad con datos reales de obra y enlace contextual a producto Amazon.",
+  "amazonBrandsModels": [],
+  "paintSpecBadge": {
+    "surfaceType": "Muros interiores de yeso, ladrillo, mortero, sótanos y techos de baños o dormitorios",
+    "coveragePerLiter": "Pintura antimoho/aislante: 9–11 m²/L (34–42 m²/galón de 3,785 L) por mano",
+    "coatsRecommended": "2 manos de tratamiento tras resolver la causa física de la humedad",
+    "dryingTime": "1–2 h al tacto; 2–4 h repintado; diagnóstico previo mínimo de 48 h (test aluminio)",
+    "keyAlert": "Una pintura antimoho resuelve la condensación leve, pero se ampollará en semanas si la pared tiene filtración o capilaridad"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1215,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La humedad por condensación aparece en zonas altas frías con moho negro superficial; la capilaridad sube desde el suelo hasta 1–1,5 m dejando salitre blanco y pintura abombada; la filtración forma cercos localizados tras la lluvia o junto a tuberías. El test del papel de aluminio durante 48 horas confirma si el agua viene del aire o del muro.",
+  "products": [
+    {
+      "name": "Zinsser Perma-White Pintura Antimoho y Antihumedad",
+      "badge": "Barrera certificada contra moho (condensación)",
+      "bestFor": "Baños, cocinas, dormitorios con puentes térmicos y techos propensos a moho por condensación",
+      "surfaceType": "Yeso, pladur/drywall, pintura vieja firme, cemento y madera interior",
+      "coverage": "10 m²/L por mano (unos 38 m² por galón de 3,785 L)",
+      "finishOrPower": "Mate o satinado acrílico al agua con película fungicida de larga duración",
+      "priceRange": "32–46 € (bote de 1 L a 2,5 L)",
+      "keySpecs": [
+        "Garantía antifúngica de 5 años frente a proliferación de moho superficial",
+        "Autoimprimante sobre la mayoría de superficies mates y satinadas limpias",
+        "Secado rápido: 30 min al tacto y repintado en 2 horas",
+        "Película transpirable al vapor de agua pero resistente a condensación y lavados"
+      ],
+      "pros": [
+        "Bloquea la reaparición de esporas negras tras limpiar previamente con fungicida",
+        "No requiere imprimación separada en paredes sanas sin salitre",
+        "Disponible en mate para techos y satinado lavable para baños"
+      ],
+      "cons": [
+        "No detiene agua líquida a presión por filtración ni remonte capilar del terreno",
+        "Precio por litro superior al de una pintura plástica estándar"
+      ],
+      "analysis": "Cuando el diagnóstico confirma condensación sobre un muro frío, la pintura plástica normal alimenta al hongo con sus aditivos orgánicos en ambientes sobre el 70 % de humedad. Zinsser Perma-White incorpora un biocida encapsulado en película acrílica transpirable que frena las esporas durante años. Antes de aplicarla, mata el moho vivo con fungicida o lejía diluida. Con dos manos a 10 m²/L proteges techos de baño y esquinas frías.",
+      "queryES": "Zinsser Perma-White pintura antimoho bano",
+      "queryUS": "Zinsser Perma-White mold mildew proof paint"
+    }
+  ],
+  "sections": [
+    {
+      "id": "test-papel-aluminio-48h",
+      "heading": "El test del papel de aluminio: diagnóstico definitivo en 48 horas",
+      "paragraphs": [
+        "Antes de comprar imprimaciones antihumedad o pintura antimoho, necesitas saber si el agua procede del vapor del aire de la habitación o si está atravesando el muro desde el exterior o el subsuelo. Para comprobarlo sin herramientas caras, corta un cuadrado de papel de aluminio de cocina de unos 30 × 30 cm.",
+        "Limpia y seca ligeramente una zona de la mancha, pega el aluminio plano contra la pared sellando los cuatro bordes de forma hermética con cinta de carrocero (cinta de pintor) para que no entre aire detrás, y déjalo actuar entre 24 y 48 horas."
+      ],
+      "bullets": [
+        "Humedad o gotitas en la cara EXTERIOR del aluminio (la que mira hacia la habitación): es condensación. El aire cálido y húmedo de la vivienda choca contra el metal frío y deposita agua. El muro no está filtrando.",
+        "Humedad en la cara INTERIOR pegada a la pared (o pared oscurecida bajo el aluminio): es filtración o capilaridad. El agua líquida está saliendo desde dentro del ladrillo o mortero hacia la estancia.",
+        "Ambas caras húmedas: existe un problema mixto (un muro empapado por filtración además se enfría mucho y provoca condensación superficial)."
+      ]
+    },
+    {
+      "id": "signos-condensacion",
+      "heading": "Cómo reconocer la humedad por condensación",
+      "paragraphs": [
+        "La condensación ocurre cuando el vapor de agua generado al respirar, ducharse, cocinar o tender ropa dentro de casa entra en contacto con una superficie cuya temperatura está por debajo del punto de rocío (típico a partir de 65–70 % de humedad relativa en invierno).",
+        "Visualmente es inconfundible: aparece en las zonas más altas y frías de la vivienda, especialmente en ángulos entre pared y techo de fachadas orientadas al norte, sobre cajas de persiana, pilares de hormigón (puentes térmicos) y detrás de armarios pegados a muros exteriores sin cámara de aire. Casi siempre viene acompañada de puntos de moho negro o verdoso y olor a cerrado, pero la pintura no suele desprenderse en placas gruesas ni forma cristales blancos."
+      ]
+    },
+    {
+      "id": "signos-capilaridad-y-filtracion",
+      "heading": "Capilaridad ascendente vs filtración lateral: no las confundas",
+      "paragraphs": [
+        "Si el aluminio salió húmedo por dentro, distingue si el agua sube del suelo o entra por un punto concreto. La capilaridad afecta solo a plantas bajas, sótanos o muros sobre terreno húmedo: sube por los poros del ladrillo hasta 0,6–1,5 metros en línea horizontal paralela al rodapié, dejando salitre blanco, yeso pulverulento y pintura abombada.",
+        "La filtración aparece a cualquier altura (bajo ventanas, cubiertas o junto a bajantes) con cercos tipo mapa que empeoran tras lluvias intensas y sin cota uniforme desde el suelo."
+      ]
+    },
+    {
+      "id": "tabla-diagnostico-humedades",
+      "heading": "Tabla rápida de diagnóstico y tratamiento antes de pintar",
+      "paragraphs": [
+        "Cada patología exige una reparación previa distinta. Usar el producto equivocado solo retrasa el problema unas semanas."
+      ],
+      "table": {
+        "caption": "Identificación visual, prueba y solución correcta para cada tipo de humedad",
+        "headers": [
+          "Tipo de humedad",
+          "Ubicación típica",
+          "Signo clave",
+          "Resultado test aluminio",
+          "Qué hacer antes de pintar"
+        ],
+        "rows": [
+          [
+            "Condensación",
+            "Esquinas altas, techos de baño, ventanas, detrás de muebles",
+            "Moho negro/verde en puntos; empeora en invierno",
+            "Húmedo por fuera",
+            "Ventilar/aislar puente térmico + limpiar moho + pintura antimoho o térmica"
+          ],
+          [
+            "Capilaridad",
+            "Plantas bajas y sótanos, desde el rodapié hasta 1–1,5 m",
+            "Salitre blanco, yeso pulverulento, pintura abombada",
+            "Húmedo por dentro",
+            "Barrera química o drenaje + mortero macroporoso transpirable + pintura al silicato"
+          ],
+          [
+            "Filtración",
+            "Cualquier altura: techos, cercos de ventana, patinillos",
+            "Cerco amarillento/oscuro localizado tras lluvias o fugas",
+            "Húmedo por dentro",
+            "Sellar grieta/cubierta/tubería exterior + secar muro + imprimación antimanchas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-al-pintar-humedades",
+      "heading": "Errores que arruinan la pintura cuando hay humedad",
+      "paragraphs": [
+        "El error más caro es tapar capilaridad con pintura plástica impermeable o vinilos: el agua que sube desde los cimientos queda atrapada y revienta el recubrimiento aún más arriba, hasta 1,8 metros.",
+        "Tampoco pintes manchas secas de filtración antigua con plástica blanca normal: las sales y taninos migran por humedad y sacan un cerco amarillo a las 2 horas. Aplica antes una imprimación bloqueadora al disolvente o de goma laca."
+      ],
+      "callout": {
+        "label": "Medición recomendada",
+        "text": "Si tienes dudas sobre si una pared ya está seca tras reparar una filtración, usa un higrómetro de puntas para construcción: no pintes con pintura plástica mientras el muro supere el 15 % de humedad residual."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La pintura antihumedad sirve para quitar la humedad por capilaridad?",
+      "answer": "Las pinturas impermeabilizantes a contrapresión pueden contener temporalmente humedad leve en garajes de hormigón, pero sobre yeso o ladrillo con capilaridad fuerte acaban saltando por la presión del salitre. Para capilaridad real hay que cortar el ascenso con inyecciones de silano-siloxano y revocar con mortero macroporoso transpirable."
+    },
+    {
+      "question": "¿Por qué vuelve a salir moho negro aunque pinte con pintura blanca lavable?",
+      "answer": "Porque la pintura plástica normal no contiene biocidas suficientes para frenar las esporas y la pared sigue fría por debajo del punto de rocío. Si no limpias primero el moho con fungicida, mejoras la ventilación (manteniendo la humedad relativa bajo el 60 %) y aplicas pintura antimoho específica, las esporas rebrotan en 2–3 meses."
+    },
+    {
+      "question": "¿Se puede usar pintura térmica o anticondensación en una pared fría?",
+      "answer": "Sí, las pinturas térmicas con microesferas huecas de vidrio o cerámica elevan ligeramente la temperatura superficial de la cara interior del tabique (entre 1,5 y 3 °C), reduciendo el choque térmico del vapor. Funcionan bien como apoyo en puentes térmicos leves, siempre combinadas con ventilación diaria."
+    },
+    {
+      "question": "¿Cómo se limpia el salitre blanco antes de reparar una pared?",
+      "answer": "Cepilla en seco con cepillo de púas metálicas o de nailon duro y aspira el polvo sin mojar la pared (el agua disuelve las sales y las mete de nuevo en el ladrillo). Después aplica un neutralizador de sales o mortero transpirable antisales antes de pintar con recubrimiento mineral permeable al vapor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-antimoho-anticondensacion",
+    "mejores-impermeabilizantes-terrazas-caucho-liquido",
+    "zinsser-bin-imprimacion-goma-laca-analisis",
+    "zinsser-perma-white-antimoho-analisis"
+  ]
+}

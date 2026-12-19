@@ -1,0 +1,175 @@
+{
+  "id": 82,
+  "slug": "por-que-plastico-fino-resbala-suelo-fieltro-carton",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cintas-proteccion-y-seguridad",
+  "title": "Por Qué Nunca Poner Plástico Fino en el Suelo al Pintar",
+  "metaDescription": "Peligro de resbalones y huellas de pintura húmeda frente a la seguridad del fieltro absorbente con base impermeable o cartón ondulado.",
+  "primaryKeyword": "que poner en el suelo para pintar sin resbalar",
+  "secondaryKeywords": [
+    "que poner en el suelo para pintar sin resbalar paso a paso",
+    "que poner en el suelo para pintar sin resbalar guia practica",
+    "consejos cintas proteccion y seguridad"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1457,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Suelos de parquet, tarima flotante, gres porcelánico, mármol y escaleras",
+    "coveragePerLiter": "Rollos de fieltro pintor de 180-220 g/m² (1 x 10 m o 1 x 25 m) o cartón ondulado 250-350 g/m²",
+    "coatsRecommended": "Solape de 5 cm entre tiras sellado con cinta de pintor o cinta americana de baja adherencia",
+    "dryingTime": "Fieltro reutilizable tras secado completo de salpicaduras (2-4 h en pintura plástica)",
+    "keyAlert": "El polietileno fino (7-15 micras) convierte cualquier gota de pintura plástica o agua en una pista de hielo y traslada huellas frescas por toda la vivienda."
+  },
+  "directAnswer": "Nunca debes usar plástico cubre-todo fino en el suelo porque el polietileno tiene un coeficiente de fricción bajísimo sobre tarima o gres: las patas de la escalera patinan, una gota de pintura fresca no se absorbe y provoca caídas graves, y tus zapatillas reparten manchas por toda la casa. En su lugar, utiliza fieltro absorbente con base impermeable antideslizante o cartón ondulado grueso.",
+  "sections": [
+    {
+      "id": "peligro-real-plastico-fino-suelo",
+      "heading": "Los tres peligros del plástico fino de polietileno bajo los pies",
+      "level": 2,
+      "paragraphs": [
+        "El rollo de plástico fino de 7 a 15 micras que se vende por dos o tres euros está diseñado exclusivamente para cubrir sofás, armarios, lámparas o estanterías frente al polvo y la pulverización ligera. En el momento en que lo extiendes por el suelo de una habitación para pintar techos o paredes, creas tres problemas mecánicos inmediatos.",
+        "Primero, el polietileno no tiene agarre alguno contra el barniz de un parquet o la cerámica esmaltada. Al dar un paso mientras miras hacia el techo con el rodillo telescópico, el plástico desliza bajo la suela como una alfombra suelta. Segundo, cuando apoyas una escalera de tijera encima, los tacos de goma pierden su agarre y pueden abrirse de golpe. Tercero, al ser una lámina no porosa, cada salpicadura de pintura plástica o imprimación forma un charco húmedo que tarda horas en secar: lo pisas sin darte cuenta y estampas huellas blancas por el pasillo, la cocina y las escaleras."
+      ],
+      "callout": {
+        "label": "Dato de seguridad en obra",
+        "text": "Si ya tienes plástico fino comprado, úsalo únicamente en vertical para tapar muebles altos, puertas o marcos de ventanas. Para pisar y apoyar cubetas o escaleras, invierte en fieltro textil plastificado: es reutilizable durante años y cuesta menos que reparar un solo peldaño o rodapié manchado."
+      }
+    },
+    {
+      "id": "alternativas-seguras-fieltro-vs-carton",
+      "heading": "Fieltro de pintor con base impermeable frente a cartón ondulado",
+      "level": 2,
+      "paragraphs": [
+        "En pintura profesional existen dos materiales que sustituyen por completo al plástico en suelos: el fieltro absorbente laminado (manta de pintor) y el cartón ondulado en rollo. Aunque ambos evitan resbalones, cada uno brilla en un tipo de trabajo distinto.",
+        "El fieltro de pintor (generalmente de 180 a 220 g/m²) combina una capa superior de fibras textiles recicladas que chupan al instante las gotas de pintura con una lámina inferior de polietileno adherida al suelo. La pintura se seca dentro de la fibra en pocos minutos sin manchar las suelas, y la cara inferior frena el desplazamiento sobre parquet o gres. Además, amortigua el golpe si se te cae una espátula o la tapa de la cubeta.",
+        "El cartón ondulado (250-350 g/m²) es la opción reina cuando hay obra pesada: lijado de techos con jirafa, movimiento de muebles pesados, uso de andamios o pintura con pistola airless. Protege la madera frente a impactos de herramientas y arañazos de piedrecillas atrapadas en las botas, aunque resulta más rígido para doblarlo en esquinas estrechas."
+      ],
+      "table": {
+        "caption": "Comparativa real de protectores de suelo para pintar sin accidentes",
+        "headers": [
+          "Material",
+          "Agarre bajo escalera",
+          "Absorción de gotas",
+          "Resistencia a golpes",
+          "Reutilizable",
+          "Uso ideal"
+        ],
+        "rows": [
+          [
+            "Plástico fino (7-15 micras)",
+            "Muy malo (resbala)",
+            "Nula (charcos)",
+            "Nula (se rasga)",
+            "No",
+            "Solo cubrir muebles"
+          ],
+          [
+            "Papel kraft grueso",
+            "Medio (arruga)",
+            "Media (cala si hay agua)",
+            "Baja",
+            "1 - 2 usos",
+            "Pasillos y zócalos"
+          ],
+          [
+            "Cartón ondulado (rollo)",
+            "Alto si se encinta",
+            "Alta",
+            "Muy alta",
+            "2 - 4 obras",
+            "Reformas, techos y muebles"
+          ],
+          [
+            "Fieltro absorbente impermeable",
+            "Muy alto (antideslizante)",
+            "Muy alta (seca rápido)",
+            "Alta",
+            "10+ obras",
+            "Pintura interior y parquet"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-fijar-protector-junto-al-rodapie",
+      "heading": "Cómo colocar y encintar el suelo junto al rodapié sin dañar la madera",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve poner el mejor fieltro o cartón si dejas una rendija de dos centímetros junto al rodapié (zócalo), justo donde caen el 80 % de los goteos al recortar con brocha. Extiende las tiras paralelas a la pared principal dejando que el borde toque la base del rodapié, y fija las uniones entre paños con cinta de pintor ancha (38 o 48 mm) o cinta americana económica.",
+        "Un detalle importante en suelos de madera natural barnizada o tarima laminada: nunca pegues cinta americana ni cinta de embalaje marrón directamente sobre el suelo para sujetar el borde del fieltro. Su adhesivo agresivo puede arrancar el barniz al despegarla tras dos días de obra. Pega siempre el borde del fieltro sobre la parte superior del rodapié usando cinta de carrocero de baja adherencia (tipo azul o amarilla de precisión) o bien sujeta las tiras únicamente entre sí formando una manta continua pesada."
+      ]
+    },
+    {
+      "id": "cuidado-especial-suelos-radiantes-y-humedad",
+      "heading": "Precaución en suelos de parquet recién barnizado y suelo radiante",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a pintar las paredes de una vivienda donde acaban de acuchillar y barnizar el parquet hace menos de dos semanas, ten mucho cuidado con cualquier lámina impermeable (tanto plástico como la base sellada de ciertos fieltros). Un barniz de suelo reciente sigue liberando disolventes o humedad de curado durante 10 a 15 días; si lo cubres de forma estanca, puede blanquearse o quedar marcado.",
+        "En ese escenario concreto, o cuando la calefacción por suelo radiante esté encendida a alta temperatura, utiliza papel protector transpirable de alto gramaje o cartón ondulado sin plastificar, y retíralo en cuanto termines la jornada de pintura para que el suelo ventile."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Manta Fieltro Protector de Pintor 1x10 m (180-220 g/m²) con Base Impermeable Antideslizante",
+      "badge": "Estándar profesional para pintar suelos sin resbalar",
+      "bestFor": "Pintar habitaciones completas, techos y salones sobre tarima, parquet o gres manteniendo total estabilidad en escaleras",
+      "surfaceType": "Madera, laminado, baldosa cerámica, mármol y peldaños de escalera",
+      "coverage": "Rollo de 1 metro de ancho x 10 metros de largo (10 m² continuos; disponible también en 25 m²)",
+      "finishOrPower": "Cara superior de fieltro textil absorbente + cara inferior de film PE antideslizante impermeable",
+      "priceRange": "14 € - 22 €",
+      "keySpecs": [
+        "Absorbe gotas de pintura plástica, esmalte al agua o imprimación al instante sin traspasar al suelo",
+        "Base adherente antideslizante que evita desplazamientos al caminar o mover la escalera",
+        "Se corta fácilmente con tijeras o cúter para rodear marcos de puertas y radiadores",
+        "Reutilizable en múltiples habitaciones y proyectos de bricolaje tras dejar secar las manchas"
+      ],
+      "pros": [
+        "Elimina por completo el riesgo de resbalar con pintura fresca o con el propio protector",
+        "No se rasga ni se levanta con las corrientes de aire al abrir ventanas para ventilar",
+        "Amortigua pequeños golpes de latas, herramientas y patas metálicas de escaleras"
+      ],
+      "cons": [
+        "Ocupa más espacio de almacenaje enrollado que una bolsa de plástico plegada",
+        "En derrames grandes de cubo volcado hay que retirar el exceso con espátula antes de que sature la fibra"
+      ],
+      "analysis": "Un rollo de fieltro pintor de 180-220 g/m² con base impermeable es la inversión más rentable de todo el presupuesto de pintura porque elimina el 90 % de los accidentes domésticos y de las manchas accidentales fuera de la habitación. A diferencia del papel kraft que se arruga y se rompe en cuanto pisas con polvo de lija, o del plástico fino que se convierte en una pista deslizante, el fieltro se asienta por su propio peso plano contra la tarima. Puedes apoyar una escalera de tijera de cuatro o cinco peldaños encima con total firmeza, recortar techos sin mirar abajo a cada paso y doblarlo al terminar para guardarlo hasta la siguiente reforma.",
+      "queryES": "fieltro protector pintor antideslizante impermeable 1x10",
+      "queryUS": "canvas drop cloth waterproof backing non slip paint"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve poner sábanas viejas o mantas de algodón para proteger el suelo?",
+      "answer": "Las sábanas viejas de algodón son mejores que el plástico fino para no resbalar, pero tienen un defecto grave: son permeables. Si te cae un chorretón de pintura o vuelcas un poco de agua al limpiar la brocha, el líquido traspasa la tela y mancha o hincha el parquet por debajo sin que lo veas hasta el final. Solo sirven si pones cartón debajo o si trabajas con gotas mínimas."
+    },
+    {
+      "question": "¿Cuántos metros de fieltro necesito para pintar un salón de 25 m²?",
+      "answer": "No hace falta alfombrar los 25 m² completos del salón si puedes mover los muebles al centro y cubrirlos con plástico fino. Con un rollo de 1 x 10 metros (10 m²) cortado en tiras de 1 metro de ancho alrededor del perímetro de las paredes tendrás zona segura de sobra para caminar, apoyar la cubeta y colocar la escalera."
+    },
+    {
+      "question": "¿Cómo se limpia el fieltro de pintor después de usarlo?",
+      "answer": "No lo metas en la lavadora ni lo sacudas húmedo. Déjalo extendido una hora hasta que las salpicaduras de pintura se sequen del todo dentro de la fibra textil. Una vez seca la pintura, barre o aspira los restos sueltos de yeso o polvo y enróllalo con la cara manchada hacia dentro para la próxima habitación."
+    },
+    {
+      "question": "¿Qué pongo en escaleras de madera o mármol donde el fieltro se mueve?",
+      "answer": "En peldaños individuales, corta rectángulos de cartón ondulado o fieltro a la medida de cada huella y fíjalos en la contrahuella y el borde delantero con cinta de pintor de alta sujeción (o cinta específica para superficies delicadas en madera barnizada) para que no resbalen al subir y bajar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cintas-carrocero-precision-pintor",
+    "mejores-mascarillas-filtros-pintar-pistola",
+    "mejores-plasticos-papeles-con-cinta-cubrir-muebles",
+    "tesa-precision-mask-4334-amarilla-analisis"
+  ]
+}

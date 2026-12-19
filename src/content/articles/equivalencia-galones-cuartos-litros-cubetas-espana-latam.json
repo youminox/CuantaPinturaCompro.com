@@ -1,0 +1,206 @@
+{
+  "id": 58,
+  "slug": "equivalencia-galones-cuartos-litros-cubetas-espana-latam",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-escaleras-y-calculo",
+  "title": "Equivalencia Litros, Galones y Cubetas (España y Latam)",
+  "metaDescription": "Guía definitiva para convertir botes de 4 L y 15 L a galones de 3,785 L, cuartos y cubetas de 19 L sin equivocarte al comprar.",
+  "primaryKeyword": "cuantos litros tiene un galon cubeta pintura",
+  "secondaryKeywords": [
+    "cuantos litros tiene un galon cubeta pintura paso a paso",
+    "cuantos litros tiene un galon cubeta pintura guia practica",
+    "consejos medidores escaleras y calculo"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1218,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Conversión métrica e imperial para compras y presupuestos de pintura",
+    "coveragePerLiter": "1 galón US = 3,785 L (cubre ~38 m² a 1 mano a razón de 10 m²/L)",
+    "coatsRecommended": "1 cubeta Latam (5 gal = 18,925 L) equivale a ~1,26 botes españoles de 15 L",
+    "dryingTime": "No aplica (guía de formatos y cubicación)",
+    "keyAlert": "No confundas el galón US (3,785 L) con el antiguo galón imperial británico (4,546 L)"
+  },
+  "directAnswer": "Un galón estadounidense de pintura equivale exactamente a 3,785 litros, un cuarto de galón son 0,946 litros y una cubeta o balde profesional de 5 galones contiene 18,925 litros (comercializada como 19 L). En España los formatos estándar son 0,75 L, 2,5 L, 4 L, 10 L y 15 L; mientras en Latinoamérica dominan el cuarto, el galón y la cubeta de 19 L.",
+  "sections": [
+    {
+      "id": "por-que-cambian-los-envases-entre-espana-y-latam",
+      "heading": "Por qué cambian los envases entre España, Estados Unidos y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "Si lees guías de bricolaje o fichas técnicas de fabricantes internacionales, es muy fácil liarse con las medidas. España y el resto de la Unión Europea envasan la pintura siguiendo el sistema métrico decimal en múltiplos redondos de litro (0,75 L, 2,5 L, 4 L, 10 L, 12 L y 15 L).",
+        "En cambio, la industria de pinturas en Estados Unidos, México, Centroamérica y gran parte de Sudamérica heredó los moldes de envase basados en el galón estadounidense (US Gallon). Por eso, aunque la etiqueta también muestre los litros por normativa, el envase real mide 3,785 litros (galón) o 18,925 litros (cubeta de 5 galones), nunca 4 o 20 litros exactos."
+      ],
+      "callout": {
+        "label": "Cuidado con el galón británico",
+        "text": "En ferreterías latinoamericanas y americanas se usa siempre el galón US de 3,785 litros. El galón imperial del Reino Unido (4,546 L) prácticamente no se comercializa en pintura doméstica actual."
+      }
+    },
+    {
+      "id": "tabla-equivalencias-exactas-litros-galones-cubetas",
+      "heading": "Tabla completa de equivalencias entre litros, cuartos, galones y cubetas",
+      "level": 2,
+      "paragraphs": [
+        "Guarda esta tabla para traducir al instante cualquier recomendación de pintura, ya sea que estés siguiendo un tutorial español desde México o Colombia, o comprando un producto estadounidense desde España."
+      ],
+      "table": {
+        "caption": "Equivalencias exactas de envases comerciales de pintura (España vs. Latam/EE.UU.)",
+        "headers": [
+          "Formato comercial",
+          "Litros exactos",
+          "Galones US",
+          "Cobertura orientativa (1 mano a 10 m²/L)",
+          "Uso típico en obra"
+        ],
+        "rows": [
+          [
+            "Pinta / bote pequeño (0,5 L)",
+            "0,473 L / 0,50 L",
+            "0,125 gal",
+            "4,7 – 5,0 m²",
+            "Muestras de color y retoques"
+          ],
+          [
+            "Bote 750 ml (España)",
+            "0,75 L",
+            "0,198 gal",
+            "7,5 m²",
+            "Esmaltes, barnices y radiadores"
+          ],
+          [
+            "Cuarto de galón (Quart)",
+            "0,946 L",
+            "0,25 gal",
+            "9,5 m²",
+            "Puertas, muebles y zócalos"
+          ],
+          [
+            "Bote 2,5 L (España)",
+            "2,50 L",
+            "0,66 gal",
+            "25 m²",
+            "Baño, aseo o pared de acento"
+          ],
+          [
+            "1 Galón (Latam / EE.UU.)",
+            "3,785 L",
+            "1,00 gal",
+            "38 m²",
+            "Una habitación mediana (2 manos)"
+          ],
+          [
+            "Bote 4 L (España)",
+            "4,00 L",
+            "1,057 gal",
+            "40 m²",
+            "Dormitorio estándar o techo salón"
+          ],
+          [
+            "Cubeta 15 L (España)",
+            "15,00 L",
+            "3,96 gal",
+            "150 m²",
+            "Piso pequeño o 3–4 habitaciones"
+          ],
+          [
+            "Cubeta 5 Galones (Latam)",
+            "18,925 L (≈19 L)",
+            "5,00 gal",
+            "189 m²",
+            "Departamento completo / fachada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-convertir-rendimientos-sq-ft-a-m2",
+      "heading": "Cómo convertir el rendimiento de pies cuadrados por galón a m² por litro",
+      "level": 2,
+      "paragraphs": [
+        "Algunas marcas importadas indican el rendimiento en 'sq ft per gallon' (pies cuadrados por galón) en lugar de m²/L. Un pie cuadrado equivale a 0,0929 m², así que la fórmula rápida para pasar a m²/L consiste en dividir los pies cuadrados por galón entre 40,74.",
+        "Por ejemplo, una pintura americana que promete 400 sq ft por galón rinde exactamente 9,8 m² por litro (400 ÷ 40,74 = 9,81 m²/L). Si la ficha indica 350 sq ft/gal, su rendimiento real será de 8,6 m²/L. Con esta división directa sabes al segundo si una pintura importada rinde más o menos que una marca nacional."
+      ],
+      "bullets": [
+        "1 galón de 3,785 L rinde aproximadamente como 1 bote de 4 L español (solo un 5,4 % menos).",
+        "1 cubeta de 19 L (5 galones) contiene un 26 % más de pintura que un bote estándar español de 15 L.",
+        "En pinturas de densidad alta (como esmaltes o impermeabilizantes), 1 litro no pesa 1 kilo: suele pesar entre 1,25 y 1,45 kg."
+      ]
+    },
+    {
+      "id": "cuidado-con-el-peso-en-kilos-vs-litros",
+      "heading": "Litros vs. kilos en la etiqueta: la trampa de las cubetas vendidas por peso",
+      "level": 2,
+      "paragraphs": [
+        "En algunos almacenes de construcción, sobre todo en revestimientos de fachada, pintura antigoteras o temple en pasta, el envase no se vende por litros sino por kilogramos (cubeta de 20 kg o 25 kg). Es un error muy común asumir que 20 kilos equivalen a 20 litros.",
+        "Como la pintura contiene cargas minerales pesadas (carbonato cálcico, sílice, dióxido de titanio), su densidad media oscila entre 1,35 y 1,55 kg/L. Por tanto, un bote de 15 kg de revestimiento rugoso suele contener apenas entre 10 y 11 litros reales de volumen. Revisa siempre el dato de rendimiento en m²/L o m²/kg en la ficha antes de calcular cuántas cubetas llevarte."
+      ]
+    },
+    {
+      "id": "medir-diluciones-y-mezclas-en-obra-sin-errores",
+      "heading": "Cómo medir porcentajes de agua y dilución sin pasarte de viscosidad",
+      "level": 2,
+      "paragraphs": [
+        "Conocer la capacidad del bote es clave para diluir la primera mano al 10–15 %. En un galón (3,785 L), un 10 % son 380 ml de agua; en una cubeta de 19 L son 1,9 L; y en un bote español de 15 L, 1,5 L.",
+        "Evita añadir agua a ojo: si excedes la dilución, la pintura descuelga y pierde lavabilidad. Usa un recipiente graduado en litros y cuartos para dosificar agua o catalizadores."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Jarra Medidora y Mezcladora Graduada de 5 Litros con Tapa para Pintura",
+      "badge": "Imprescindible en obra",
+      "bestFor": "Calcular diluciones exactas al 5–15 %, trasvasar galones y mezclar esmaltes 2K",
+      "surfaceType": "Compatible con pinturas al agua, disolventes, resinas epoxi y barnices",
+      "coverage": "Capacidad de 5 litros (equivale a 1,32 galones / 5,28 cuartos)",
+      "finishOrPower": "Polipropileno translúcido resistente a disolventes con doble escala",
+      "priceRange": "8 € – 14 € / 9 – 15 USD",
+      "keySpecs": [
+        "Escala grabada en relieve con litros, mililitros, cuartos y proporciones de mezcla",
+        "Plástico flexible antiadherente que permite desprender la pintura seca con facilidad",
+        "Pico vertedor antigoteo y asa ergonómica para trabajar en escalera",
+        "Tapa hermética incluida para conservar pintura mezclada de un día para otro"
+      ],
+      "pros": [
+        "Permite medir el 10 % de agua exacta tanto para botes de 4 L como para galones",
+        "Ahorra errores al preparar epoxis o barnices de dos componentes (A+B)",
+        "Se limpia en segundos una vez seca la película acrílica"
+      ],
+      "cons": [
+        "Si trabajas con cubetas enteras de 15 o 19 L tendrás que mezclar por tandas de 5 L",
+        "La escala impresa puede borrarse si se raspa con disolvente fuerte (mejor grabada)"
+      ],
+      "analysis": "Tener una jarra graduada de 5 litros con doble escala métrica e imperial elimina cualquier duda al convertir recetas de galones a litros o al dosificar el agua de la primera mano. Además, su tapa hermética resulta muy práctica para guardar el resto de pintura recortada hasta la segunda mano.",
+      "queryES": "jarra medidora pintura graduada litros",
+      "queryUS": "5 quart paint mixing bucket measuring"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos galones tiene un bote de pintura de 15 litros?",
+      "answer": "Un bote estándar español de 15 litros equivale a 3,96 galones estadounidenses (prácticamente 4 galones). Por el contrario, una cubeta latinoamericana estándar de 5 galones contiene 18,925 litros, es decir, casi 4 litros más que la cubeta grande habitual en España."
+    },
+    {
+      "question": "¿Un cuarto de galón alcanza para pintar una puerta completa?",
+      "answer": "Sí. Un cuarto de galón (0,946 litros) cubre entre 9 y 11 m² en una mano según la absorción de la madera. Como una puerta interior estándar mide alrededor de 3,3 m² sumando ambas caras y los cantos, con un cuarto de galón tendrás pintura suficiente para dar dos manos completas."
+    },
+    {
+      "question": "¿Cómo convierto una receta de pintura que pide 1 galón si estoy en España?",
+      "answer": "Compra un bote de 4 litros. La diferencia entre 1 galón (3,785 L) y 4 litros es de apenas 215 ml (un 5 %), por lo que el formato de 4 L es su equivalente funcional directo en España y te dejará un mínimo margen extra para retoques."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-metros-cuadrados-pintura",
+    "bosch-glm-50-27-cg-medidor-laser-analisis",
+    "leica-disto-d2-medidor-laser-analisis",
+    "como-calcular-metros-cuadrados-paredes-techo-descontando-huecos"
+  ]
+}

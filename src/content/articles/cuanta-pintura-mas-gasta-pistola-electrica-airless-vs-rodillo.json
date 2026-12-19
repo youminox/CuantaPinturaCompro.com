@@ -1,0 +1,185 @@
+{
+  "id": 60,
+  "slug": "cuanta-pintura-mas-gasta-pistola-electrica-airless-vs-rodillo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-escaleras-y-calculo",
+  "title": "Cuánta Pintura Más Gasta una Pistola o Airless vs Rodillo",
+  "metaDescription": "Cálculo exacto de merma por neblina y purga de manguera (+18% HVLP y +25% Airless) para no quedarte corto a mitad de reforma.",
+  "primaryKeyword": "cuanta pintura gasta pistola vs rodillo",
+  "secondaryKeywords": [
+    "cuanta pintura gasta pistola vs rodillo paso a paso",
+    "cuanta pintura gasta pistola vs rodillo guia practica",
+    "consejos medidores escaleras y calculo"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1297,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Paredes, techos, gotelé y carpintería pulverizada",
+    "coveragePerLiter": "Rodillo: 100 % · HVLP: -15/-18 % · Airless: -20/-25 %",
+    "coatsRecommended": "2 manos (1 pasada cruzada o doble pasada fina)",
+    "dryingTime": "Igual al fabricante (la película es más uniforme)",
+    "keyAlert": "Una manguera Airless de 15 m retiene entre 0,7 y 1,2 L de pintura en su interior"
+  },
+  "directAnswer": "Pintar con pistola eléctrica HVLP gasta alrededor de un 18 % más de pintura que hacerlo con rodillo debido a la neblina o overspray en el aire. Un equipo Airless profesional aumenta el consumo total cerca de un 25 % en viviendas medianas, sumando la mayor carga de película depositada, la pulverización y el purgado de la manguera.",
+  "sections": [
+    {
+      "id": "diferencia-consumo-herramienta",
+      "heading": "Por qué la pistola siempre consume más litros que el rodillo",
+      "level": 2,
+      "paragraphs": [
+        "El rodillo transfiere la pintura por contacto directo: prácticamente el 96–98 % del material que sale de la cubeta termina adherido a la pared, dejando apenas una mínima merma en el pelo del recambio y la rejilla.",
+        "Cuando pulverizas con aire (HVLP) o alta presión sin aire (Airless), una fracción de las microgotas rebota contra el muro o queda suspendida en forma de neblina (overspray) antes de caer al suelo sobre el papel protector. Además, la pistola deposita una capa más generosa y uniforme en rincones y relieves donde el rodillo apenas roza."
+      ]
+    },
+    {
+      "id": "tabla-gasto-real-100m2",
+      "heading": "Comparativa de gasto real para pintar 100 m² de pared a dos manos",
+      "level": 2,
+      "paragraphs": [
+        "Tomando como referencia una pared lisa con rendimiento base de 10 m²/L por mano (20 litros teóricos en rodillo para dos manos), así cambia el consumo real de material y el tiempo de trabajo según el sistema elegido:"
+      ],
+      "table": {
+        "caption": "Consumo total para 100 m² netos a 2 manos (rendimiento base 10 m²/L)",
+        "headers": [
+          "Método de aplicación",
+          "Sobrecoste de material",
+          "Litros necesarios",
+          "Galones (3,785 L)",
+          "Tiempo aprox. de aplicación"
+        ],
+        "rows": [
+          [
+            "Rodillo antigota + brocha",
+            "Base (0 % extra)",
+            "20 – 21 L",
+            "5,3 – 5,5 gal",
+            "6 a 8 horas"
+          ],
+          [
+            "Pistola eléctrica HVLP",
+            "+15 % a +18 %",
+            "23 – 24 L",
+            "6,1 – 6,3 gal",
+            "3,5 a 4,5 horas"
+          ],
+          [
+            "Equipo Airless (boquilla estándar)",
+            "+22 % a +28 %",
+            "24,5 – 26 L",
+            "6,5 – 6,9 gal",
+            "1,5 a 2,5 horas"
+          ],
+          [
+            "Airless con boquilla baja presión (HEA/LP)",
+            "+15 % a +20 %",
+            "23 – 24 L",
+            "6,1 – 6,3 gal",
+            "1,5 a 2,5 horas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fisica-del-overspray-y-boquillas",
+      "heading": "Neblina, presión y tamaño de boquilla: dónde se pierden los litros",
+      "level": 2,
+      "paragraphs": [
+        "En una pistola HVLP doméstica, el mayor desperdicio ocurre cuando se trabaja demasiado lejos de la pared (a más de 20 cm) o con una viscosidad incorrecta. Si la pintura está espesa, el usuario sube el caudal de aire y pulveriza nube seca que acaba en el suelo.",
+        "En un equipo Airless, la pérdida depende directamente de la presión en bares (PSI) y del orificio de la boquilla. Trabajar a 180–200 bares con una boquilla 517 estándar genera bastante rebote en habitaciones cerradas. Bajar a 110–130 bares con boquillas de baja presión (como las HEA o FFLP) reduce la neblina hasta un 55 %."
+      ],
+      "bullets": [
+        "Ángulo y distancia: mantén la pistola estrictamente perpendicular a 15–20 cm en HVLP y 25–30 cm en Airless; inclinarla multiplica el rebote.",
+        "Solapamiento correcto: solapa el 50 % de cada pasada en lugar de dar dos pasadas desordenadas para tapar rayas.",
+        "Boquilla adecuada: usa pasos de 0,015\" a 0,017\" (ej. 515 o 517) para plástica de pared, y 0,011\"–0,013\" (311/313) para esmaltes y lacas."
+      ]
+    },
+    {
+      "id": "purga-de-manguera-airless",
+      "heading": "El gasto invisible del Airless: la purga y llenado de la manguera",
+      "level": 2,
+      "paragraphs": [
+        "Quien usa un Airless por primera vez suele olvidar que antes de que salga una sola gota por la boquilla hay que llenar la bomba, el filtro y 15 metros de manguera de alta presión de 1/4 de pulgada.",
+        "Solo ese circuito interno retiene entre 0,75 y 1,2 litros de pintura. Si vas a pintar una única habitación de 25 m², perderás casi un 15 % del bote simplemente cebando y lavando el circuito. En cambio, si pintas una casa entera de 250 m² del mismo color, ese litro fijo se diluye por completo."
+      ],
+      "callout": {
+        "label": "Truco para recuperar la pintura de la manguera",
+        "text": "Al terminar de pintar, saca el tubo de succión de la cubeta de pintura y mételo en un cubo con agua limpia. Dispara con la pistola dentro de la cubeta de pintura original sin boquilla hasta que notes que el chorro empieza a salir aguado: recuperarás casi todo el litro atrapado en la manguera."
+      }
+    },
+    {
+      "id": "cuando-compensa-gastar-mas-pintura",
+      "heading": "Cuándo compensa pagar ese 18–25 % extra de pintura",
+      "level": 2,
+      "paragraphs": [
+        "Aunque gastes un cuarto de pintura más en un piso completo, la mano de obra se recorta a menos de la mitad y el acabado queda libre de marcas de rodillo o piel de naranja. En gotelé grueso, ladrillo visto o techos con molduras de escayola, el Airless llega a igualar o incluso ahorrar frente al rodillo porque no obliga a repasar tres veces los huecos."
+      ],
+      "bullets": [
+        "Compensa claramente en obras vacías de más de 120 m², techos de gran superficie, vallas, celosías y puertas lacadas.",
+        "No compensa en habitaciones amuebladas o cambios de color por paños pequeños, donde tardarás más en encintar plásticos que en pasar el rodillo."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Wagner Control Pro 250 M Equipo Airless HEA",
+      "badge": "Airless de baja neblina (HEA)",
+      "bestFor": "Pintar viviendas completas, garajes y fachadas reduciendo la neblina hasta un 55 %",
+      "surfaceType": "Paredes, techos, madera y metal (agua y disolvente ligero)",
+      "coverage": "Caudal 1,25 L/min · Presión máx. 110 bar",
+      "finishOrPower": "550 W · Manguera flexible de 9 m · Boquillas 311 y 517",
+      "priceRange": "360 – 440 € / $320 – $390",
+      "keySpecs": [
+        "Tecnología HEA de alta eficiencia a baja presión (110 bar)",
+        "Succión directa desde el bote o cubeta original sin trasvases",
+        "Incluye dos boquillas reversibles (311 para esmaltes y 517 para plástica)",
+        "Manguera de 9 metros con retención de pintura reducida"
+      ],
+      "pros": [
+        "Reduce drásticamente el overspray respecto a un Airless convencional de 200 bar",
+        "Chupa directamente del bidón de 15 L o cubo de 5 galones",
+        "Acabado de pistola profesional sin marcas de rodillo"
+      ],
+      "cons": [
+        "Exige limpieza meticulosa de filtros y válvula al terminar cada jornada",
+        "Sigue requiriendo enmascarar ventanas, suelos y marcos con plástico"
+      ],
+      "analysis": "Si quieres la velocidad del Airless sin tirar el 30 % de la pintura al aire en forma de nube, el Wagner Control Pro 250 M es una de las opciones más equilibradas para reformas domésticas y semiprofesionales. Su sistema HEA trabaja a 110 bares con boquillas de doble etapa que suavizan los bordes del abanico, evitando las rayas duras típicas de los equipos baratos y bajando el consumo extra al rango del 15–20 %. Al succionar directamente desde la cubeta con una manguera de 9 metros (frente a los 15 m industriales), la merma por cebado es mucho más contenida.",
+      "queryES": "Wagner Control Pro 250 M airless",
+      "queryUS": "Wagner Control Pro 130 airless paint sprayer"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué dicen que el Airless ahorra pintura si gasta más por metro cuadrado?",
+      "answer": "Porque en superficies muy rugosas como ladrillo visto, hormigón abujardado o gotelé grueso, el rodillo desperdicia material goteando y exige repasar varias veces. En pared lisa sí gasta alrededor de un 20–25 % más por neblina y purga, pero en soportes con relieve profundo la diferencia se estrecha mucho."
+    },
+    {
+      "question": "¿Cuánta pintura hay que diluir para pistola HVLP frente a Airless?",
+      "answer": "Una pistola eléctrica HVLP suele exigir diluir la pintura plástica entre un 10 % y un 20 % con agua para que pase bien por la boquilla y no escupa gotas. Un equipo Airless, gracias a la alta presión, pulveriza la mayoría de pinturas plásticas sin diluir o con un máximo del 5 % de agua."
+    },
+    {
+      "question": "¿Se puede usar pistola en una habitación con muebles?",
+      "answer": "Solo si vacías la estancia o cubres el 100 % de los muebles, suelos, radiadores y carpintería con plástico electrostático y cinta de carrocero. La micro-neblina de la pistola viaja con las corrientes de aire y se posa en cualquier superficie descubierta."
+    },
+    {
+      "question": "¿Cuánta pintura extra debo comprar si voy a pintar mi piso con Airless?",
+      "answer": "Calcula los litros exactos para dos manos en rodillo según los m² netos y multiplica el resultado por 1,25 (un 25 % adicional). Si necesitas 20 litros teóricos, compra 25 litros (por ejemplo, una cubeta de 15 L más otra de 10 L) para cubrir neblina y purga de manguera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-metros-cuadrados-pintura",
+    "bosch-glm-50-27-cg-medidor-laser-analisis",
+    "leica-disto-d2-medidor-laser-analisis",
+    "como-calcular-metros-cuadrados-paredes-techo-descontando-huecos"
+  ]
+}

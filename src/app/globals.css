@@ -1,0 +1,220 @@
+@import "tailwindcss";
+
+:root {
+  --dusk-bg: #171a1e;
+  --dusk-surface: #22262c;
+  --morning-sky: #e7e4db;
+  --ivory: #f7f6f2;
+  --surface: #ffffff;
+  --ink: #12151a;
+  --ink-muted: #4b5563;
+  --line: #e4e2da;
+  --amber-glow: #d9913b;
+  --amber-deep: #a5641a;
+  --amber-soft: #f6e4c4;
+  --slate-accent: #38bdf8;
+  --display: var(--font-outfit), "Outfit", system-ui, sans-serif;
+  --body: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  --mono: var(--font-mono), "JetBrains Mono", ui-monospace, monospace;
+  --wrap: 1240px;
+}
+
+@theme inline {
+  --color-dusk: #171a1e;
+  --color-dusk2: #22262c;
+  --color-ivory: #f7f6f2;
+  --color-ink: #12151a;
+  --color-inkmuted: #4b5563;
+  --color-amberwarm: #d9913b;
+  --color-amberdeep: #a5641a;
+  --color-line: #e4e2da;
+  --font-display: var(--font-outfit), "Outfit", system-ui, sans-serif;
+  --font-sans: var(--font-inter), "Inter", system-ui, sans-serif;
+  --font-mono: var(--font-mono), "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 84px;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    font-family: var(--body);
+    color: var(--ink);
+    background: var(--ivory);
+    line-height: 1.68;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--display);
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+  }
+  .wrap {
+    width: 100%;
+    max-width: var(--wrap);
+    margin: 0 auto;
+    padding-left: clamp(16px, 4.5vw, 32px);
+    padding-right: clamp(16px, 4.5vw, 32px);
+  }
+  :focus-visible {
+    outline: 2.5px solid var(--amber-glow);
+    outline-offset: 3px;
+  }
+}
+
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+@layer components {
+  /* ===== Solar Energy Hero Architectural Atmosphere (motionsites.ai/design/solar-energy-hero) ===== */
+  .solar-hero-stage {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+  }
+
+  .solar-mist-top {
+    position: absolute;
+    inset-inline: 0;
+    top: 0;
+    height: 44%;
+    pointer-events: none;
+    transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .solar-mist-bottom {
+    position: absolute;
+    inset-inline: 0;
+    bottom: 0;
+    height: 36%;
+    pointer-events: none;
+    transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .solar-toggle-shell {
+    display: inline-grid;
+    grid-template-columns: 1fr 1fr;
+    border-radius: 14px;
+    padding: 4px;
+    backdrop-filter: blur(16px) saturate(140%);
+    -webkit-backdrop-filter: blur(16px) saturate(140%);
+    transition: background-color 0.55s ease, border-color 0.55s ease, box-shadow 0.55s ease;
+  }
+
+  .window-glow-pulse {
+    animation: subtleWarmGlow 6s ease-in-out infinite alternate;
+    will-change: opacity;
+  }
+
+  @keyframes subtleWarmGlow {
+    0% { opacity: 0.88; }
+    100% { opacity: 1; }
+  }
+
+  /* ===== Internal Dark Architectural Header ===== */
+  .dusk-stage {
+    position: relative;
+    background-color: #16191e;
+    background-image:
+      radial-gradient(ellipse 68% 58% at 50% 18%, rgba(217, 145, 59, 0.16) 0%, rgba(22, 25, 30, 0.92) 56%, #121519 100%),
+      radial-gradient(circle 420px at 85% 80%, rgba(246, 228, 196, 0.08), transparent 70%);
+    color: #f8fafc;
+    overflow: hidden;
+  }
+
+  .dusk-grid {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+      linear-gradient(rgba(248, 250, 252, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(248, 250, 252, 0.03) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(ellipse 75% 70% at 50% 42%, black 25%, transparent 90%);
+  }
+
+  /* ===== Dual-Direction 60fps Marquee (prunex1.com engine) ===== */
+  .marquee {
+    display: flex;
+    overflow: hidden;
+    user-select: none;
+    gap: 2.25rem;
+    mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent);
+  }
+  .marquee-track {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 2.25rem;
+    min-width: 100%;
+    animation: marqueeScroll 36s linear infinite;
+    will-change: transform;
+  }
+  .marquee.reverse .marquee-track {
+    animation-direction: reverse;
+    animation-duration: 42s;
+  }
+  .marquee:hover .marquee-track {
+    animation-play-state: paused;
+  }
+  @keyframes marqueeScroll {
+    from { transform: translate3d(0, 0, 0); }
+    to { transform: translate3d(calc(-100% - 2.25rem), 0, 0); }
+  }
+
+  /* ===== Scroll Reveal Micro-Interactions (prunex1.com GPU transforms) ===== */
+  [data-reveal] {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+    transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  [data-reveal].is-visible {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+
+  /* ===== Editorial Cards & Tables ===== */
+  .paint-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  }
+  .paint-card:hover {
+    transform: translate3d(0, -3px, 0);
+    border-color: rgba(217, 145, 59, 0.58);
+    box-shadow: 0 20px 40px -24px rgba(18, 21, 26, 0.26);
+  }
+
+  .prose-cpc p {
+    margin-bottom: 1.05rem;
+    color: #334155;
+    font-size: 1.02rem;
+    line-height: 1.76;
+  }
+  .prose-cpc h2 {
+    margin-top: 2.3rem;
+    margin-bottom: 0.85rem;
+    font-size: clamp(1.38rem, 2.2vw, 1.75rem);
+    font-weight: 800;
+    color: #12151a;
+  }
+  .prose-cpc h3 {
+    margin-top: 1.6rem;
+    margin-bottom: 0.6rem;
+    font-size: 1.18rem;
+    font-weight: 700;
+    color: #1e293b;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track,
+  .window-glow-pulse { animation: none !important; }
+  [data-reveal] { opacity: 1 !important; transform: none !important; transition: none !important; }
+}

@@ -1,0 +1,167 @@
+{
+  "id": 208,
+  "slug": "como-reparar-esquinas-pared-rotas-guardavivos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lijadoras-decapadores-y-preparacion",
+  "title": "Cómo Reparar Esquinas de Pared Rotas con Guardavivos",
+  "metaDescription": "Colocación a plomo de perfil metálico o PVC con masilla de agarre y difuminado lateral de 25 cm para una arista indestructible.",
+  "primaryKeyword": "como reparar esquina pared rota cantonera",
+  "secondaryKeywords": [
+    "como reparar esquina pared rota cantonera paso a paso",
+    "como reparar esquina pared rota cantonera guia practica",
+    "consejos lijadoras decapadores y preparacion"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para responder como reparar esquina pared rota cantonera con datos reales de obra y enlace contextual a producto Amazon.",
+  "amazonBrandsModels": [],
+  "paintSpecBadge": {
+    "surfaceType": "Esquinas de yeso, ladrillo enfoscado y pladur/drywall",
+    "coveragePerLiter": "1,2 - 1,6 kg de masilla por metro lineal de arista",
+    "coatsRecommended": "1 mano agarre + 2 manos finas difuminadas",
+    "dryingTime": "1 - 2 h pasta de agarre; 12 - 24 h antes de lijar",
+    "keyAlert": "Difumina la masilla 20-25 cm a cada lado para que no se note el escalón"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1127,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para reparar una esquina de pared rota de forma definitiva no basta con rellenar con masilla, porque volverá a saltar al primer golpe. Debes sanear el material suelto, fijar a plomo un guardavivos (cantonera) metálico o de PVC con masilla de agarre rápida, y emplastecer dos manos de acabado difuminando 25 cm hacia cada cara de la pared.",
+  "products": [
+    {
+      "name": "Strait-Flex Original Cantonera Compuesta para Esquinas",
+      "badge": "Más fácil de instalar a plomo",
+      "bestFor": "Reparar aristas dañadas en pladur/drywall y paredes de yeso sin clavos",
+      "surfaceType": "Pladur, yeso proyectado, tabique de ladrillo y ángulos irregulares",
+      "coverage": "Rollo de 30 metros (cortable a la altura exacta con tijeras)",
+      "finishOrPower": "Compuesto plástico laminado de alta resistencia al impacto",
+      "priceRange": "28 € - 42 € (rollo 30 m)",
+      "keySpecs": [
+        "Núcleo compuesto rígido que no se abolla como el aluminio fino ni se oxida",
+        "Bordes de papel microperforado para unión química perfecta con la masilla",
+        "Se instala directamente con pasta de juntas sin tornillos ni grapas",
+        "Permite ajustar ángulos exactos de 90 grados o esquinas abiertas"
+      ],
+      "pros": [
+        "No se oxida nunca si la pintura recibe humedad o golpes en pasillos",
+        "Muy fácil de cortar a medida con tijeras de obra sin doblar el perfil",
+        "Ahorra capas de masilla porque tiene perfil delgado y biselado"
+      ],
+      "cons": [
+        "No sustituye a un guardavivos de acero galvanizado si falta mucho ladrillo",
+        "Exige masilla de juntas o pasta de agarre bien hidratada para no hacer bolsas"
+      ],
+      "analysis": "Cuando reparas una esquina rota en casa, el perfil metálico clásico de acero galvanizado puede ser incómodo de cortar y clavetear si debajo hay ladrillo duro o si solo quieres sustituir un tramo dañado. La cantonera compuesta Strait-Flex Original resuelve ese problema: combina una espina central rígida resistente a golpes de maletas o aspiradoras con alas de papel laminado que se funden con la masilla. Al pegarse directamente sobre un lecho de pasta de agarre o masilla de juntas, te permite corregir desplomes leves de la esquina original antes de que fragüe y evita el típico problema de las cantoneras metálicas que acaban oxidándose tras un lijado agresivo.",
+      "queryES": "Strait Flex Original cantonera guardavivos esquina",
+      "queryUS": "Strait-Flex Original composite corner bead tape"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-basta-con-masilla",
+      "heading": "Por qué falla reparar una esquina solo con aguaplast",
+      "level": 2,
+      "paragraphs": [
+        "Las esquinas de pasillos, marcos y columnas reciben impactos concentrados de muebles, carros de la compra y aspiradores. Cuando reconstruyes una arista rota únicamente con masilla o yeso, el material queda sin armadura interna: en cuanto seca, cualquier roce quiebra el filo vivo y deja otra muesca.",
+        "El guardavivos o cantonera actúa como un exoesqueleto. Transfiere la energía del golpe a lo largo de toda la línea vertical del perfil y protege el vértice de 90 grados, dejando además una guía recta perfecta sobre la que apoyar la espátula."
+      ]
+    },
+    {
+      "id": "tipos-de-guardavivos",
+      "heading": "Qué tipo de guardavivos elegir según tu pared",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el perfil adecuado evita tener que dar cuatro manos de relleno innecesarias o sufrir problemas de óxido al pintar con pintura plástica al agua."
+      ],
+      "table": {
+        "caption": "Comparativa de perfiles guardavivos para reparación de esquinas",
+        "headers": [
+          "Tipo de guardavivos",
+          "Fijación recomendada",
+          "Resistencia al golpe",
+          "Uso ideal"
+        ],
+        "rows": [
+          [
+            "Acero galvanizado con aletas",
+            "Pasta de agarre o yeso controlado",
+            "Muy alta",
+            "Tabiques de ladrillo y yeso con roturas profundas"
+          ],
+          [
+            "PVC con malla de fibra",
+            "Mortero o pasta de reparación",
+            "Alta (no se oxida)",
+            "Exteriores, sótanos húmedos y zonas de paso intenso"
+          ],
+          [
+            "Compuesto laminado (tipo Strait-Flex)",
+            "Pasta de juntas o masilla adhesiva",
+            "Media-Alta",
+            "Pladur/drywall y reparaciones limpias en interior"
+          ],
+          [
+            "Aluminio con papel (tape-on)",
+            "Masilla de juntas",
+            "Media",
+            "Esquinas de placas de cartón yeso con daños leves"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-colocacion",
+      "heading": "Paso a paso: colocación a plomo y difuminado invisible",
+      "level": 2,
+      "paragraphs": [
+        "La clave para que nadie note que la esquina fue reparada está en dos momentos: dejar la arista perfectamente vertical con el nivel antes de que tire la pasta de agarre, y abrir el emplastecido lateral lo suficiente para engañar a la luz rasante."
+      ],
+      "bullets": [
+        "Sanea la esquina con cincel o rasqueta quitando todo el yeso suelto, pintura desconchada y polvo con brocha seca. Si el soporte absorbe mucho, humedece ligeramente con pulverizador o aplica imprimación fijadora.",
+        "Mide y corta el guardavivos dejando 1 cm de margen respecto al techo y al rodapié (zócalo) para absorber dilataciones.",
+        "Aplica dos cordones generosos de pasta de agarre o masilla de fraguado rápido (como Aguaplast Express o yeso de montaje) a ambos lados del vértice roto.",
+        "Presiona el guardavivos sobre la pasta fresca y comprueba inmediatamente con un nivel de burbuja largo (mínimo 60 cm) que está a plomo en ambas caras. Retira con la espátula la pasta que rebose por los agujeros del perfil.",
+        "Deja endurecer por completo la pasta de agarre (1 a 2 horas). Luego carga masilla de acabado fino con una espátula ancha de acero inoxidable de 200 mm, apoyando un borde en la nariz metálica del guardavivos y el otro sobre la pared, difuminando entre 20 y 25 cm hacia cada lado.",
+        "Cuando seque (12-24 horas), da una segunda mano fina más ancha para tapar la retracción de la masilla y lija suavemente con taco y lija grano 180-220."
+      ],
+      "callout": {
+        "label": "Cuidado al lijar el perfil",
+        "text": "Nunca lijes con fuerza directamente sobre el filo metálico del guardavivos. Si arrancas el galvanizado del acero, en cuanto apliques pintura plástica al agua aparecerá una línea marrón de óxido en 24 horas."
+      }
+    },
+    {
+      "id": "truco-esquina-parcial",
+      "heading": "¿Hay que cambiar la esquina entera o vale un tramo?",
+      "level": 2,
+      "paragraphs": [
+        "Si el golpe está solo en el metro inferior de la esquina y el resto está intacto, puedes instalar un tramo de 1 metro de guardavivos compuesto o PVC empalmado a tope, aunque suele ser más difícil disimular la unión horizontal a media altura. En la mayoría de pasillos de 2,50 metros de alto, colocar un perfil entero de suelo a techo lleva apenas 15 minutos más y garantiza una arista rectilínea de arriba abajo sin saltos visuales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo pegar un guardavivos metálico con silicona o adhesivo de montaje?",
+      "answer": "No es recomendable para la fase de emplastecido. Los adhesivos de montaje no rellenan huecos profundos de ladrillo roto y dejan puntos huecos detrás del perfil que ceden al golpear. La pasta de agarre o yeso de fraguado rápido rellena, nivela y crea un bloque macizo detrás de la cantonera."
+    },
+    {
+      "question": "¿Qué hago si aparece óxido en la esquina después de pintar?",
+      "answer": "Significa que la lija rayó el recubrimiento galvanizado del perfil metálico y la humedad de la pintura al agua lo oxidó. Lija suavemente la zona manchada, aplica una mano de imprimación antioxidante o esmalte sintético bloqueador de manchas sobre el metal visto, deja secar y vuelve a pintar con la pintura de pared."
+    },
+    {
+      "question": "¿Cuánto debo extender la masilla hacia los lados para que no se note un bulto?",
+      "answer": "Como mínimo 20 a 25 cm a cada lado del vértice. El guardavivos sobresale entre 2 y 3 mm respecto al plano antiguo de la pared; si solo masillas 5 cm alrededor de la esquina, verás un escalón evidente con la luz lateral del pasillo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lijadoras-pared-techo-jirafa",
+    "mejores-masillas-alisar-paredes-quitar-gotele",
+    "masillas-acrilicas-elasticas-cartucho-juntas-rodapies",
+    "espatulas-emplastecedoras-anchas-acero-inoxidable"
+  ]
+}

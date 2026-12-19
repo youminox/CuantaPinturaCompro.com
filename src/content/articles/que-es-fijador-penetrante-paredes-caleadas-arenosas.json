@@ -1,0 +1,172 @@
+{
+  "id": 152,
+  "slug": "que-es-fijador-penetrante-paredes-caleadas-arenosas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "humedades-imprimaciones-e-impermeabilizantes",
+  "title": "Fijador Penetrante para Paredes Arenosas o Caleadas",
+  "metaDescription": "Cómo consolidar yesos pulverulentos o pinturas viejas que manchan la mano de polvo blanco antes de aplicar la pintura definitiva.",
+  "primaryKeyword": "fijador penetrante paredes caleadas arenosas",
+  "secondaryKeywords": [
+    "fijador penetrante paredes caleadas arenosas paso a paso",
+    "fijador penetrante paredes caleadas arenosas guia practica",
+    "consejos humedades imprimaciones e impermeabilizantes"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1295,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Yeso muerto, temple viejo, mortero arenoso, ladrillo y fachadas caleadas",
+    "coveragePerLiter": "10–14 m²/L diluido (38–53 m² por galón de 3,785 L) según absorción",
+    "coatsRecommended": "1 mano saturando sin crear brillo superficial",
+    "dryingTime": "2–4 h al tacto / 6–12 h antes de aplicar pintura plástica o de fachada",
+    "keyAlert": "Nunca apliques fijador puro sobre una pared poco absorbente: si seca formando una película brillante, la pintura nueva patinará y se despegará"
+  },
+  "directAnswer": "Un fijador penetrante es una imprimación de micro-partícula acrílica o siloxánica (al agua o al disolvente) diseñada para calar varios milímetros en soportes arenosos, yesos débiles o pinturas viejas que sueltan polvo blanco (caleo). A diferencia de una pintura plástica común, no forma una lámina gruesa encima, sino que aglutina las partículas sueltas desde dentro para crear un puente de adherencia firme.",
+  "sections": [
+    {
+      "id": "que-es-caleo-y-por-que-falla-pintura",
+      "heading": "Qué es el caleo y por qué la pintura normal se despega sobre polvo",
+      "level": 2,
+      "paragraphs": [
+        "Si pasas la palma de la mano por una pared antigua y te queda blanca como si hubieras tocado tiza, tienes un problema de caleo o pulverulencia. En interiores ocurre muy a menudo sobre temples antiguos, escayolas viejas o yesos quemados por exceso de agua en obra. En exteriores, el sol y la lluvia degradan el ligante de las pinturas viejas dejando suelto el pigmento mineral.",
+        "Si pintas directamente encima con pintura plástica o acrílica normal, las resinas de esa pintura tienen partículas demasiado grandes para penetrar entre el polvo. Se quedan pegadas únicamente a la capa superficial de tiza. Al secar, la pintura nueva se contrae por tensión superficial y arrastra consigo ese polvillo, provocando ampollas y desconchones en cuestión de meses."
+      ],
+      "callout": {
+        "label": "Prueba rápida de la cinta adhesiva",
+        "text": "Pasa un paño seco o cepillo suave para quitar el polvo superficial y pega un trozo de cinta de carrocero apretando fuerte. Al tirar, si la cinta sale cargada de granos de arena o polvo blanco, es obligatorio consolidar con fijador penetrante antes de pintar."
+      }
+    },
+    {
+      "id": "como-funciona-fijador-micro-particula",
+      "heading": "Física de la consolidación: por qué un fijador no es pintura diluida",
+      "level": 2,
+      "paragraphs": [
+        "Muchos aficionados intentan ahorrar comprando un bote o cubeta de pintura plástica barata y rebajándola al 30 % con agua para dar una mano previa. Ese truco funciona en pladur o drywall nuevo y sano, pero fracasa en paredes arenosas o caleadas. Una emulsión plástica estándar tiene micelas de resina de entre 0,15 y 0,5 micras que quedan retenidas en los primeros poros.",
+        "Un fijador penetrante auténtico utiliza resinas acrílicas hidrosolubles o copolímeros de partícula ultrafina (por debajo de 0,05 micras) o bien resinas al disolvente tipo Pliolite. Gracias a su baja viscosidad y tensión superficial, capilarizan hacia el interior del yeso o mortero, rodean los granos de arena sueltos y al evaporar el vehículo forman puentes sólidos que devuelven cohesión al soporte sin cerrar la transpirabilidad al vapor de agua."
+      ]
+    },
+    {
+      "id": "tipos-de-fijador-segun-soporte",
+      "heading": "Tipos de fijador penetrante: al agua, al disolvente o silicato",
+      "level": 2,
+      "paragraphs": [
+        "Elegir mal la química del fijador puede dejar la pared igual de débil o provocar un efecto barrera indeseado. La siguiente tabla resume qué tecnología conviene en cada escenario real de obra:"
+      ],
+      "table": {
+        "caption": "Guía de elección de fijador penetrante según el estado de la pared",
+        "headers": [
+          "Tipo de fijador",
+          "Base / Vehículo",
+          "Penetración",
+          "Olor y secado",
+          "Cuándo usarlo"
+        ],
+        "rows": [
+          [
+            "Fijador acrílico micro-partícula",
+            "Agua",
+            "Media-alta",
+            "Sin olor / 4–6 h",
+            "Yesos interiores, pladur lijado y temple raspado"
+          ],
+          [
+            "Fijador al disolvente (Pliolite)",
+            "Aguarrás / Disolvente",
+            "Muy alta",
+            "Olor fuerte / 12–24 h",
+            "Fachadas muy caleadas, morteros pobres y cemento viejo"
+          ],
+          [
+            "Imprimación consolidante de silicato",
+            "Agua (mineral)",
+            "Química (silicificación)",
+            "Inoloro / 12 h",
+            "Piedra natural, cal y fachadas minerales históricas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "dilucion-y-aplicacion-sin-vitrificar",
+      "heading": "Cómo diluir y aplicar el fijador sin crear una capa brillante peligrosa",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al usar un fijador concentrado es aplicarlo puro por pensar que así agarrará más. Un fijador que no se diluye según la porosidad de la pared se queda en la superficie y seca formando un barniz brillante y cristalino (efecto vitrificado). Sobre un soporte vitrificado, la pintura plástica mate posterior no tiene poro donde morder y resbala o se cuartea.",
+        "Antes de aplicar, cepilla la pared en seco con una escoba de cerdas medias para retirar el polvo suelto que sobra. Después, mezcla el fijador siguiendo la dilución del fabricante (habitualmente entre 1:1 y 1:4 en volumen con agua limpia) y haz una prueba en un metro cuadrado: el líquido debe absorberse en segundos dejando un acabado totalmente mate o apenas satinado muy sutil."
+      ],
+      "bullets": [
+        "Aplica de abajo hacia arriba en paredes exteriores muy secas para evitar descuelgues que dejen marcas brillantes verticales.",
+        "Usa brocha ancha o rodillo de pelo medio (12–15 mm) sin escurrir en exceso, saturando el soporte de forma homogénea.",
+        "Cubre bien el suelo, rodapiés/zócalos y cristales con plástico y cinta de pintor: los fijadores acrílicos secan muy duro y cuesta quitar las salpicaduras de vidrio o aluminio.",
+        "Si tras secar 4 horas pasas la mano y sigue soltando polvo, da una segunda mano más diluida (por ejemplo 1:3) en lugar de una sola capa pura."
+      ]
+    },
+    {
+      "id": "cuando-no-basta-el-fijador",
+      "heading": "Cuándo el fijador penetrante NO es suficiente",
+      "level": 2,
+      "paragraphs": [
+        "El fijador consolida polvo superficial, pero no hace milagros estructurales. Si el yeso se deshace en láminas gruesas por humedad de capilaridad o si tienes pintura al temple antigua que se levanta en costras al humedecerse, aplicar fijador encima es perder el tiempo: la nueva pintura tirará del temple viejo y lo arrancará de cuajo.",
+        "En esos casos hay que mojar, raspar con espátula hasta llegar al yeso firme, lijar, limpiar el polvo y entonces sí aplicar el fijador penetrante antes de emplastecer y pintar."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Zinsser Gardz Sellador Consolidante Transparente",
+      "badge": "Estándar profesional",
+      "bestFor": "Paredes interiores caleadas, yesos polvorientos y papel de pladur/drywall rasgado",
+      "surfaceType": "Yeso pulverulento, temple antiguo, pladur dañado y masillas",
+      "coverage": "10–12 m²/L (38–45 m² por galón de 3,785 L)",
+      "finishOrPower": "Acabado mate transparente de baja viscosidad",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Fórmula acrílica al agua de altísima penetración y secado rápido",
+        "Penetra y sella superficies porosas y polvorientas creando una película dura respirable",
+        "Seca al tacto en 30 minutos y permite repintar en 3 horas",
+        "Bajo olor y limpieza de brochas con agua y jabón"
+      ],
+      "pros": [
+        "No requiere dilución compleja: viene listo al uso con viscosidad muy fluida",
+        "Bloquea también las fibras sueltas del cartón del pladur al arrancar papel pintado",
+        "Seca prácticamente mate sin crear el temido efecto plástico brillante"
+      ],
+      "cons": [
+        "Al ser transparente y muy líquido salpica fácil si cargas demasiado el rodillo",
+        "Precio por litro superior al de un fijador acrílico concentrado genérico"
+      ],
+      "analysis": "Zinsser Gardz es la referencia más fiable cuando te enfrentas a paredes interiores problemáticas que sueltan polvo blanco o a tabiques de pladur/drywall donde el cartón ha quedado pelado tras retirar papel pintado. Su viscosidad acuosa le permite calar en segundos dentro del yeso debilitado sin dejar capa gruesa, consolidando el grano suelto en una matriz firme y transpirable. A las 3 horas admite encima cualquier pintura plástica mate, esmalte al agua o masilla de renovación sin riesgo de que la humedad de la masilla haga burbujas en el soporte.",
+      "queryES": "Zinsser Gardz sellador imprimacion",
+      "queryUS": "Zinsser Gardz Problem Surface Sealer"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo hay que esperar para pintar después de aplicar un fijador penetrante?",
+      "answer": "En fijadores penetrantes al agua en interior con ventilación normal, conviene esperar entre 4 y 6 horas (o al día siguiente si la humedad ambiente supera el 70 %). En fijadores al disolvente tipo Pliolite en fachadas, es recomendable dejar pasar de 12 a 24 horas para que evapore todo el disolvente antes de dar la primera mano de pintura."
+    },
+    {
+      "question": "¿Se puede usar cola blanca diluida con agua como fijador para paredes?",
+      "answer": "No es recomendable. La cola blanca de carpintero (acetato de polivinilo) se reblandece cuando entra en contacto con la humedad de la pintura plástica nueva y no penetra en profundidad en el yeso arenoso; además, suele formar una película satinada poco transpirable que favorece el desprendimiento posterior."
+    },
+    {
+      "question": "¿Cuántos litros de fijador necesito para una habitación de 40 m² de pared?",
+      "answer": "Si compras un fijador listo al uso como Zinsser Gardz (rendimiento 10–12 m²/L), necesitarás unos 4 litros (aproximadamente 1 galón de 3,785 L) para una mano completa. Si compras un fijador concentrado 1:4, con un envase de 1 litro mezclado con 4 litros de agua obtendrás 5 litros de mezcla, suficientes para cubrir entre 45 y 55 m² de pared porosa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-antimoho-anticondensacion",
+    "mejores-impermeabilizantes-terrazas-caucho-liquido",
+    "zinsser-bin-imprimacion-goma-laca-analisis",
+    "rubson-pintura-antihumedad-paredes-analisis"
+  ]
+}

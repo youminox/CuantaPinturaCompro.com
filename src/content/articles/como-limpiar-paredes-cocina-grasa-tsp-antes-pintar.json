@@ -1,0 +1,176 @@
+{
+  "id": 160,
+  "slug": "como-limpiar-paredes-cocina-grasa-tsp-antes-pintar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lijadoras-decapadores-y-preparacion",
+  "title": "Cómo Desengrasar Paredes de Cocina Antes de Pintar",
+  "metaDescription": "Uso de fosfato trisódico (TSP) o desengrasante alcalino, aclarado obligatorio con agua limpia y prueba de la gota de agua.",
+  "primaryKeyword": "como desengrasar paredes cocina antes de pintar",
+  "secondaryKeywords": [
+    "como desengrasar paredes cocina antes de pintar paso a paso",
+    "como desengrasar paredes cocina antes de pintar guia practica",
+    "consejos lijadoras decapadores y preparacion"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1325,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Paredes de cocina en yeso pintado, pladur/drywall, azulejo esmaltado y frentes cerca de campana",
+    "coveragePerLiter": "12–15 m²/L de solución preparada (45–55 m² por galón de 3,785 L) en lavado manual",
+    "coatsRecommended": "1 lavado desengrasante + 1 a 2 pasadas de aclarado con agua limpia",
+    "dryingTime": "12–24 horas de secado completo antes de lijar o aplicar imprimación",
+    "keyAlert": "Nunca pintes sobre restos de TSP o jabón sin aclarar: el residuo alcalino provoca ojos de pez, falta de adherencia y descascarillado en semanas"
+  },
+  "directAnswer": "Para desengrasar paredes de cocina antes de pintar, aplica fosfato trisódico (TSP) diluido a razón de 30–60 g por cada 4 litros de agua tibia (o un desengrasante alcalino sin aclarado en zonas de grasa ligera), frota de abajo hacia arriba con estropajo no metálico, aclara obligatoriamente con agua limpia dos veces y verifica la adherencia con la prueba de la gota de agua tras 24 horas de secado.",
+  "sections": [
+    {
+      "id": "por-que-falla-pintura-sobre-grasa",
+      "heading": "Por qué la pintura se ampolla o abre «ojos de pez» en la cocina",
+      "level": 2,
+      "paragraphs": [
+        "En una cocina doméstica, los vapores de aceite y la condensación forman una película microscópica pegajosa hasta dos metros y medio alrededor de los fogones, incluso sobre paredes que a simple vista parecen limpias. Esa película hidrofóbica impide que la pintura plástica al agua o el esmalte acrílico mojen el soporte de forma uniforme.",
+        "Cuando aplicas el rodillo directamente sin desengrasar, la tensión superficial hace que la película de pintura se retraiga formando cráteres circulares conocidos en obra como ojos de pez. Si la pintura llega a cerrar en apariencia, la falta de anclaje mecánico y químico provoca que se levante en tiras enteras al pasar la cinta de carrocero o con el primer choque térmico del horno."
+      ],
+      "callout": {
+        "label": "Error clásico de obra",
+        "text": "Lijar una pared de cocina antes de desengrasar empeora el problema: el abrasivo calienta la grasa por fricción y la incrusta todavía más profundo en el poro del yeso o del pladur/drywall, además de embazar la lija en segundos."
+      }
+    },
+    {
+      "id": "comparativa-desengrasantes-tsp",
+      "heading": "TSP tradicional, sustitutos alcalinos y amoniaco: qué solución elegir",
+      "level": 2,
+      "paragraphs": [
+        "El fosfato trisódico (TSP) sigue siendo la referencia profesional para grasa polimerizada y nicotina porque tiene un pH alcalino cercano a 12 que saponifica los aceites vegetales y animales, además de producir un ligero matizado químico sobre esmaltes brillantes antiguos.",
+        "En zonas donde el uso de fosfatos está restringido o prefieres menor agresividad en piel y aluminio, funcionan bien los limpiadores alcalinos concentrados a base de metasilicato sódico o el amoniaco diluido, aunque ninguno perdona el paso de aclarado."
+      ],
+      "table": {
+        "caption": "Comparativa técnica de desengrasantes pre-pintura en cocina",
+        "headers": [
+          "Producto / Agente",
+          "pH aproximado",
+          "Poder sobre grasa vieja",
+          "Aclarado obligatorio",
+          "Precaución principal"
+        ],
+        "rows": [
+          [
+            "TSP (Fosfato trisódico en polvo)",
+            "11,5 – 12,2",
+            "Muy alto (saponifica aceite cocido)",
+            "Sí, doble pasada con agua limpia",
+            "Guantes de nitrilo y gafas; oscurece madera cruda y ataca aluminio"
+          ],
+          [
+            "Sustituto de TSP (base metasilicato)",
+            "10,5 – 11,5",
+            "Alto en grasa media",
+            "Sí, recomendado antes de imprimar",
+            "Dejar actuar 3 minutos sin que llegue a secar en la pared"
+          ],
+          [
+            "Amoniaco doméstico diluido (1:10)",
+            "10,5 – 11,0",
+            "Medio-alto en grasa fresca",
+            "Sí, al menos 1 pasada con agua",
+            "Ventilación cruzada obligatoria; jamás mezclar con lejía"
+          ],
+          [
+            "Lavavajillas neutro o cítrico",
+            "7,0 – 8,5",
+            "Bajo en grasa polimerizada",
+            "Sí, deja tensioactivos resbaladizos",
+            "Suele dejar película antiadherente si no se enjuaga a fondo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-paso-a-paso-tsp",
+      "heading": "Protocolo paso a paso para limpiar y aclarar con TSP sin dañar el soporte",
+      "level": 2,
+      "paragraphs": [
+        "Antes de preparar el cubo o cubeta, protege los rodapiés/zócalos, encimeras de piedra natural y perfiles de aluminio con plástico protector y cinta de pintor, ya que las salpicaduras alcalinas pueden manchar metales y barnices sensibles."
+      ],
+      "bullets": [
+        "Dilución exacta: disuelve 30 g de TSP (aproximadamente 2 cucharadas soperas colmadas) en 4 litros de agua tibia para grasa moderada, o sube a 60 g en 4 litros alrededor de la campana extractora.",
+        "Lavado de abajo hacia arriba: trabaja por paños de 1 m² empezando desde el zócalo hacia el techo. Así evitas que los chorreones de solución sucia bajen por la pared seca y dejen marcas verticales imposibles de igualar después.",
+        "Frotado controlado: usa una esponja celulósica o estropajo azul/blanco no abrasivo. Si la pintura base es temple o plástico muy fino, no satures el cartón del pladur/drywall con agua en exceso.",
+        "Aclarado doble obligatorio: cambia el agua del cubo por agua tibia limpia y pasa otra esponja bien escurrida de arriba hacia abajo para retirar cada resto de sal alcalina y grasa emulsionada.",
+        "Secado mínimo: deja ventilar la cocina entre 12 y 24 horas (con humedad relativa inferior al 65 %) antes de evaluar si necesitas lijado suave con grano 180–220."
+      ]
+    },
+    {
+      "id": "prueba-gota-de-agua",
+      "heading": "La prueba de la gota de agua: cómo saber si la pared quedó lista",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que la pared esté completamente seca al tacto y hayan pasado al menos 12 horas, realiza la verificación física más fiable en obra antes de abrir el bote de pintura. Pulveriza o deja caer unas gotas de agua limpia en tres puntos distintos: encima de la zona de fuegos, en una pared opuesta y junto al techo.",
+        "Si la gota se aplana, se extiende de inmediato y oscurece ligeramente el poro (cuando la pintura base es mate), la superficie está libre de grasa y lista para lijar suavemente o imprimar. Por el contrario, si la gota forma una bolita esférica perfecta que resbala sin mojar la pintura vieja, todavía queda aceite polimerizado o residuo jabonoso y debes repetir el lavado en esa franja."
+      ]
+    },
+    {
+      "id": "cuando-usar-imprimacion-selladora",
+      "heading": "Cuándo es imprescindible dar imprimación bloqueadora después de limpiar",
+      "level": 2,
+      "paragraphs": [
+        "Incluso tras un desengrasado impecable con TSP, las salpicaduras antiguas de aceite frito, salsa de tomate o humo penetran en la pintura vieja dejando cercos amarillentos que traspasan las pinturas plásticas al agua por capilaridad.",
+        "Si notas manchas oscuras residuales que no salen con el lavado o si la pintura existente es un esmalte sintético satinado o brillante, aplica una mano de imprimación selladora bloqueadora de manchas (base goma laca, alquídica de bajo olor o acrílica antimanchas) tras un matizado rápido con lija de grano 220. Dejará un puente de adherencia uniforme para las dos manos finales de pintura lavable de cocina."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Savogran 10621 Fosfato Trisódico (TSP) Limpiador Concentrado 454 g",
+      "badge": "Estándar profesional pre-pintura",
+      "bestFor": "Desengrasar paredes de cocina con grasa acumulada, humo y hollín antes de imprimar o pintar",
+      "keySpecs": [
+        "Formato en polvo soluble de 454 g (1 lb)",
+        "Rinde hasta 35–40 litros de solución limpiadora",
+        "Matiza ligeramente esmaltes brillantes antiguos",
+        "Apto para paredes pintadas, azulejo y mampostería"
+      ],
+      "pros": [
+        "Descompone grasa polimerizada junto a campanas extractoras sin frotado agresivo",
+        "Permite ajustar la concentración exacta según la suciedad de cada pared",
+        "Mucho más económico por metro cuadrado que los sprays desengrasantes listos al uso"
+      ],
+      "cons": [
+        "Exige aclarado riguroso con agua limpia antes de pintar",
+        "Requiere guantes resistentes y protección en perfiles de aluminio o cristal"
+      ],
+      "analysis": "El TSP en polvo de Savogran es la referencia clásica de los pintores profesionales cuando toca preparar una cocina que lleva años sin pintarse. Al disolverse en agua tibia, su alcalinidad emulsiona la película pegajosa de aceite cocido que los limpiadores neutros apenas desplazan de un lado a otro. Con un envase de 454 g preparas cubos suficientes para una cocina completa y los techos, ahorrando frente a varios botes de spray comercial. Su única exigencia innegociable es proteger zócalos metálicos y aclarar dos veces con agua limpia para no dejar sales cristalizadas bajo la nueva pintura.",
+      "queryES": "fosfato trisodico TSP limpiar paredes antes pintar",
+      "queryUS": "Savogran TSP Trisodium Phosphate Heavy Duty Cleaner"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar lejía en lugar de TSP para limpiar las paredes de la cocina?",
+      "answer": "No es recomendable para desengrasar. La lejía (hipoclorito de sodio) blanquea moho y desinfecta, pero no tiene poder saponificante sobre la grasa de cocina ni elimina la película de aceite vaporizado. Además, si se mezcla por error con restos de amoniaco genera gases tóxicos peligrosos."
+    },
+    {
+      "question": "¿Qué pasa si pinto encima de un desengrasante «sin aclarado» sin pasar agua limpia?",
+      "answer": "Aunque muchos sustitutos de TSP se anuncian como «no rinse», los fabricantes de pintura técnica aconsejan pasar siempre un paño húmedo con agua limpia en zonas de cocina. Si queda una película tensioactiva seca, puede reducir la adherencia húmeda de la primera mano de pintura plástica."
+    },
+    {
+      "question": "¿Cuántas horas debo esperar entre el lavado de la pared y la primera mano de pintura?",
+      "answer": "Espera un mínimo de 12 horas en ambientes secos y hasta 24 horas en cocinas con poca ventilación o si trabajaste sobre yeso vivo. Pintar con humedad atrapada en el soporte favorece la aparición de ampollas cuando la pintura forma película."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lijadoras-pared-techo-jirafa",
+    "mejores-masillas-alisar-paredes-quitar-gotele",
+    "bosch-universalheat-600-decapador-analisis",
+    "aguaplast-renovacion-quitar-gotele-analisis"
+  ]
+}

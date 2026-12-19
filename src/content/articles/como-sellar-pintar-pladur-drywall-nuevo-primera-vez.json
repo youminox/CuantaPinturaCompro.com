@@ -1,0 +1,176 @@
+{
+  "id": 104,
+  "slug": "como-sellar-pintar-pladur-drywall-nuevo-primera-vez",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "humedades-imprimaciones-e-impermeabilizantes",
+  "title": "Cómo Sellar y Pintar Pladur o Drywall Nuevo Sin Marcas",
+  "metaDescription": "Cómo igualar la absorción distinta entre el cartón yeso y la pasta de juntas para que no se marquen las bandas verticales al contraluz.",
+  "primaryKeyword": "como pintar pladur drywall nuevo primera vez",
+  "secondaryKeywords": [
+    "como pintar pladur drywall nuevo primera vez paso a paso",
+    "como pintar pladur drywall nuevo primera vez guia practica",
+    "consejos humedades imprimaciones e impermeabilizantes"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1393,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Placas de cartón yeso (pladur / drywall) nuevas con juntas encintadas y lijadas",
+    "coveragePerLiter": "8–10 m²/L en imprimación selladora; 10–12 m²/L en pintura de acabado",
+    "coatsRecommended": "1 mano completa de imprimación reguladora (PVA/acrílica) + 2 manos de pintura plástica",
+    "dryingTime": "2–4 horas tras la imprimación antes de aplicar la primera mano de color",
+    "keyAlert": "Pintar directamente sin sellar provoca el efecto «flashing»: bandas brillantes y mates al contraluz"
+  },
+  "directAnswer": "Para pintar pladur o drywall nuevo sin marcas al contraluz debes limpiar a fondo el polvo de lija, aplicar una mano uniforme de imprimación selladora reguladora de absorción (acrílica o PVA específica para cartón yeso) y, tras 2–4 horas de secado, dar dos manos de pintura plástica mate de buena calidad. Así igualas la porosidad entre el papel y la pasta de juntas.",
+  "sections": [
+    {
+      "id": "por-que-se-marcan-las-juntas-al-contraluz",
+      "heading": "Por qué se ven las bandas verticales si pintas pladur nuevo sin imprimar",
+      "level": 2,
+      "paragraphs": [
+        "Una pared de pladur o drywall recién terminada parece lisa y uniforme al tacto, pero en realidad está formada por dos materiales con comportamientos físicos opuestos frente a la pintura al agua: el cartón prensado de la placa y la pasta de juntas (yeso/carbonato cálcico con resinas) aplicada sobre las uniones cada 120 cm y sobre las cabezas de los tornillos.",
+        "La pasta de juntas es mucho más porosa y absorbente que el cartón. Si aplicas directamente pintura plástica o vinílica sin sellador previo, la masilla «chupa» el agua y la resina acrílica hacia el interior, dejando el pigmento seco y más mate sobre las bandas verticales, mientras que sobre el cartón la película cura más cerrada y satinada. Este defecto óptico, conocido como flashing o aureola de junta, se hace muy visible cuando entra luz rasante por una ventana."
+      ]
+    },
+    {
+      "id": "limpieza-del-polvo-y-revision-rasante",
+      "heading": "Paso 1: Inspección con luz rasante y eliminación total del polvo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir ningún bote o cubeta de imprimación, coloca un foco de obra o una linterna potente pegada a la pared en paralelo al tabique. Esta luz rasante revelará al instante rebabas de pasta sin lijar, cráteres de burbujas en las juntas o hilos de papel levantados por un exceso de lija.",
+        "Una vez repasados los defectos con masilla fina y lija P180–P220, elimina el polvo fino que queda adherido por electricidad estática. Si aplicas imprimación sobre polvo suelto, la película formará grumos y perderá anclaje."
+      ],
+      "bullets": [
+        "Aspira primero paredes, esquinas y rodapiés/zócalos con cepillo de cerdas suaves.",
+        "Pasa una mopa de microfibra ligeramente humedecida (no mojada) o un paño atrapapolvo por toda la superficie.",
+        "Comprueba que no queden tornillos ligeramente salientes rozando con una espátula ancha."
+      ]
+    },
+    {
+      "id": "que-imprimacion-elegir-para-pladur",
+      "heading": "Paso 2: Qué imprimación selladora usar según el estado del cartón yeso",
+      "level": 2,
+      "paragraphs": [
+        "No todas las imprimaciones sirven igual sobre cartón yeso. Muchos aficionados cometen el error de usar pintura plástica barata muy diluida en agua (lo que en obra se llama «manos de fondo») esperando ahorrar dinero; el resultado suele ser que el agua en exceso reblandece el papel de la placa, levanta la fibra celulósica (repelo) y no sella adecuadamente la pasta de juntas."
+      ],
+      "table": {
+        "caption": "Comparativa de imprimaciones y selladores para pladur / drywall nuevo",
+        "headers": [
+          "Tipo de producto",
+          "Poder sellador",
+          "Uso ideal en pladur/drywall",
+          "Precaución técnica"
+        ],
+        "rows": [
+          [
+            "Imprimación acrílica reguladora al agua (ej. Zinsser 1-2-3 / fijador acrílico)",
+            "Alto",
+            "Pladur nuevo estándar, placas verdes hidrófugas de baño y cambios a color intenso",
+            "No diluir más de lo indicado en ficha (máx. 5–10 %)"
+          ],
+          [
+            "Imprimación PVA específica para drywall",
+            "Medio-alto",
+            "Obras grandes de drywall con nivel Q3/Q4 y acabado mate",
+            "No resiste humedad alta ni manchas de nicotina/óxido"
+          ],
+          [
+            "Pintura plástica diluida al 20 % (no recomendada)",
+            "Bajo",
+            "Solo emergencias en paredes ya pintadas anteriormente",
+            "Levanta el pelo del cartón nuevo y no evita el flashing al contraluz"
+          ],
+          [
+            "Imprimación al disolvente / goma laca",
+            "Bloqueo total",
+            "Solo si el pladur tiene manchas de humedad antigua, rotulador o cartón rasgado",
+            "Olor fuerte; requiere ventilación y rodillo resistente"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "aplicacion-imprimacion-y-acabado",
+      "heading": "Paso 3: Técnica de aplicación para un acabado Q4/Q5 impecable",
+      "level": 2,
+      "paragraphs": [
+        "Recorta primero ángulos de techo, esquinas y cajas de mecanismos con una brocha angular de cerdas sintéticas cargada con la imprimación. Inmediatamente después, cubre los paños con un rodillo de microfibra de 10–11 mm de pelo trabajando franjas verticales de 1 metro de ancho y manteniendo siempre el borde húmedo.",
+        "Cuando la imprimación esté seca (entre 2 y 4 horas según ventilación), pasa la mano suavemente por las juntas: si notas un ligero repelo de fibra levantada en el cartón, da una pasada rapidísima y sin apretar con una esponja abrasiva de grano P240. Ese micro-lijado de 5 minutos garantiza que las dos manos finales de pintura plástica queden tan lisas como una puerta lacada."
+      ],
+      "callout": {
+        "label": "Cuidado con el cartón rasgado o papel levantado",
+        "text": "Si al retirar cinta de carrocero o lijar demasiado has rasgado la capa marrón/gris superficial del cartón dejando ver el yeso interior, NO apliques pintura ni pasta al agua directamente: el papel seguirá hinchándose formando ampollas. Sella esa zona primero con imprimación al disolvente o goma laca, deja secar 1 hora y luego emplastece fino."
+      }
+    },
+    {
+      "id": "errores-frecuentes-en-pladur-nuevo",
+      "heading": "Errores típicos al pintar drywall por primera vez",
+      "level": 2,
+      "paragraphs": [
+        "Incluso usando buena pintura, cuatro descuidos habituales estropean el estreno de un tabique nuevo: pintar con la pasta de juntas aún húmeda por dentro (provoca ampollas y descascarillado en semanas), usar rodillos de espuma que crean burbujas, aplicar la segunda mano antes de respetar el tiempo de repintado (arrastrando la primera capa) o elegir pintura satinada/brillante en salones con grandes ventanales, donde cualquier mínima ondulación de la cinta de juntas se multiplica por diez.",
+        "Si buscas el resultado más elegante y tolerante con la luz natural lateral, elige siempre pintura plástica mate o extra-mate lavable (Clase 1 o 2) tras la mano de imprimación selladora."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Zinsser Bulls Eye 1-2-3 Imprimación Selladora al Agua",
+      "badge": "Sellador multiusos fiable",
+      "bestFor": "Sellar pladur/drywall nuevo, igualar porosidad de juntas y bloquear manchas leves antes de pintar",
+      "surfaceType": "Cartón yeso (pladur/drywall), masilla de juntas, yeso, madera y placas hidrófugas",
+      "coverage": "10–12 m²/L por mano (37–45 m² por galón de 3,785 L)",
+      "finishOrPower": "Imprimación acrílica estirenada al agua, blanca, bajo olor y secado rápido (1 h al tacto)",
+      "priceRange": "22 – 32 € (1 L) / 24 – 34 USD (1 galón / ~3,78 L según formato)",
+      "keySpecs": [
+        "Sella la diferencia de absorción entre la pasta de juntas y el cartón sin levantar fibras",
+        "Adherencia excelente incluso sobre placas verdes antihumedad de baños y cocinas",
+        "Repintable en solo 1–2 horas con cualquier pintura plástica, látex o esmalte al agua"
+      ],
+      "pros": [
+        "Elimina el riesgo de bandas verticales (flashing) al contraluz con una sola mano",
+        "Bloquea marcas de lápiz de obra, rozaduras y pequeñas manchas de humedad seca",
+        "Limpieza cómoda de rodillos y brochas con agua y jabón"
+      ],
+      "cons": [
+        "Más cara por litro que un fijador acrílico transparente básico o imprimación PVA",
+        "No sustituye a la goma laca si el cartón del pladur está muy rasgado o tiene humedad activa"
+      ],
+      "analysis": "Cuando pintas pladur o drywall nuevo por primera vez en una vivienda habitada, la Zinsser Bulls Eye 1-2-3 ofrece una tranquilidad enorme frente a los fijadores genéricos demasiado líquidos. Su resina acrílica blanca tiene cuerpo suficiente para crear una base opaca y uniforme desde la primera mano, reduciendo además el consumo de pintura de acabado (especialmente si vas a pintar en tonos intensos o blancos puros). Seca rápido, casi no huele y permite repintar en la misma mañana sin que las juntas chupen el brillo de la pintura final.",
+      "queryES": "Zinsser Bulls Eye 1-2-3 imprimacion",
+      "queryUS": "Zinsser Bulls Eye 1-2-3 Primer"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es obligatorio dar imprimación al pladur nuevo antes de pintar?",
+      "answer": "Sí, es totalmente recomendable si quieres un acabado uniforme sin marcas de juntas. Sin imprimación selladora, la pasta de juntas absorbe más agua y resina que el cartón de la placa, provocando diferencias de brillo y tono (efecto flashing) muy visibles al contraluz y obligando a dar más manos de pintura cara."
+    },
+    {
+      "question": "¿Cuánto tiempo hay que esperar para pintar pladur recién encintado?",
+      "answer": "Depende del tipo de pasta y de la humedad ambiental, pero como norma de obra hay que esperar entre 24 y 48 horas tras la última mano de pasta de juntas antes de lijar, y asegurarse de que la masilla esté completamente blanca y dura (sin zonas grisáceas húmedas en el centro) antes de aplicar la imprimación."
+    },
+    {
+      "question": "¿Se puede usar fijador acrílico transparente en lugar de imprimación blanca?",
+      "answer": "Sí, un fijador acrílico al agua de buena calidad regula bien la absorción de la pasta y el cartón. Sin embargo, la imprimación pigmentada blanca ofrece una ventaja extra: unifica el tono grisáceo de la placa con el blanco de las juntas, ayudando a que la pintura final cubra perfectamente en dos manos."
+    },
+    {
+      "question": "¿Qué rodillo es mejor para pintar pladur nuevo?",
+      "answer": "Para pladur nuevo completamente liso, lo ideal es un rodillo de microfibra de 10 a 11 mm de altura de pelo. Carga suficiente pintura para cubrir rápido sin dejar piel de naranja marcada ni marcas de rodillo en techos o paredes con luz lateral."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-antimoho-anticondensacion",
+    "mejores-impermeabilizantes-terrazas-caucho-liquido",
+    "zinsser-bin-imprimacion-goma-laca-analisis",
+    "kilz-original-imprimacion-manchas-analisis"
+  ]
+}

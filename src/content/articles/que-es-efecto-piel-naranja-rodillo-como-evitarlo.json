@@ -1,0 +1,174 @@
+{
+  "id": 158,
+  "slug": "que-es-efecto-piel-naranja-rodillo-como-evitarlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodillos-brochas-y-extensores",
+  "title": "Efecto Piel de Naranja al Pintar: Causas y Solución",
+  "metaDescription": "Cómo controlar el stipple excesivo en paredes lisas y puertas eligiendo pelo corto de microfibra/velour y evitando repasar pintura semi-seca.",
+  "primaryKeyword": "como evitar efecto piel de naranja al pintar",
+  "secondaryKeywords": [
+    "como evitar efecto piel de naranja al pintar paso a paso",
+    "como evitar efecto piel de naranja al pintar guia practica",
+    "consejos rodillos brochas y extensores"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1374,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Paredes lisas de yeso/pladur, puertas lacadas y muebles de madera",
+    "coveragePerLiter": "Dilución recomendada: 5–10 % en pinturas plásticas espesas (según ficha)",
+    "coatsRecommended": "Rodillo microfibra 5–8 mm (pared lisa) o velour/flocado 4 mm (lacado)",
+    "dryingTime": "Tiempo abierto útil (wet edge): 3–5 minutos antes de empezar a tirar",
+    "keyAlert": "Repasar un paño cuando la pintura ya ha empezado a secar arranca parcialmente la película y multiplica el punteado grueso"
+  },
+  "directAnswer": "El efecto piel de naranja (o stipple excesivo) es la textura granulada similar a la cáscara de un cítrico que queda al secar una pintura aplicada con rodillo. Se evita eligiendo un rodillo de pelo corto de microfibra (5–8 mm) o velour/flocado (4 mm), diluyendo la pintura al 5–10 % para mejorar su nivelación y evitando repasar zonas donde ya ha vencido el tiempo abierto de secado.",
+  "sections": [
+    {
+      "id": "que-es-el-stipple-y-piel-de-naranja",
+      "heading": "Qué es exactamente el efecto piel de naranja (stipple) al rodar",
+      "level": 2,
+      "paragraphs": [
+        "Todo rodillo deja una huella microscópica al separarse de la pared: cuando las fibras se despegan de la película húmeda, tiran ligeramente de la pintura formando pequeños picos y cráteres. Si la pintura tiene buena nivelación (reología equilibrada) y el pelo del rodillo es corto, esos picos se aplanan por gravedad y tensión superficial en pocos segundos.",
+        "El problema aparece cuando esos cráteres no llegan a cerrarse antes de que el agua o el disolvente se evapore. El resultado bajo luz rasante de una ventana o un foco LED es una pared o puerta llena de hoyuelos irregulares que imitan la piel de una naranja y atrapan más polvo con el tiempo."
+      ]
+    },
+    {
+      "id": "las-cuatro-causas-tecnicas",
+      "heading": "Las 4 causas reales que arruinan un acabado liso",
+      "level": 2,
+      "paragraphs": [
+        "En la práctica de obra, el efecto piel de naranja casi nunca es culpa de una sola variable, sino de la suma de varias decisiones rápidas:",
+        "1) Pelo demasiado largo: usar un rodillo de 15 o 18 mm (pensado para fachadas rugosas o gotelé fino) sobre pladur liso deposita demasiada carga y genera picos altos imposibles de nivelar. 2) Pintura sin diluir en días calurosos: una pintura muy viscosa se frena al salir del rodillo y seca antes de estirarse. 3) Repasar pintura semi-seca: volver atrás a corregir una marca tres minutos después arrastra una película medio gelificada. 4) Apretar el rodillo en seco: exprimir el rodillo contra la pared crea burbujas de aire que explotan dejando cráteres."
+      ],
+      "callout": {
+        "label": "La prueba de los 3 minutos",
+        "text": "Si al pasar el rodillo notas un sonido pegajoso (como cinta despegándose) o ves que la pintura empieza a perder brillo húmedo, detente de inmediato. Ese paño ya entró en secado inicial: espera a que cure las horas indicadas y corrige en la siguiente mano."
+      }
+    },
+    {
+      "id": "eleccion-del-rodillo-segun-superficie",
+      "heading": "Qué rodillo elegir para eliminar la textura en paredes y puertas",
+      "level": 2,
+      "paragraphs": [
+        "La longitud del pelo y el material de la funda determinan el grosor de la huella. En paredes interiores lisas (pladur encintado o yeso proyectado), el estándar de calidad actual es la microfibra tejida de 6 a 10 mm: retiene pintura suficiente para avanzar rápido sin dejar el punteado grueso de los rodillos antiguos de lana o antigoteo acrílico.",
+        "Para puertas, rodapiés/zócalos o muebles con esmalte al agua, la microfibra normal sigue siendo demasiado gruesa. Ahí necesitas rodillos de velour (pelo corto de lana/mohair de 4 mm) o espuma flocada de alta densidad, que dejan una superficie casi comparable a la pistola."
+      ],
+      "table": {
+        "caption": "Altura de pelo y material de rodillo recomendado para evitar piel de naranja",
+        "headers": [
+          "Superficie y pintura",
+          "Tipo de rodillo ideal",
+          "Altura de pelo",
+          "Riesgo de piel de naranja"
+        ],
+        "rows": [
+          [
+            "Pared lisa (pintura plástica mate)",
+            "Microfibra tejida antigoteo",
+            "6 - 9 mm",
+            "Muy bajo si se diluye al 5 %"
+          ],
+          [
+            "Pared lisa (pintura satinada/lavable)",
+            "Microfibra fina sin costuras",
+            "5 - 6 mm",
+            "Bajo (el satinado delata más)"
+          ],
+          [
+            "Puertas y muebles (esmalte al agua)",
+            "Velour o espuma flocada alta densidad",
+            "4 mm (o poro 0)",
+            "Mínimo; nivelación tipo laca"
+          ],
+          [
+            "Pared con gotelé fino o rugosa",
+            "Poliamida / Antigoteo estándar",
+            "12 - 18 mm",
+            "Innecesario evitar stipple en relieve"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-de-aplicacion-y-dilucion",
+      "heading": "Técnica de peinado final y dilución exacta para nivelar",
+      "level": 2,
+      "paragraphs": [
+        "Antes de mojar el rodillo en la cubeta, revisa la ficha técnica del fabricante. La mayoría de pinturas plásticas densas y esmaltes acrílicos admiten entre un 5 % y un 10 % de agua limpia en la primera y segunda mano (equivale a 200–400 ml por bote de 4 litros, o unos 190–380 ml por galón de 3,785 L). Ese pequeño ajuste rebaja la viscosidad lo justo para que los picos del rodillo se fundan en una lámina continua.",
+        "Al aplicar, divide la pared en franjas verticales de unos 80 cm de ancho. Carga el rodillo de forma uniforme en la rejilla (sin chorrear), extiende la pintura en forma de 'W' o pasadas cruzadas y termina cada franja con un peinado vertical suave de arriba abajo, sin apretar el mango, solapando ligeramente el borde húmedo de la franja anterior."
+      ],
+      "bullets": [
+        "Humedece ligeramente el rodillo nuevo con agua (o disolvente si es sintético) y escúrrelo bien antes de meterlo en pintura.",
+        "Cierra ventanas con corriente directa y apaga radiadores cercanos para no acelerar el secado superficial.",
+        "Si pintas puertas con esmalte al agua, añade un 3–5 % de retardador/acondicionador acrílico (como Floetrol) en verano."
+      ]
+    },
+    {
+      "id": "como-reparar-una-pared-con-piel-de-naranja",
+      "heading": "Cómo arreglar una pared o puerta que ya quedó con piel de naranja",
+      "level": 2,
+      "paragraphs": [
+        "Si la pintura ya está seca y notas demasiada textura bajo la luz del pasillo, no intentes taparla dando otra mano gruesa encima: solo copiarás y agravarás el relieve existente. Deja curar la pintura al menos 24 horas (48–72 horas en esmaltes para que no se embote la lija).",
+        "Pasa una lijadora orbital o taco manual con lija de grano 220–240 en movimientos circulares suaves hasta rebajar las crestas de los granos. Limpia todo el polvo con paño atrapapolvo o aspirador y aplica una mano final fina con rodillo de microfibra de 5–6 mm (o velour de 4 mm en puertas) con la pintura correctamente diluida."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Purdy White Dove Rodillo Pelo Corto (3/8\" / 9,5 mm o 1/4\" / 6 mm)",
+      "badge": "Referencia Profesional Anti-Stipple",
+      "bestFor": "Conseguir acabado ultralisado en paredes de pladur/yeso, techos y carpintería con pintura al agua o al aceite",
+      "surfaceType": "Paredes lisas, techos, puertas y tableros MDF",
+      "coverage": "Carga uniforme sin salpicaduras en formato de 23 cm (9\") o mini-rodillo 10 cm",
+      "finishOrPower": "Dralón tejido de alta densidad sin pelusa (6 mm / 9,5 mm)",
+      "priceRange": "10 - 18 EUR / USD",
+      "keySpecs": [
+        "Tejido Dralón de alta densidad diseñado para minimizar el stipple en acabados lisos",
+        "Fibra termofusionada que no suelta pelusa sobre la pintura húmeda",
+        "Compatible con pinturas látex/plásticas, satinadas y esmaltes acrílicos",
+        "Núcleo rígido resistente a disolventes y lavados repetidos"
+      ],
+      "pros": [
+        "Deja una textura mucho más fina y cerrada que los rodillos de microfibra genéricos de gran superficie",
+        "Libera la pintura de manera progresiva sin formar burbujas de aire al rodar",
+        "Se limpia con facilidad y mantiene la firmeza del pelo tras varias habitaciones"
+      ],
+      "cons": [
+        "Precio superior al de un recambio estándar de ferretería",
+        "En paredes con algo de relieve o picado fino, la versión de 6 mm obliga a recargar más a menudo"
+      ],
+      "analysis": "Cuando pasas de un rodillo genérico de pelo medio a un Purdy White Dove de pelo corto (1/4\" o 3/8\"), la diferencia en la nivelación de la pared se nota desde la primera franja. Su tejido de Dralón de alta densidad está pensado precisamente para evitar el efecto piel de naranja: absorbe la cantidad justa de pintura sin airearla en exceso y la deposita en una lámina continua que se estira sola antes de secar. Es especialmente valioso cuando aplicas pinturas satinadas, lavables o colores oscuros, donde cualquier cráter o marca de solape canta bajo la luz lateral de las ventanas.",
+      "queryES": "Purdy White Dove rodillo pintar",
+      "queryUS": "Purdy White Dove paint roller cover"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El rodillo de espuma quita completamente el efecto piel de naranja?",
+      "answer": "En superficies pequeñas como puertas o muebles con esmalte bien diluido, la espuma de poro fino o flocado deja un acabado muy liso, pero si se aprieta demasiado genera microburbujas al volver. En paredes grandes no se usa porque carga poca pintura y deja marcas de empalme; ahí manda la microfibra de 5–8 mm."
+    },
+    {
+      "question": "¿Influye la calidad de la pintura en la aparición de piel de naranja?",
+      "answer": "Muchísimo. Las pinturas profesionales de gama media-alta incorporan aditivos reológicos que frenan el descuelgue en reposo pero permiten que la pintura fluya y se nivele justo después de pasar el rodillo. Las pinturas muy baratas con exceso de cargas minerales tienden a secar rugosas."
+    },
+    {
+      "question": "¿Cuántas veces se puede peinar una franja recién pintada?",
+      "answer": "Solo una vez, justo tras extender la pintura de esa franja (dentro de los primeros 60–90 segundos). Haz una pasada vertical suave de techo a suelo sin presionar el rodillo para alinear la textura y pasa inmediatamente a la franja siguiente sin volver atrás."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rodillos-antigoteo-paredes-techos",
+    "mejores-brochas-profesionales-recorte-lacado",
+    "loutil-parfait-parfaitliss-kit-alisado-analisis",
+    "wagner-handiroll-550-rodillo-deposito-analisis"
+  ]
+}

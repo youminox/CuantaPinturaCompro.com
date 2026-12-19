@@ -1,0 +1,178 @@
+{
+  "id": 118,
+  "slug": "blanco-puro-blanco-roto-tiza-calido-como-elegir",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pinturas-interior-y-exterior",
+  "title": "Blanco Puro, Roto, Tiza o Cálido: Cuál Elegir en Casa",
+  "metaDescription": "Subtonos ocultos del blanco según orientación norte/sur y color del suelo de madera o gres para evitar el efecto frío de hospital.",
+  "primaryKeyword": "diferencia blanco puro blanco roto blanco calido",
+  "secondaryKeywords": [
+    "diferencia blanco puro blanco roto blanco calido paso a paso",
+    "diferencia blanco puro blanco roto blanco calido guia practica",
+    "consejos pinturas interior y exterior"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1365,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Paredes interiores de yeso, pladur/drywall, techos y carpintería",
+    "coveragePerLiter": "10–12 m²/L por mano (38–45 m²/galón de 3,785 L) en blancos de alta cubrición",
+    "coatsRecommended": "2 manos en cambio entre blancos; 3 manos si vienes de color intenso",
+    "dryingTime": "4–6 horas entre manos; valoración real del tono tras 24 h seco",
+    "keyAlert": "Un blanco puro (LRV >90) en habitaciones orientadas al norte suele verse grisáceo o azulado: elige blanco roto o cálido si entra poca luz directa"
+  },
+  "directAnswer": "El blanco puro (LRV 90–95) carece de matices y refleja máxima luz, pero puede resultar frío en estancias sombrías; el blanco tiza añade un subtono gris o piedra muy neutro; el blanco roto rebaja el brillo con una gota de beige o gris suave; y el blanco cálido incorpora subtono crema o amarillo tenue para dar confort en habitaciones al norte.",
+  "sections": [
+    {
+      "id": "subtonos-ocultos-del-blanco",
+      "heading": "El secreto de los subtonos: por qué ningún blanco es neutro del todo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando miras una carta de colores en la tienda bajo tubos LED de ferretería, diez botes distintos parecen exactamente iguales. Sin embargo, al aplicarlos sobre veinte metros cuadrados de pared en casa, cada blanco revela el pigmento oculto que el fabricante usó para fabricarlo.",
+        "El blanco puro (cercano al RAL 9003 o 9016) lleva dióxido de titanio casi sin teñir, o incluso un toque microscópico de azul óptico para parecer más luminoso. El blanco tiza rebaja esa estridencia con un punto de negro o gris mineral, logrando un efecto empolvado muy limpio. Por su parte, el blanco roto (similar al clásico RAL 9010) y el blanco cálido incorporan gotas de ocre, amarillo óxido o siena, lo que suaviza las sombras en las esquinas."
+      ],
+      "callout": {
+        "label": "Regla de contraste con puertas y rodapiés",
+        "text": "Si tus puertas y rodapiés/zócalos son blanco puro lacado (RAL 9016 o 9003), pintar la pared en blanco roto o blanco tiza crea un marco arquitectónico precioso. Si pintas pared y puerta en dos blancos casi iguales pero con subtono opuesto (uno azulado y otro crema), uno de los dos parecerá sucio."
+      }
+    },
+    {
+      "id": "tabla-comparativa-blancos",
+      "heading": "Comparativa técnica: LRV, subtono y uso ideal de cada blanco",
+      "level": 2,
+      "paragraphs": [
+        "Además del subtono, en pintura profesional se usa el LRV (Light Reflectance Value o Índice de Reflectancia de Luz), que mide del 0 al 100 cuánta luz devuelve la pared. Los blancos se mueven entre 78 y 95."
+      ],
+      "table": {
+        "caption": "Diferencias prácticas entre blanco puro, tiza, roto y cálido",
+        "headers": [
+          "Tipo de blanco",
+          "LRV aprox.",
+          "Subtono oculto",
+          "Orientación ideal",
+          "Sensación en la estancia"
+        ],
+        "rows": [
+          [
+            "Blanco puro (RAL 9003 / 9016)",
+            "90 – 95",
+            "Ninguno o azul muy leve",
+            "Sur / Este con sol abundante",
+            "Máxima amplitud, estilo galería o minimalista"
+          ],
+          [
+            "Blanco tiza (Chalk / Mineral)",
+            "83 – 87",
+            "Gris piedra o topo muy suave",
+            "Sur / Oeste o espacios modernos",
+            "Sereno, mate natural, sin reflejos duros"
+          ],
+          [
+            "Blanco roto (RAL 9010)",
+            "82 – 86",
+            "Crema tenue o gris cálido",
+            "Cualquier orientación (comodín)",
+            "Acogedor y atemporal, disimula roces"
+          ],
+          [
+            "Blanco cálido (Lino / Marfil suave)",
+            "78 – 83",
+            "Ocre, arena o amarillo suave",
+            "Norte o pisos interiores oscuros",
+            "Compensa la luz fría y evita efecto hospital"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "elegir-segun-orientacion-solar",
+      "heading": "Cómo manda la orientación Norte, Sur, Este u Oeste",
+      "level": 2,
+      "paragraphs": [
+        "La luz natural no tiene la misma temperatura en toda la vivienda. Las habitaciones orientadas al norte reciben luz difusa del cielo con dominante azulada durante todo el día. Si aplicas ahí un blanco puro de LRV 93, las paredes devuelven ese matiz azul y la estancia se percibe fría, plana y algo clínica. En orientación norte conviene ir directo a un blanco cálido o un blanco roto cremoso.",
+        "En cambio, las estancias orientadas al sur o al oeste reciben sol directo cálido y dorado buena parte de la tarde. Si usas un blanco demasiado amarillento al oeste, a las cinco de la tarde la habitación puede verse mantecosa o envejecida. Ahí funcionan de maravilla el blanco puro y el blanco tiza, porque la propia luz solar les aporta calidez sin pasarse."
+      ]
+    },
+    {
+      "id": "combinar-con-suelo-y-techos",
+      "heading": "El suelo y el techo: los dos elementos que deciden por ti",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir la cubeta, mira hacia abajo. Un suelo de tarima en roble miel o madera rojiza refleja tonos cálidos hacia la parte baja de la pared: un blanco roto o un blanco tiza neutro equilibran esa calidez sin chocar. Si tienes gres porcelánico gris, microcemento o mármol blanco veteado, el blanco puro o el blanco tiza mantienen la coherencia fría-neutra del conjunto.",
+        "Respecto al techo, la regla clásica de pintor sigue vigente: usa blanco puro mate en el techo incluso cuando las paredes vayan en blanco roto o cálido. Al ser el plano menos iluminado de forma directa, el techo siempre parece un punto más oscuro que la pared; pintarlo en blanco puro mate compensa la sombra y eleva visualmente la altura."
+      ],
+      "bullets": [
+        "Suelo de madera cálida + luz norte: blanco roto o blanco cálido.",
+        "Suelo gris o cemento + ventanales al sur: blanco puro o blanco tiza.",
+        "Paredes de pladur/drywall con luz rasante: exige acabado mate profundo (<5 % brillo) para disimular juntas."
+      ]
+    },
+    {
+      "id": "prueba-del-carton-antes-de-comprar",
+      "heading": "La prueba del cartón que evita repintar un salón entero",
+      "level": 2,
+      "paragraphs": [
+        "Nunca decidas el blanco mirando un muestrario de papel de tres centímetros. Compra un bote de muestra de 250 ml (o dos tonos cercanos) y pinta dos trozos de cartón o pladur de al menos 40 × 40 cm con dos manos completas.",
+        "Apoya un cartón en la pared que recibe luz directa de la ventana y otro en la esquina más sombría junto al rodapié o zócalo. Obsérvalos a las diez de la mañana, a media tarde y de noche con las lámparas encendidas (bombillas cálidas de 2700 K frente a neutras de 4000 K cambian por completo un blanco tiza). Ese cuarto de hora de prueba te ahorra gastar otros 60 euros en pintura y un fin de semana de rodillo."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Bruguer Ultra Resist Blanco Mate Lavable (4 L)",
+      "badge": "Blanco neutro lavable",
+      "bestFor": "Pintar paredes interiores de salones, dormitorios y pasillos con máxima resistencia a manchas y roces",
+      "surfaceType": "Yeso, pladur/drywall, cemento y pintura plástica antigua bien adherida",
+      "coverage": "10–12 m²/L por mano (40–48 m² por envase de 4 L; aprox. 38–45 m² por galón)",
+      "finishOrPower": "Pintura plástica acrílica mate profunda · Tecnología hidrofóbica antimanchas",
+      "priceRange": "28 € – 38 €",
+      "keySpecs": [
+        "Acabado mate puro que disimula imperfecciones del yeso sin reflejos molestos",
+        "Repelente de líquidos y manchas cotidianas (café, roces de sillas, huellas)",
+        "Excelente cubrición a 2 manos con bajo nivel de salpicadura en rodillo",
+        "Certificado de bajas emisiones VOC para pintar interiores habitados"
+      ],
+      "pros": [
+        "Mantiene un blanco limpio y equilibrado sin tirar a azul frío ni a crema amarillento",
+        "Permite limpiar con paño húmedo y jabón neutro sin sacar brillos ni levantar la pintura",
+        "Rinde muy cerca de los 11 m²/L reales cuando el soporte está bien imprimado"
+      ],
+      "cons": [
+        "Si buscas un blanco roto cremoso o tiza marcado, tendrás que ir a carta tintométrica o gama Colores del Mundo",
+        "Precio por litro superior al de las pinturas plásticas económicas de obra"
+      ],
+      "analysis": "Cuando ya tienes claro qué tipo de blanco necesitas en casa, el siguiente filtro es que el acabado mate no se marque al primer roce en el pasillo o detrás de las sillas. Bruguer Ultra Resist en Blanco Mate destaca precisamente porque ofrece un blanco luminoso muy neutro —ideal como base pura o combinada con carpintería blanca— junto a una resina lavable de clase 1 que repele líquidos antes de que penetren en el poro. Para salones muy soleados o techos y paredes de pladur donde la luz rasante delata cualquier parche, su mate profundo uniforma el paño sin brillos.",
+      "queryES": "bruguer ultra resist blanco mate 4l",
+      "queryUS": "matte washable interior white wall paint gallon"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre blanco roto y blanco tiza?",
+      "answer": "El blanco roto incorpora un subtono cálido suave (crema, beige o amarillo muy tenue) que aporta calidez tradicional y suaviza estancias frías. El blanco tiza, en cambio, lleva un matiz mineral grisáceo o piedra muy sutil que apaga el brillo excesivo del blanco puro manteniendo una estética moderna y neutra."
+    },
+    {
+      "question": "¿Qué blanco queda mejor con puertas blancas lacadas?",
+      "answer": "La mayoría de puertas lacadas de fábrica vienen en blanco puro (RAL 9016) o blanco tráfico (RAL 9003). Para que las paredes no compitan ni parezcan sucias al lado, elige el mismo blanco exacto para todo o da un paso claro hacia un blanco roto o blanco tiza suave que contraste de forma intencionada con el marco."
+    },
+    {
+      "question": "¿Qué blanco da más luz a un piso oscuro o interior?",
+      "answer": "Aunque sobre el papel el blanco puro tiene el LRV más alto (90–95), en pisos con poca luz natural tiende a verse gris o azulado. Un blanco cálido luminoso o un blanco roto claro (LRV 84–86) refleja casi la misma cantidad de luz pero devuelve un tono agradable y acogedor sin sensación de frialdad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-blancas-lavables-interior",
+    "mejores-pinturas-fachadas-exteriores-impermeables",
+    "mejores-pinturas-azulejos-bano-cocina",
+    "v33-renovacion-azulejos-analisis-opiniones"
+  ]
+}

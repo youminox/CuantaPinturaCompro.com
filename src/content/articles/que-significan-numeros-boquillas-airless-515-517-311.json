@@ -1,0 +1,184 @@
+{
+  "id": 108,
+  "slug": "que-significan-numeros-boquillas-airless-515-517-311",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pistolas-de-pintar-y-equipos-airless",
+  "title": "Significado de los Números de Boquillas Airless (Tabla)",
+  "metaDescription": "Cómo leer los 3 dígitos (ángulo de abanico en cm y orificio en milésimas de pulgada) para elegir la boquilla exacta para lacas, paredes o fachadas.",
+  "primaryKeyword": "tabla numeros boquillas airless 515 517 311",
+  "secondaryKeywords": [
+    "tabla numeros boquillas airless 515 517 311 paso a paso",
+    "tabla numeros boquillas airless 515 517 311 guia practica",
+    "consejos pistolas de pintar y equipos airless"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1376,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Equipos airless (Graco, Wagner, Titan, Einhell) para lacas, plástica y fachadas",
+    "coveragePerLiter": "Abanico de 10 cm a 30 cm según primer dígito (a 30 cm de distancia)",
+    "coatsRecommended": "Malla de filtro: 100 mesh (lacas 311) | 60 mesh (paredes 515/517)",
+    "dryingTime": "Presión óptima: 90-130 bar en baja presión (LP/HEA) | 150-180 bar estándar",
+    "keyAlert": "Una boquilla mayor a la que soporta tu bomba provoca colas en los bordes y falta de atomización"
+  },
+  "directAnswer": "En una boquilla airless de tres dígitos, el primer número multiplicado por 5 indica el ancho aproximado del abanico en centímetros a 30 cm de la pared (o por 2 en pulgadas), y los dos últimos dígitos expresan el diámetro del orificio en milésimas de pulgada. Así, una 517 proyecta un abanico de 25 cm con un paso de 0,017 pulgadas.",
+  "products": [
+    {
+      "name": "Boquilla Airless Graco RAC X LP 517 (Baja Presión)",
+      "badge": "Estándar en Paredes",
+      "bestFor": "Aplicar pintura plástica mate o satinada en paredes y techos interiores con mínima niebla",
+      "keySpecs": [
+        "Código 517: abanico de 25 cm (10 pulgadas) y orificio de 0,017 pulgadas (0,43 mm)",
+        "Tecnología SmartTip de baja presión: atomiza hasta un 50 % por debajo de boquillas estándar",
+        "Diseño reversible SwitchTip para desatascar impurezas girando 180 grados",
+        "Compatible con portaboquillas RAC X azul de Graco"
+      ],
+      "pros": [
+        "Reduce drásticamente el overspray (niebla flotante) dentro de viviendas",
+        "Exige menos presión al pistón, alargando la vida de juntas y empaquetaduras",
+        "Bordes de abanico suaves que facilitan el solape al 50 % sin marcas"
+      ],
+      "cons": [
+        "Precio superior a las boquillas genéricas estándar",
+        "Solo encaja en portaboquillas RAC X (no compatible directo con Wagner HEA sin adaptador)"
+      ],
+      "analysis": "La medida 517 es la más vendida para pintura plástica de interior, y en su versión de baja presión LP (equivalente al concepto HEA en Wagner) marca una diferencia enorme para el pintor. Al lograr una atomización fina a 100–120 bar en lugar de 170 bar, el rebote contra el pladur disminuye de forma visible y ahorras pintura en cada habitación. Si tu máquina airless tiene un caudal mínimo de 1,1 a 1,4 litros/minuto, la 517 es tu boquilla de batalla diaria.",
+      "queryES": "boquilla Graco RAC X LP 517",
+      "queryUS": "Graco RAC X LP 517 SwitchTip"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-para-leer-cualquier-boquilla-airless",
+      "heading": "La regla matemática de los 3 dígitos: abanico y orificio",
+      "level": 2,
+      "paragraphs": [
+        "Todas las marcas profesionales de airless (Graco, Wagner, Titan, Airlessco) utilizan la misma nomenclatura numérica internacional de tres cifras grabada en el asa plástica de la boquilla. No importa el color del soporte: si entiendes el código, sabes al instante cuánta pintura va a salir y qué ancho va a cubrir.",
+        "El primer dígito determina el ángulo de apertura. Multiplicándolo por 2 obtienes el ancho del abanico en pulgadas cuando sostienes la pistola perpendicular a 30 cm (12 pulgadas) de la pared. Para pasarlo a centímetros de forma rápida en obra, multiplica ese primer dígito por 5: una boquilla 3xx abre unos 15 cm, una 4xx abre 20 cm, una 5xx abre 25 cm y una 6xx llega a 30 cm.",
+        "Los dos últimos dígitos marcan el tamaño del orificio de carburo de tungsteno en milésimas de pulgada. Una terminación x11 equivale a 0,011 pulgadas (0,28 mm), ideal para barnices o lacas muy fluidas; una x15 equivale a 0,015 pulgadas (0,38 mm); y una x17 sube a 0,017 pulgadas (0,43 mm), perfecta para látex o pintura plástica de pared."
+      ]
+    },
+    {
+      "id": "tabla-equivalencias-boquillas-airless-515-517-311",
+      "heading": "Tabla completa de boquillas airless: de la 210 a la 621",
+      "level": 2,
+      "paragraphs": [
+        "En la práctica diaria de obra, el 90 % de los trabajos domésticos y profesionales se resuelven con cinco o seis referencias concretas. En esta tabla tienes el desglose técnico con el caudal mínimo aproximado que necesita tu máquina para atomizar sin escupir gotas:"
+      ],
+      "table": {
+        "caption": "Tabla técnica de boquillas airless: medidas, pintura compatible y filtro de pistola",
+        "headers": [
+          "Boquilla",
+          "Ancho abanico (a 30 cm)",
+          "Orificio (pulg. / mm)",
+          "Pintura recomendada",
+          "Filtro pistola"
+        ],
+        "rows": [
+          [
+            "210 / 212",
+            "10 cm",
+            "0,010\"-0,012\" (0,25-0,30 mm)",
+            "Barnices, lasures, tintes y rejas estrechas",
+            "100 - 200 mesh (rojo)"
+          ],
+          [
+            "311 / 313",
+            "15 cm",
+            "0,011\"-0,013\" (0,28-0,33 mm)",
+            "Lacas, esmaltes al agua, puertas y rodapiés",
+            "100 mesh (amarillo/rojo)"
+          ],
+          [
+            "415",
+            "20 cm",
+            "0,015\" (0,38 mm)",
+            "Pintura plástica fluida, techos pequeños, pasillos",
+            "60 mesh (blanco)"
+          ],
+          [
+            "515",
+            "25 cm",
+            "0,015\" (0,38 mm)",
+            "Pintura plástica interior diluida e imprimaciones",
+            "60 mesh (blanco)"
+          ],
+          [
+            "517",
+            "25 cm",
+            "0,017\" (0,43 mm)",
+            "Pintura plástica mate/satinada estándar en paredes",
+            "60 mesh (blanco)"
+          ],
+          [
+            "519 / 621",
+            "25 - 30 cm",
+            "0,019\"-0,021\" (0,48-0,53 mm)",
+            "Revestimientos de fachada, elastómeros y grandes naves",
+            "30 - 60 mesh (verde/blanco)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "comparativa-practica-311-vs-515-vs-517",
+      "heading": "311 vs. 515 vs. 517: cuál montar en cada fase de la reforma",
+      "level": 2,
+      "paragraphs": [
+        "La boquilla 311 es la reina de la carpintería. Su abanico estrecho de 15 cm evita desperdiciar laca cara alrededor de marcos de puertas, zócalos o muebles de cocina, mientras que su orificio fino de 0,011 pulgadas rompe el esmalte en microgotas muy finas para dejar un acabado liso tipo pistola de aire comprimido.",
+        "Cuando pasas a paredes de yeso o pladur, la duda habitual está entre la 515 y la 517. Ambas proyectan el mismo ancho de 25 cm, pero la 517 deja pasar un 28 % más de caudal de pintura (porque el área del círculo crece al cuadrado del diámetro). Si tu equipo airless es compacto (caudal máximo de 0,9 a 1,1 L/min, como equipos de entrada domésticos), la 515 suele mantener mejor la presión estable si diluyes un 5–10 % la pintura. Si tienes una bomba de gama media o profesional (1,3 L/min o superior), la 517 te permite tirar pintura plástica densa casi sin diluir y cubrir mucho más rápido."
+      ],
+      "callout": {
+        "label": "Regla de compatibilidad con la bomba",
+        "text": "Antes de comprar una boquilla 519 o 621, consulta en el manual de tu máquina airless el 'tamaño máximo de boquilla' (Max Tip Size). Si montas una 519 en un equipo limitado a 0,017\", la presión caerá en picado y verás dos rayas gruesas en los extremos del abanico llamadas colas o dedos."
+      }
+    },
+    {
+      "id": "como-saber-cuando-una-boquilla-esta-desgastada",
+      "heading": "Desgaste de boquillas: cuándo tirarla aunque parezca intacta",
+      "level": 2,
+      "paragraphs": [
+        "Las pinturas plásticas cargadas con dióxido de titanio, carbonato cálcico y sílice actúan como papel de lija líquido pasando a más de 100 bar por un agujero de décimas de milímetro. Con el uso, el orificio ovalado de carburo se redondea y se agranda.",
+        "Una boquilla 515 desgastada puede convertirse físicamente en una 319 sin que el número exterior cambie: el orificio crece (sale mucha más pintura en el centro) y el abanico se encoge (de 25 cm baja a 15 cm). El síntoma en la pared es inconfundible: necesitas dar más pasadas, gastas hasta un 25 % más de pintura por metro cuadrado y aparecen chorretones en el centro del abanico. En pintura plástica estándar, una boquilla suele rendir entre 150 y 250 litros antes de perder geometría."
+      ]
+    },
+    {
+      "id": "filtros-y-limpieza-para-evitar-atascos",
+      "heading": "Relación directa entre boquilla, filtro de pistola y colado",
+      "level": 2,
+      "paragraphs": [
+        "Montar una boquilla 311 con un filtro blanco grueso de 60 mesh es receta segura de atasco cada cinco minutos, porque las partículas de piel seca que pasan por la malla de 60 quedan atrapadas en el orificio de 0,011 pulgadas. Usa siempre filtro de 100 mesh (amarillo o rojo) para boquillas x11–x13 y filtro de 60 mesh para x15–x17.",
+        "Además, cuela siempre la pintura con un tamiz cónico o media de nailon si abres una cubeta empezada anteriormente. Si sufres un atasco en mitad de la pared, suelta el gatillo, gira la flecha de la boquilla 180 grados hacia atrás, dispara un segundo sobre un cartón de desecho para expulsar el grumo y vuelve a girarla hacia delante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar una boquilla Graco en una máquina airless Wagner o viceversa?",
+      "answer": "Sí, pero respetando el sistema de portaboquillas. La rosca de la mayoría de pistolas estándar es 7/8 de pulgada, por lo que puedes enroscar un portaboquillas Graco RAC X en una pistola Wagner (o al revés) y usar sus boquillas correspondientes. Lo que no debes hacer es mezclar una boquilla de una marca dentro del portaboquillas de otra si cambia el diámetro del vástago o la junta."
+    },
+    {
+      "question": "¿Qué boquilla airless necesito para pintar un techo de gotelé?",
+      "answer": "Para gotelé o superficies muy rugosas en interior, la 517 suele ser la más equilibrada si tu bomba la soporta, porque aporta suficiente caudal para rellenar el relieve sin diluir en exceso. Si trabajas en un pasillo estrecho con gotelé, puedes bajar a una 417 para no manchar las paredes laterales."
+    },
+    {
+      "question": "¿A qué distancia de la pared debo mantener la pistola para que el abanico mida lo que dice el número?",
+      "answer": "La referencia estándar es de 30 centímetros (12 pulgadas) en perpendicular respecto a la superficie. Si acercas la pistola a 15 cm, el abanico se reducirá a la mitad y sobrecargarás la película provocando descuelgues; si te alejas a 45 cm, la pintura llegará seca en polvo y perderás adherencia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pistolas-de-pintar-electricas",
+    "mejores-maquinas-pintar-airless",
+    "bosch-pfs-5000-e-opiniones-analisis",
+    "wagner-control-pro-250-m-analisis"
+  ]
+}

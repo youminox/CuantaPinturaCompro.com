@@ -1,0 +1,173 @@
+{
+  "id": 252,
+  "slug": "como-pintar-techos-pistola-electrica-tubo-pescador",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pistolas-de-pintar-y-equipos-airless",
+  "title": "Cómo Pintar Techos con Pistola Sin Perder Succión",
+  "metaDescription": "Orientación correcta del tubo de aspiración curvo hacia atrás, depósitos ConstantFeed o lanzas extensibles para pintar sin salpicarte.",
+  "primaryKeyword": "como pintar techos con pistola electrica",
+  "secondaryKeywords": [
+    "como pintar techos con pistola electrica paso a paso",
+    "como pintar techos con pistola electrica guia practica",
+    "consejos pistolas de pintar y equipos airless"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1456,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Techos de yeso, pladur (drywall) o escayola",
+    "coveragePerLiter": "7–9 m²/L por mano pulverizada (incluye merma de niebla)",
+    "coatsRecommended": "2 manos cruzadas al 50 % de solape",
+    "dryingTime": "2–4 horas entre manos (pintura plástica mate)",
+    "keyAlert": "Orienta el tubo pescador curvo hacia atrás al apuntar arriba; si apunta adelante, aspirará aire con el depósito aún medio lleno."
+  },
+  "directAnswer": "Para pintar techos con pistola eléctrica HVLP sin perder succión, gira el tubo pescador curvo interior de modo que apunte hacia la empuñadura (hacia atrás). Así, al inclinar la pistola 60–80 grados hacia arriba, la pintura cae hacia la parte trasera del vaso y el tubo permanece sumergido. Además, diluye la pintura plástica un 10–15 % y mantén el depósito siempre por encima de un tercio de su capacidad.",
+  "sections": [
+    {
+      "id": "fisica-del-tubo-pescador-inclinacion",
+      "heading": "Por qué la pistola escupe y pierde succión al apuntar al techo",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las pistolas eléctricas de copa inferior (HVLP o turbinas portátiles) funcionan por sobrepresión en el depósito: el aire de la turbina presuriza ligeramente el vaso y empuja la pintura hacia arriba por un tubo plástico llamado tubo pescador o tubo de aspiración.",
+        "Cuando pintas paredes en vertical, la pintura queda nivelada en el fondo y el tubo sumergido. Pero en cuanto inclinas la pistola 70 u 80 grados para atacar un techo, el líquido se desplaza por gravedad hacia el lado de la empuñadura. Si el tubo curvo sigue mirando hacia la boquilla delantera —que es como viene orientado para pintar suelos o mesas hacia abajo—, la punta queda al aire en cuanto consumes apenas el 25 % del bote.",
+        "El resultado es inmediato: la boquilla empieza a escupir goterones gruesos mezclados con ráfagas de aire, dejando manchas irregulares en el techo que luego cuesta igualar incluso pasando un rodillo."
+      ],
+      "table": {
+        "caption": "Orientación correcta del tubo pescador según la dirección de trabajo",
+        "headers": [
+          "Superficie a pintar",
+          "Inclinación de la pistola",
+          "Dirección de la curva del tubo",
+          "Nivel mínimo recomendado en vaso"
+        ],
+        "rows": [
+          [
+            "Paredes verticales",
+            "0° a 15°",
+            "Hacia abajo / indiferente",
+            "15–20 % del depósito"
+          ],
+          [
+            "Techos y bajocubiertas",
+            "45° a 85° hacia arriba",
+            "Hacia atrás (hacia el gatillo)",
+            "35 % del depósito (o usar prolongador)"
+          ],
+          [
+            "Suelos, mesas y rodapiés",
+            "45° a 80° hacia abajo",
+            "Hacia delante (hacia la boquilla)",
+            "30 % del depósito"
+          ],
+          [
+            "Molduras y cornisas altas",
+            "30° a 60° hacia arriba",
+            "Hacia atrás + abanico horizontal",
+            "35 % del depósito"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "soluciones-mecanicas-depositos-presurizados-y-lanzas",
+      "heading": "Más allá del tubo curvo: depósitos flexibles y lanzas extensibles",
+      "level": 2,
+      "paragraphs": [
+        "Girar el tubo pescador resuelve el problema en el 80 % de los techos domésticos, pero sigue teniendo una limitación física: cuando queda poca pintura, siempre entra aire. Si vas a pintar techos de salones grandes o pasillos enteros, conviene conocer tres recursos técnicos que eliminan el problema de raíz.",
+        "El primero son los depósitos presurizados con bolsa interior o sistema sin aire en copa, como el sistema Bosch ConstantFeed o las copas desechables colapsables tipo PPS. Al no entrar aire en la cámara de pintura, puedes disparar completamente boca arriba y agotar hasta la última gota sin tirones.",
+        "El segundo recurso es acoplar una lanza de extensión o prolongador angular (muy habitual en gamas Wagner Click&Paint o en pistolas airless). La lanza mantiene el depósito o el cuerpo de la pistola en posición casi horizontal en tus manos mientras solo la boquilla gira 45° hacia el techo. Además de no perder succión, evita la fatiga en hombros y cuello y te aleja de la nube de pulverización que cae por gravedad."
+      ],
+      "callout": {
+        "label": "Regla de obra",
+        "text": "Si tu pistola no admite lanza ni bolsa colapsable, no intentes agotar el vaso en el techo: cuando notes el primer cambio de sonido en la boquilla, rellena hasta el 80 % o pasa a pintar la parte alta de las paredes con ese resto."
+      }
+    },
+    {
+      "id": "viscosidad-abanico-y-distancia-al-techo",
+      "heading": "Ajuste de viscosidad, abanico y pasada sin salpicaduras",
+      "level": 2,
+      "paragraphs": [
+        "En un techo la gravedad juega en contra de la atomización. Si dejas la pintura demasiado espesa, la turbina HVLP no logra romperla en microgotas finas y acaba proyectando piel de naranja o gotas pesadas que descuelgan.",
+        "Comprueba siempre la viscosidad con la copa DIN incluida con la máquina. Para pintura plástica mate de techo, una dilución de entre el 10 % y el 15 % con agua limpia suele situar el vaciado entre 22 y 28 segundos (según la potencia de la turbina). Haz una prueba rápida sobre un cartón grande apoyado en la pared antes de mirar arriba.",
+        "Configura el cabezal en abanico plano (posición horizontal o vertical según el sentido en que desplaces el brazo, siempre perpendicular al movimiento) y abre el caudal de pintura al 60–70 % para no encharcar el yeso o el pladur. Mantén una distancia constante de 20 a 25 cm respecto al techo y muévete con el cuerpo entero sobre un andamio bajo o borriqueta ancha, evitando girar la muñeca en arco al final de cada pasada."
+      ],
+      "bullets": [
+        "Aplica la primera mano siguiendo la línea paralela a la ventana principal y la segunda mano perpendicular a la primera para borrar cualquier marca de solape.",
+        "Solapa cada franja un 50 % sobre la anterior mientras el borde sigue húmedo.",
+        "Cubre lámparas, paredes (si no las vas a repintar) y suelo con plástico fino electrostático: la niebla HVLP en techos cae en vertical sobre toda la estancia."
+      ]
+    },
+    {
+      "id": "errores-tipicos-que-arruinan-un-techo-con-pistola",
+      "heading": "Cuatro fallos habituales al pulverizar techos y cómo corregirlos",
+      "level": 2,
+      "paragraphs": [
+        "El fallo número uno es olvidarse de proteger la junta de goma de la tapa del vaso. Si queda pintura seca en la rosca o falta la junta tórica, la presión de la turbina escapa por los lados y la pintura deja de subir por el tubo pescador aunque esté bien orientado.",
+        "El segundo error es pintar con la pistola demasiado pegada al techo (a menos de 15 cm). El chorro de aire rebota contra el yeso y pulveriza pintura fresca directamente hacia tu cara y tus gafas, además de crear cercos húmedos que tardan más en secar y dejan brillos desiguales.",
+        "Por último, limpia la boquilla cada 15 o 20 minutos con un trapo húmedo. En techos, las pequeñas gotas que se acumulan en la punta del capuchón de aire acaban saliendo disparadas en forma de pegote blanco sobre la mano recién aplicada."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Wagner W 590 Flexio (con accesorio prolongador opcional o boquilla Wall Extra I-Spray)",
+      "badge": "Más versátil en techos",
+      "bestFor": "Pintar techos y paredes de habitaciones completas con pintura plástica diluida al 10 %",
+      "surfaceType": "Techos de yeso, escayola, pladur y gotelé fino",
+      "coverage": "15 m² en unos 10 minutos de pulverización continua",
+      "finishOrPower": "Turbina X-Boost de 630 W + depósito de 1.300 ml para pared/techo",
+      "priceRange": "125 € – 155 €",
+      "keySpecs": [
+        "Cabezal Wall Extra I-Spray con tubo de aspiración orientable hacia atrás",
+        "Compatible con lanza de extensión Wagner de 60 cm (Click&Paint) para techos altos",
+        "Regulación continua de caudal directamente en la empuñadura",
+        "Incluye segundo cabezal de 800 ml para esmaltes y barnices en carpintería"
+      ],
+      "pros": [
+        "Potencia suficiente para atomizar pintura plástica mate de techo con apenas un 10 % de agua",
+        "El vaso de 1.300 ml reduce las paradas a mitad de techo respecto a copas de 800 ml",
+        "El sistema Click&Paint permite girar el cuerpo o montar lanza en segundos sin herramientas"
+      ],
+      "cons": [
+        "El peso con el vaso de 1.300 ml lleno supera los 2,2 kg; cansa el antebrazo en sesiones largas",
+        "La lanza de extensión para techos se vende por separado en la mayoría de kits estándar"
+      ],
+      "analysis": "Para pintar techos sin perder succión, la Wagner W 590 Flexio destaca frente a modelos básicos de 400 W porque su turbina de 630 W mantiene la presión estable incluso con el tubo pescador girado hacia atrás y pintura plástica ligeramente espesa. Si además le sumas la extensión Click&Paint en viviendas con techos de 2,70 m o más, trabajas casi desde el suelo sin inclinar el vaso.",
+      "queryES": "Wagner W 590 Flexio pistola pintar electrica",
+      "queryUS": "Wagner Flexio 590 paint sprayer HVLP"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede pintar un techo con pistola eléctrica sin diluir la pintura?",
+      "answer": "Salvo en pinturas formuladas expresamente como 'listas al uso para pistola' o usando equipos airless de alta presión, en una pistola eléctrica HVLP tendrás que diluir la pintura plástica convencional entre un 10 % y un 15 % con agua para que atomice fino y no salpique."
+    },
+    {
+      "question": "¿Qué hago si el tubo de mi pistola es recto y no tiene curva?",
+      "answer": "Si el tubo es rígido y completamente recto, el punto de aspiración queda en el centro del vaso y perderás succión muy pronto al inclinarla. Puedes sustituirlo por un tramo de tubo de silicona flexible del mismo diámetro cortado ligeramente en diagonal para que caiga por gravedad hacia la parte trasera del depósito."
+    },
+    {
+      "question": "¿Hace falta pasar el rodillo después de pintar el techo con pistola?",
+      "answer": "No es obligatorio en techos lisos si has diluido bien y has solapado al 50 %. Solo se recomienda repasar con rodillo de pelo medio en techos muy rugosos o cuando quieres asegurar máxima penetración en una primera mano sobre yeso viejo muy absorbente."
+    },
+    {
+      "question": "¿Cómo evitar que la niebla de pintura caiga sobre las paredes recién pintadas?",
+      "answer": "Pinta siempre el techo primero, antes que las paredes. Así la ligera pulverización que caiga sobre la parte alta de los tabiques quedará cubierta cuando pases a recortar y rodar las paredes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pistolas-de-pintar-electricas",
+    "mejores-maquinas-pintar-airless",
+    "bosch-pfs-5000-e-opiniones-analisis",
+    "wagner-control-pro-250-m-analisis"
+  ]
+}

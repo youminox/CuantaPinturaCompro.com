@@ -1,0 +1,172 @@
+{
+  "id": 154,
+  "slug": "como-barnizar-vitrificar-suelo-parquet-tarima-madera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "esmaltes-madera-metal-y-muebles",
+  "title": "Cómo Barnizar un Suelo de Parquet o Tarima Paso a Paso",
+  "metaDescription": "Lijado progresivo, sellado de juntas, cálculo de litros por mano en barniz al agua poliuretano y tiempos antes de pisar y colocar muebles.",
+  "primaryKeyword": "como barnizar suelo de parquet paso a paso",
+  "secondaryKeywords": [
+    "como barnizar suelo de parquet paso a paso paso a paso",
+    "como barnizar suelo de parquet paso a paso guia practica",
+    "consejos esmaltes madera metal y muebles"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1293,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Parquet macizo, tarima clavada o flotante multicapa de madera natural lijada",
+    "coveragePerLiter": "8–10 m²/L por mano (30–38 m² por galón de 3,785 L) en poliuretano al agua",
+    "coatsRecommended": "1 mano de imprimación selladora + 2 o 3 manos de barniz poliuretano al agua",
+    "dryingTime": "2–4 h entre manos; 24 h tránsito suave; 7 días curado total antes de alfombras",
+    "keyAlert": "Nunca barnices con poliuretano al agua sobre cera o abrillantadores sin acuchillar a madera virgen: el barniz hará ojos de pez y no agarrará"
+  },
+  "directAnswer": "Para barnizar o vitrificar un suelo de parquet paso a paso debes lijar de forma progresiva (granos 40, 80 y 120) hasta eliminar el barniz viejo y llegar a madera limpia, emplastecer las juntas mezclando serrín fino con resina ligante, aspirar a fondo y aplicar 1 mano de imprimación más 2 o 3 manos de barniz de poliuretano al agua (8–10 m²/L por mano) con rodillo de microfibra de pelo corto, esperando 7 días antes de colocar alfombras y muebles pesados.",
+  "sections": [
+    {
+      "id": "barniz-al-agua-vs-disolvente",
+      "heading": "Barniz poliuretano al agua frente a urea-formol o disolvente",
+      "level": 2,
+      "paragraphs": [
+        "Durante décadas, vitrificar un suelo de madera en España y Latinoamérica era sinónimo de barniz de urea-formol o poliuretano al disolvente: olor penetrante que obligaba a abandonar la casa tres días y un tono ambarino que oscurecía el roble o el pino con los años.",
+        "Hoy los barnices de poliuretano al agua de última generación (monocomponente 1K para viviendas o bicomponente 2K para salones de mucho tránsito y locales) igualan o superan la resistencia a la abrasión sin emitir vapores tóxicos ni amarillear. Mantienen el color natural de la madera y permiten dormir en casa la misma noche si ventilas bien."
+      ]
+    },
+    {
+      "id": "lijado-progresivo-y-sellado-juntas",
+      "heading": "Lijado progresivo (granos 40-80-120) y emplastecido de juntas",
+      "level": 2,
+      "paragraphs": [
+        "El éxito de un barnizado depende al 80 % del acuchillado previo. En habitaciones grandes se alquila una lijadora de banda para el paño central y una orillera para el perímetro junto al rodapié o zócalo. Sigue siempre el sentido de la veta en tarimas largas (o en diagonal de 45° en parquet en espiga) sin detener la máquina en marcha sobre un punto para no hacer surcos.",
+        "Antes de dar el grano fino final, recoge serrín limpio del lijado de grano 80 o 100 y mézclalo con una resina ligante para juntas hasta formar una pasta cremosa. Extiéndela con llana metálica por todo el suelo para tapar rendijas entre tablillas. Cuando seque (30–60 minutos), pasa la lijadora con grano 120 para dejar la superficie lisa y homogénea, y aspira dos veces incluyendo rodapiés."
+      ],
+      "table": {
+        "caption": "Secuencia técnica de lijado y barnizado en suelos de madera",
+        "headers": [
+          "Fase",
+          "Grano / Herramienta",
+          "Objetivo técnico",
+          "Tiempo de espera posterior"
+        ],
+        "rows": [
+          [
+            "1. Desbaste inicial",
+            "Lija grano 36 o 40",
+            "Arrancar barniz viejo, ceras y nivelar cejas",
+            "Inmediato"
+          ],
+          [
+            "2. Afinado y emplastecido",
+            "Grano 80 + resina con serrín",
+            "Borrar rayas del grano 40 y rellenar juntas",
+            "45–60 min secado pasta"
+          ],
+          [
+            "3. Terminación madera virgen",
+            "Grano 120 + aspirado doble",
+            "Dejar poro uniforme sin marcas circulares",
+            "Inmediato"
+          ],
+          [
+            "4. Imprimación / Fondo",
+            "Rodillo microfibra 8–10 mm",
+            "Evitar levantamiento lateral de tablillas",
+            "2–3 h secado"
+          ],
+          [
+            "5. Acabado (2–3 manos)",
+            "Lijado suave grano 150–180 entre manos",
+            "Vitrificado resistente y tacto sedoso",
+            "24 h pisar / 7 días curado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "calculo-litros-por-mano",
+      "heading": "Cómo calcular los litros de barniz y evitar marcas de rodillo",
+      "level": 2,
+      "paragraphs": [
+        "El rendimiento real de un barniz de poliuretano al agua en suelos es de 8 a 10 m² por litro y mano (entre 30 y 38 m² por galón de 3,785 L). Es un error grave intentar estirar el barniz a 14 m²/L: una película demasiado delgada se desgasta en dos años bajo las patas de las sillas.",
+        "Para un salón de 30 m² necesitarás unos 3,5 litros por mano. Si aplicas 1 mano de imprimación selladora y 2 manos de barniz de acabado, calcula un bote de 4 litros de fondo más dos garrafas de 4 litros (o una de 5 litros más una de 4 L) de acabado para no quedarte corto a mitad de habitación."
+      ],
+      "callout": {
+        "label": "Evita las burbujas en barniz al agua",
+        "text": "Agita la garrafa suavemente con movimientos circulares o un palo plano; nunca la sacudas como una coctelera antes de abrir. Deja reposar el barniz 10 minutos en la cubeta y usa un rodillo de microfibra de pelo corto (8–10 mm) específico para barnices al agua."
+      }
+    },
+    {
+      "id": "aplicacion-y-tiempos-curado",
+      "heading": "Aplicación paso a paso y tiempos reales antes de pisar y meter muebles",
+      "level": 2,
+      "paragraphs": [
+        "Apaga la calefacción por suelo radiante 24 horas antes y mantén la estancia entre 18 °C y 24 °C sin corrientes de aire directas ni sol de mediodía golpeando el suelo húmedo (acelera el secado y deja empalmes visibles). Recorta el perímetro con brocha sintética suave en tramos cortos y ve extendiendo el barniz con el rodillo manteniendo siempre el borde húmedo.",
+        "Entre la penúltima y la última mano, pasa una malla o lija muy fina de grano 150–180 a mano o con máquina rotativa suave para cortar el pelo de la madera que se eriza con la humedad del agua, y aspira con boquilla de cepillo blando."
+      ],
+      "bullets": [
+        "Pisar en calcetines con cuidado: a las 12–24 horas tras la última mano.",
+        "Tránsito normal con calzado limpio: pasadas 48 horas.",
+        "Colocar muebles (levantándolos, sin arrastrar y con fieltros en las patas): a los 3–4 días.",
+        "Poner alfombras y fregar con productos neutros: espera siempre 7 días completos para que el poliuretano reticule al 100 %."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Bona Mega Barniz Poliuretano al Agua para Parquet",
+      "badge": "Referencia profesional",
+      "bestFor": "Salones, dormitorios y pasillos de tarima o parquet que buscan máxima durabilidad sin olor",
+      "surfaceType": "Parquet macizo, tarima flotante de madera y corcho lijado",
+      "coverage": "8–10 m²/L por mano (30–38 m² por galón de 3,785 L)",
+      "finishOrPower": "Disponible en Brillo, Satinado, Mate y Extra Mate",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Poliuretano 1K al agua reticulado con oxígeno (tecnología O2 de alta dureza)",
+        "Cumple normativa europea de muy bajas emisiones (EC1R Plus) y apenas huele",
+        "Secado rápido entre manos de 2,5–3 horas a 20 °C",
+        "Resistente a rayaduras domésticas y derrames habituales"
+      ],
+      "pros": [
+        "Nivelación extraordinaria con rodillo sin dejar marcas de solape",
+        "No amarillea la madera clara y conserva el tono natural en acabado Mate",
+        "Listo al uso sin necesidad de mezclar catalizadores ni desperdiciar mezcla"
+      ],
+      "cons": [
+        "Precio claramente superior al de barnices acrílicos domésticos básicos",
+        "Requiere suelo perfectamente lijado y libre de ceras o siliconas previas"
+      ],
+      "analysis": "Bona Mega es el estándar de referencia entre parquetistas cuando se busca rendimiento de barniz bicomponente en un formato monocomponente listo para usar. Su fórmula reacciona con el oxígeno ambiental durante el curado, alcanzando una resistencia a la abrasión muy superior a los barnices acrílicos convencionales de gran superficie. En acabado Mate o Satinado realza la veta del roble o el haya sin plastificar visualmente el suelo. Si lo combinas con una mano previa de imprimación Bona Classic o Bona Prime, evitas que las tablillas se peguen entre sí lateralmente y consigues un vitrificado limpio para más de diez años.",
+      "queryES": "Bona Mega barniz parquet al agua",
+      "queryUS": "Bona Mega Hardwood Floor Finish"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede barnizar el parquet sin lijar?",
+      "answer": "Solo si el barniz actual está entero, sin zonas desgastadas hasta la madera cruda ni ceras aplicadas, y únicamente quieres renovar el brillo o protegerlo antes de que se estropee. En ese caso se limpia con un desengrasante específico para madera, se matiza todo el suelo con lija o malla de grano 180–220 para abrir poro y se aplica una mano de barniz al agua compatible. Si ya hay zonas grises o sin barniz, hay que acuchillar por completo."
+    },
+    {
+      "question": "¿Cuántas manos de barniz hay que dar en un suelo de parquet?",
+      "answer": "Lo estándar en obra profesional es aplicar 1 mano de imprimación selladora (fondo) más 2 manos de barniz de acabado, o bien 3 manos directas si el fabricante autoriza usar el mismo producto como fondo. En zonas de muchísimo tránsito como recibidores, pasillos o cocinas abiertas, dar una tercera mano de acabado alarga años la vida útil del vitrificado."
+    },
+    {
+      "question": "¿Qué acabado es mejor para disimular rayaduras: brillo, satinado o mate?",
+      "answer": "El acabado mate o extra mate es el que mejor disimula los micro-arañazos del uso diario y el polvo a contraluz, además de dar un aspecto de madera aceitada muy actual. El acabado brillo refleja más la luz y amplía visualmente habitaciones oscuras, pero delata cualquier huella o rayón superficial a los pocos meses."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-chalk-paint-muebles",
+    "mejores-esmaltes-antioxido-hierro-metal",
+    "bona-mega-barniz-parquet-agua-analisis",
+    "v33-renovacion-muebles-cocina-analisis"
+  ]
+}

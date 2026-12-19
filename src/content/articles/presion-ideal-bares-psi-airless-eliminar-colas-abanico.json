@@ -1,0 +1,164 @@
+{
+  "id": 172,
+  "slug": "presion-ideal-bares-psi-airless-eliminar-colas-abanico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pistolas-de-pintar-y-equipos-airless",
+  "title": "Presión Ideal en Airless y Cómo Eliminar las Colas del Abanico",
+  "metaDescription": "Cómo calibrar la rueda de presión desde abajo hacia arriba para lograr pulverización fina sin rayas gruesas en los bordes (tails).",
+  "primaryKeyword": "presion ideal maquina airless eliminar colas",
+  "secondaryKeywords": [
+    "presion ideal maquina airless eliminar colas paso a paso",
+    "presion ideal maquina airless eliminar colas guia practica",
+    "consejos pistolas de pintar y equipos airless"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1224,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Paredes de yeso/pladur, techos, fachadas y lacados con equipo Airless",
+    "coveragePerLiter": "8–10 m²/L (mayor consumo si pulverizas con presión excesiva por niebla)",
+    "coatsRecommended": "2 manos cruzadas con solape del 50 % entre pasadas",
+    "dryingTime": "1–2 h al tacto; el exceso de presión crea niebla seca que cae sobre la pared",
+    "keyAlert": "Subir el regulador al máximo por defecto no mejora el acabado: dispara el rebote (overspray), gasta un 25 % más de pintura y desgasta la boquilla en la mitad de tiempo"
+  },
+  "directAnswer": "La presión ideal en un equipo airless es la mínima necesaria para eliminar las colas (rayas gruesas en los bordes del abanico) y lograr una atomización uniforme. En pintura plástica estándar con boquilla convencional se sitúa entre 140 y 170 bares (2.000–2.500 PSI), mientras que con boquillas de baja presión HEA o FFLP basta con 90 a 120 bares (1.300–1.750 PSI).",
+  "sections": [
+    {
+      "id": "que-son-las-colas-del-abanico-airless",
+      "heading": "Qué son las colas del abanico (tails) y por qué arruinan el acabado",
+      "level": 2,
+      "paragraphs": [
+        "Cuando disparas una pistola airless sobre un cartón de prueba y observas dos líneas gruesas y cargadas de pintura en el borde superior e inferior de la franja —con un centro más fino y translúcido—, estás viendo las clásicas colas del abanico o 'fingers'.",
+        "Físicamente, ocurren porque la bomba no empuja el fluido con suficiente energía cinética para romper la tensión superficial de la pintura en los extremos de la ranura elíptica de la boquilla. Al solapar pasadas en una pared lisa, esas colas dejan cordones de pintura que tardan más en secar, descuelgan fácilmente y marcan rayas verticales brillantes visibles a contraluz."
+      ],
+      "callout": {
+        "label": "La regla de oro del manómetro",
+        "text": "Nunca trabajes con la rueda de presión a tope. La presión óptima es siempre el punto exacto en el que desaparecen las colas del abanico, ni un bar más. Cada 30 bares extra aumentan drásticamente la nube de pulverización (overspray) y el desgaste del carburo de tungsteno de la boquilla."
+      }
+    },
+    {
+      "id": "calibrado-paso-a-paso-de-abajo-hacia-arriba",
+      "heading": "Método de calibrado en 5 pasos: de menos a más sobre cartón de prueba",
+      "level": 2,
+      "paragraphs": [
+        "Ajustar una máquina airless al oído o de memoria suele llevar a sobrepresiones innecesarias. Cada lote de pintura cambia de viscosidad según la temperatura del día y la dilución. Sigue este procedimiento en menos de dos minutos:"
+      ],
+      "bullets": [
+        "Pega un pliego de cartón o papel kraft de al menos 1 metro de alto en la pared y coloca el dial de presión en el primer tercio de su recorrido (aprox. 80–90 bares / 1.200 PSI tras cebar la manguera).",
+        "Sitúa la pistola perfectamente perpendicular al cartón a 25–30 cm de distancia y haz un disparo continuo de medio segundo moviendo la mano a velocidad constante.",
+        "Inspecciona el patrón: si ves bordes marcados con goterones o líneas sólidas arriba y abajo, sube la rueda un punto (unos 15 bares / 200 PSI).",
+        "Desplaza la pistola a una zona limpia del cartón y repite el disparo breve. Comprueba si el centro y los bordes tienen ya la misma densidad de gotas.",
+        "En el instante en que los bordes se difuminen de manera homogénea sin cordones gruesos, detente: esa es tu presión ideal de trabajo para esa pintura y boquilla."
+      ]
+    },
+    {
+      "id": "tabla-presiones-bares-psi-por-pintura",
+      "heading": "Tabla orientativa de bares, PSI y boquillas según el recubrimiento",
+      "level": 2,
+      "paragraphs": [
+        "La presión necesaria depende directamente de la viscosidad de la pintura y de si utilizas una boquilla estándar de alta presión o una boquilla moderna de baja presión (como las Wagner HEA o Graco RAC X FFLP / LP). Aquí tienes los rangos reales de obra:"
+      ],
+      "table": {
+        "caption": "Presiones recomendadas en airless por tipo de pintura y tecnología de boquilla",
+        "headers": [
+          "Tipo de recubrimiento",
+          "Boquilla típica",
+          "Presión boquilla estándar",
+          "Presión boquilla baja presión (HEA/FFLP)"
+        ],
+        "rows": [
+          [
+            "Esmalte o laca al agua (puertas)",
+            "210 / 310 / 312",
+            "100–130 bar (1.450–1.900 PSI)",
+            "65–85 bar (950–1.250 PSI)"
+          ],
+          [
+            "Pintura plástica mate interior",
+            "515 / 517",
+            "140–170 bar (2.000–2.500 PSI)",
+            "95–115 bar (1.380–1.670 PSI)"
+          ],
+          [
+            "Imprimación selladora / antiman­chas",
+            "415 / 515",
+            "130–155 bar (1.900–2.250 PSI)",
+            "90–110 bar (1.300–1.600 PSI)"
+          ],
+          [
+            "Revestimiento de fachada acrílico",
+            "519 / 521",
+            "170–205 bar (2.500–3.000 PSI)",
+            "120–145 bar (1.750–2.100 PSI)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-las-colas-no-desaparecen-al-subir-presion",
+      "heading": "Qué revisar si subes la presión al máximo y las colas siguen apareciendo",
+      "level": 2,
+      "paragraphs": [
+        "Si llegas al 80–90 % de la potencia de tu bomba y el abanico sigue sacando dos rayas gruesas en los bordes, seguir subiendo la presión no solucionará el problema. En obra hay tres culpables habituales que impiden el flujo correcto hasta la punta:",
+        "El primero es una boquilla desgastada: tras 150–200 litros de pintura abrasiva, el orificio ovalado pierde geometría, el abanico se estrecha y aparecen colas imposibles de corregir sin cambiar la boquilla. El segundo es un filtro de pistola o de aspiración parcialmente obstruido, o bien una malla demasiado fina (por ejemplo, usar filtro rojo de 100 mesh con pintura plástica densa en lugar de filtro blanco de 60 mesh). El tercero es una pintura excesivamente espesa para la época del año: diluir un 5 % con agua limpia (si el fabricante lo permite) devuelve la atomización perfecta al instante."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Wagner Control Pro 250 M (Sistema Airless HEA)",
+      "badge": "Baja presión sin colas",
+      "bestFor": "Pintores y usuarios avanzados que buscan pulverizar paredes, techos y lacados con un 55 % menos de niebla",
+      "keySpecs": [
+        "Tecnología HEA (High Efficiency Airless) optimizada para trabajar a 110 bares (1.600 PSI)",
+        "Caudal de 1,25 litros/minuto con manguera flexible de 9 metros",
+        "Incluye dos boquillas reversibles HEA (311 para lacas/esmaltes y 517 para plástica de pared)"
+      ],
+      "pros": [
+        "La doble cámara interna de las boquillas HEA difumina los bordes y elimina las colas a baja presión",
+        "Produce muchísima menos neblina (overspray) en habitaciones cerradas que un airless clásico",
+        "Manómetro y rueda de ajuste claros para fijar el punto exacto en segundos"
+      ],
+      "cons": [
+        "No admite pinturas muy espesas de fachada con árido o elastoméricas sin dilución",
+        "Las boquillas HEA son específicas del sistema y cuestan algo más que las chinas genéricas"
+      ],
+      "analysis": "La Wagner Control Pro 250 M ataca de raíz el problema de las colas del abanico gracias a su arquitectura de boquillas HEA. Al realizar una pre-atomización interna antes de la salida final, permite trabajar en torno a 100–110 bares con pintura plástica de pared logrando bordes suaves que se solapan sin dejar marcas de empalme. Para viviendas habitadas o locales interiores donde el rebote de pintura es un dolor de cabeza, aporta un control muy superior al de los equipos airless convencionales de 200 bares.",
+      "queryES": "Wagner Control Pro 250 M Airless HEA",
+      "queryUS": "Wagner Control Pro 130 170 250 HEA Airless"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué aparecen colas en un solo lado del abanico y no en los dos?",
+      "answer": "Cuando solo sale una cola gruesa en un extremo o el abanico se desvía hacia un lado, no es falta de presión sino suciedad atrapada en un lateral de la boquilla o desgaste irregular del carburo. Gira la boquilla 180 grados en posición de limpieza, dispara medio segundo al cubo de residuos y vuelve a probar."
+    },
+    {
+      "question": "¿Es mejor diluir la pintura o subir la presión de la máquina airless?",
+      "answer": "Respeta siempre la ficha técnica del fabricante. Muchas pinturas plásticas están formuladas para aplicarse sin diluir en equipos airless profesionales; si tu máquina no tiene caudal suficiente, una dilución controlada del 5 % al 8 % con agua reduce la viscosidad, permite bajar 20–30 bares de presión y alarga la vida de las juntas."
+    },
+    {
+      "question": "¿Cuántos metros cuadrados dura una boquilla airless antes de provocar colas?",
+      "answer": "Con pintura plástica mate estándar (que contiene cargas minerales abrasivas como carbonato cálcico), una boquilla de calidad dura entre 150 y 250 litros pulverizados, lo que equivale a unos 600–1.000 m² a dos manos. Con esmaltes y lacas al agua dura bastante más."
+    },
+    {
+      "question": "¿A qué distancia debo llevar la pistola de la pared tras calibrar la presión?",
+      "answer": "La distancia estándar es de 25 a 30 cm manteniendo la muñeca rígida y la pistola paralela a la pared en todo el recorrido. Si arqueas la muñeca al final de la pasada, alejas la boquilla y cambias la anchura y densidad del abanico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pistolas-de-pintar-electricas",
+    "mejores-maquinas-pintar-airless",
+    "bosch-pfs-5000-e-opiniones-analisis",
+    "wagner-control-pro-250-m-analisis"
+  ]
+}

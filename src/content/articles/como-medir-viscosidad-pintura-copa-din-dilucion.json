@@ -1,0 +1,180 @@
+{
+  "id": 45,
+  "slug": "como-medir-viscosidad-pintura-copa-din-dilucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pistolas-de-pintar-y-equipos-airless",
+  "title": "Cómo Medir la Viscosidad con Copa DIN y Diluir Pintura",
+  "metaDescription": "Tabla de segundos de caída para pinturas plásticas, esmaltes y barnices, y regla del 5% en 5% para no aguar la cubrición.",
+  "primaryKeyword": "como medir viscosidad pintura copa din pistola",
+  "secondaryKeywords": [
+    "como medir viscosidad pintura copa din pistola paso a paso",
+    "como medir viscosidad pintura copa din pistola guia practica",
+    "consejos pistolas de pintar y equipos airless"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1248,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Pinturas plásticas, esmaltes sintéticos/acrílicos, lacas y barnices para pistola",
+    "coveragePerLiter": "Dilución correcta mantiene 9–12 m²/L (34–45 m²/galón) sin pérdida de cubrición",
+    "coatsRecommended": "2 manos finas pulverizadas en lugar de 1 mano sobrecargada",
+    "dryingTime": "Medición con copa DIN 4: entre 18 y 45 segundos según producto",
+    "keyAlert": "No superes el 15–20 % de dilución en pintura plástica o perderás opacidad y lavabilidad"
+  },
+  "directAnswer": "Para medir la viscosidad con una copa DIN 4, sumerge el embudo en la pintura bien removida, sácalo lleno y cronometra cuántos segundos tarda en romperse el chorro continuo por el orificio inferior de 4 mm. Si supera el tiempo recomendado por tu pistola (normalmente 20–45 s), diluye añadiendo agua o disolvente de 5 % en 5 % y vuelve a medir.",
+  "sections": [
+    {
+      "id": "que-es-copa-din-4-y-como-funciona",
+      "heading": "Qué es una copa DIN 4 y por qué evita el efecto piel de naranja",
+      "level": 2,
+      "paragraphs": [
+        "La copa de viscosidad DIN 4 es un vaso cónico de 100 ml con un orificio calibrado de 4 milímetros en la base (en Estados Unidos es equivalente a la copa Ford #4, aunque los tiempos varían unos segundos). Sirve para traducir a números objetivos lo que a ojo parece espeso o líquido.",
+        "Cuando pulverizas con pistola HVLP o convencional una pintura demasiado viscosa, la turbina no tiene fuerza para romperla en gotas finas y proyecta salpicaduras gruesas que secan con textura de piel de naranja. Si te pasas de agua por miedo a atascar la boquilla, la pintura pierde cuerpo, descuelga en vertical y transparenta la pared antigua."
+      ],
+      "callout": {
+        "label": "La temperatura altera el cronómetro",
+        "text": "Una pintura almacenada en un garaje a 10 °C es mucho más espesa que a 22 °C. Aclimata el bote o cubeta en el interior antes de medir con la copa DIN o acabarás añadiendo más agua de la necesaria."
+      }
+    },
+    {
+      "id": "paso-a-paso-medicion-copa-din",
+      "heading": "Cómo medir la viscosidad paso a paso sin ensuciar todo el taller",
+      "level": 2,
+      "paragraphs": [
+        "Hacer la prueba lleva menos de dos minutos y te garantiza que cada bote que prepares tenga exactamente la misma fluidez que el anterior. Sigue esta secuencia sobre el propio cubo de pintura:"
+      ],
+      "bullets": [
+        "1. Remueve la pintura a fondo durante 2 minutos desde el fondo del bote hasta homogenizar resinas y pigmentos.",
+        "2. Tapa con el dedo el orificio inferior de la copa DIN (o sumérgela por completo) y llénala hasta el borde superior.",
+        "3. Levanta la copa verticalmente sobre el cubo, destapa el orificio y pulsa el cronómetro en el instante exacto en que empieza a caer el chorro.",
+        "4. Detén el reloj en el primer segundo en que el hilo continuo de pintura se corta y pasa a gotear de forma intermitente (no esperes a que se vacíe la última gota).",
+        "5. Anota los segundos: ese es tu valor DIN-s actual."
+      ]
+    },
+    {
+      "id": "tabla-tiempos-copa-din-por-pintura",
+      "heading": "Tabla de segundos DIN 4 según el tipo de pintura y boquilla",
+      "level": 2,
+      "paragraphs": [
+        "Cada fabricante de pistolas indica en su manual el límite máximo de viscosidad que mueve su turbina (las de 400 W suelen cortar en 30–35 s, mientras que las de 650–1200 W tiran hasta 45–60 s). Usa esta tabla como referencia estándar de obra:"
+      ],
+      "table": {
+        "caption": "Tiempos orientativos en copa DIN 4 y dilución habitual para pistola HVLP",
+        "headers": [
+          "Tipo de recubrimiento",
+          "Tiempo DIN 4 ideal",
+          "Dilución orientativa",
+          "Paso de boquilla"
+        ],
+        "rows": [
+          [
+            "Barniz al agua / lasur fluido",
+            "18 – 24 segundos",
+            "0 % – 5 % agua",
+            "1,3 – 1,8 mm"
+          ],
+          [
+            "Esmalte acrílico o laca al agua",
+            "22 – 28 segundos",
+            "5 % – 10 % agua",
+            "1,5 – 1,8 mm"
+          ],
+          [
+            "Esmalte sintético al disolvente",
+            "20 – 26 segundos",
+            "5 % – 12 % aguarrás/disolvente",
+            "1,3 – 1,8 mm"
+          ],
+          [
+            "Imprimación selladora o todoterreno",
+            "25 – 35 segundos",
+            "5 % – 10 % según base",
+            "1,8 – 2,2 mm"
+          ],
+          [
+            "Pintura plástica mate de pared",
+            "30 – 45 segundos",
+            "5 % – 15 % agua (máx. 20 %)",
+            "2,2 – 2,5 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "regla-del-5-por-ciento-para-diluir",
+      "heading": "La regla de oro del 5 % en 5 % para no aguar la cubrición",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al preparar pintura para pistola es echar un chorro de agua a ojo en el depósito. Si te pasas de diluyente, ya no hay vuelta atrás salvo abriendo otro bote nuevo para espesar la mezcla.",
+        "Trabaja siempre en cubos graduados o con vaso medidor: para 1 litro (1000 ml) de pintura, añade primero solo 50 ml de agua limpia o disolvente (5 %), bate bien y mide con la copa DIN. Si todavía cae lento, añade otros 50 ml (10 % total). En pinturas tixotrópicas (tipo gel que no gotean en el rodillo), notarás que al batirlas bajan de viscosidad de golpe; por eso conviene medir tras remover enérgicamente."
+      ]
+    },
+    {
+      "id": "como-filtrar-pintura-antes-de-pistola",
+      "heading": "El paso olvidado: colar la pintura antes de llenar el depósito",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con la viscosidad perfecta en copa DIN 4, una piel seca del borde de la tapa o un grumo de pigmento del tamaño de un grano de arena atascará la aguja de la pistola en mitad de una puerta recién lacada, obligándote a desmontar el cabezal con las manos manchadas.",
+        "Pasa siempre la mezcla diluida por un filtro cónico de papel con malla de 190 micras (para pinturas plásticas y esmaltes) o 125 micras (para barnices y lacas finas) justo al verterla en el depósito de la pistola. Cuesta céntimos y evita el 95 % de los escupitajos en boquilla."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "BGS 8742 Copa de Viscosidad DIN 4 + Filtros de Pintura",
+      "badge": "Medidor estándar de taller",
+      "bestFor": "Medir en segundos la fluidez exacta de barnices, esmaltes y pinturas plásticas antes de pulverizar",
+      "surfaceType": "Compatible con pinturas base agua, acrílicos, poliuretanos y disolventes",
+      "coverage": "Capacidad calibrada de 100 ml · orificio de 4 mm en latón/aluminio",
+      "finishOrPower": "Rango de medición estándar de 15 a 120 segundos DIN",
+      "priceRange": "12 € – 18 € / 14 – 20 USD",
+      "keySpecs": [
+        "Cuerpo metálico resistente a disolventes universales y acetona sin deformarse",
+        "Orificio calibrado de 4 mm conforme a norma DIN 53211 para lecturas repetibles",
+        "Asa metálica con gancho para apoyar sobre el borde del cubo mientras escurre",
+        "Fácil limpieza inmediata bajo el grifo o con disolvente tras cada prueba"
+      ],
+      "pros": [
+        "Elimina por completo las diluciones a ojo y los acabados con piel de naranja",
+        "Dura toda la vida si limpias el orificio sin rascar con objetos metálicos",
+        "Permite replicar exactamente la misma mezcla en botes distintos de la misma obra"
+      ],
+      "cons": [
+        "Las pinturas plásticas muy tixotrópicas o con carga gruesa no fluyen bien por 4 mm sin dilución previa",
+        "Requiere usar un cronómetro del móvil aparte"
+      ],
+      "analysis": "Muchas pistolas económicas traen una copa de plástico blando cuyo orificio se deforma o no respeta la tolerancia DIN. Contar con una copa metálica calibrada de 4 mm como la BGS 8742 asegura mediciones fiables tanto con esmaltes al disolvente como con pinturas al agua, amortizándose en la primera puerta que lacas sin descuelgues ni grumos.",
+      "queryES": "copa viscosidad DIN 4 metalica pistola pintar",
+      "queryUS": "DIN 4 viscosity cup paint sprayer"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi pintura plástica no sale por la copa DIN 4 aunque la haya diluido un 10 %?",
+      "answer": "Algunas pinturas plásticas de alta densidad tienen comportamiento tixotrópico: en reposo parecen gelatina, pero al agitarlas o someterlas a presión se vuelven fluidas. Si la pintura no cae en chorro por la copa DIN 4 tras diluir al 10–15 %, comprueba primero con una prueba en cartón en tu pistola (las turbinas potentes la pulverizan igual) antes de seguir echando agua."
+    },
+    {
+      "question": "¿Se puede usar la copa DIN con equipos Airless?",
+      "answer": "Normalmente no hace falta, porque los sistemas Airless están diseñados para bombear pintura sin diluir directamente del bote. Solo se utiliza la copa DIN en Airless cuando vas a aplicar lacas o barnices muy finos con boquillas de acabado (FFLP) y quieres controlar exactamente un 5 % de dilución."
+    },
+    {
+      "question": "¿Con qué agua debo diluir la pintura plástica o esmalte al agua?",
+      "answer": "En la mayoría de zonas basta agua limpia del grifo a temperatura ambiente. Sin embargo, si vives en una zona con agua muy dura (alta cal) y vas a lacar muebles en color oscuro o aplicar barniz transparente, usa agua destilada o desmineralizada para evitar velados blanquecinos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pistolas-de-pintar-electricas",
+    "mejores-maquinas-pintar-airless",
+    "bosch-pfs-5000-e-opiniones-analisis",
+    "wagner-control-pro-250-m-analisis"
+  ]
+}

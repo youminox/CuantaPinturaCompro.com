@@ -1,0 +1,179 @@
+{
+  "id": 38,
+  "slug": "como-eliminar-moho-negro-paredes-antes-de-pintar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "humedades-imprimaciones-e-impermeabilizantes",
+  "title": "Cómo Desinfectar Moho Negro en Paredes Antes de Pintar",
+  "metaDescription": "Por qué pintar encima del moho agrava el problema y protocolo seguro con fungicida, peróxido o lejía diluida para matar la raíz del hongo.",
+  "primaryKeyword": "como quitar moho negro pared antes de pintar",
+  "secondaryKeywords": [
+    "como quitar moho negro pared antes de pintar paso a paso",
+    "como quitar moho negro pared antes de pintar guia practica",
+    "consejos humedades imprimaciones e impermeabilizantes"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1276,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Paredes de yeso, pladur/drywall, mortero y techos de baño con hongos",
+    "coveragePerLiter": "Tratamiento fungicida: 8–10 m²/L (30–38 m²/galón de 3,785 L)",
+    "coatsRecommended": "1–2 aplicaciones de desinfectante + 2 manos de pintura antimoho",
+    "dryingTime": "24 horas de secado total tras el lavado antes de imprimar o pintar",
+    "keyAlert": "Nunca rasques o lijes el moho en seco: liberarás miles de esporas al aire"
+  },
+  "directAnswer": "Para quitar el moho negro de una pared antes de pintar, pulveriza primero un limpiador fungicida específico, peróxido de hidrógeno o lejía diluida (1:3) sin lijar ni rascar en seco. Deja actuar 15–30 minutos, cepilla suavemente en húmedo, aclara con poca agua, deja secar 24–48 horas y aplica pintura antimoho o imprimación bloqueadora.",
+  "sections": [
+    {
+      "id": "por-que-pintar-encima-agrava-el-moho",
+      "heading": "Por qué pintar encima del moho negro empeora el problema en semanas",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual en baños, dormitorios orientados al norte y esquinas frías es limpiar la mancha por encima con un trapo seco y aplicar dos manos de pintura plástica blanca pensando que quedará oculta. El moho negro (frecuentemente Stachybotrys o Aspergillus) no es suciedad superficial: desarrolla hifas microscópicas que penetran varios milímetros en el poro del yeso, el temple o el cartón del pladur/drywall.",
+        "Cuando aplicas pintura convencional directamente sobre un hongo vivo, la propia agua de la pintura y sus resinas acrílicas o celulósicas sirven de alimento y cámara húmeda para que la colonia rebrote con más fuerza. En cuestión de tres a seis semanas, el micelio atraviesa la película nueva formando cercos verdosos o negros más extensos y difíciles de sanear."
+      ],
+      "callout": {
+        "label": "Advertencia sanitaria de obra",
+        "text": "Jamás pases la lija, el estropajo seco ni la espátula sobre moho negro sin humedecerlo antes con biocida. La fricción en seco pulveriza las esporas en suspensión, contaminando colchones, cortinas y vías respiratorias."
+      }
+    },
+    {
+      "id": "protocolo-desinfeccion-fungicida-peroxido-lejia",
+      "heading": "Fungicida específico, peróxido de hidrógeno o lejía diluida: qué funciona mejor",
+      "level": 2,
+      "paragraphs": [
+        "Para matar tanto la espora superficial como la raíz alojada en el poro del mortero o yeso, necesitas un agente oxidante o biocida de contacto. No todos los productos actúan igual según el soporte: la lejía doméstica (hipoclorito sódico) blanquea rápido en baldosas y cemento, pero su alto contenido en agua y sales puede degradar el cartón del pladur si se abusa de ella.",
+        "El peróxido de hidrógeno (agua oxigenada al 3–6 %) y los fungicidas profesionales sin cloro penetran mejor en soportes porosos sin dejar residuos salinos que luego perjudiquen la adherencia de la imprimación. En la siguiente tabla tienes el comportamiento real de cada opción en obra."
+      ],
+      "table": {
+        "caption": "Comparativa de agentes desinfectantes para moho negro antes de pintar",
+        "headers": [
+          "Desinfectante",
+          "Dilución recomendada",
+          "Tiempo de acción",
+          "Mejor uso en obra",
+          "Precaución clave"
+        ],
+        "rows": [
+          [
+            "Fungicida antimoho comercial (sin cloro o base amonio cuaternario)",
+            "Listo al uso",
+            "15–30 minutos",
+            "Yeso, pladur/drywall y techos pintados en temple o plástico",
+            "Respetar el aclarado solo si lo indica el fabricante"
+          ],
+          [
+            "Lejía doméstica (hipoclorito 4–5 %)",
+            "1 parte de lejía en 3 partes de agua fría",
+            "15–20 minutos",
+            "Cemento, juntas de azulejo y morteros resistentes",
+            "No mezclar jamás con amoníaco ni vinagre (libera gas tóxico)"
+          ],
+          [
+            "Peróxido de hidrógeno (agua oxigenada 3–6 %)",
+            "Puro al 3 % en pulverizador",
+            "10–15 minutos",
+            "Zonas cerradas con poca ventilación o maderas claras",
+            "Puede aclarar ligeramente pinturas de color intenso"
+          ],
+          [
+            "Vinagre blanco de limpieza",
+            "Puro (acidez 6–8 %)",
+            "60 minutos",
+            "Mantenimiento leve en manchas incipientes",
+            "Menor eficacia en colonias negras profundas; olor persistente"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-limpieza-y-secado",
+      "heading": "Protocolo paso a paso para limpiar y secar la pared sin dañar el soporte",
+      "level": 2,
+      "paragraphs": [
+        "Antes de empezar, protege el rodapié o zócalo con plásticos, abre ventanas para generar ventilación cruzada y ponte guantes de nitrilo, gafas estancas y mascarilla FFP2 o N95. Si el moho ha abombado la pintura vieja o hay temple suelto, humedécelo primero con el desinfectante antes de rascar.",
+        "Pulveriza el producto elegido de abajo hacia arriba (así evitas chorreones sobre zonas secas) cubriendo 30 cm más allá del borde visible de la mancha. Deja actuar el tiempo indicado, frota suavemente en círculos con cepillo de cerdas blandas, aclara con bayeta escurrida sin empapar el soporte y deja secar entre 24 y 48 horas con ventana abierta o deshumidificador hasta bajar del 15 % de humedad."
+      ]
+    },
+    {
+      "id": "sellar-manchas-y-pintura-antimoho",
+      "heading": "Cómo sellar la mancha residual y elegir imprimación y pintura antimoho",
+      "level": 2,
+      "paragraphs": [
+        "Una vez muerto el hongo y seca la pared, es frecuente que quede una sombra grisácea o amarillenta incrustada en el yeso. No sigas echando lejía: si aplicas pintura plástica normal encima, esa mancha acabará transparentando al secar. En esos casos conviene dar una mano de imprimación aislante antimanchas (base goma laca o sintética bloqueadora) en el paño afectado.",
+        "Para el acabado final, sustituye la pintura estándar por una pintura antimoho con conservante de película certificado o una pintura térmica anticondensación si la pared da al exterior. Si buscas opciones probadas en baños y dormitorios fríos, revisa nuestra guía de mejores pinturas antimoho y anticondensación, y recuerda que ningún bote o cubeta hará milagros si no corriges la ventilación diaria o el puente térmico de la fachada."
+      ]
+    },
+    {
+      "id": "errores-tipicos-al-tratar-moho",
+      "heading": "Cinco errores típicos al quitar moho que arruinan el repintado",
+      "level": 2,
+      "paragraphs": [
+        "Incluso usando buenos materiales, pequeños fallos durante la preparación provocan desprendimientos o rebrotes rápidos. Evita estas cinco prácticas habituales en reformas domésticas:"
+      ],
+      "bullets": [
+        "Mezclar lejía con amoníaco o vinagre: libera gases tóxicos muy irritantes en baños cerrados.",
+        "Aplicar aguaplast estándar sobre un parche recién lavado sin esperar 24 horas de secado.",
+        "Pintar el mismo día de la limpieza: la humedad atrapada crea ampollas al primer vapor caliente.",
+        "Limpiar solo la mancha visible sin desinfectar el margen de 30 cm donde hay esporas.",
+        "Ignorar fugas de bajante, terraza o juntas de bañera rotas antes de aplicar la pintura."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "HG Limpiador de Moho en Espuma (500 ml)",
+      "badge": "Desinfectante Rápido",
+      "bestFor": "Eliminar moho negro en paredes pintadas, techos de baño, juntas de silicona y yeso",
+      "surfaceType": "Azulejos, juntas, mortero, yeso y paredes pintadas lavables",
+      "coverage": "6–8 m² por envase de 500 ml",
+      "finishOrPower": "Espuma activa adherente (actúa en 30 minutos)",
+      "priceRange": "10–14 €",
+      "keySpecs": [
+        "Fórmula en espuma que reduce salpicaduras y escurrimientos en techos",
+        "Elimina raíz visible de hongos, algas y musgo en 30 minutos",
+        "Boquilla pulverizadora con seguro infantil"
+      ],
+      "pros": [
+        "Se adhiere muy bien a superficies verticales y techos sin chorrear tanto como la lejía líquida",
+        "Blanquea y desinfecta en una sola aplicación antes de lijar suave y pintar",
+        "Fácil de encontrar en formato spray listo al uso"
+      ],
+      "cons": [
+        "Olor intenso a cloro: exige ventilación cruzada y mascarilla durante la aplicación",
+        "Puede decolorar textiles cercanos o pinturas oscuras si cae accidentalmente"
+      ],
+      "analysis": "Para desinfectar moho negro en baños y esquinas frías antes de repintar, el formato en espuma de HG ofrece una ventaja práctica frente a la lejía doméstica diluida: permanece en contacto con el hongo sobre la pared vertical durante los 30 minutos necesarios sin escurrir inmediatamente hacia el rodapié o zócalo. En yeso muy absorbente conviene aplicar dos pasadas ligeras con esponja húmeda para no saturar el soporte, aclarar con bayeta escurrida y respetar un secado mínimo de 24 horas antes de aplicar la pintura antimoho.",
+      "queryES": "HG limpiador de moho paredes",
+      "queryUS": "Concrobium mold control spray"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar lejía pura sin diluir para matar el moho más rápido?",
+      "answer": "No es recomendable. La lejía pura evapora rápido en superficie y libera demasiado vapor irritante sin penetrar mejor que una mezcla 1:3 con agua fría. Además, en paredes de yeso o pladur/drywall deja más sales alcalinas que luego pueden saponificar o amarillear la pintura nueva si no aclaras bien."
+    },
+    {
+      "question": "¿Cuánto tiempo debo esperar desde que limpio el moho hasta que pinto?",
+      "answer": "Como regla de obra, espera al menos 24 horas con ventilación continua (o 48 horas en invierno y habitaciones sin ventana directa). La pared debe estar completamente seca al tacto y fría sin humedad residual; si pintas sobre el soporte húmedo, la película nueva formará ampollas y atrapará esporas."
+    },
+    {
+      "question": "¿Sirve añadir un bote de aditivo antimoho a cualquier pintura plástica?",
+      "answer": "Sí, los aditivos fungicidas concentrados mejoran la resistencia de una pintura plástica estándar y funcionan bien en dormitorios con condensación moderada. Sin embargo, en techos de baño con vapor constante rinde mejor una pintura antimoho específica ya formulada con resinas transpirables y biocida encapsulado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-antimoho-anticondensacion",
+    "mejores-impermeabilizantes-terrazas-caucho-liquido",
+    "zinsser-bin-imprimacion-goma-laca-analisis",
+    "zinsser-perma-white-antimoho-analisis"
+  ]
+}

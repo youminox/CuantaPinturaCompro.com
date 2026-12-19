@@ -1,0 +1,170 @@
+{
+  "id": 88,
+  "slug": "como-tapar-manchas-amarillas-goteras-nicotina-grasa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "humedades-imprimaciones-e-impermeabilizantes",
+  "title": "Cómo Tapar Manchas Amarillas de Goteras y Nicotina",
+  "metaDescription": "Por qué las manchas traspasan 3 capas de pintura plástica blanca y cómo sellarlas en 1 mano bloqueadora para que jamás vuelvan a sangrar.",
+  "primaryKeyword": "como tapar manchas goteras humo antes pintar",
+  "secondaryKeywords": [
+    "como tapar manchas goteras humo antes pintar paso a paso",
+    "como tapar manchas goteras humo antes pintar guia practica",
+    "consejos humedades imprimaciones e impermeabilizantes"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para responder como tapar manchas goteras humo antes pintar con datos reales de obra y enlace contextual a producto Amazon.",
+  "amazonBrandsModels": [],
+  "paintSpecBadge": {
+    "surfaceType": "Techos de escayola, yeso, pladur/drywall y paredes de cocina o pisos de fumadores",
+    "coveragePerLiter": "10–12 m²/L en imprimación bloqueadora antimanchas",
+    "coatsRecommended": "1–2 manos de sellador bloqueador + 2 manos de pintura plástica de acabado",
+    "dryingTime": "45 min en base alcohol (goma laca) / 2–4 h en base disolvente o resina acrílica bloqueadora",
+    "keyAlert": "Nunca apliques bloqueador sobre una gotera todavía húmeda: repara primero la filtración y espera a que el yeso marque < 12 % de humedad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1355,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las manchas amarillas de goteras, nicotina, hollín o grasa traspasan la pintura plástica blanca porque contienen taninos y alquitranes solubles en agua que migran hacia la superficie al mojarse. Para eliminarlas para siempre debes aplicar una mano de imprimación bloqueadora antimanchas (base goma laca o resina aislante al disolvente) antes de dar la pintura plástica final.",
+  "products": [
+    {
+      "name": "Zinsser B-I-N Imprimación Selladora Goma Laca (1 L)",
+      "badge": "Bloqueador definitivo en 1 mano",
+      "bestFor": "Sellar cercos de goteras secas, nicotina, humo de chimenea y nudos de madera",
+      "surfaceType": "Yeso, escayola, pladur/drywall, madera, pintura vieja y metal",
+      "coverage": "10–12 m²/L por mano (rinde ~10–12 m² por bote de 1 L)",
+      "finishOrPower": "Imprimación bloqueadora base alcohol (goma laca) de secado ultrarrápido",
+      "priceRange": "24 € – 34 € / $22 – $30 (1 quart / 0,946 L)",
+      "keySpecs": [
+        "Secado al tacto en 15 minutos y repintable con pintura plástica en 45 minutos",
+        "Bloquea al 100 % manchas solubles en agua (goteras, óxido ligero, taninos y nicotina)",
+        "Adherencia directa sin lijado previo sobre superficies brillantes o difíciles",
+        "Formato 1 L (o spray de 400 ml para cercos pequeños de techo)"
+      ],
+      "pros": [
+        "Impide el sangrado amarillo incluso en cercos oscuros de gotera antigua en una sola pasada",
+        "Permite pintar encima con pintura plástica blanca en menos de una hora",
+        "Encapsula por completo el olor residual a tabaco o humo de incendio"
+      ],
+      "cons": [
+        "Olor intenso a alcohol durante la aplicación: exige ventilar bien la estancia",
+        "Las brochas y rodillos deben limpiarse con alcohol desnaturalizado o amoníaco, no solo con agua"
+      ],
+      "analysis": "Cuando un cerco de gotera o un techo amarillo por humo atraviesa tres manos seguidas de pintura blanca lavable, el problema no es falta de cubrición sino química básica. Zinsser B-I-N utiliza resina natural de goma laca disuelta en alcohol etílico en lugar de agua. Al no contener agua en su vehículo, no reactiva ni disuelve los pigmentos amarillos atrapados en el yeso o la escayola; en su lugar, forma una película rígida e impermeable en 15 minutos que aísla la mancha para siempre. En manchas puntuales de techo funciona incluso en versión aerosol, mientras que para paredes enteras de pisos de fumadores conviene aplicarlo en bote de 1 L o 2,5 L con rodillo de pelo corto desechable.",
+      "queryES": "Zinsser BIN imprimacion goma laca antimanchas",
+      "queryUS": "Zinsser BIN shellac primer stain blocker"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-mancha-traspasa-tres-capas",
+      "heading": "Por qué una mancha amarilla traspasa tres capas de pintura plástica",
+      "paragraphs": [
+        "Es una de las frustraciones más habituales en reformas: ves un cerco marrón de una vieja gotera ya reparada, compras una pintura plástica blanca de buena calidad, das una mano, ves que vuelve a asomar el borde amarillo, das una segunda y una tercera mano... y al día siguiente el cerco sigue ahí.",
+        "La explicación física es sencilla. La pintura plástica convencional lleva agua como disolvente. Las manchas de goteras (que arrastran sales, óxidos y taninos del forjado o la madera), la nicotina del tabaco, el hollín y las salpicaduras de grasa son sustancias solubles o emulsionables en agua. Cada vez que pasas el rodillo mojado con pintura al agua, el agua de la pintura nueva disuelve la mancha antigua y la arrastra por capilaridad hacia la capa exterior mientras se evapora. Puedes dar diez manos de pintura plástica y la mancha seguirá subiendo a la última capa."
+      ]
+    },
+    {
+      "id": "comprobacion-previa-humedad-y-limpieza",
+      "heading": "Paso previo obligatorio: confirmar que no hay humedad activa y desengrasar",
+      "paragraphs": [
+        "Antes de abrir ningún bote de imprimación, asegúrate de que el origen del problema está resuelto. Ninguna pintura ni sellador antimanchas puede contener una tubería que sigue goteando o una filtración de terraza activa: la presión de vapor acabará abombando y desconchando la película.",
+        "Si la mancha está en la cocina (campana, salpicaduras) o en un salón de fumadores, la película superficial de grasa y alquitrán impide que cualquier pintura agarre bien. Lava primero la zona con agua tibia y un desengrasante alcalino suave o fosfato trisódico (TSP) / amoníaco diluido, aclara con trapo húmedo y deja secar 24 horas antes de imprimar."
+      ],
+      "callout": {
+        "label": "Truco rápido de obra",
+        "text": "Si dudas si una gotera en el techo está seca por dentro, pega con cinta de pintor un cuadrado de plástico transparente de 30 × 30 cm bien sellado por los cuatro lados y déjalo 24 horas. Si aparece condensación debajo del plástico, el soporte sigue húmedo y aún no puedes sellar."
+      }
+    },
+    {
+      "id": "tipos-de-imprimaciones-bloqueadoras",
+      "heading": "Qué imprimación bloqueadora usar según el tipo de mancha",
+      "paragraphs": [
+        "No todas las imprimaciones sirven para bloquear manchas. Una imprimación acrílica normal de fijación (fijador al agua transparente) sirve para consolidar yeso polvoriento, pero no bloquea taninos ni nicotina. Necesitas específicamente un sellador antimanchas (stain blocker) formulado en base goma laca, base disolvente sintético o resina catiónica bloqueadora."
+      ],
+      "table": {
+        "caption": "Elección de sellador bloqueador según origen de la mancha",
+        "headers": [
+          "Tipo de mancha",
+          "Vehículo recomendado",
+          "Tiempo de repintado",
+          "Preparación previa"
+        ],
+        "rows": [
+          [
+            "Gotera antigua seca / Taninos de madera",
+            "Goma laca (base alcohol) o sintético al disolvente",
+            "45 min (alcohol) / 4–6 h (disolvente)",
+            "Rascar yeso suelto y lijar bordes si hay relieve"
+          ],
+          [
+            "Nicotina y humo de tabaco",
+            "Goma laca o pintura bloqueadora aislante",
+            "45 min – 2 h",
+            "Lavar paredes con desengrasante o amoníaco diluido"
+          ],
+          [
+            "Grasa de cocina y hollín de chimenea",
+            "Goma laca base alcohol",
+            "45 min",
+            "Desengrasar a fondo + aclarar antes de sellar"
+          ],
+          [
+            "Rotulador, lápiz o cercos leves",
+            "Resina acrílica bloqueadora al agua o spray",
+            "1 – 2 h",
+            "Limpiar polvo superficial con paño seco"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-sellado-y-pintado-final",
+      "heading": "Cómo aplicar el bloqueador y pintar encima sin que se note el parche",
+      "paragraphs": [
+        "Una vez el soporte está seco, firme y limpio, sigue este orden para que el parche quede totalmente invisible al mirar el techo o la pared a contraluz:",
+        "Primero, si la gotera dejó pintura abombada, ráscala con espátula, aplica una fina capa de masilla de reparación, deja secar y lija con grano P150–P180 hasta igualar el plano. Segundo, aplica la imprimación bloqueadora cubriendo la mancha y rebasando al menos 10 cm por todo su perímetro en una capa fina y uniforme, difuminando los bordes para no crear escalón de espesor."
+      ],
+      "bullets": [
+        "Respeta el tiempo de secado indicado en el bote (45 min en goma laca, 4–6 h en imprimación sintética al disolvente) antes de pintar encima.",
+        "Si la mancha era de humo negro intenso o alquitrán muy cargado, da una segunda mano ligera de bloqueador tras el primer secado.",
+        "Aplica finalmente 2 manos de tu pintura plástica blanca o de color habitual en todo el paño o techo completo para igualar el brillo."
+      ]
+    },
+    {
+      "id": "errores-que-arruinan-el-trabajo",
+      "heading": "Tres errores típicos que hacen reaparecer el cerco amarillo",
+      "paragraphs": [
+        "El primer error es aplicar pintura antihumedad al disolvente pensando que sirve para cualquier mancha, cuando en realidad muchas pinturas antihumedad están pensadas para dejar transpirar muros con salitre pero no bloquean la nicotina ni los taninos de madera.",
+        "El segundo error es usar bloqueador en spray sin agitarlo un minuto completo o aplicándolo demasiado cerca, dejando goterones brillantes que luego se marcan bajo la pintura mate. El tercero es intentar ahorrar tiempo pintando solo el trozo de la mancha con la pintura blanca final: aunque tapes el cerco, el blanco nuevo sobre una pintura de techo envejecida dos años cantará como un parche distinto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve la lejía para quitar manchas amarillas de goteras antes de pintar?",
+      "answer": "La lejía diluida desinfecta si hay moho negro superficial en la gotera, pero no elimina el cerco amarillo de sales ni de taninos que ya ha penetrado en el yeso. Además, si aplicas pintura sin aclarar bien los restos de lejía, las sales alcalinas pueden alterar el color de la pintura nueva. Úsala solo si hay moho, aclara, deja secar y sella siempre con imprimación bloqueadora."
+    },
+    {
+      "question": "¿Puedo usar pintura plástica 'antimanchas' directamente sin imprimación previa?",
+      "answer": "Las pinturas plásticas comerciales etiquetadas como 'antimanchas' suelen ser pinturas lavables que resisten manchas nuevas desde fuera (café, roce), no imprimaciones aislantes contra manchas que vienen desde dentro de la pared. Para goteras secas, humo o grasa incrustada necesitas una imprimación bloqueadora específica en base alcohol o disolvente."
+    },
+    {
+      "question": "¿Cuántas manos de imprimación bloqueadora hacen falta sobre nicotina muy oscura?",
+      "answer": "Tras lavar la pared con desengrasante o amoníaco rebajado en agua, normalmente basta 1 mano generosa de imprimación de goma laca para bloquear la nicotina y el olor. En techos de bares o estancias donde se ha fumado durante décadas sin ventilar, una segunda mano cruzada a los 45 minutos garantiza bloqueo total."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-antimoho-anticondensacion",
+    "mejores-impermeabilizantes-terrazas-caucho-liquido",
+    "zinsser-bin-imprimacion-goma-laca-analisis",
+    "mejores-tratamientos-antihumedad-capilaridad-salitre"
+  ]
+}

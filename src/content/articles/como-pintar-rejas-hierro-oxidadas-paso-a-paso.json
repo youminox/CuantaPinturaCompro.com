@@ -1,0 +1,170 @@
+{
+  "id": 106,
+  "slug": "como-pintar-rejas-hierro-oxidadas-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "esmaltes-madera-metal-y-muebles",
+  "title": "Cómo Pintar Rejas y Barandillas de Hierro Oxidadas",
+  "metaDescription": "Cepillado de cascarilla suelta, cuándo usar convertidor de óxido vs esmalte directo y trucos para proteger soldaduras y rincones.",
+  "primaryKeyword": "como pintar rejas de hierro oxidadas",
+  "secondaryKeywords": [
+    "como pintar rejas de hierro oxidadas paso a paso",
+    "como pintar rejas de hierro oxidadas guia practica",
+    "consejos esmaltes madera metal y muebles"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1315,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Hierro forjado, acero dulce, rejas exteriores y barandillas",
+    "coveragePerLiter": "8 - 10 m²/L por mano (en barrotes se pierde hasta un 25 % por geometría)",
+    "coatsRecommended": "1 mano de convertidor/imprimación + 2 manos de esmalte (o 2-3 de directo al óxido)",
+    "dryingTime": "Al tacto: 2 - 4 horas | Repintado: 6 - 16 horas según base",
+    "keyAlert": "Nunca pintes sobre cascarilla hojaldrada ni con humedad relativa superior al 80 %"
+  },
+  "directAnswer": "Para pintar rejas oxidadas de forma duradera, primero elimina toda la cascarilla suelta con cepillo de alambre y lija grano 80-120 hasta dejar óxido firme. Desengrasa con disolvente, aplica convertidor de óxido si la corrosión es profunda o un esmalte antioxidante directo al óxido en dos manos generosas, insistiendo en soldaduras y uniones.",
+  "products": [
+    {
+      "name": "Hammerite Esmalte Directo sobre Óxido (Liso o Forja)",
+      "badge": "Recomendado en Obra",
+      "bestFor": "Renovar rejas y barandillas con óxido superficial o medio sin aplicar imprimación previa",
+      "keySpecs": [
+        "Fórmula 3 en 1: imprimación anticorrosiva, capa intermedia y acabado",
+        "Rendimiento aproximado de 5 m² por cada bote de 750 ml",
+        "Disponible en acabado liso brillante, satinado, mate y efecto forja",
+        "Barrera hidrofóbica con resinas sintéticas modificadas y siliconas"
+      ],
+      "pros": [
+        "Ahorra el paso de minio o imprimación en óxidos leves y medios",
+        "El acabado efecto forja disimula muy bien picaduras antiguas del metal",
+        "Secado rápido al tacto en 1-2 horas que reduce el pegado de polvo exterior"
+      ],
+      "cons": [
+        "Requiere disolvente específico Hammerite para dilución o limpieza de brochas",
+        "El repintado exige respetar estrictamente la ventana de 4 horas o esperar 14 días"
+      ],
+      "analysis": "Cuando una reja exterior tiene óxido adherido pero no presenta perforaciones estructurales, Hammerite Directo sobre Óxido simplifica el trabajo en un solo envase. Su textura tixotrópica descuelga muy poco en barrotes verticales y sella el metal frente a la lluvia gracias a su efecto perlante. En exteriores muy castigados por el sol o cerca del mar, dos manos cargadas de unos 100 micrones en seco ofrecen varios años de protección estable sin descascarillarse.",
+      "queryES": "Hammerite directo sobre oxido",
+      "queryUS": "Rust-Oleum Stops Rust Protective Enamel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diagnostico-del-oxido-cascarilla-vs-oxido-adherido",
+      "heading": "Diagnóstico previo: óxido superficial frente a cascarilla suelta",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al restaurar una barandilla exterior es abrir la cubeta o el bote de pintura antes de inspeccionar la salud real del hierro. La pintura no pega el óxido suelto al acero; si pintas encima de láminas que se levantan con la uña, la humedad seguirá avanzando por debajo y en seis meses tendrás ampollas del tamaño de una moneda.",
+        "En taller distinguimos dos estados: el óxido adherido (mancha naranja o marrón mate que no suelta polvo grueso al rascar) y la cascarilla hojaldrada (capas negras o rojizas que crujen y se desprenden). El óxido firme puede encapsularse con un buen convertidor o un esmalte directo al óxido; la cascarilla hay que arrancarla mecánicamente sin piedad."
+      ]
+    },
+    {
+      "id": "herramientas-y-preparacion-mecanica-del-hierro",
+      "heading": "Limpieza mecánica: cepillo de púas, taladro y desengrasado",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar la pintura, protege el alféizar de piedra o la fachada con cartón y cinta de pintor, porque el polvo de óxido mancha el ladrillo y el mortero de forma casi irreversible. Trabaja siempre con gafas de seguridad y mascarilla antipolvo.",
+        "Para avanzar rápido en barrotes largos, alterna herramientas manuales y eléctricas según la geometría:"
+      ],
+      "bullets": [
+        "Cepillo de alambre de acero (manual o copa trenzada para taladro/amoladora) en tramos rectos y zonas con pintura vieja cuarteada.",
+        "Lija de tela de esmeril grano 80 para arrancar costras resistentes y grano 120 para matizar la pintura antigua sana que quieras conservar.",
+        "Puntero o destornillador plano viejo para rascar las esquinas de las pletinas, remaches y ángulos donde no entra el cepillo.",
+        "Trapo empapado en disolvente universal o acetona al terminar el cepillado para retirar grasa ambiental, restos de polvo y huellas de manos."
+      ]
+    },
+    {
+      "id": "convertidor-de-oxido-vs-imprimacion-vs-esmalte-directo",
+      "heading": "Convertidor de óxido, imprimación antioxidante o esmalte directo: tabla de decisión",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el sistema químico correcto depende de cuánto óxido quede tras el cepillado y del ambiente al que esté expuesta la reja (interior seco, terraza urbana o primera línea de costa). Aplicar un convertidor sobre hierro completamente pulido a brillo metálico no sirve de nada porque necesita óxido de hierro para reaccionar; al contrario, aplicar esmalte estándar sin imprimación sobre picaduras profundas garantiza que el óxido reaparezca en invierno."
+      ],
+      "table": {
+        "caption": "Qué sistema aplicar según el estado de la reja metálica",
+        "headers": [
+          "Estado tras el cepillado",
+          "Sistema recomendado",
+          "Manos totales",
+          "Ventaja principal"
+        ],
+        "rows": [
+          [
+            "Óxido leve o medio, sin perforaciones",
+            "Esmalte antioxidante directo al óxido",
+            "2 a 3 manos generosas",
+            "Ahorra imprimación y reduce tiempo de obra"
+          ],
+          [
+            "Picaduras profundas y óxido oscuro rebelde",
+            "Convertidor de óxido + 2 manos esmalte",
+            "1 convertidor + 2 esmalte",
+            "Transforma el óxido en complejo negro inerte"
+          ],
+          [
+            "Hierro lijado a metal limpio (ambiente marino)",
+            "Imprimación fosfatante/epoxi + esmalte poliuretano",
+            "1 imprimación + 2 acabado",
+            "Máxima resistencia salina y adherencia"
+          ],
+          [
+            "Pintura antigua firme sin óxido",
+            "Lijado suave (grano 150) + esmalte sintético/al agua",
+            "1 o 2 manos de acabado",
+            "Renovación estética rápida y económica"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-de-pintado-en-barrotes-y-soldaduras",
+      "heading": "Cómo pintar barrotes, volutas y soldaduras sin chorretones",
+      "level": 2,
+      "paragraphs": [
+        "Pintar una reja consume menos litros totales que una pared, pero exige más paciencia por la cantidad de aristas. Las aristas vivas y las soldaduras son siempre los puntos donde la película de pintura queda más fina por tensión superficial, y es exactamente ahí donde entra la humedad primero.",
+        "Empieza pintando de arriba abajo y de dentro hacia fuera para no mancharte los antebrazos. Usa una brocha redonda o paletina de cerda mixta de 25 a 35 mm para recortar soldaduras, abrazaderas y rincones, y un minirrodillo de espuma flocado o velour de 5 a 10 cm para los tramos planos y barrotes gruesos. Carga la brocha solo un tercio de la cerda, descarga el exceso contra el borde del bote y estira en pasadas verticales rápidas; si ves una gota formándose debajo de un nudo, repásala en los primeros 3 minutos antes de que empiece a tirar."
+      ],
+      "callout": {
+        "label": "Truco de pintor para soldaduras",
+        "text": "Antes de dar la primera mano general a toda la reja, haz una 'mano de refuerzo' (stripe coat) pasando la brocha exclusivamente por todas las soldaduras, uniones horizontales donde se estanca la lluvia y bases empotradas en el muro. Así duplicarás el espesor de película en los puntos críticos."
+      }
+    },
+    {
+      "id": "calculo-de-pintura-y-errores-de-clima",
+      "heading": "Cuánta pintura comprar y cuándo no pintar",
+      "level": 2,
+      "paragraphs": [
+        "Calcular la superficie de una reja suele engañar a simple vista. Una regla práctica muy fiable consiste en multiplicar el ancho por el alto del hueco de la reja y multiplicar ese resultado por 0,5 si los barrotes son sencillos, o por 0,8 si tiene forja ornamental tupida. Por ejemplo, una reja de 2 metros de ancho por 1,5 metros de alto (3 m² de hueco) equivale aproximadamente a 1,5–2,4 m² reales de hierro pintable por cada mano.",
+        "Con un bote de 750 ml (que rinde entre 6 y 8 m² reales por mano contando pérdidas en barrotes) tendrás suficiente para dar dos manos completas a dos o tres ventanas medianas. Evita pintar a pleno sol de verano con el hierro ardiendo: el disolvente se evapora al instante, la pintura no nivela y deja marcas de brocha o microburbujas. Tampoco pintes al caer la tarde si hay previsión de rocío nocturno antes de que el esmalte seque al tacto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor esmalte sintético (al disolvente) o esmalte acrílico al agua para rejas exteriores?",
+      "answer": "El esmalte sintético o uretanado al disolvente ofrece mayor poder de penetración en micro-poros con óxido residual y mejor resistencia al agua estancada. Los esmaltes al agua de nueva generación secan muy rápido, no huelen y amarillean menos el blanco, pero exigen que el hierro esté impecable o sellado previamente con una imprimación antioxidante específica."
+    },
+    {
+      "question": "¿Qué hago si la reja tiene pintura antigua gruesa que no sale con el cepillo?",
+      "answer": "Si la pintura vieja está bien agarrada y no se levanta al pasar una espátula rígida, no hace falta decaparla entera: basta con lijar los bordes de los desconchones hasta igualar el escalón y matizar el brillo. Si está cuarteada por muchas capas acumuladas, aplica decapante químico en gel o pistola de calor antes de cepillar."
+    },
+    {
+      "question": "¿Cuánto tiempo hay que esperar después de aplicar un convertidor de óxido?",
+      "answer": "La mayoría de convertidores de óxido al agua reaccionan en 30 a 60 minutos, cambiando el color naranja del óxido a un tono azul oscuro o negro violáceo. Sin embargo, para repintar encima con un esmalte de acabado conviene esperar entre 3 y 24 horas según indique la ficha técnica del fabricante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-chalk-paint-muebles",
+    "mejores-esmaltes-antioxido-hierro-metal",
+    "hammerite-directo-sobre-oxido-analisis",
+    "mejores-lasures-barnices-madera-exterior"
+  ]
+}

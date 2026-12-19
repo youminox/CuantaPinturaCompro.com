@@ -1,0 +1,174 @@
+{
+  "id": 168,
+  "slug": "como-inyectar-crema-silanos-humedad-capilaridad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "humedades-imprimaciones-e-impermeabilizantes",
+  "title": "Cómo Inyectar Crema de Silanos Contra la Capilaridad",
+  "metaDescription": "Diámetro de broca (12 mm), separación cada 12 cm, profundidad exacta y tiempo de espera antes de revocar un muro con humedad ascendente.",
+  "primaryKeyword": "como inyectar crema silanos humedad capilaridad",
+  "secondaryKeywords": [
+    "como inyectar crema silanos humedad capilaridad paso a paso",
+    "como inyectar crema silanos humedad capilaridad guia practica",
+    "consejos humedades imprimaciones e impermeabilizantes"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1389,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Muros de ladrillo macizo/hueco, bloque de hormigón, piedra y juntas de mortero",
+    "coveragePerLiter": "1 cartucho de 300 ml cubre aprox. 1,5–2,5 m lineales (según espesor del muro)",
+    "coatsRecommended": "1 inyección continua por taladro de 12 mm cada 12 cm + mortero transpirable",
+    "dryingTime": "14–21 días de migración química; secado total del muro de 3 a 12 meses",
+    "keyAlert": "Nunca inyectes la crema en el centro del ladrillo macizo si puedes taladrar la junta horizontal de mortero, ni uses yeso o pintura plástica impermeable después: encerrarás las sales y saltará en meses"
+  },
+  "directAnswer": "Para inyectar crema de silanos contra la humedad por capilaridad, retira el rodapié/zócalo y el revoco dañado hasta 30–50 cm por encima de la mancha, taladra en la junta de mortero más baja agujeros de 12 mm de diámetro separados cada 12 cm y con una profundidad igual al espesor del muro menos 2 cm. Sopla el polvo, rellena cada orificio con la crema hasta 1 cm del borde y espera al menos 14 días antes de revocar con mortero macroporoso transpirable.",
+  "sections": [
+    {
+      "id": "como-funciona-barrera-quimica-silanos",
+      "heading": "Cómo actúa la crema de silanos y siloxanos dentro del muro",
+      "level": 2,
+      "paragraphs": [
+        "La humedad por capilaridad sube desde el terreno a través de los poros microscópicos de los ladrillos y el mortero, igual que un terrón de azúcar absorbe café. Los líquidos fluidos tradicionales requerían bombas a presión y embudos que se derramaban en muros con huecos; las cremas tixotrópicas de silanos/siloxanos al 60–80 % de materia activa resuelven eso porque se aplican con pistola de calafateo estándar y permanecen en el taladro sin escurrir.",
+        "Durante las primeras semanas tras la inyección, la crema pasa lentamente de fase pastosa a fase vapor y líquida, migrando por los capilares del mortero hasta unir sus moléculas entre taladros contiguos. Al reaccionar con la humedad mineral del muro, forma una resina hidrofóbica invisible: el agua líquida ya no puede trepar, pero el vapor de agua sigue saliendo al exterior para que la pared se seque."
+      ],
+      "callout": {
+        "label": "Diferencia clave antes de taladrar",
+        "text": "Comprueba primero que tu problema es capilaridad del suelo (mancha continua desde el rodapié/zócalo hasta 80–120 cm de altura con salitre blanco) y no una fuga de tubería o condensación en puente térmico. La barrera de silanos solo frena el agua ascendente del cimiento."
+      }
+    },
+    {
+      "id": "medidas-exactas-taladro-consumo",
+      "heading": "Diámetro, separación, profundidad y consumo de crema por metro lineal",
+      "level": 2,
+      "paragraphs": [
+        "Respetar la geometría de perforación es obligatorio para que los halos de difusión de cada agujero se solapen entre sí formando una barrera continua sin puentes húmedos."
+      ],
+      "table": {
+        "caption": "Parámetros técnicos de perforación y consumo aproximado (broca de 12 mm, paso 12 cm)",
+        "headers": [
+          "Espesor del muro",
+          "Profundidad del taladro",
+          "Distancia entre ejes",
+          "Consumo aprox. por metro lineal"
+        ],
+        "rows": [
+          [
+            "12 cm (tabique/medio pie)",
+            "10 cm (espesor - 2 cm)",
+            "12 cm",
+            "110 – 130 ml/m"
+          ],
+          [
+            "24 cm (muro de 1 pie)",
+            "21 – 22 cm",
+            "12 cm",
+            "220 – 250 ml/m"
+          ],
+          [
+            "36 cm (muro grueso)",
+            "33 – 34 cm (o doble cara)",
+            "12 cm",
+            "330 – 380 ml/m"
+          ],
+          [
+            "45–50 cm (piedra/mampostería)",
+            "Inyectar por ambas caras 22 cm",
+            "10–12 cm",
+            "450 – 520 ml/m"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparacion-saneado-previo",
+      "heading": "Paso 1: picado del revoco viejo y localización de la junta",
+      "level": 2,
+      "paragraphs": [
+        "Nunca inyectes sobre pintura abombada ni sobre yeso mojado esperando que la pared «cure» sola. El yeso y las pinturas plásticas viejas están contaminados de sales higroscópicas (nitratos y cloruros) que siguen absorbiendo humedad del aire aunque cortes la subida desde el suelo.",
+        "Retira el rodapié/zócalo y pica el revestimiento deteriorado desde el pavimento hasta al menos 40–50 cm por encima de la línea visible más alta de humedad o salitre. Cepilla las juntas con cepillo de púas de acero y barre todo el escombro.",
+        "Localiza la junta horizontal de mortero más cercana al suelo posible (idealmente entre 10 y 15 cm sobre el nivel exterior o del pavimento acabado). Perforar en la junta de mortero —en lugar de en el cuerpo cocido del ladrillo— permite que la crema difunda en horizontal mucho más rápido y con menos desperdicio."
+      ]
+    },
+    {
+      "id": "perforacion-soplado-inyeccion",
+      "heading": "Paso 2: perforación de 12 mm, limpieza e inyección sin bolsas de aire",
+      "level": 2,
+      "paragraphs": [
+        "Marca con tiza una línea horizontal a lo largo de toda la pared afectada señalando puntos cada 12 cm exactos. Coloca un tope de profundidad en la broca SDS de 12 mm (con cinta aislante de color) para no atravesar la cara opuesta de la pared."
+      ],
+      "bullets": [
+        "Taladra completamente en horizontal (o con una inclinación mínima hacia abajo de 5° si el muro es muy hueco) hasta la marca de profundidad.",
+        "Introduce una cánula conectada a un soplador manual o aspiradora para extraer todo el polvo de ladrillo y mortero del fondo del agujero; si queda polvo suelto, bloqueará el paso del silano hacia el ladrillo.",
+        "Inserta la cánula larga de la pistola aplicadora hasta el fondo del orificio y ve retirándola despacio mientras aprietas el gatillo, rellenando el taladro de atrás hacia delante sin dejar cámaras de aire.",
+        "Detente a unos 10–15 mm de la boca exterior del taladro y sella ese último centímetro con un tapón plástico o un poco de mortero rápido para que la crema quede confinada dentro."
+      ]
+    },
+    {
+      "id": "tiempos-espera-revoco-pintura",
+      "heading": "Paso 3: tiempos de espera, mortero macroporoso y pintura transpirable",
+      "level": 2,
+      "paragraphs": [
+        "Tras inyectar, la barrera química tarda entre 14 y 21 días en completar su reacción de polimerización hidrofóbica según la temperatura y la saturación de agua previa. Durante ese periodo conviene ventilar bien la estancia pero no aplicar revestimientos todavía.",
+        "Pasadas tres semanas, ya puedes revocar la zona picada. Es fundamental utilizar un mortero de saneamiento macroporoso (deshumidificante a base de cal hidráulica o cemento especial con aireantes) en lugar de yeso tradicional o cemento Portland denso. Los macroporos acumulan las sales que queden residuales mientras el muro termina de evaporar su humedad interna, proceso que tarda de 1 a 2 meses por cada 5 cm de espesor.",
+        "Cuando el mortero nuevo esté seco (mínimo 28 días después de revocar), pinta únicamente con pintura mineral al silicato o revestimiento de silicona/siloxano de máxima permeabilidad al vapor de agua (Sd < 0,05 m). Aplicar una pintura plástica impermeable o un esmalte acrílico volvería a embolsar el vapor residual."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "SikaMur InjectoCream-100",
+      "badge": "Estándar profesional de barrera química al 80 % silano",
+      "bestFor": "Corte de humedad ascendente por capilaridad en muros de ladrillo, bloque y piedra",
+      "keySpecs": [
+        "Concentración aproximada del 80 % de ingrediente activo (silano/siloxano)",
+        "Formato en cartucho estándar de 300 ml o bolsa/salchichón de 600 ml",
+        "Aplicación sin bomba eléctrica ni presión; basta pistola de calafateo con cánula"
+      ],
+      "pros": [
+        "Alta concentración activa que asegura migración continua incluso en muros muy saturados",
+        "Consistencia en crema que no se derrama en ladrillos huecos ni ensucia el pavimento",
+        "Compatible con morteros de saneamiento SikaMur o cualquier revoco macroporoso de cal"
+      ],
+      "cons": [
+        "Requiere pistola de buena calidad y cánula larga de 30 cm para muros de más de 20 cm",
+        "No resuelve filtraciones laterales bajo nivel freático con presión de agua directa"
+      ],
+      "analysis": "SikaMur InjectoCream-100 es el producto de referencia en rehabilitación de bajos y plantas bajas húmedas porque simplifica al máximo la barrera química. Frente a líquidos acuosos de baja concentración que se pierden por las grietas del ladrillo hueco, su formulación en crema concentrada al 80 % queda alojada en el taladro de 12 mm y libera el silano de manera progresiva hacia la red capilar del mortero. Un cartucho de 300 ml rinde aproximadamente 1,3 a 2,5 metros lineales en muros estándar de 12 a 24 cm, y al no contener disolventes agresivos resulta seguro para aplicar en viviendas habitadas.",
+      "queryES": "SikaMur InjectoCream 100 cartucho 300ml",
+      "queryUS": "SikaMur InjectoCream rising damp cream"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede inyectar crema de silanos en pared de ladrillo hueco?",
+      "answer": "Sí, pero es todavía más importante taladrar exactamente en la junta horizontal de mortero entre hiladas de ladrillo. En muros muy huecos, la consistencia pastosa de la crema evita que el producto caiga al vacío interior como ocurre con los líquidos fluidos, aunque el consumo puede subir un 20–30 %."
+    },
+    {
+      "question": "¿Cuánto tarda en secarse la pared después de inyectar los silanos?",
+      "answer": "La barrera hidrofóbica se forma en 14 a 21 días, pero el agua que ya estaba acumulada por encima de la línea de inyección debe evaporarse hacia el ambiente. Como regla práctica en obra, un muro húmedo seca unos 2–3 cm de espesor al mes si se pica el yeso viejo y se ventila bien."
+    },
+    {
+      "question": "¿Qué pasa si pinto con pintura plástica normal después de inyectar?",
+      "answer": "Si aplicas pintura plástica/látex poco transpirable o yeso sobre el muro antes de que expulse la humedad residual, el vapor empujará la película desde dentro y volverán a salir ampollas y desconchones. Usa siempre mortero transpirable y pintura mineral al silicato o al siloxano."
+    },
+    {
+      "question": "¿A qué altura del suelo hay que hacer los agujeros?",
+      "answer": "Lo más abajo posible, idealmente en la primera o segunda junta de mortero accesible sobre el nivel del suelo exterior (entre 10 y 15 cm de altura). Si el pavimento interior está por debajo de la cota de la calle, la humedad lateral requerirá además impermeabilización vertical por trasdós o zócalo hidráulico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-antimoho-anticondensacion",
+    "mejores-impermeabilizantes-terrazas-caucho-liquido",
+    "zinsser-bin-imprimacion-goma-laca-analisis",
+    "ceys-agua-stop-caucho-fibras-analisis"
+  ]
+}

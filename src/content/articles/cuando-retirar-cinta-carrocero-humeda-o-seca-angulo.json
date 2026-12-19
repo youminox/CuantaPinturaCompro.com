@@ -1,0 +1,180 @@
+{
+  "id": 53,
+  "slug": "cuando-retirar-cinta-carrocero-humeda-o-seca-angulo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cintas-proteccion-y-seguridad",
+  "title": "Cuándo Retirar la Cinta de Carrocero: ¿Húmeda o Seca?",
+  "metaDescription": "El momento exacto según el tipo de pintura, extracción lenta a 45° y uso de cúter limpio cuando la película ya curó para no arrancar bordes.",
+  "primaryKeyword": "cuando quitar cinta carrocero humeda o seca",
+  "secondaryKeywords": [
+    "cuando quitar cinta carrocero humeda o seca paso a paso",
+    "cuando quitar cinta carrocero humeda o seca guia practica",
+    "consejos cintas proteccion y seguridad"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1240,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Paredes de yeso o pladur/drywall, rodapiés, marcos y carpintería",
+    "coveragePerLiter": "No aplica (técnica de perfilado y desenmascarado)",
+    "coatsRecommended": "Retirar tras la última mano (entre 15 y 60 min según resina)",
+    "dryingTime": "Pintura plástica: retirar en húmedo/mordiente · Epoxi: antes de gelificar",
+    "keyAlert": "Si la película acrílica ya curó 24 horas, pasa un cúter nuevo antes de tirar"
+  },
+  "directAnswer": "La cinta de carrocero o pintor debe retirarse cuando la última mano de pintura está húmeda pero ya no gotea (entre 15 y 45 minutos tras aplicar pintura plástica o látex). Tirar lento en un ángulo de 45° respecto al borde pintado corta la película limpia; esperar al secado total forma un puente elástico que puede arrancar escamas de la pared.",
+  "sections": [
+    {
+      "id": "por-que-pintura-crea-puente-al-secar",
+      "heading": "La física del borde: por qué esperar al secado total arranca la pintura",
+      "level": 2,
+      "paragraphs": [
+        "Cuando aplicas pintura plástica, acrílica o látex sobre la línea de encuentro entre la pared y la cinta, la resina líquida forma una película continua que une ambos planos. Mientras el agua se evapora durante los primeros minutos, esa película sigue siendo blanda y se rompe con facilidad justo en el canto de la cinta al tirar de ella.",
+        "Si dejas pasar varias horas o de un día para otro, los polímeros acrílicos reticulan y se convierten en una lámina elástica muy resistente. Al despegar la cinta en ese estado, el adhesivo tira de la película seca y arranca tiras enteras de pintura de la pared, dejando bordes dentados imposibles de disimular sin lijar y repintar."
+      ],
+      "callout": {
+        "label": "Regla de oro del desenmascarado",
+        "text": "Ni chorreando recién pasado el rodillo ni curada al día siguiente. El punto exacto es el estado de 'mordiente' o seco al tacto superficial: la pintura no mancha si la rozas suave, pero todavía cede sin resistencia."
+      }
+    },
+    {
+      "id": "momento-exacto-segun-tipo-pintura",
+      "heading": "Cuándo quitar la cinta según el tipo de pintura utilizada",
+      "level": 2,
+      "paragraphs": [
+        "No todas las resinas secan igual. En pintura plástica mate o látex interior en verano, 20 minutos tras la segunda mano suelen bastar. En invierno o con humedad superior al 70 %, espera entre 45 y 60 minutos para que no escurra ningún exceso.",
+        "Los esmaltes sintéticos al disolvente y los poliuretanos de dos componentes requieren todavía más atención: si alcanzan su curado duro sobre la cinta, ni siquiera el tirón a 45° evitará astillar el canto."
+      ],
+      "table": {
+        "caption": "Ventana óptima para retirar la cinta de pintor según recubrimiento",
+        "headers": [
+          "Tipo de pintura o esmalte",
+          "Estado ideal al retirar",
+          "Tiempo orientativo tras última mano",
+          "Ángulo y técnica recomendada"
+        ],
+        "rows": [
+          [
+            "Pintura plástica / látex acrílico",
+            "Húmeda sin goteo (mordiente)",
+            "15 a 45 minutos",
+            "Tirón continuo lento a 45°"
+          ],
+          [
+            "Esmalte acrílico al agua",
+            "Semicurada, antes de endurecer",
+            "20 a 40 minutos",
+            "Tirón suave a 45° sin tirones bruscos"
+          ],
+          [
+            "Esmalte sintético al aceite",
+            "Recién aplicado o tras 24 h con cúter",
+            "15 min (o >24 h cortando)",
+            "Si seca del todo, perfilar con cuchilla"
+          ],
+          [
+            "Epoxi o poliuretano 2K",
+            "Antes de que gelifique la mezcla",
+            "30 a 60 minutos máximo",
+            "Retirar antes del fin de vida útil"
+          ],
+          [
+            "Chalk paint / pintura a la tiza",
+            "Seca al tacto (muy quebradiza)",
+            "30 a 45 minutos",
+            "A 45° para no desportillar la tiza"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-angulo-45-grados-sin-manchar",
+      "heading": "La técnica exacta de extracción a 45 grados y velocidad constante",
+      "level": 2,
+      "paragraphs": [
+        "La dirección en la que tiras de la cinta importa tanto como el momento elegido. Nunca arranques la cinta en perpendicular a la pared (90°) ni hacia ti. Despega una punta y dóblala hacia atrás formando un ángulo de 45° respecto a la línea pintada, pegada al plano del rodapié o marco.",
+        "Avanza a velocidad constante recolocando la mano cada 30 o 40 centímetros para no perder el ángulo. Ve plegando la cara pintada hacia adentro mientras enrollas la cinta usada para no manchar el suelo ni la pared limpia con el borde húmedo."
+      ],
+      "bullets": [
+        "En esquinas interiores y encuentros de dos colores, retira primero el tramo horizontal del techo o zócalo y después los verticales.",
+        "Si necesitas dar dos manos con varias horas de diferencia, usa cinta washi resistente o despega y vuelve a encintar solo si aplicas pintura muy gruesa.",
+        "Trabaja siempre con las manos limpias de pintura seca para no marcar la pared recién terminada al sujetar el extremo."
+      ]
+    },
+    {
+      "id": "que-hacer-si-ya-seco-uso-cuter",
+      "heading": "Qué hacer si llegaste tarde y la pintura ya está completamente seca",
+      "level": 2,
+      "paragraphs": [
+        "A todos les ha pasado: terminas de noche, dejas la cinta puesta y al amanecer la película acrílica está dura. Si tiras sin preparar el corte, arrancarás trozos irregulares de pintura.",
+        "La solución limpia es romper el puente de pintura antes de despegar. Toma un cúter de hoja nueva de 9 mm y desliza la punta con presión ligera justo por la línea donde la cinta toca la pared, sin hundirla en el yeso o pladur/drywall."
+      ]
+    },
+    {
+      "id": "errores-tipicos-temperatura-y-adhesivo",
+      "heading": "Sol directo, adhesivos viejos y errores que dejan residuos pegajosos",
+      "level": 2,
+      "paragraphs": [
+        "Dejar una cinta crepé económica al sol directo vulcaniza el adhesivo de caucho sobre el aluminio o la madera. En 48 horas de calor, el papel se rompe y el pegamento queda incrustado.",
+        "Cuando pintes zonas soleadas o necesites dejar la cinta más de dos días, usa adhesivo acrílico resistente a los rayos UV. Sobre pintura reciente, presiona suave con los dedos mientras tiras para no levantar la capa inferior."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Tesa Precision Mask 4334 Cinta de Pintor Washi (Amarilla)",
+      "badge": "Estándar profesional",
+      "bestFor": "Retirada limpia sin residuos hasta 6 meses en interior y bordes ultrafinos",
+      "surfaceType": "Paredes lisas, pladur/drywall, madera lacada, vidrio y aluminio",
+      "coverage": "Rollos habituales de 50 m × 25 mm o 38 mm",
+      "finishOrPower": "Papel japonés washi extrafino + adhesivo acrílico UV",
+      "priceRange": "7 € – 12 € / 9 – 14 USD por rollo",
+      "keySpecs": [
+        "Soporte de papel washi de solo 90 micras que evita escalones de pintura",
+        "Adhesivo acrílico equilibrado que aguanta hasta 6 meses en interior sin dejar rastro",
+        "Resistencia a los rayos UV hasta 8 semanas en marcos exteriores",
+        "Corte limpio a mano sin deshilacharse al tirar en ángulo de 45°"
+      ],
+      "pros": [
+        "Se despega de una sola pieza sin romperse aunque hayan pasado días",
+        "Reduce al mínimo el riesgo de arrancar la pintura base en paredes delicadas",
+        "Permite líneas rectas de alta precisión entre dos colores distintos"
+      ],
+      "cons": [
+        "Precio superior al de la cinta crepé básica de ferretería",
+        "En gotelé muy grueso requiere presionar bien con espátula o usar sellado previo"
+      ],
+      "analysis": "La Tesa Precision Mask 4334 resuelve el mayor miedo al quitar la cinta: que se parta en pedazos o deje goma pegada si se alarga la obra. Su soporte washi ultrafino apenas acumula grosor de pintura en el canto y su adhesivo acrílico permite retirarla a 45° con total suavidad, incluso en lacados recientes o paredes de pladur.",
+      "queryES": "Tesa Precision Mask 4334 cinta pintor",
+      "queryUS": "Tesa Precision Mask 4334 painters tape"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede dejar la cinta de carrocero puesta entre la primera y la segunda mano?",
+      "answer": "Sí, siempre que no pasen más de 24 a 48 horas si usas cinta crepé normal, o varias semanas si empleas cinta washi de calidad. Eso sí, si aplicas manos muy cargadas de pintura, conviene retirar la cinta tras la primera mano si ves que forma puente grueso, o asegurarte de dar la segunda mano antes de que cure por completo."
+    },
+    {
+      "question": "¿Qué hago si al quitar la cinta ya se me ha levantado un trozo de pintura?",
+      "answer": "Detente de inmediato y pasa un cúter nuevo por el resto del perímetro para no agrandar el desconchón. Lija los bordes del trozo arrancado con lija fina de grano 220 hasta igualar el escalón, aplica una pizca de masilla si hay profundidad y retoca con brocha fina a toques."
+    },
+    {
+      "question": "¿Es mejor quitar la cinta cuando pintas con esmalte al agua antes que con sintético?",
+      "answer": "Con esmalte al agua debes retirarla más rápido (entre 20 y 40 minutos) porque su película acrílica seca antes y se vuelve elástica. Con esmalte sintético al disolvente tienes algo más de margen inicial, pero si lo dejas curar 24 horas resulta casi obligatorio cortar el borde con cuchilla antes de despegar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cintas-carrocero-precision-pintor",
+    "mejores-mascarillas-filtros-pintar-pistola",
+    "tesa-precision-mask-4334-amarilla-analisis",
+    "frogtape-multi-surface-verde-paintblock-analisis"
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "id": 122,
+  "slug": "como-pintar-radiadores-calefaccion-sin-amarillear",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "esmaltes-madera-metal-y-muebles",
+  "title": "Cómo Pintar Radiadores de Hierro o Aluminio Sin Olores",
+  "metaDescription": "Por qué la pintura normal amarillea con el calor, preparación en frío, brocha acodada y elección de esmalte específico para radiadores.",
+  "primaryKeyword": "como pintar radiadores de calefaccion",
+  "secondaryKeywords": [
+    "como pintar radiadores de calefaccion paso a paso",
+    "como pintar radiadores de calefaccion guia practica",
+    "consejos esmaltes madera metal y muebles"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1368,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Radiadores de aluminio lacado, hierro fundido y acero",
+    "coveragePerLiter": "10 - 12 m²/L por capa (aprox. 1 bote de 750 ml cada 2-3 radiadores)",
+    "coatsRecommended": "1 imprimación según metal + 2 manos finas de esmalte térmico",
+    "dryingTime": "4-6 h entre manos; esperar 48-72 h antes de encender la calefacción",
+    "keyAlert": "Pintar siempre con el radiador completamente frío y purgado"
+  },
+  "directAnswer": "Para pintar radiadores de calefacción sin que amarilleen ni desprendan olores fuertes, trabaja con el circuito completamente frío, desengrasa y matiza el brillo con lija de grano 220, aplica imprimación antioxidante en hierro o multiadherente en aluminio y termina con dos manos finas de esmalte acrílico-poliuretano específico para radiadores al agua (resistente hasta 90-120 °C).",
+  "sections": [
+    {
+      "id": "por-que-amarillea-pintura-normal-en-radiadores",
+      "heading": "Por qué la pintura normal amarillea con el calor del radiador",
+      "level": 2,
+      "paragraphs": [
+        "Pintar un radiador blanco con un esmalte sintético alcídico corriente es el camino más rápido para verlo convertido en color marfil o amarillo tabaco al terminar el primer invierno. Las resinas alcídicas al disolvente contienen aceites secantes que se oxidan de forma acelerada cuando superan los 45 °C de manera continua. Además, los radiadores suelen ir colocados bajo cortinas o zonas con poca radiación ultravioleta directa, un fenómeno conocido en el oficio como amarilleamiento en oscuridad.",
+        "La solución técnica pasa por emplear un esmalte específico para radiadores formulado con resinas acrílicas o de poliuretano al agua. Estos recubrimientos soportan temperaturas continuas de 90 °C a 120 °C sin degradar el pigmento blanco, apenas emiten olor durante la aplicación ni al encender la caldera y se limpian con agua y jabón."
+      ]
+    },
+    {
+      "id": "preparacion-en-frio-hierro-vs-aluminio",
+      "heading": "Preparación en frío según el material: hierro fundido frente a aluminio",
+      "level": 2,
+      "paragraphs": [
+        "Nunca pintes un radiador tibio pensando que así secará antes. El calor evapora el agua del esmalte antes de que la resina nivele, dejando marcas gruesas de brocha, piel de naranja y microburbujas que acabarán descascarillándose. Apaga la calefacción al menos 12 horas antes y asegúrate de que el metal está a temperatura ambiente (15 a 22 °C).",
+        "Protege la pared trasera deslizando un cartón fino o papel kraft entre los soportes y cubre el suelo o rodapié con cinta de carrocero. A partir de ahí, el tratamiento cambia radicalmente según el metal del radiador:"
+      ],
+      "table": {
+        "caption": "Protocolo de preparación e imprimación según el tipo de radiador",
+        "headers": [
+          "Tipo de radiador",
+          "Lijado y limpieza",
+          "Imprimación necesaria",
+          "Consumo orientativo (10 elementos)"
+        ],
+        "rows": [
+          [
+            "Aluminio lacado de fábrica",
+            "Desengrasar con alcohol + lija P220/P240 suave",
+            "Multisuperficie al agua (solo si está muy brillante)",
+            "250 - 350 ml totales"
+          ],
+          [
+            "Hierro fundido con pintura vieja sana",
+            "Cepillar polvo + lija P180 + limpiar con trapo húmedo",
+            "Solo en zonas con metal visto o golpes",
+            "400 - 550 ml totales"
+          ],
+          [
+            "Hierro fundido con óxido activo",
+            "Cepillo de púas metálicas + lija P120 hasta sanear",
+            "Imprimación antioxidante resistente al calor (1 mano)",
+            "450 - 600 ml totales"
+          ],
+          [
+            "Radiador de chapa o toallero de baño",
+            "Desengrasar jabón + estropajo abrasivo fino",
+            "Imprimación todoterreno al agua en capa fina",
+            "300 - 400 ml totales"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "herramientas-brocha-acodada-y-minirodillo",
+      "heading": "Brocha acodada, minirodillo o espray: qué herramienta elegir",
+      "level": 2,
+      "paragraphs": [
+        "El mayor reto físico de un radiador no es la pintura, sino llegar a las caras interiores entre elementos y a la parte trasera pegada a la pared sin manchar el muro ni dejar goterones. Para esas zonas ciegas, una brocha acodada de radiador (con el mango largo e inclinado a 45 grados y cerdas sintéticas suaves) es insustituible.",
+        "En los frentes planos y laterales visibles, un minirodillo de espuma de alta densidad (poro cero) o de microfibra de pelo corto (4-5 mm) deja un acabado liso muy cercano al lacado de fábrica. Si prefieres usar pintura en aerosol específica para radiadores, ten en cuenta que exige enmascarar media habitación por la nube de pulverización (overspray) y aplicar 3 o 4 pasadas muy ligeras para evitar descuelgues en las aristas."
+      ],
+      "callout": {
+        "label": "Truco de oficio para evitar descuelgues",
+        "text": "Empieza siempre pintando de arriba hacia abajo y de dentro hacia fuera: primero la cara trasera y los huecos internos con la brocha acodada, y deja el frente visible para el final con el minirodillo. Repasa los bordes inferiores de cada elemento a los cinco minutos para recoger cualquier lágrima de esmalte antes de que empiece a tirar."
+      }
+    },
+    {
+      "id": "aplicacion-del-esmalte-y-curado-termico",
+      "heading": "Cómo aplicar las manos finas y cuándo encender la calefacción",
+      "level": 2,
+      "paragraphs": [
+        "Remueve bien el envase de esmalte desde el fondo con una varilla plana sin agitarlo bruscamente para no introducir burbujas de aire. Si el esmalte al agua viene muy espeso por el frío ambiente, puedes diluirlo con un máximo del 5 % de agua limpia en la primera mano para mejorar su nivelación. Aplica capas finas y uniformes: dos manos delgadas cubren mejor y resisten más los golpes que una sola mano cargada.",
+        "Respeta el tiempo de repintado del fabricante (habitualmente entre 4 y 6 horas al agua, frente a las 16-24 horas de los sintéticos). Si la primera mano ha levantado ligeramente el repelo de una pintura vieja o ha quedado algo áspera, pasa una esponja abrasiva superfina (grano 320-400) muy suave antes de dar la segunda capa."
+      ],
+      "bullets": [
+        "No pintes las llaves de paso, los purgadores ni las juntas de goma: cúbrelos con cinta de pintor para evitar bloquear la válvula.",
+        "Espera al menos 48 a 72 horas tras la última mano antes de poner en marcha la caldera.",
+        "Realiza el primer encendido de forma gradual (temperatura baja durante 2-3 horas) para completar el curado térmico de la resina sin ablandar la película."
+      ]
+    },
+    {
+      "id": "errores-habituales-al-pintar-radiadores",
+      "heading": "Errores frecuentes que estropean el acabado",
+      "level": 2,
+      "paragraphs": [
+        "Incluso eligiendo un buen esmalte térmico, estos cuatro fallos arruinan el resultado en pocas semanas:"
+      ],
+      "bullets": [
+        "Saltarse el desengrasado en radiadores de cocina o pasillo: la grasa invisible de la cocina y los aerosoles domésticos provocan cráteres (ojos de pez) en la pintura al agua.",
+        "Usar pintura plástica de pared para igualar el color del muro: la pintura plástica se ablanda con el calor, atrapa polvo y se pela en tiras al limpiar el radiador con un paño húmedo.",
+        "Lijar sin retirar el polvo de los huecos traseros: las motas quedan incrustadas en el esmalte brillante como granos de arena.",
+        "Encender la calefacción al máximo a las pocas horas de pintar: el disolvente o agua residual hierve bajo la piel seca y forma ampollas imposibles de disimular."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Titanlux Esmalte Radiadores al Agua",
+      "badge": "Sin olor y no amarillea",
+      "bestFor": "Renovar radiadores de hierro fundido, acero o aluminio sin olores molestos en vivienda habitada",
+      "keySpecs": [
+        "Formulación acrílico-poliuretano al agua resistente hasta 100 °C",
+        "Acabado blanco satinado de alta nivelación que no amarillea",
+        "Secado al tacto en 30-60 minutos; repintado en 4-6 horas",
+        "Rendimiento aproximado: 10-12 m²/L por capa (envases de 750 ml)"
+      ],
+      "pros": [
+        "Apenas desprende olor durante la aplicación ni en el primer encendido de la caldera",
+        "Excelente cubrición en dos manos sin necesidad de diluir en exceso",
+        "Certificación de seguridad para interiores y limpieza de brochas con agua"
+      ],
+      "cons": [
+        "Sobre aluminio lacado muy pulido conviene matizar bien con lija fina o dar imprimación previa",
+        "Solo disponible en blanco (para otros tonos hay que recurrir a esmaltes al agua teñibles resistentes al calor)"
+      ],
+      "analysis": "El esmalte específico para radiadores de Titanlux al agua resuelve el gran problema de pintar calefacciones dentro de casa: evita los vapores penetrantes del aguarrás y mantiene el blanco puro temporada tras temporada. Un bote de 750 ml suele bastar para dar dos manos completas a dos o tres radiadores medianos de 8 a 10 elementos.",
+      "queryES": "Titanlux esmalte radiadores al agua 750 ml",
+      "queryUS": "Rust-Oleum specialty radiator enamel paint white"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos botes de pintura necesito para pintar los radiadores de un piso?",
+      "answer": "Un radiador estándar de aluminio de 10 elementos tiene aproximadamente 1,5 a 2 m² de superficie total desarrollada contando sus aletas interiores. Con un bote de 750 ml (rendimiento de unos 10-12 m² por capa) puedes dar dos manos completas a 2 o 3 radiadores medianos. Para un piso con 6 radiadores, calcula dos botes de 750 ml."
+    },
+    {
+      "question": "¿Se puede pintar un radiador de otro color que no sea blanco?",
+      "answer": "Sí, pero debes asegurarte de que la pintura soporte al menos 80-90 °C sin reblandecerse. Los esmaltes acrílico-poliuretano al agua de gama alta aguantan bien la temperatura de radiadores de agua caliente (que suelen trabajar entre 55 °C y 70 °C) y se pueden teñir en tienda en colores oscuros, grises antracita o tonos piedra."
+    },
+    {
+      "question": "¿Es necesario decapar toda la pintura vieja del radiador antes de pintar?",
+      "answer": "Solo si la pintura antigua está cuarteada, levantada en escamas o tiene múltiples capas gruesas que impiden ver el dibujo del metal. Si la base está firme y bien adherida, basta con limpiarla a fondo, pasar una lija de grano 180-220 para matar el brillo y aplicar directamente el esmalte para radiadores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-chalk-paint-muebles",
+    "mejores-esmaltes-antioxido-hierro-metal",
+    "xylazel-lasur-protector-madera-analisis",
+    "hammerite-directo-sobre-oxido-analisis"
+  ]
+}

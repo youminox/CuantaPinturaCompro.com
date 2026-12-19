@@ -1,0 +1,174 @@
+{
+  "id": 150,
+  "slug": "como-pintar-suelo-hormigon-garaje-epoxi-sin-levantar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pinturas-interior-y-exterior",
+  "title": "Cómo Pintar un Suelo de Garaje con Epoxi Sin Que Salte",
+  "metaDescription": "Preparación mecánica o grabado ácido, prueba de humedad del hormigón y prevención del desprendimiento por neumáticos calientes (hot-tire pickup).",
+  "primaryKeyword": "como pintar suelo garaje hormigon epoxi",
+  "secondaryKeywords": [
+    "como pintar suelo garaje hormigon epoxi paso a paso",
+    "como pintar suelo garaje hormigon epoxi guia practica",
+    "consejos pinturas interior y exterior"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "8 min de lectura",
+  "wordCount": 1510,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Solera de hormigón poroso, cemento fratasado o mortero autonivelante limpio",
+    "coveragePerLiter": "6–8 m²/L por mano (23–30 m² por galón de 3,785 L) en epoxi 2K",
+    "coatsRecommended": "1 mano de imprimación epoxi + 2 manos de esmalte epoxi bicomponente",
+    "dryingTime": "12–24 h entre manos; 72 h tránsito peatonal; 7 días vehículos pesados",
+    "keyAlert": "No pintes sobre hormigón recién vertido (<28 días) ni sin hacer la prueba del plástico de humedad: la presión de vapor levantará el epoxi en semanas"
+  },
+  "directAnswer": "Para pintar un suelo de garaje con epoxi sin que se levante debes abrir el poro del hormigón mediante fresado o grabado ácido, comprobar que no haya humedad ascendente con la prueba del plástico durante 24 horas y aplicar una pintura epoxi bicomponente (2K) respetando el tiempo de vida de la mezcla (pot life) y los 7 días de curado antes de aparcar con neumáticos calientes.",
+  "sections": [
+    {
+      "id": "por-que-salta-epoxi",
+      "heading": "Por qué se levanta la pintura epoxi en un garaje (y el fenómeno hot-tire pickup)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un recubrimiento epoxi se desconcha a las pocas semanas de estrenar el garaje, casi nunca es culpa de la resina, sino de una preparación insuficiente del soporte. El hormigón fratasado o pulido mecánicamente tiene una capa superficial muy cerrada (lechada de cemento) que impide el anclaje mecánico. Si la pintura no penetra en los microporos, queda apoyada como una lámina rígida lista para desprenderse.",
+        "El segundo enemigo clásico es el llamado hot-tire pickup: al llegar de carretera, los neumáticos alcanzan entre 50 °C y 65 °C. Al enfriarse sobre el suelo, el caucho se contrae y ejerce una succión directa sobre la película de pintura. Las pinturas acrílicas monocomponente para suelos se reblandecen con ese calor y se quedan pegadas a la rueda; solo un epoxi bicomponente reticulado sobre un poro bien abierto resiste esa tracción."
+      ],
+      "callout": {
+        "label": "Regla de oro del pintor industrial",
+        "text": "Un hormigón listo para recibir epoxi debe tener una textura similar a una lija de grano 100–120 y absorber una gota de agua en menos de 10 segundos. Si el agua forma una perlita sin calar, la pintura acabará saltando."
+      }
+    },
+    {
+      "id": "prueba-humedad-y-limpieza",
+      "heading": "Prueba de humedad del hormigón y desengrasado profundo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un solo bote o cubeta de pintura, pega un cuadrado de plástico transparente de 50 × 50 cm en tres zonas distintas del garaje (centro, cerca de la puerta y junto a un muro) sellando los cuatro bordes con cinta de carrocero o cinta americana. Déjalo 24 horas completas.",
+        "Si al levantar el plástico ves condensación en la cara inferior o el hormigón está más oscuro que el resto, tienes humedad por capilaridad. En ese caso, un epoxi estándar al disolvente formará ampollas por presión osmótica; necesitarás una imprimación epoxi barrera de vapor o un epoxi base agua transpirable.",
+        "Después, elimina todas las manchas de aceite, líquido de frenos o silicona con un desengrasante alcalino concentrado y cepillo de cerdas duras. Aclara con abundante agua a presión y deja secar 48 horas antes de atacar el poro."
+      ]
+    },
+    {
+      "id": "abrir-poro-mecanico-vs-acido",
+      "heading": "Preparación del soporte: desbastado mecánico frente a grabado ácido",
+      "level": 2,
+      "paragraphs": [
+        "Existen dos métodos fiables para conseguir el perfil de anclaje adecuado (CSP 2–3). El primero es alquilar una lijadora o desbastadora de hormigón con disco de diamante: deja un poro uniforme, elimina restos de pintura vieja y no introduce agua en la solera, aunque genera polvo que exige aspiración industrial.",
+        "El segundo método es el grabado ácido con ácido clorhídrico diluido (salfumán o ácido muriático al 10–15 % en agua, echando siempre el ácido sobre el agua). Al reaccionar con la cal libre del cemento produce una efervescencia suave que abre el poro. Tras 10 minutos, es obligatorio neutralizar con bicarbonato sódico y aclarar muy bien hasta que el pH del suelo sea neutro, dejando secar al menos 48–72 horas."
+      ],
+      "table": {
+        "caption": "Comparativa de métodos para abrir el poro en suelos de hormigón",
+        "headers": [
+          "Método",
+          "Perfil obtenido",
+          "Tiempo de espera para pintar",
+          "Ventaja principal",
+          "Inconveniente"
+        ],
+        "rows": [
+          [
+            "Desbastadora con diamante",
+            "Óptimo (CSP 2–3)",
+            "Inmediato tras aspirar",
+            "No moja el hormigón ni deja sales",
+            "Alquiler de máquina y polvo fino"
+          ],
+          [
+            "Grabado con ácido diluido",
+            "Medio-bueno (CSP 1–2)",
+            "48–72 h de secado completo",
+            "Económico en garajes pequeños",
+            "Exige neutralizar y aclarar a fondo"
+          ],
+          [
+            "Lijado manual con lija grano 60",
+            "Insuficiente",
+            "No recomendado",
+            "Solo sirve para matizar epoxi viejo",
+            "No abre poro en hormigón fratasado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "calculo-litros-y-aplicacion",
+      "heading": "Cálculo de litros, mezcla bicomponente y aplicación sin marcas",
+      "level": 2,
+      "paragraphs": [
+        "Para calcular cuánta pintura comprar, mide los m² totales y divide entre el rendimiento real de un epoxi 2K (unos 6 a 8 m²/L por mano, equivalente a 23–30 m² por galón de 3,785 L). En un garaje estándar de 20 m², necesitarás unos 3 litros para la primera mano de imprimación o sellado y otros 5 litros para dar dos manos de acabado.",
+        "Respeta a rajatabla la relación de mezcla (habitualmente 4:1 o 2:1 en peso o volumen según fabricante) batiendo durante 3 minutos con varilla mezcladora a bajas revoluciones para no meter aire. Una vez catalizada la mezcla, tienes un pot life limitado de 35 a 50 minutos antes de que el bote se caliente y gelifique: reparte el contenido en una cubeta plana ancha para ganar tiempo de trabajo.",
+        "Recorta primero el perímetro y el encuentro con el rodapié o zócalo con brocha de cerda sintética, y avanza en tramos de 1,5 × 1,5 m con rodillo de pelo corto resistente al disolvente (poliamida 8–10 mm o velour) aplicando en pasadas cruzadas."
+      ],
+      "bullets": [
+        "Primera mano (imprimación): diluye un 10–15 % con el disolvente específico o agua según indique la ficha para que penetre a fondo.",
+        "Segunda mano (acabado): aplica sin diluir o con un máximo del 5 % entre las 12 y 24 horas posteriores para asegurar adherencia química entre capas.",
+        "Antideslizante opcional: espolvorea árido de cuarzo fino o microesferas de vidrio sobre la primera mano aún húmeda en rampas de entrada."
+      ]
+    },
+    {
+      "id": "tiempos-curado-y-errores",
+      "heading": "Tiempos reales de curado y errores que arruinan el trabajo",
+      "level": 2,
+      "paragraphs": [
+        "Que el suelo esté seco al tacto a las 6 horas no significa que esté curado. La polimerización completa de la resina epoxi tarda 7 días a 20 °C (y hasta 10 días si el garaje está por debajo de 14 °C). Puedes caminar en calcetines a las 24 horas, pero si metes el coche antes de cumplir la semana entera, el calor de las ruedas marcará la pintura blanda.",
+        "Evita también pintar en días con humedad relativa superior al 80 % o cuando la temperatura del suelo sea inferior a 10 °C, ya que aparece el fenómeno conocido como amine blush: una película blanquecina y aceitosa en la superficie que impide el repintado correcto de la segunda mano."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Rust-Oleum EpoxyShield Kit Suelos de Garaje",
+      "badge": "Solución recomendada",
+      "bestFor": "Garajes particulares de hasta 25 m² con tráfico de turismos",
+      "surfaceType": "Hormigón limpio, mortero y cemento poroso",
+      "coverage": "23–25 m² por kit completo (aprox. 6,5 m²/L)",
+      "finishOrPower": "Satinado brillante de alta resistencia química",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Sistema epoxi bicomponente (2K) de base acuosa y bajo olor",
+        "Incluye sobre de ácido cítrico limpiador/grabador y chips decorativos",
+        "Resistente a gasolina, aceite de motor, sal y neumáticos calientes",
+        "Tiempo de uso tras mezcla (pot life) de 1,5–2 horas a 21 °C"
+      ],
+      "pros": [
+        "Kit todo en uno pensado para aplicar en un fin de semana sin olores tóxicos",
+        "Resiste el hot-tire pickup mucho mejor que las pinturas acrílicas 1K",
+        "Fácil limpieza con agua y jabón tras el curado de 7 días"
+      ],
+      "cons": [
+        "En suelos muy pulidos el limpiador incluido se queda corto: conviene desbastar",
+        "Un solo kit puede quedarse justo en dos manos si el hormigón es muy poroso"
+      ],
+      "analysis": "El kit Rust-Oleum EpoxyShield es la opción más equilibrada para quienes pintan su garaje por primera vez y quieren evitar los vapores fuertes de los epoxis al disolvente sin renunciar a la dureza de un sistema bicomponente. Su fórmula al agua tolera mejor la humedad residual ligera del hormigón que un epoxi 100 % sólidos, y al incluir los copos vinílicos decorativos ayuda a disimular pequeñas irregularidades de la solera. Eso sí, para garantizar que no salte en zonas de giro de dirección, conviene reforzar la preparación previa con un buen desengrasado alcalino y respetar los 7 días completos antes de estacionar el vehículo.",
+      "queryES": "Rust-Oleum EpoxyShield pintura epoxi garaje",
+      "queryUS": "Rust-Oleum EpoxyShield Garage Floor Coating Kit"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo aplicar epoxi directamente sobre un suelo de garaje ya pintado?",
+      "answer": "Solo si la pintura anterior está perfectamente adherida y también es epoxi o poliuretano. Haz la prueba de la cinta americana: corta una X con cúter, pega cinta fuerte y tira de golpe. Si salta pintura vieja, tendrás que decaparla o desbastarla con diamante antes de pintar. Además, si la capa vieja es brillante, es obligatorio lijarla con grano 120 para matizarla y eliminar todo el polvo."
+    },
+    {
+      "question": "¿Cuántos días hay que esperar para meter el coche tras pintar con epoxi?",
+      "answer": "Aunque podrás pisar el suelo con cuidado pasadas 24 horas y apoyar objetos ligeros a las 48–72 horas, debes esperar un mínimo de 7 días completos (168 horas) a unos 20 °C antes de aparcar el coche. Si hace frío en el garaje (10–15 °C), alarga la espera a 10 días para que la resina alcance su dureza química definitiva y no se marque con los neumáticos calientes."
+    },
+    {
+      "question": "¿Qué es mejor para un garaje: epoxi al agua o epoxi al disolvente?",
+      "answer": "El epoxi al disolvente ofrece una dureza superficial algo superior frente a ácidos o disolventes industriales, pero desprende vapores inflamables que exigen ventilación forzada y mascarilla con filtros A2. Para garajes domésticos cerrados o sótanos mal ventilados, un epoxi bicomponente al agua de buena calidad rinde casi igual frente a aceites y neumáticos, con un olor mínimo y limpieza sencilla de herramientas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-blancas-lavables-interior",
+    "mejores-pinturas-fachadas-exteriores-impermeables",
+    "mejores-pinturas-azulejos-bano-cocina",
+    "monto-ovaldine-mate-opiniones-rendimiento"
+  ]
+}

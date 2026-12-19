@@ -1,0 +1,188 @@
+{
+  "id": 49,
+  "slug": "como-preparar-rodillo-nuevo-para-que-no-suelte-pelusa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodillos-brochas-y-extensores",
+  "title": "Cómo Preparar un Rodillo Nuevo para Cero Pelusas",
+  "metaDescription": "El truco profesional de la cinta de carrocero en espiral, pre-humedecido con agua y centrifugado antes de tocar la pintura.",
+  "primaryKeyword": "como evitar que rodillo nuevo suelte pelusa",
+  "secondaryKeywords": [
+    "como evitar que rodillo nuevo suelte pelusa paso a paso",
+    "como evitar que rodillo nuevo suelte pelusa guia practica",
+    "consejos rodillos brochas y extensores"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1243,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Rodillos nuevos de microfibra, poliamida, lana y mohair",
+    "coveragePerLiter": "Acondicionamiento previo: 3 minutos antes de abrir el bote",
+    "coatsRecommended": "1 pasada de cinta adhesiva + lavado rápido y centrifugado",
+    "dryingTime": "Escurrido húmedo (sin goteo) justo antes de cargar pintura",
+    "keyAlert": "Nunca pre-humedezcas con agua un rodillo que va a usarse con esmalte sintético"
+  },
+  "directAnswer": "Para evitar que un rodillo nuevo suelte pelusa, envuélvelo primero en espiral con cinta de carrocero (pintor) presionando firme y arráncala de golpe para retirar las fibras cortadas de fábrica. Después, humedece el pelo con agua limpia si usarás pintura plástica, escúrrelo a fondo y centrifúgalo contra un cartón hasta que quede apenas húmedo al tacto.",
+  "sections": [
+    {
+      "id": "por-que-suelta-pelusa-rodillo-nuevo",
+      "heading": "Por qué un rodillo nuevo suelta fibras sueltas en la primera mano",
+      "level": 2,
+      "paragraphs": [
+        "Durante la fabricación de un rodillo, el tejido se enrolla sobre el tubo de polipropileno y se recorta en los extremos con cuchillas de alta velocidad. Ese corte deja cientos de microfibras seccionadas atrapadas entre el pelo, invisibles cuando sacas el rulo de la bolsa.",
+        "Si metes el rodillo seco directo en la cubeta, esas fibras sueltas flotan hacia la superficie y quedan pegadas en la pared. En colores oscuros o satinados, cada fibra proyecta un bulto que obliga a lijar tras el secado."
+      ]
+    },
+    {
+      "id": "truco-cinta-carrocero-espiral",
+      "heading": "Paso 1: El truco de la cinta de carrocero en espiral (limpieza en seco)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de mojar el rodillo, móntalo en la varilla para manejarlo sin aplastar el tejido. Toma un rollo de cinta de carrocero o pintor de 48 mm de ancho (evita cintas de embalaje con adhesivo agresivo que arrancan el pelo).",
+        "Pega el extremo en un borde y envuelve todo el cilindro en espiral solapando unos milímetros. Presiona haciendo rodar el cilindro sobre una mesa limpia y despega la cinta de un tirón continuo: verás decenas de pelos atrapados. Repite una segunda vez si el rodillo es de lana natural."
+      ],
+      "bullets": [
+        "Usa cinta de pintor azul o crepe de adherencia media.",
+        "Repasa los extremos biselados del rodillo: ahí se acumula casi toda la pelusa de fábrica.",
+        "Un rodillo quitapelusas de ropa también sirve en emergencias."
+      ]
+    },
+    {
+      "id": "pre-humedecido-y-centrifugado",
+      "heading": "Paso 2: Pre-humedecido con agua y centrifugado (acondicionamiento de la fibra)",
+      "level": 2,
+      "paragraphs": [
+        "Retiradas las fibras sueltas, acondiciona el tejido. Si usarás pintura plástica, acrílica o látex al agua, pasa el rodillo bajo el grifo con agua fría 20 segundos peinándolo suavemente con la mano. Esto elimina el apresto de fábrica y abre las fibras para que carguen mejor.",
+        "El error clásico es pintar con el rodillo chorreando, lo que diluye la primera carga y provoca descuelgues. Para escurrirlo sin dañar el pelo, mételo en una caja de cartón grande y hazlo girar rápido frotando el mango entre las palmas (centrifugado). Pásalo por un trapo sin pelusa hasta dejarlo apenas húmedo."
+      ],
+      "callout": {
+        "label": "Precaución química clave",
+        "text": "Si vas a pintar con esmalte sintético al disolvente, poliuretano o barniz al aguarrás, NUNCA mojes el rodillo con agua. El agua y el disolvente se repelen y arruinarán el acabado. Acondiciónalo solo con la cinta en espiral y, si acaso, una mínima humectación con el propio disolvente bien centrifugado."
+      }
+    },
+    {
+      "id": "carga-correcta-cubeta-rejilla",
+      "heading": "Paso 3: Cómo cargar la pintura en la cubeta sin saturar los bordes",
+      "level": 2,
+      "paragraphs": [
+        "Con el rodillo acondicionado, sumerge solo la mitad del pelo en la zona honda de la cubeta, nunca hasta el eje metálico. Si entra pintura en el tubo interior, goteará por los laterales de la varilla al girar en el techo.",
+        "Sube y baja el rodillo cuatro o cinco veces sobre la rejilla escurridora hasta impregnar toda la circunferencia. El pelo debe verse cargado sin gotear al sostenerlo tres segundos en el aire."
+      ]
+    },
+    {
+      "id": "protocolo-segun-rodillo-y-pintura",
+      "heading": "Protocolo rápido según el tipo de rodillo y base de la pintura",
+      "level": 2,
+      "paragraphs": [
+        "No todos los tejidos reaccionan igual al agua o a la cinta adhesiva. En esta tabla tienes el protocolo exacto que aplicamos en obra según el material del rulo que vayas a estrenar."
+      ],
+      "table": {
+        "caption": "Preparación previa recomendada según tejido del rodillo y recubrimiento",
+        "headers": [
+          "Tipo de rodillo",
+          "Cinta de carrocero",
+          "Pre-humedecido",
+          "Observación clave"
+        ],
+        "rows": [
+          [
+            "Microfibra (9–12 mm)",
+            "1 pasada firme",
+            "Agua limpia + centrifugado",
+            "Abre el filamento y mejora la descarga"
+          ],
+          [
+            "Poliamida / Antigoteo",
+            "1–2 pasadas en bordes",
+            "Agua limpia + escurrido",
+            "Revisar esquinas biseladas al estrenar"
+          ],
+          [
+            "Lana natural (18–22 mm)",
+            "2 pasadas obligatorias",
+            "Agua (si plástica) / Seco (si pliolite)",
+            "Sueltan más fibra suelta al inicio"
+          ],
+          [
+            "Flocado / Velour (4 mm)",
+            "1 pasada suave sin apretar",
+            "Seco o leve aguarrás según esmalte",
+            "Evitar agua si se usa laca sintética"
+          ],
+          [
+            "Espuma de poro fino",
+            "No necesita cinta",
+            "Siempre en seco",
+            "No tiene fibras; evitar agua atrapada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-quitar-pelusas-pared-recien-pintada",
+      "heading": "Qué hacer si ya han quedado pelusas pegadas en la pared recién pintada",
+      "level": 2,
+      "paragraphs": [
+        "Si notas una fibra pegada mientras la pintura sigue fresca y húmeda, retírala al instante con la punta de una espátula limpia o con las uñas y vuelve a pasar el rodillo suavemente sin carga por encima para igualar la textura. Nunca intentes frotar con un trapo húmedo ni con el dedo sobre pintura semicurada porque levantarás una calva.",
+        "Cuando el fallo ya está seco, la solución es más limpia: espera a que cure al menos 4 a 6 horas, pasa una lija de grano fino P220 o P240 muy suave solo sobre el bulto de la pelusa hasta dejarlo rasante, retira el polvo con un paño atrapapolvo y aplica un toque ligero de la segunda mano con el rodillo ya purgado."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "3M ScotchBlue Cinta de Carrocero 2090 (48 mm × 50 m)",
+      "badge": "Imprescindible de preparación",
+      "bestFor": "Retirar pelusas de rodillos nuevos y encintar rodapiés/zócalos sin traspasos",
+      "surfaceType": "Rodillos textiles, paredes pintadas, madera, vidrio y aluminio",
+      "coverage": "50 metros lineales por rollo (ancho 48 mm)",
+      "finishOrPower": "Adhesivo acrílico de retirada limpia hasta 14 días",
+      "priceRange": "7 € – 10 € / 7 – 11 USD",
+      "keySpecs": [
+        "Ancho de 48 mm ideal para envolver un rodillo de 22 cm en pocas vueltas",
+        "Resistencia media al desgarro: se retira de una pieza sin romperse",
+        "No deja residuos pegajosos sobre el pelo del rodillo ni sobre la pared",
+        "Resistente a rayos UV y humedad para proteger marcos durante días"
+      ],
+      "pros": [
+        "Atrapa fibras cortadas de fábrica sin arrancar el pelo bueno del rodillo",
+        "Sirve después para perfilar rodapiés, zócalos y marcos con corte nítido",
+        "Soporta pintura al agua y esmaltes sin reblandecerse"
+      ],
+      "cons": [
+        "Más cara que las cintas de papel crepe genéricas de bazar",
+        "Sobre papel pintado antiguo o temple muy débil requiere despegar con suavidad"
+      ],
+      "analysis": "La cinta 3M ScotchBlue 2090 cumple doble función en el arranque de cualquier obra: su ancho de 48 mm y su adhesivo acrílico equilibrado permiten limpiar un rodillo nuevo en espiral en treinta segundos sin dejar pegamento en las fibras, y después ofrece líneas de recorte limpias en zócalos, interruptores y ventanas sin levantar la pintura base.",
+      "queryES": "3M ScotchBlue cinta carrocero 48 mm",
+      "queryUS": "3M ScotchBlue painter tape 2090 1.88 inch"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo lavar un rodillo nuevo con jabón antes de estrenarlo?",
+      "answer": "No hace falta usar jabón ni detergente en un rodillo nuevo; de hecho, si no lo aclaras al 100 %, los restos de tensioactivo pueden generar espuma y microburbujas en la pintura plástica. Basta con la cinta de carrocero en seco y un aclarado rápido solo con agua limpia bien centrifugada."
+    },
+    {
+      "question": "¿Es normal que un rodillo barato siga soltando pelusa incluso tras pasar la cinta?",
+      "answer": "Sí. En rodillos muy económicos con tejido pegado por calor deficiente o fibras recicladas cortas, el desprendimiento continúa durante toda la mano. Si tras dos pasadas de cinta ves que el adhesivo sigue saliendo lleno de pelos largos, descarta ese recambio para paredes vistas y úsalo solo para imprimar zonas ocultas."
+    },
+    {
+      "question": "¿Cómo guardo el rodillo entre la primera y la segunda mano sin que se seque?",
+      "answer": "Si vas a esperar de 4 a 12 horas entre capas, no hace falta lavarlo. Envuelve el rodillo cargado bien ajustado con film transparente de cocina o mételo dentro de una bolsa de plástico sin aire y ciérrala con cinta alrededor del mango metálico. Así aguanta fresco hasta 24–48 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rodillos-antigoteo-paredes-techos",
+    "mejores-brochas-profesionales-recorte-lacado",
+    "purdy-clearcut-glide-brocha-angular-analisis",
+    "wooster-silver-tip-brocha-angular-analisis"
+  ]
+}

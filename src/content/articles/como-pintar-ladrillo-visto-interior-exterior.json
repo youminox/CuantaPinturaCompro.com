@@ -1,0 +1,164 @@
+{
+  "id": 246,
+  "slug": "como-pintar-ladrillo-visto-interior-exterior",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pinturas-interior-y-exterior",
+  "title": "Cómo Pintar Ladrillo Visto Interior o Exterior",
+  "metaDescription": "Limpieza de sales, sellado mineral transpirable y técnica de rodillo pelo largo para cubrir llagas profundas sin desperdiciar pintura.",
+  "primaryKeyword": "como pintar pared de ladrillo visto",
+  "secondaryKeywords": [
+    "como pintar pared de ladrillo visto paso a paso",
+    "como pintar pared de ladrillo visto guia practica",
+    "consejos pinturas interior y exterior"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para responder como pintar pared de ladrillo visto con datos reales de obra y enlace contextual a producto Amazon.",
+  "amazonBrandsModels": [],
+  "paintSpecBadge": {
+    "surfaceType": "Ladrillo caravista cocido, ladrillo rústico, bloque de hormigón y llagas de mortero",
+    "coveragePerLiter": "4 - 6 m²/L por mano (un 35 % menos que en pared lisa por porosidad y relieve)",
+    "coatsRecommended": "1 mano de imprimación fijadora transpirable + 2 manos de acabado mineral/siloxano",
+    "dryingTime": "2 - 4 h entre manos; esperar 28 días si el mortero de llaga es nuevo",
+    "keyAlert": "Nunca uses pintura plástica impermeable o esmalte cerrado en ladrillo exterior: atrapa el vapor y salta en ampollas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1261,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para pintar una pared de ladrillo visto sin que se desconche, primero cepilla el polvo y neutraliza las eflorescencias salinas con agua y limpieza mecánica, aplica una imprimación mineral o acrílica transpirable resistente a la alcalinidad y cubre en dos manos con pintura al silicato o revestimiento siloxano usando brocha para las llagas y rodillo de pelo largo (18-22 mm).",
+  "sections": [
+    {
+      "heading": "Por qué el ladrillo visto exige pintura transpirable y no plástica común",
+      "paragraphs": [
+        "El ladrillo cerámico cocido y las juntas de mortero forman un conjunto poroso que respira de forma continua. Aunque en una pared interior parezca completamente seco, siempre existe migración de vapor de agua desde el trasdós o por capilaridad desde el suelo. Si sellas esa superficie con un látex acrílico muy plastificado o un esmalte sintético, el vapor queda bloqueado detrás de la película y acaba empujando la pintura hasta formar ampollas y descascarillados.",
+        "En fachadas exteriores el problema se agrava con los ciclos de helada y deshielo. Por eso, la regla física básica es elegir recubrimientos con alta permeabilidad al vapor de agua (clase V1 según norma EN 1062) y baja absorción de agua líquida."
+      ]
+    },
+    {
+      "heading": "Preparación previa: limpieza de polvo, hollín y sales blancas (eflorescencias)",
+      "paragraphs": [
+        "Pintar sobre ladrillo sucio es garantía de fallo de adherencia. Antes de abrir el bote, inspecciona la pared con luz lateral para detectar polvo acumulado en las llagas, restos de grasa o manchas blancas algodonosas llamadas eflorescencias (sales minerales arrastradas por la humedad).",
+        "En interior, pasa un cepillo de cerdas duras de nailon (nunca alambre metálico si luego vas a usar pintura al agua, ya que deja partículas que se oxidan) y aspira a fondo con boquilla de cepillo. En exterior, lava con hidrolimpiadora a presión moderada (máximo 100-120 bares) y deja secar al menos 48 horas con buen tiempo antes de imprimar."
+      ],
+      "callout": {
+        "label": "Cómo tratar el salitre antes de pintar",
+        "text": "No laves las eflorescencias blancas solo con agua, porque disuelves la sal y la vuelves a meter en el poro. Cepíllalas en seco primero, aplica un limpiador desincrustante ácido suave (o vinagre de limpieza diluido 1:3 en casos leves), aclara bien y verifica que no reaparecen tras 48 horas."
+      }
+    },
+    {
+      "heading": "Cálculo real de pintura: cuánto consume el ladrillo frente a una pared lisa",
+      "paragraphs": [
+        "El error de presupuesto más frecuente al pintar ladrillo visto es calcular 10-12 m²/L como si fuera pladur. Entre la absorción capilar de la arcilla cocida y la superficie extra que suman las llagas hundidas (un 20 % a 30 % más de área real), el rendimiento cae a 4-6 m²/L en la primera mano y 6-8 m²/L en la segunda.",
+        "Por ejemplo, para una pared de salón de 15 m² (5 m de ancho por 3 m de alto), necesitarás aproximadamente entre 4 y 5 litros de pintura de acabado (algo más de 1 galón americano de 3,785 L) para dar dos manos cubrientes, además de 2,5 litros de imprimación."
+      ],
+      "table": {
+        "caption": "Qué sistema de pintura elegir según la ubicación del ladrillo visto",
+        "headers": [
+          "Ubicación y estado",
+          "Imprimación recomendada",
+          "Pintura de acabado",
+          "Transpirabilidad"
+        ],
+        "rows": [
+          [
+            "Ladrillo interior seco (salón / dormitorio)",
+            "Fijador acrílico al agua o Zinsser Bulls Eye 1-2-3",
+            "Pintura plástica mate transpirable o mineral",
+            "Media-Alta"
+          ],
+          [
+            "Chimenea o pared con hollín",
+            "Imprimación bloqueadora de manchas (base goma laca o sintética)",
+            "Esmalte/pintura mate anticalórica o acrílica lavable",
+            "Media (prioridad bloqueo)"
+          ],
+          [
+            "Fachada exterior o muro de jardín",
+            "Fijador mineral al silicato o fondo penetrante siloxano",
+            "Revestimiento siloxano o pintura al silicato",
+            "Muy Alta (Clase V1)"
+          ],
+          [
+            "Ladrillo en sótano o planta baja húmeda",
+            "Mortero o imprimación transpirable antisalitre",
+            "Pintura a la cal o al silicato potásico",
+            "Máxima (evita ampollas)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Técnica de aplicación paso a paso en llagas y caras del ladrillo",
+      "paragraphs": [
+        "Para no desperdiciar pintura ni dejar sombras oscuras en los huecos, trabaja por paños de 1,5 metros cuadrados combinando brocha y rodillo:",
+        "1. Imprimación penetrante: aplica una mano uniforme diluyendo según indique el fabricante (normalmente 10-15 % en el primer contacto). Asegúrate de mojar el fondo de cada llaga.",
+        "2. Recorte de llagas con brocha: antes de rodar la segunda mano o la primera de acabado, carga una brocha redonda de fachada o plana de 50 mm y pinta las juntas horizontales y verticales en tramos cortos.",
+        "3. Rodillo de pelo largo (18-22 mm): utiliza un rodillo antigota de poliamida o microfibra larga. Rueda primero en vertical con presión firme y cruza en horizontal sin apretar demasiado para que el pelo entre en las irregularidades del ladrillo sin chorrear.",
+        "4. Segunda mano tras 4 horas: respeta el tiempo de repintado. La segunda capa rinde mucho más porque el poro ya está equilibrado y permite igualar el tono en las zonas más absorbentes."
+      ]
+    },
+    {
+      "heading": "Errores típicos que arruinan el acabado sobre ladrillo caravista",
+      "bullets": [
+        "Pintar mortero recién rejuntado antes de 28 días: la alcalinidad extrema del cemento fresco (pH > 12) quema los pigmentos y saponifica las resinas convencionales.",
+        "Usar rodillo de pelo corto (9 mm): deja la cara frontal del ladrillo pintada y todas las hendiduras sin cubrir, obligando a repasar con brocha toda la pared.",
+        "Elegir acabado brillante en ladrillo rústico: el brillo resalta cada defecto de albañilería y da un aspecto plástico artificial; el mate mineral respeta la textura natural."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Zinsser Bulls Eye 1-2-3 Imprimación Multisuperficie al Agua",
+      "badge": "Sellador clave en ladrillo",
+      "bestFor": "Imprimar ladrillo visto interior o exterior antes de pintar, bloqueando manchas y resistiendo alcalinidad hasta pH 12,5",
+      "surfaceType": "Ladrillo, mortero, hormigón, yeso y madera",
+      "coverage": "8 - 10 m²/L en liso; 5 - 6 m²/L en ladrillo poroso",
+      "finishOrPower": "Acrílica al agua transpirable, bajo olor",
+      "priceRange": "22 - 35 EUR / USD (bote 1 L / cuarto de galón)",
+      "keySpecs": [
+        "Resiste superficies alcalinas hasta pH 12,5 sin saponificar",
+        "Secado rápido al tacto en 30 minutos; repintable en 1 hora",
+        "Contiene inhibidor de moho y bloquea manchas de humo ligero o taninos"
+      ],
+      "pros": [
+        "Adherencia sobresaliente sobre ladrillo liso vitrificado o muy absorbente",
+        "Permite repintar con casi cualquier pintura plástica, siloxano o esmalte al agua",
+        "Se limpia herramientas simplemente con agua y jabón"
+      ],
+      "cons": [
+        "En ladrillo con hollín muy severo de chimenea requiere versión base disolvente (Cover Stain o B-I-N)",
+        "No sustituye a una reparación previa si hay humedad activa por filtración"
+      ],
+      "analysis": "El mayor riesgo al pintar ladrillo visto es que la pintura de acabado se despegue por la alcalinidad del mortero o que la primera mano sea absorbida de forma desigual dejando parches. Zinsser Bulls Eye 1-2-3 resuelve ambos problemas de una sola pasada: sella el poro sin crear una barrera plástica impermeable al vapor y tolera hormigones y morteros con pH elevado de hasta 12,5. Además, al secar en apenas una hora, permite empezar con la pintura de acabado en la misma jornada de trabajo.",
+      "queryES": "Zinsser Bulls Eye 1-2-3 imprimacion",
+      "queryUS": "Zinsser Bulls Eye 1-2-3 water based primer"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es obligatorio dar imprimación antes de pintar ladrillo visto?",
+      "answer": "En el 95 % de los casos sí. El ladrillo sin imprimar absorbe el agua de la primera mano al instante, frena el rodillo y dispara el gasto de pintura de acabado. Una imprimación fijadora o selladora transpirable unifica la absorción y asegura el anclaje sobre el mortero de las juntas."
+    },
+    {
+      "question": "¿Qué pasa si pinto el ladrillo directamente con pintura plástica blanca normal?",
+      "answer": "En un dormitorio interior totalmente seco puede aguantar, pero gastarás mucha más pintura y corres el riesgo de que amarillee por manchas ocultas del ladrillo. En exteriores, baños o paredes con algo de humedad, la pintura plástica cerrada acabará levantándose en placas."
+    },
+    {
+      "question": "¿Se puede usar pistola airless para pintar ladrillo visto?",
+      "answer": "Sí, es el método más rápido para fachadas o muros grandes porque proyecta la pintura dentro de las llagas sin esfuerzo. Eso sí, conviene pasar inmediatamente un rodillo de pelo largo detrás (técnica back-rolling) en la primera mano para forzar la penetración en el poro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-blancas-lavables-interior",
+    "mejores-pinturas-fachadas-exteriores-impermeables",
+    "mejores-pinturas-azulejos-bano-cocina",
+    "mejores-pinturas-bruguer-guia-gamas"
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": 72,
+  "slug": "imprimacion-agua-vs-disolvente-vs-goma-laca-shellac",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "humedades-imprimaciones-e-impermeabilizantes",
+  "title": "Imprimación al Agua, al Disolvente o Goma Laca: Guía",
+  "metaDescription": "Qué química bloquea realmente taninos, humo, goteras, olores o superficies sin poro, tiempos de secado y limpieza de herramientas.",
+  "primaryKeyword": "imprimacion al agua vs disolvente vs goma laca",
+  "secondaryKeywords": [
+    "imprimacion al agua vs disolvente vs goma laca paso a paso",
+    "imprimacion al agua vs disolvente vs goma laca guia practica",
+    "consejos humedades imprimaciones e impermeabilizantes"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1357,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Paredes manchadas, madera con nudos, azulejo y PVC",
+    "coveragePerLiter": "9 a 12 m²/L según porosidad (34–45 m²/galón)",
+    "coatsRecommended": "1 mano bloqueadora (2 en taninos o humo severo)",
+    "dryingTime": "15–45 min (goma laca) / 1–2 h (agua) / 4–12 h (disolvente)",
+    "keyAlert": "Una imprimación al agua estándar NO frena manchas de rotulador ni taninos"
+  },
+  "directAnswer": "Elige imprimación al agua para soportes limpios (pladur, yeso o madera sin taninos), imprimación al disolvente (alquídica o sintética) para manchas rebeldes de grasa, nicotina o exterior exigente, y goma laca (shellac) cuando necesites bloqueo absoluto de olores, nudos de pino, goteras secas o adherencia extrema en superficies sin poro en menos de 45 minutos.",
+  "sections": [
+    {
+      "id": "por-que-importa-la-quimica-imprimacion",
+      "heading": "Por qué no todas las imprimaciones frenan las mismas manchas",
+      "level": 2,
+      "paragraphs": [
+        "El error más costoso al pintar una pared con un cerco de gotera o un mueble de pino con nudos es aplicar pintura blanca directamente o usar una imprimación selladora acrílica corriente. Muchas manchas —como los taninos de la madera, la nicotina o los pigmentos de rotulador— son hidrosolubles: en cuanto la pintura al agua toca la mancha, la disuelve y la arrastra hacia la superficie mientras seca.",
+        "La química del vehículo (agua, disolvente orgánico o alcohol desnaturalizado) determina tanto qué sustancias es capaz de encapsular como su capacidad de «morder» superficies no porosas como melamina, azulejos, aluminio o barnices brillantes sin necesidad de decapado previo."
+      ],
+      "callout": {
+        "label": "Diagnóstico rápido antes de comprar",
+        "text": "Si tras dar una mano de imprimación al agua ves que la mancha amarillenta vuelve a asomar a los 20 minutos, no des más manos de la misma pintura: cambia a base goma laca (shellac) o base disolvente para cortar la migración."
+      }
+    },
+    {
+      "id": "imprimacion-al-agua-acrilica",
+      "heading": "Imprimación al agua (acrílica o todo terreno): cuándo funciona y cuándo falla",
+      "level": 2,
+      "paragraphs": [
+        "Las imprimaciones acrílicas al agua destacan por su bajo olor, secado rápido (1 a 2 horas para repintar) y limpieza sencilla de brochas y rodillos bajo el grifo. Son la opción estándar para igualar la absorción en placas de pladur (drywall) nuevas, consolidar yeso poroso o crear puente de adherencia en PVC, chapa galvanizada y melanina limpia.",
+        "Sin embargo, incluso las versiones etiquetadas como «antimanchas al agua» tienen un límite claro frente a fugas de humedad ya secas, hollín de chimenea o maderas tropicales muy ricas en taninos (roble, cedro, castaño). En esos casos, necesitan hasta dos manos gruesas y largos tiempos de curado para lograr el mismo bloqueo que una sola capa de goma laca."
+      ]
+    },
+    {
+      "id": "imprimacion-al-disolvente-alquidica",
+      "heading": "Imprimación al disolvente (sintética/alquídica): resistencia y bloqueo prolongado",
+      "level": 2,
+      "paragraphs": [
+        "Formuladas con resinas alquídicas o pliolite en aguarrás mineral (white spirit), las imprimaciones al disolvente penetran profundamente en madera exterior, muros con eflorescencias secas y superficies contaminadas por grasa de cocina o humo de tabaco. Al no contener agua, no levantan el repelo de la fibra de la madera ni reactivan cercos de óxido o agua.",
+        "Su punto débil es la comodidad de uso: desprenden compuestos orgánicos volátiles (COV) de olor intenso, requieren buena ventilación y tardan entre 4 y 12 horas en estar listas para recibir el esmalte o la pintura final. La limpieza de herramientas exige disolvente universal o aguarrás."
+      ]
+    },
+    {
+      "id": "imprimacion-goma-laca-shellac",
+      "heading": "Goma laca (Shellac): el bloqueador definitivo para taninos, humo y olores",
+      "level": 2,
+      "paragraphs": [
+        "La imprimación de goma laca pigmentada (como la clásica Zinsser B-I-N) utiliza resina natural disuelta en alcohol. Es el estándar de los restauradores y pintores de incendios porque forma una barrera impermeable casi instantánea: seca al tacto en 15 minutos y permite repintar a los 45 minutos con cualquier pintura al agua o sintética.",
+        "Aísla de raíz los nudos resinosos del pino, el sangrado rojo de la caoba, manchas de óxido superficial, ceras, crayones y olores persistentes de mascotas o tabaco impregnados en tabiques. Además, ofrece una adherencia química brutal sobre vidrio, azulejo esmaltado y formica sin lijado profundo. Su único inconveniente es su fluidez muy líquida (salpica más si no se controla el rodillo) y que las brochas deben limpiarse con alcohol de quemar o amoniaco diluido."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-tres-quimicas",
+      "heading": "Comparativa técnica: agua vs disolvente vs goma laca",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente tabla resume el comportamiento real en obra de cada tecnología para ayudarte a elegir el bote exacto sin gastar de más ni repetir manos:"
+      ],
+      "table": {
+        "caption": "Rendimiento, bloqueo y tiempos reales según la base de la imprimación",
+        "headers": [
+          "Criterio técnico",
+          "Base Agua (Acrílica)",
+          "Base Disolvente (Alquídica)",
+          "Goma Laca (Shellac / Alcohol)"
+        ],
+        "rows": [
+          [
+            "Bloqueo de goteras secas y nicotina",
+            "Medio-bajo (requiere 2 manos)",
+            "Alto",
+            "Máximo (1 mano suele bastar)"
+          ],
+          [
+            "Bloqueo de nudos y taninos en madera",
+            "Bajo (puede sangrar)",
+            "Alto",
+            "Máximo (aísla resina y color)"
+          ],
+          [
+            "Bloqueo de olores (humo, mascotas)",
+            "Nulo",
+            "Medio",
+            "Máximo (sella el poro)"
+          ],
+          [
+            "Adherencia en azulejo, PVC o melamina",
+            "Alta (versiones todo terreno)",
+            "Alta",
+            "Extrema (sin lijado agresivo)"
+          ],
+          [
+            "Tiempo de repintado",
+            "1 a 2 horas",
+            "4 a 12 horas",
+            "45 minutos"
+          ],
+          [
+            "Olor y ventilación necesaria",
+            "Muy bajo",
+            "Fuerte (COV altos)",
+            "Intenso a alcohol, disipa rápido"
+          ],
+          [
+            "Limpieza de brocha y rodillo",
+            "Agua y jabón",
+            "Aguarrás / Disolvente",
+            "Alcohol de limpiar o amoniaco"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-aplicar-sin-errores",
+      "heading": "Buenas prácticas al aplicar imprimaciones bloqueadoras",
+      "level": 2,
+      "paragraphs": [
+        "Antes de aplicar cualquier bloqueador sobre una mancha de gotera, confirma que la fuga está reparada y el soporte completamente seco; ninguna imprimación detiene presión de agua activa desde el interior del muro. En madera con nudos resinosos, limpia primero la superficie con un paño humedecido en alcohol o acetona para retirar la resina superficial.",
+        "Cuando uses goma laca en parches puntuales del techo, difumina ligeramente los bordes de la imprimación con la brocha casi seca y aplica la pintura final extramate en toda la superficie del techo para evitar diferencias de textura. Si necesitas cubrir estancias grandes en interior con poca ventilación, reserva la goma laca solo para las manchas localizadas y utiliza imprimación al agua en el resto del paño."
+      ],
+      "bullets": [
+        "Agita siempre el bote de goma laca durante dos minutos completos: el pigmento blanco decanta rápido en el fondo.",
+        "Utiliza rodillos de espuma de poro fino o microfibra corta (6–8 mm) con bases al alcohol o disolvente para evitar burbujas.",
+        "Protege ojos y suelo antes de rodar goma laca en techos: al ser muy fluida, gotea con facilidad si sobrecargas el rodillo."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Zinsser B-I-N Imprimación Selladora Goma Laca (Shellac)",
+      "badge": "Referencia Bloqueadora",
+      "bestFor": "Manchas de humedad seca, nicotina, nudos de pino, olores y superficies sin poro",
+      "surfaceType": "Yeso, madera, PVC, azulejo, metal y barnices brillantes",
+      "coverage": "10–12 m²/L por mano",
+      "finishOrPower": "Mate blanco a base de goma laca y alcohol",
+      "priceRange": "24 € – 36 € (1 L) / 65 € – 85 € (2,5 L)",
+      "keySpecs": [
+        "Secado ultrarrápido al tacto en 15 min y repintable en 45 min",
+        "Bloquea taninos, humo de incendios, rotulador y cercos de agua",
+        "Adhiere sin lijar sobre superficies lisas y brillantes",
+        "Acepta acabado posterior tanto al agua como al disolvente"
+      ],
+      "pros": [
+        "Resuelve en una sola mano manchas que traspasan tres capas de pintura plástica",
+        "Ahorra horas de espera gracias a su repintado en menos de una hora",
+        "Aísla olores persistentes en paredes y muebles antiguos"
+      ],
+      "cons": [
+        "Viscosidad muy líquida que exige cubrir bien el suelo y no cargar en exceso el rodillo",
+        "Desprende olor fuerte a alcohol durante la aplicación y requiere alcohol para limpiar brochas"
+      ],
+      "analysis": "Zinsser B-I-N es la herramienta que todo pintor lleva en la furgoneta para los problemas que la pintura al agua no puede resolver. Su base de goma laca en alcohol encapsula taninos de madera, manchas secas de goteras y nicotina en una sola pasada y permite aplicar la pintura definitiva en apenas 45 minutos. Aunque resulta más cara por litro que una selladora acrílica convencional, evita desperdiciar litros de pintura blanca intentando tapar un cerco rebelde.",
+      "queryES": "Zinsser BIN imprimacion goma laca",
+      "queryUS": "Zinsser BIN shellac based primer sealer"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo pintar con pintura plástica al agua encima de una imprimación al disolvente o goma laca?",
+      "answer": "Sí, siempre que respetes el tiempo de secado completo de la imprimación. Sobre goma laca puedes aplicar pintura al agua a los 45–60 minutos; sobre una imprimación sintética al disolvente debes esperar entre 6 y 12 horas para que evapore todo el aguarrás y no se cuartee la capa superior."
+    },
+    {
+      "question": "¿Sirve la imprimación de goma laca para parar una pared con humedad activa por capilaridad?",
+      "answer": "No. La goma laca bloquea cercos de humedad que ya están secos (como una gotera reparada), pero si el muro sigue recibiendo agua desde el exterior o el subsuelo, la presión de vapor acabará levantando la película en forma de ampollas."
+    },
+    {
+      "question": "¿Cómo limpio la brocha si he usado imprimación de goma laca?",
+      "answer": "El agua sola no disuelve la goma laca. Sumerge la brocha en alcohol de quemar (alcohol etílico o metílico) o en una mezcla de una parte de amoniaco doméstico por tres de agua tibia, aclara bien y lava finalmente con agua y jabón."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-antimoho-anticondensacion",
+    "mejores-impermeabilizantes-terrazas-caucho-liquido",
+    "zinsser-bin-imprimacion-goma-laca-analisis",
+    "mejores-imprimaciones-selladoras-paredes-pladur"
+  ]
+}

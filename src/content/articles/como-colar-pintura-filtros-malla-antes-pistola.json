@@ -1,0 +1,176 @@
+{
+  "id": 204,
+  "slug": "como-colar-pintura-filtros-malla-antes-pistola",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pistolas-de-pintar-y-equipos-airless",
+  "title": "Cómo Colar la Pintura Antes de Llenar la Pistola",
+  "metaDescription": "Elección de micras (125–190 micras) en embudos de nylon o malla de cubo para evitar que un grumo pare tu trabajo a mitad de pared.",
+  "primaryKeyword": "como colar pintura para pistola electrica",
+  "secondaryKeywords": [
+    "como colar pintura para pistola electrica paso a paso",
+    "como colar pintura para pistola electrica guia practica",
+    "consejos pistolas de pintar y equipos airless"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para responder como colar pintura para pistola electrica con datos reales de obra y enlace contextual a producto Amazon.",
+  "amazonBrandsModels": [],
+  "paintSpecBadge": {
+    "surfaceType": "Pinturas plásticas, esmaltes al agua, látex, tintes y barnices",
+    "coveragePerLiter": "1 filtro de cono soporta 2–4 L según densidad; malla de cubo 15 L",
+    "coatsRecommended": "Colado obligatorio antes de cada recarga de depósito o cubo",
+    "dryingTime": "2–3 minutos de filtrado previo ahorran 30 min de atascos",
+    "keyAlert": "Nunca uses medias usadas rotas o telas con pelusa para colar pintura"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1348,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colar pintura antes de llenar una pistola eléctrica HVLP o equipo airless debes usar un embudo cono de papel con malla de nylon de 190 micras para pinturas plásticas, látex o esmaltes al agua, o de 125 micras para barnices y lacas finas. Cuela la pintura ya diluida sobre un cubo limpio justo antes de verterla en el depósito.",
+  "sections": [
+    {
+      "id": "por-que-se-atasca-pistola-sin-colar",
+      "heading": "Por qué un solo grumo invisible detiene tu pistola a mitad de pared",
+      "level": 2,
+      "paragraphs": [
+        "Incluso un bote de pintura nuevo recién abierto puede contener pequeñas pieles secas desprendidas de la tapa metálica, escamas de plástico del borde del cubo o pigmentos aglomerados en el fondo. Cuando pintas con rodillo, esas partículas quedan aplastadas o se retiran con el dedo; pero dentro de una pistola HVLP o un equipo airless, el paso de boquilla mide entre 0,3 mm y 2,5 mm.",
+        "Basta una lámina seca de medio milímetro para obstruir parcialmente el pico fluido o el filtro de la pistola. El abanico empieza a escupir goterones sobre la pared fresca, pierdes la presión uniforme y te ves obligado a desmontar la boquilla en mitad de una fachada o techo mientras la pintura aplicada empieza a tirar y deja empalmes."
+      ]
+    },
+    {
+      "id": "eleccion-micras-125-190-250",
+      "heading": "Qué tamaño de micras elegir según el tipo de pintura y boquilla",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al comprar filtros es elegir una malla demasiado fina para una pintura espesa. Si intentas pasar pintura plástica de pared de alta densidad por un colador de 125 micras, el líquido tardará una eternidad en bajar y acabarás rompiendo la malla al empujar con la espátula.",
+        "En pintura, el tamaño de poro se mide en micras (µm) o en mesh (hilos por pulgada). Cuanto menor es el número de micras, más cerrado es el tejido."
+      ],
+      "table": {
+        "caption": "Guía rápida de micras para colar pintura según el equipo y recubrimiento",
+        "headers": [
+          "Tipo de pintura o producto",
+          "Micras recomendadas",
+          "Tipo de filtro ideal",
+          "Boquilla habitual"
+        ],
+        "rows": [
+          [
+            "Barnices, lasures, tintes y lacas finas",
+            "125 micras (Fino)",
+            "Cono de papel con malla nylon",
+            "HVLP 1,0–1,5 mm / Airless 208–310"
+          ],
+          [
+            "Esmaltes al agua, poliuretanos y sintéticos",
+            "190 micras (Medio / Universal)",
+            "Cono de nylon desechable",
+            "HVLP 1,8–2,2 mm / Airless 312–414"
+          ],
+          [
+            "Pintura plástica interior / látex diluido",
+            "190–226 micras (Estándar)",
+            "Cono 190 µm o malla elástica de cubo",
+            "HVLP 2,5 mm / Airless 515–517"
+          ],
+          [
+            "Revestimientos de fachada o imprimaciones densas",
+            "250–400 micras (Grueso)",
+            "Bolsa elástica para cubo de 15 L",
+            "Airless 519–621"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "embudos-cono-vs-bolsas-malla-cubo",
+      "heading": "Embudos de cono desechables frente a bolsas de malla para cubo",
+      "level": 2,
+      "paragraphs": [
+        "Para trabajos con pistola eléctrica HVLP cuyo depósito es de 800 ml a 1,2 litros, los conos de papel con punta de malla de nylon (190 micras) son rapidísimos: los apoyas directamente sobre la boca del vaso de la pistola o sobre un jarro medidor y viertes la pintura diluida sin manchar.",
+        "Si trabajas con un equipo airless que aspira directamente desde un cubo de 12 o 15 litros, los conos pequeños se quedan cortos. En ese caso es mucho más práctico colocar una bolsa filtrante con goma elástica ajustada a la boca de un cubo limpio vacío, volcar todo el bidón de una vez y levantar la bolsa como si fuera un saquito de té para escurrir la pintura limpia."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de colar",
+        "text": "Mezcla y diluye siempre la pintura en un cubo auxiliar ANTES de pasarla por el filtro. Si cuelas la pintura pura y luego añades agua o disolvente en el depósito, la mezcla será irregular y el colador se saturará mucho más rápido."
+      }
+    },
+    {
+      "id": "paso-a-paso-colado-sin-derrames",
+      "heading": "Proceso paso a paso para colar pintura sin derramar ni generar burbujas",
+      "level": 2,
+      "paragraphs": [
+        "Colar mal puede meter aire en la pintura y generar microburbujas en el acabado. Sigue este orden limpio en obra:",
+        "Primero, retira con una espátula cualquier costra seca adherida al aro superior del bote antes de remover, para no triturarla dentro del líquido. Segundo, bate con varilla mezcladora a bajas revoluciones y ajusta la viscosidad con la copa DIN de tu pistola. Tercero, apoya el filtro en el recipiente receptor y vierte despacio cerca de la pared del cono para que el chorro no golpee el fondo creando espuma."
+      ],
+      "bullets": [
+        "No aprietes ni rasques el fondo de la malla con un palo si ves posos retenidos: simplemente cambia a un cono nuevo.",
+        "Si vas a reutilizar una bolsa de nylon de cubo, lávala al instante con agua tibia a contracorriente antes de que seque el látex.",
+        "Guarda siempre 2 o 3 conos extra en el maletín de la pistola; si pintas botes abiertos hace meses, el primer cono se colmatará rápido."
+      ]
+    },
+    {
+      "id": "errores-caseros-medias-coladores-cocina",
+      "heading": "Por qué no debes usar medias de nylon viejas ni coladores de cocina",
+      "level": 2,
+      "paragraphs": [
+        "Un truco muy repetido es estirar una media femenina sobre el cubo para colar la pintura. El problema es que al tensarla sobre la boca del bidón, los poros del tejido se abren de forma irregular hasta superar las 400 micras en los bordes, dejando pasar justo los grumos finos que taponan las boquillas airless 312 o 515.",
+        "Tampoco funcionan los coladores metálicos de cocina porque su malla suele equivaler a 600–800 micras y las telas de algodón o gasas sueltan fibras microscópicas que acaban incrustadas en la aguja de la pistola."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "TCP Global Pack de 100 Coladores de Pintura en Cono (Malla Nylon 190 Micras)",
+      "badge": "El estándar para HVLP y esmaltes",
+      "bestFor": "Filtrar pintura plástica diluida, esmaltes al agua, imprimaciones y lacas antes de llenar depósitos de pistolas eléctricas o airless",
+      "keySpecs": [
+        "Malla de nylon calibrada a 190 micras (grado medio universal)",
+        "Cuerpo de cartulina gruesa resistente que no se colapsa al verter pintura densa",
+        "Pack económico de 50 a 100 unidades desechables para múltiples proyectos",
+        "Compatible con pinturas base agua, acrílicas, uretanos y base disolvente"
+      ],
+      "pros": [
+        "Elimina pieles secas, restos de óxido de tapa y grumos sin frenar en exceso el flujo",
+        "Desperdicio mínimo de pintura al desechar el cono tras la carga",
+        "Encaja directamente sobre vasos de pistolas de gravedad o depósitos de succión"
+      ],
+      "cons": [
+        "Demasiado lento si intentas filtrar pintura plástica muy espesa sin diluir",
+        "Para cubos grandes de 15 litros conviene complementar con bolsa filtrante de cubo"
+      ],
+      "analysis": "Tener un paquete de conos de 190 micras de TCP Global (o equivalente en cartulina con punta de nylon calibrada) junto a tu pistola eléctrica es el seguro más barato contra atascos en obra. Con apenas unos céntimos por unidad, te garantizas que cada depósito que cargas está libre de grumos y cascarillas de tapa. La malla de 190 micras es el punto dulce exacto para la mayoría de trabajos de bricolaje y pintura profesional con esmaltes al agua y pintura plástica ligeramente diluida: retiene cualquier partícula capaz de tapar una boquilla de 1,5 a 2,5 mm sin obligarte a esperar diez minutos por cada litro filtrado.",
+      "queryES": "coladores pintura cono malla nylon 190 micras",
+      "queryUS": "TCP Global cone paint strainers 190 micron"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es necesario colar la pintura si el bote es completamente nuevo y sellado?",
+      "answer": "Sí, especialmente en botes metálicos de esmalte o cubos plásticos que llevan meses almacenados en tienda. El pigmento suele formar pequeños agregados blandos y los bordes de la tapa pueden soltar microescamas secas al abrirse por primera vez."
+    },
+    {
+      "question": "¿Qué pasa si uso un filtro de 125 micras para pintura plástica de pared?",
+      "answer": "La pintura plástica lleva cargas minerales (como carbonato cálcico y dióxido de titanio) de mayor tamaño que un barniz. En 125 micras la pintura apenas goteará, perderás mucho tiempo y correrás el riesgo de retener parte de la carga mateante; usa 190 micras o malla de 250 micras."
+    },
+    {
+      "question": "¿Se pueden reutilizar los conos de papel con malla de nylon?",
+      "answer": "No compensa lavar los conos de cartulina porque el papel se reblandece y la malla deformada pierde calibración. Si quieres filtros reutilizables, compra un colador rígido de plástico con malla de acero inoxidable o bolsas elásticas de nylon lavables para cubos de 15 litros."
+    },
+    {
+      "question": "¿Las pistolas airless no llevan ya filtro en la pistola y en la manguera de aspiración?",
+      "answer": "Sí, llevan filtro de succión y filtro de mango, pero su función es de seguridad final. Si echas pintura sin colar al cubo, esos filtros internos se taponarán a mitad de trabajo obligándote a despresurizar y limpiar en mitad de una pared."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pistolas-de-pintar-electricas",
+    "mejores-maquinas-pintar-airless",
+    "bosch-pfs-5000-e-opiniones-analisis",
+    "wagner-control-pro-250-m-analisis"
+  ]
+}

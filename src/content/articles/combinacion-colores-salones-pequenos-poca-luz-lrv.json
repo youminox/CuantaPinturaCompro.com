@@ -1,0 +1,170 @@
+{
+  "id": 86,
+  "slug": "combinacion-colores-salones-pequenos-poca-luz-lrv",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pinturas-interior-y-exterior",
+  "title": "Colores para Pisos Pequeños con Poca Luz: Regla LRV",
+  "metaDescription": "Cómo usar el índice de reflectancia lumínica (LRV) para ampliar espacios reducidos sin caer en tonos grises apagados ni fríos.",
+  "primaryKeyword": "colores para salones pequenos poca luz lrv",
+  "secondaryKeywords": [
+    "colores para salones pequenos poca luz lrv paso a paso",
+    "colores para salones pequenos poca luz lrv guia practica",
+    "consejos pinturas interior y exterior"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para responder colores para salones pequenos poca luz lrv con datos reales de obra y enlace contextual a producto Amazon.",
+  "amazonBrandsModels": [],
+  "paintSpecBadge": {
+    "surfaceType": "Salones interiores, pasillos y pisos con orientación norte o patios interiores",
+    "coveragePerLiter": "10–12 m²/L en pintura plástica mate de alta cubrición",
+    "coatsRecommended": "2 manos (3 si pasas de color oscuro a LRV > 75)",
+    "dryingTime": "2–4 h entre manos; curado lavable completo en 14 días",
+    "keyAlert": "Evita grises fríos con subtono azul en habitaciones sin sol directo: el LRV bajo los vuelve plomizos y tristes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1408,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ampliar visualmente un salón pequeño con poca luz natural debes elegir colores con un índice LRV (Light Reflectance Value) entre 68 y 82 y subtono cálido (crema suave, blanco roto, greige cálido o arena claro). Evita tanto el blanco nuclear LRV > 90 —que sin luz directa agrisa las sombras— como los grises fríos por debajo de LRV 55.",
+  "products": [
+    {
+      "name": "Bruguer Ultra Resist Blanco Mate (4 L)",
+      "badge": "Base ideal LRV ~88 para techos y mezclas luminosas",
+      "bestFor": "Pintar techos y paredes de salones pequeños con alta lavabilidad sin reflejos",
+      "surfaceType": "Yeso, pladur/drywall, pintura plástica anterior mate",
+      "coverage": "10–12 m²/L por mano (hasta 48 m² por bote de 4 L)",
+      "finishOrPower": "Mate profundo antirreflejos con tecnología hidro-repelente",
+      "priceRange": "32 € – 44 €",
+      "keySpecs": [
+        "Acabado mate sedoso que no genera brillos molestos junto a ventanas estrechas",
+        "Alta reflectancia lumínica (~88 LRV en blanco puro) sin amarillear con el tiempo",
+        "Resistencia al frote húmedo Clase 1 (soporta manchas de roce en pasillos estrechos)",
+        "Formato 4 L (equivalente práctico a algo más de 1 galón de 3,785 L) listo al uso"
+      ],
+      "pros": [
+        "Mantiene la luminosidad en techos y paredes sin crear efecto espejo artificial",
+        "Se limpia con un paño húmedo en zonas de paso estrechas sin dejar cercos brillantes",
+        "Cubre bien en dos manos sobre tonos claros anteriores con rodillo de microfibra de 11 mm"
+      ],
+      "cons": [
+        "En estancias totalmente ciegas puede resultar demasiado neutro si no se combina con un tono cálido en la pared principal",
+        "Su secado rápido exige mantener el borde húmedo al recortar esquinas"
+      ],
+      "analysis": "Cuando aplicas la regla LRV en un salón pequeño con poca luz, el techo y las carpinterías deben actuar como difusores de luz limpia mientras las paredes aportan calidez. Bruguer Ultra Resist Blanco Mate funciona muy bien en ese papel porque combina un índice de reflectancia alto (cercano a 88) con un acabado mate verdadero que disimula ligeras aguas del yeso o del pladur. A diferencia de pinturas satinadas que crean destellos duros frente a una lámpara de pie, su textura mate reparte la luz de manera uniforme. Si el salón da a un patio interior oscuro, puedes usarlo en el techo y elegir un blanco roto o piedra cálida (LRV 72–78) de la misma gama para las paredes.",
+      "queryES": "Bruguer Ultra Resist Blanco Mate 4L pintura paredes",
+      "queryUS": "matte washable white interior wall paint 1 gallon"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-indice-lrv-y-como-funciona",
+      "heading": "Qué es el índice LRV y por qué manda sobre el color en salones oscuros",
+      "paragraphs": [
+        "El LRV (Light Reflectance Value o Valor de Reflectancia Lumínica) mide en una escala de 0 a 100 el porcentaje de luz visible que una superficie pintada refleja en lugar de absorber. Un negro absoluto tiene un LRV cercano a 0 (absorbe casi toda la luz) y un blanco puro de laboratorio ronda el 94–96 (no existe el 100 en pintura real).",
+        "En un salón de 14 a 18 m² con orientación norte, ventanas pequeñas o patio de luces, la cantidad de fotones que entra es limitada. Si pintas con un color de LRV 45 (como un gris medio o un verde oliva intenso), las paredes absorben más de la mitad de la luz disponible, las esquinas caen en penumbra y la habitación parece encogerse. Por el contrario, subir al rango LRV 68–82 multiplica los rebotes de luz natural y de las lámparas, suaviza las sombras en los rincones y hace que los límites de la pared retrocedan visualmente."
+      ]
+    },
+    {
+      "id": "por-que-el-blanco-puro-puede-jugar-en-contra",
+      "heading": "La trampa del blanco puro y de los grises fríos sin luz directa",
+      "paragraphs": [
+        "Mucha gente aplica blanco nieve (LRV 88–92) pensando que es la apuesta más luminosa posible. Sin embargo, cuando no entra sol directo, la luz exterior que llega desde el cielo o desde un edificio enfrente tiene una temperatura fría y azulada. Sobre un blanco puro sin pigmento cálido, las paredes en sombra adquieren un aspecto grisáceo, clínico y plano.",
+        "Lo mismo ocurre con los grises neutros o azulados de moda: en catálogos iluminados con focos halógenos parecen elegantes, pero en un salón oscuro se ven apagados y sucios. Para evitarlo, la regla de maestro pintor combina un LRV alto (68–82) con un subtono cálido —crema, ocre suave, lino, topo claro o verde salvia muy lavado— que compense la frialdad de la sombra."
+      ],
+      "callout": {
+        "label": "Regla práctica de contraste",
+        "text": "Deja al menos 10 puntos de LRV de diferencia entre el techo (LRV 85–90 en blanco mate) y las paredes (LRV 70–78 en tono cálido). Ese salto sutil despega visualmente el techo y evita el efecto caja cerrada."
+      }
+    },
+    {
+      "id": "tabla-combinaciones-lrv-salones-oscuros",
+      "heading": "Tabla de combinaciones LRV probadas para salones pequeños con poca luz",
+      "paragraphs": [
+        "La siguiente tabla recoge combinaciones equilibradas para paredes, techo y carpinterías (puertas y rodapiés/zócalos), pensadas tanto para luz natural escasa (orientación norte o bajo) como para iluminación artificial cálida de 2700K–3000K."
+      ],
+      "table": {
+        "caption": "Combinaciones de color según rango LRV para salones de 12 a 20 m²",
+        "headers": [
+          "Estilo de salón",
+          "Paredes principales (LRV)",
+          "Techo y molduras (LRV)",
+          "Efecto visual en obra"
+        ],
+        "rows": [
+          [
+            "Luminoso y acogedor",
+            "Blanco roto / Marfil suave (LRV 78–82)",
+            "Blanco mate puro (LRV 88)",
+            "Amplía al máximo sin frialdad de hospital"
+          ],
+          [
+            "Moderno cálido",
+            "Greige arena claro (LRV 68–73)",
+            "Blanco cálido (LRV 84–86)",
+            "Envuelve el espacio y disimula sombras en esquinas"
+          ],
+          [
+            "Nórdico suave",
+            "Lino natural / Piedra pálida (LRV 72–76)",
+            "Blanco mate (LRV 88) + roble claro",
+            "Equilibra suelos de tarima o parquet miel"
+          ],
+          [
+            "Con pared focal",
+            "3 paredes LRV 76 + 1 pared salvia LRV 52",
+            "Blanco mate (LRV 88)",
+            "Da profundidad solo si la pared focal recibe luz frontal"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-influye-el-acabado-mate-vs-satinado",
+      "heading": "Mate, cáscara de huevo o satinado: qué brillo refleja mejor la luz",
+      "paragraphs": [
+        "Es tentador pensar que una pintura satinada o brillante dará más luz al salón porque refleja más. En la práctica ocurre justo lo contrario: el brillo especular concentra la luz en puntos concretos y resalta cualquier desperfecto del yeso, juntas de pladur o pasadas de rodillo.",
+        "Para salones con poca luz funcionan mucho mejor los acabados mate profundo o mate sedoso (también llamado cáscara de huevo o eggshell en sistemas anglosajones, con un brillo entre el 5 % y el 12 %). Estos acabados difunden la luz en todas direcciones (reflexión difusa), suavizan las transiciones entre pared iluminada y pared en sombra, y permiten lavar roces cotidianos si eliges una pintura plástica de Clase 1 o Clase 2."
+      ],
+      "bullets": [
+        "Mate (< 5 % brillo): ideal en techos y paredes irregulares; oculta defectos y evita reflejos de TV.",
+        "Mate lavable / Eggshell (5–12 % brillo): el punto dulce para salones pequeños con niños o mascotas.",
+        "Satinado (> 20 % brillo): resérvalo para puertas, marcos y rodapiés/zócalos para crear un ligero contraste de textura."
+      ]
+    },
+    {
+      "id": "como-probar-muestras-antes-de-comprar",
+      "heading": "Cómo probar muestras de pintura sin equivocarte de subtono",
+      "paragraphs": [
+        "Nunca elijas un color mirando una carta pequeña de papel bajo los fluorescentes de la tienda ni pintes un pegote directo sobre una pared de otro color, porque el color antiguo engaña al ojo por contraste simultáneo. Compra botes de prueba (testers) de dos o tres tonos cercanos entre LRV 70 y 80.",
+        "Pinta dos manos sobre cartulinas blancas o tableros de pladur de al menos 40 × 40 cm y muévelos por las cuatro paredes del salón. Obsérvalos a tres horas distintas: a media mañana, al atardecer y por la noche con las lámparas encendidas. Verás enseguida si un tono vira hacia amarillo mantequilla o si un gris se apaga demasiado en la pared opuesta a la ventana."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Dónde puedo consultar el valor LRV de una pintura antes de comprarla?",
+      "answer": "La mayoría de cartas técnicas de fabricantes (Bruguer, Jotun, Sherwin-Williams, Benjamin Moore o Valentine) indican el LRV en la ficha técnica del color o en la parte trasera de la muestra de papel. Si compras un color a medida en centro de bricolaje, pide al técnico que busque el código LRV en el software tintométrico; intenta mantenerte entre 68 y 82 para paredes de salones oscuros."
+    },
+    {
+      "question": "¿Puedo pintar una pared de acento oscura en un salón pequeño con poca luz?",
+      "answer": "Sí, pero solo bajo dos condiciones: que no supere una pared (preferiblemente la que queda frente a la ventana o detrás del sofá con iluminación directa) y que las otras tres paredes mantengan un LRV alto (75–82). Si pintas de tono oscuro la pared donde está la ventana, el contraluz hará que toda esa zona parezca aún más sombría."
+    },
+    {
+      "question": "¿Qué temperatura de bombillas LED combina mejor con paredes LRV 70–80?",
+      "answer": "En salones pequeños con poca luz natural, usa bombillas LED cálidas de 2700K a 3000K con un índice de reproducción cromática (CRI) igual o superior a 90. Una luz fría de 4000K–6000K aplana los subtonos crema o greige y genera sensación de oficina, mientras que una luz cálida de alto CRI potencia la sensación de amplitud acogedora."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-blancas-lavables-interior",
+    "mejores-pinturas-fachadas-exteriores-impermeables",
+    "mejores-pinturas-azulejos-bano-cocina",
+    "titan-una-capa-opiniones-rendimiento"
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": 124,
+  "slug": "por-que-pistola-pintar-escupe-gotas-gruesas-soluciones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pistolas-de-pintar-y-equipos-airless",
+  "title": "Por Qué una Pistola Escupe Gotas Gruesas: 7 Soluciones",
+  "metaDescription": "Diagnóstico rápido en obra: pintura demasiado densa, aguja sucia, junta del depósito floja, tubo pescador girado o falta de presión.",
+  "primaryKeyword": "por que mi pistola de pintar escupe gotas",
+  "secondaryKeywords": [
+    "por que mi pistola de pintar escupe gotas paso a paso",
+    "por que mi pistola de pintar escupe gotas guia practica",
+    "consejos pistolas de pintar y equipos airless"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1466,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Pistolas eléctricas HVLP, compresor aerográfico y equipos airless",
+    "coveragePerLiter": "Viscosidad HVLP típica: 20 - 35 seg en copa DIN 4 (dilución 10-25 %)",
+    "coatsRecommended": "Tamizar siempre con filtro cónico de 190 a 250 micras antes de cargar",
+    "dryingTime": "Limpiar boquilla y aguja inmediatamente al pausar más de 15 minutos",
+    "keyAlert": "Si escupe gotas intermitentes con sonido de gorgoteo, revisa el tubo pescador y la junta del vaso"
+  },
+  "directAnswer": "Una pistola de pintar escupe gotas gruesas por siete causas concretas: pintura demasiado viscosa sin diluir ni medir con viscosímetro, boquilla o aguja con restos secos, junta del depósito floja que pierde presión, tubo pescador mal orientado o rajado, filtro de aire o válvula antirretorno atascados, grumos sin colar o boquilla de paso inadecuado.",
+  "sections": [
+    {
+      "id": "tabla-diagnostico-rapido-gotas-gruesas",
+      "heading": "Diagnóstico rápido según el síntoma en la pared o mueble",
+      "level": 2,
+      "paragraphs": [
+        "Antes de desmontar toda la pistola a ciegas, observa cómo salen las gotas y cómo suena el equipo. No es lo mismo un abanico entero con efecto gotelé fino desde el primer segundo que un chorro limpio que de repente pega un escupitajo acompañado de un gorgoteo en el depósito. La siguiente tabla te permite localizar la avería en menos de un minuto:"
+      ],
+      "table": {
+        "caption": "Tabla de diagnóstico rápido: por qué escupe gotas y cómo corregirlo",
+        "headers": [
+          "Síntoma al apretar el gatillo",
+          "Causa probable",
+          "Solución inmediata en obra"
+        ],
+        "rows": [
+          [
+            "Textura continua de piel de naranja o gota gorda",
+            "Pintura demasiado densa o poca presión",
+            "Diluir al 10-20 % midiendo con copa DIN 4 y subir aire/presión"
+          ],
+          [
+            "Escupitajos intermitentes con gorgoteo en el vaso",
+            "Tubo pescador girado o junta floja",
+            "Orientar tubo hacia delante (o atrás en techos) y apretar vaso"
+          ],
+          [
+            "Gota gruesa solo al soltar o apretar el gatillo",
+            "Aguja sucia o junta de aguja reseca",
+            "Limpiar punta de aguja y asiento con agua/disolvente"
+          ],
+          [
+            "Abanico deformado que escupe por un lateral",
+            "Orificio de orejeta del cabezal obstruido",
+            "Desmontar capuchón de aire y limpiar sin usar alambres metálicos"
+          ],
+          [
+            "Tirones secos y caída de caudal en medio del paño",
+            "Grumo en la pintura o válvula antirretorno pegada",
+            "Colar pintura con filtro de 250 micras y soltar la bolita del tubo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "solucion-1-y-2-viscosidad-y-tamizado",
+      "heading": "1. Pintura demasiado densa y falta de tamizado (el 60 % de los casos)",
+      "level": 2,
+      "paragraphs": [
+        "Las pinturas plásticas compradas para rodillo vienen formuladas con una viscosidad alta para no gotear en la pared. Si las viertes tal cual en el depósito de una pistola HVLP eléctrica, la turbina no tiene fuerza de cizallamiento suficiente para romper la vena líquida en niebla fina y proyecta gotas gruesas desde la primera pasada.",
+        "Usa siempre el vaso viscosímetro (copa DIN 4) que acompaña a la pistola: llénalo hasta el borde y cronometra cuánto tarda en vaciarse el chorro continuo. La mayoría de pistolas eléctricas trabajan bien entre 20 y 35 segundos en esmaltes y pinturas al agua (normalmente diluyendo entre un 10 % y un 25 % con agua limpia o el disolvente del fabricante). Además, pasa toda la pintura por un colador cónico de 190 a 250 micras al llenar el vaso: una sola piel seca del borde del bote basta para atascar parcialmente la boquilla y provocar escupitajos."
+      ]
+    },
+    {
+      "id": "solucion-3-y-4-junta-deposito-y-tubo-pescador",
+      "heading": "2. Junta del depósito floja, válvula de aire y tubo pescador mal girado",
+      "level": 2,
+      "paragraphs": [
+        "Las pistolas HVLP de vaso inferior funcionan por presurización: un tubito fino de plástico envía aire desde la carcasa hacia el interior del depósito para empujar la pintura hacia arriba por el tubo pescador. Si la junta plana de goma bajo la tapa está sucia de pintura seca, pellizcada o el vaso está medio desenroscado, la presión se escapa y la pistola chupa aire a trompicones.",
+        "Comprueba también la orientación del tubo pescador curvo dentro del vaso. Si pintas paredes en vertical o hacia abajo, la punta curva debe apuntar hacia la parte delantera (hacia la boquilla); si pintas techos inclinando la pistola hacia arriba, gíralo hacia atrás para que siga sumergido. Revisa igualmente que la válvula antirretorno de ese tubito auxiliar no tenga la bolita interior pegada con restos de esmalte."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de culpar a la pistola",
+        "text": "Haz siempre una prueba de 5 segundos pulverizando agua limpia (si vas a pintar al agua) sobre un cartón. Si con agua el abanico sale fino, uniforme y sin goterones, el problema no es una avería de la pistola: es únicamente que la pintura está demasiado espesa o mal colada."
+      }
+    },
+    {
+      "id": "solucion-5-y-6-boquilla-sucia-y-diametro",
+      "heading": "3. Boquilla obstruida, aguja sucia y paso inadecuado",
+      "level": 2,
+      "paragraphs": [
+        "Si durante una pausa de 15 minutos dejas el cabezal expuesto al calor del motor, la pintura al agua empieza a secar en la punta de la aguja. Al volver a apretar el gatillo, esa costra impide que la aguja cierre o centre bien el cono de salida, acumulando una gota en el borde de la boquilla que sale disparada de golpe.",
+        "Desmonta el cabezal frontal, sumérgelo en agua tibia (o disolvente si usas esmalte sintético) y límpialo con un cepillo de cerdas blandas o palillo de madera. Jamás metas agujas metálicas, alambres ni brocas por los orificios de la boquilla o de las orejetas de aire: una raya microscópica en el latón o plástico arruina el abanico para siempre. Verifica también que estás usando el cabezal correcto: en equipos con doble frontal, usar una boquilla de 1,3-1,5 mm (para barniz o lasur) con pintura plástica densa estrangula el caudal y escupe gotas; para paredes necesitas pasos de 2,0 a 2,5 mm o cabezales específicos de fachada."
+      ]
+    },
+    {
+      "id": "solucion-7-presion-filtro-turbina-y-airless",
+      "heading": "4. Falta de presión: filtro de turbina sucio o boquilla airless gastada",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el flujo de aire cae, la pintura deja de pulverizarse en microgotas. En pistolas eléctricas HVLP, revisa los filtros de espuma laterales de la turbina: cuando se tupen de polvo de lijado o niebla seca, el motor se calienta y pierde caudal de aire. Lávalos con agua y jabón y déjalos secar por completo antes de volver a montar.",
+        "Si trabajas con un equipo airless sin aire y escupe gotas gruesas en los bordes del abanico (las llamadas colas de pez), el problema suele ser doble: o la presión en el regulador es demasiado baja para la viscosidad de la pintura, o la boquilla reversible está desgastada por el paso de pigmentos abrasivos. En airless, subir un punto el dial de presión elimina las colas al instante; si aun al máximo siguen saliendo bordes gruesos, toca cambiar la boquilla."
+      ],
+      "bullets": [
+        "Mantén una distancia constante de 15 a 25 cm respecto a la pared (25-30 cm en airless) y mueve el brazo en paralelo sin muñequear.",
+        "Empieza el movimiento del brazo antes de apretar el gatillo y suelta el gatillo justo antes de frenar al final de la pasada.",
+        "Cubre siempre la boquilla con un trapo húmedo si vas a parar 10 minutos a recargar o mover la escalera."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Wagner W 590 Flexio",
+      "badge": "Doble cabezal sin atascos",
+      "bestFor": "Pintar paredes interiores con plástica diluida y esmaltar puertas o muebles sin cambiar de máquina",
+      "keySpecs": [
+        "Turbina X-Boost de 630 W con regulación continua de aire y caudal",
+        "Incluye dos frontales intercambiables: Wall Extra (paredes) y Standard (madera/metal)",
+        "Cabezal desmontable Click&Paint para limpieza rápida en menos de 5 minutos",
+        "Vaso de 1.300 ml para pared y 800 ml para esmaltes y barnices"
+      ],
+      "pros": [
+        "Al traer cabezal específico de gran paso para paredes, reduce drásticamente el riesgo de gotas con pintura plástica",
+        "Permite regular el caudal de aire para adaptar la atomización a esmaltes finos o recubrimientos densos",
+        "Sistema Click&Paint muy cómodo para limpiar aguja y tubo pescador al terminar"
+      ],
+      "cons": [
+        "Con pinturas plásticas muy económicas y espesas sigue exigiendo dilución del 10-15 %",
+        "El depósito lleno de 1.300 ml resulta algo pesado si pintas techos durante mucho rato"
+      ],
+      "analysis": "La Wagner W 590 Flexio evita el fallo clásico de intentar pintar una pared entera con una boquilla pensada para barnices. Su frontal Wall Extra cuenta con una ranura de salida amplia y turbina regulable que atomiza pintura plástica de interior con apenas un 10 % de dilución, manteniendo un abanico limpio si limpias la boquilla al acabar cada depósito.",
+      "queryES": "Wagner W 590 Flexio pistola pintar",
+      "queryUS": "Wagner Flexio 590 HVLP paint sprayer"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi pistola escupe gotas solo al principio o al final de cada pasada?",
+      "answer": "Suele ocurrir por dos motivos: o tienes pintura seca en la punta de la aguja que impide que cierre de golpe, o estás apretando el gatillo con la pistola parada en el mismo sitio antes de empezar a mover la mano. Mueve siempre la pistola en paralelo antes de pulsar y limpia el pico de la boquilla con un paño húmedo."
+    },
+    {
+      "question": "¿Cuánta agua hay que echar a la pintura plástica para que no escupa en pistola eléctrica?",
+      "answer": "Como referencia general para pistolas HVLP de 500 a 800 W, la mayoría de pinturas plásticas de interior requieren entre un 10 % y un 20 % de agua limpia (100 a 200 ml por cada litro, o unos 380-750 ml por galón de 3,785 L). Haz la prueba con la copa viscosímetro del fabricante hasta lograr un chorro continuo sin cortes."
+    },
+    {
+      "question": "¿Se puede usar una pistola eléctrica HVLP sin diluir la pintura?",
+      "answer": "Solo con barnices muy líquidos, lasures al agua o pinturas especiales formuladas como 'listas para pistola'. Con pintura plástica mate estándar para pared, intentar aplicarla sin diluir fuerza la turbina, atasca el tubo pescador y produce gotas gruesas con efecto gotelé."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pistolas-de-pintar-electricas",
+    "mejores-maquinas-pintar-airless",
+    "bosch-pfs-5000-e-opiniones-analisis",
+    "wagner-control-pro-250-m-analisis"
+  ]
+}

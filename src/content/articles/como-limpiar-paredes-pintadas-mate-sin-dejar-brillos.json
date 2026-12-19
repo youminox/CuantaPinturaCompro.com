@@ -1,0 +1,176 @@
+{
+  "id": 166,
+  "slug": "como-limpiar-paredes-pintadas-mate-sin-dejar-brillos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pinturas-interior-y-exterior",
+  "title": "Cómo Limpiar Paredes en Mate Sin Dejar Cercos Brillantes",
+  "metaDescription": "Qué productos caseros dañan las resinas mates (bruñido o burnishing) y técnica correcta con jabón neutro para quitar roces y manchas.",
+  "primaryKeyword": "como limpiar paredes pintadas en mate",
+  "secondaryKeywords": [
+    "como limpiar paredes pintadas en mate paso a paso",
+    "como limpiar paredes pintadas en mate guia practica",
+    "consejos pinturas interior y exterior"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1386,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Paredes interiores en pintura plástica/látex mate y mate sedoso sobre yeso o pladur/drywall",
+    "coveragePerLiter": "Limpieza puntual con 1 L de agua templada + 5 ml de jabón neutro",
+    "coatsRecommended": "1 pasada suave sin frotar + 1 aclarado con paño limpio apenas húmedo",
+    "dryingTime": "20–40 minutos de secado natural sin corriente directa ni secador caliente",
+    "keyAlert": "Nunca uses estropajos abrasivos, alcohol, amoniaco ni borradores mágicos de melamina sobre pintura mate económica: provocan bruñido irreversible y dejan un cerco brillante"
+  },
+  "directAnswer": "Para limpiar paredes pintadas en mate sin dejar cercos brillantes, mezcla agua templada con unas gotas de jabón neutro pH 7 y limpia dando toques suaves con una bayeta de microfibra bien escurrida, sin frotar en círculos. Aclara enseguida con otro paño limpio apenas húmedo y seca con toalla absorbente. Evita alcohol, amoniaco, lejía pura y esponjas de melamina.",
+  "sections": [
+    {
+      "id": "por-que-salen-brillos-en-pintura-mate",
+      "heading": "Por qué salen cercos brillantes al frotar una pared mate (el fenómeno del bruñido)",
+      "level": 2,
+      "paragraphs": [
+        "La pintura mate consigue su aspecto aterciopelado porque contiene una proporción alta de cargas minerales (carbonato cálcico, caolín o talco) y menos resina ligante que un esmalte satinado. A escala microscópica, esa superficie no es plana como un espejo: tiene miles de diminutos picos y valles que dispersan la luz en todas direcciones.",
+        "Cuando frotas con fuerza una mancha usando un estropajo, un borrador mágico de melamina o un trapo áspero, aplastas y pules esos picos minerales. El resultado se llama bruñido (burnishing en inglés): esa zona queda más lisa que el resto de la pared y empieza a reflejar la luz lateral de la ventana, formando un parche brillante imposible de eliminar sin repintar.",
+        "Además, las pinturas mates de baja lavabilidad (Clase 3 o superior según la norma EN 13300) no solo se bruñen, sino que pierden pigmento al contacto con detergentes alcalinos como el amoniaco o los quitagrasas de cocina."
+      ],
+      "callout": {
+        "label": "Prueba rápida de resistencia antes de limpiar",
+        "text": "Antes de atacar una mancha visible en el salón, humedece un bastoncillo de algodón con tu mezcla de agua y jabón neutro y pásalo suavemente detrás de una cortina o cerca del rodapié/zócalo. Si al secarse a los 20 minutos el algodón salió teñido de blanco o la zona cambió de tono, tu pintura es temple o mate no lavable y solo admite limpieza en seco."
+      }
+    },
+    {
+      "id": "productos-permitidos-y-prohibidos",
+      "heading": "Qué productos dañan la resina mate y cuáles son seguros",
+      "level": 2,
+      "paragraphs": [
+        "No todas las manchas responden igual ni todas las químicas son compatibles con los polímeros acrílicos o vinílicos de la pared. Usar un desengrasante alcalino sobre una pintura mate oscura suele dejar aureolas blanquecinas porque ataca el ligante."
+      ],
+      "table": {
+        "caption": "Compatibilidad de limpiadores habituales sobre pintura plástica/látex mate",
+        "headers": [
+          "Producto o utensilio",
+          "Efecto sobre pintura mate",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "Agua templada + jabón neutro pH 7",
+            "Disuelve suciedad superficial sin alterar resinas ni cargas",
+            "Apto (opción principal)"
+          ],
+          [
+            "Bayeta de microfibra ultrafina",
+            "Atrapa polvo y grasa por capilaridad con fricción mínima",
+            "Apto (escurrida al máximo)"
+          ],
+          [
+            "Borrador mágico (espuma de melamina)",
+            "Actúa como lija ultrafina P3000; pule y saca brillo",
+            "Evitar en mates y colores intensos"
+          ],
+          [
+            "Alcohol, acetona o disolvente",
+            "Reblandece la película acrílica y levanta el color",
+            "Prohibido"
+          ],
+          [
+            "Amoniaco o lejía concentrada",
+            "Decolora pigmentos orgánicos y deja cercos amarillos",
+            "Prohibido (salvo dilución mínima antimoho)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "metodo-paso-a-paso-sin-cercos",
+      "heading": "Técnica paso a paso para limpiar roces y manchas sin dejar aureolas",
+      "level": 2,
+      "paragraphs": [
+        "El secreto para que no quede un cerco de agua alrededor de la zona limpia está en trabajar de abajo hacia arriba y secar la humedad de inmediato, evitando que las gotas resbalen por la pared polvorienta.",
+        "Primero retira el polvo seco con un plumero electrostático o un paño de microfibra seco. Si mojas una pared con polvo ambiental acumulado, fabricarás barro grisáceo que penetrará en el poro del mate."
+      ],
+      "bullets": [
+        "Prepara dos cubos pequeños o recipientes: uno con 1 litro de agua templada y 5 ml (una cucharadita) de jabón neutro líquido; otro con agua limpia sola para aclarar.",
+        "Sumerge la bayeta de microfibra en la solución jabonosa y escúrrela con fuerza hasta que no gotee ni una gota al apretarla.",
+        "Apoya la bayeta sobre la mancha con toques suaves o pasadas lineales muy ligeras en el sentido del rodillo, sin frotar en círculos ni presionar con las uñas.",
+        "Pasa de inmediato una segunda bayeta humedecida solo en agua limpia (también muy escurrida) para retirar cualquier resto de tensioactivo del jabón.",
+        "Seca la zona dando toquecitos con una toalla de algodón limpia o papel absorbente blanco sin dibujos para que el agua no se evapore lentamente formando aureola."
+      ]
+    },
+    {
+      "id": "manchas-dificiles-grasa-roces-lapiz",
+      "heading": "Cómo tratar manchas específicas: grasa de manos, lápiz y roces de goma",
+      "level": 2,
+      "paragraphs": [
+        "Los roces negros de suelas de zapatilla o maletas junto al rodapié/zócalo suelen ser goma depositada encima de la pintura, no tinte penetrado. Antes de mojar, prueba con una goma de borrar blanca blanda (de papelería, sin tinta) pasándola muy suave en una sola dirección. Muchas veces levanta el caucho sin tocar la pintura.",
+        "Para huellas de grasa alrededor de interruptores en placas de pladur/drywall o pasillos, añade media cucharadita de bicarbonato sódico disuelto en agua tibia si el jabón neutro no basta, pero sin dejar pasta granulada que raspe. Aplica por toques, deja actuar 30 segundos y aclara al instante.",
+        "Si la mancha es de rotulador permanente, café viejo o grasa penetrada en una pintura mate no lavable, insistir frotando empeorará el problema. En ese caso es más rápido y limpio aplicar una mano local de imprimación bloqueadora de manchas en spray o brocha y retocar ese paño con la pintura original."
+      ]
+    },
+    {
+      "id": "cuando-toca-retocar-en-vez-de-limpiar",
+      "heading": "Cuándo dejar de limpiar y retocar con pintura",
+      "level": 2,
+      "paragraphs": [
+        "Si al mirar la pared a contraluz ves que la zona limpiada brilla más que el resto o ha quedado un parche mate de otro tono, la película superficial ya ha sufrido desgaste mecánico. Seguir aplicando limpiadores solo agrandará el cerco.",
+        "Para disimular el retoque en una pared mate, utiliza un mini rodillo de pelo similar al original (normalmente microfibra de 10–12 mm), diluye un 5 % la pintura sobrante bien batida y difumina los bordes hacia fuera con pasadas casi secas (técnica de difuminado o feathering). Si la pintura original tiene más de dos años o da mucho sol en esa pared, el tono habrá envejecido y convendrá pintar el paño completo de esquina a esquina."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Vileda Actifibre Bayetas de Microfibra",
+      "badge": "Paño recomendado para limpiar mates sin abrasión",
+      "bestFor": "Limpieza de paredes pintadas en mate, puertas lacadas y zócalos sin dejar pelusa ni rayas",
+      "keySpecs": [
+        "Tejido de microfibra con recubrimiento de poliuretano de alta absorción",
+        "No deja hilos, pelusas ni marcas de agua al escurrirse",
+        "Lavable a máquina hasta 60 °C sin perder suavidad superficial"
+      ],
+      "pros": [
+        "Retiene la humedad justa tras escurrirla, evitando chorreones en la pared",
+        "Textura lisa sin bucles duros que minimiza el riesgo de bruñido en pinturas mates",
+        "Sirve tanto para la pasada con jabón neutro como para el aclarado en seco"
+      ],
+      "cons": [
+        "Al ser muy absorbente requiere aclararla con frecuencia si la pared tiene mucho polvo",
+        "No sustituye la limpieza previa en seco con plumero si hay telarañas o hollín"
+      ],
+      "analysis": "En limpieza de paredes mates, la herramienta importa tanto como el detergente: una esponja rugosa o un estropajo verde destrozan la textura mineral en segundos. Las bayetas Vileda Actifibre combinan microfibra fina con una capa suave de PVA/poliuretano que recoge la suciedad y la grasa sin necesidad de ejercer presión mecánica. Al escurrirlas quedan prácticamente húmedas al tacto pero sin agua libre, justo lo necesario para disolver huellas de manos junto a interruptores o manchas leves en pasillos de pladur/drywall sin crear cercos ni escurrimientos hacia el rodapié/zócalo.",
+      "queryES": "Vileda Actifibre bayetas microfibra pack",
+      "queryUS": "Vileda Actifibre microfiber cleaning cloths"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar borrador mágico en una pared pintada en mate?",
+      "answer": "No es recomendable. La espuma de melamina funciona por microabrasión, igual que una lija muy fina. Aunque quita la mancha rápido, pule las cargas minerales de la pintura mate y suele dejar un cerco brillante o desgastado muy visible a contraluz."
+    },
+    {
+      "question": "¿Cómo quitar un cerco brillante que ya salió al limpiar la pared?",
+      "answer": "Lamentablemente, el bruñido es un daño físico en la textura microscópica de la pintura y no desaparece limpiando más. La única solución definitiva es limpiar los restos de jabón, dejar secar y aplicar una mano ligera del mismo color mate difuminando los bordes con rodillo."
+    },
+    {
+      "question": "¿Sirve el vinagre blanco de limpieza para las paredes mates?",
+      "answer": "Úsalo con mucha cautela y siempre muy diluido (máximo una cucharada por litro de agua). Su acidez puede alterar ciertos pigmentos en pinturas mates económicas o reactivar manchas alcalinas en yesos antiguos. El jabón neutro pH 7 es mucho más seguro."
+    },
+    {
+      "question": "¿Cuánto tiempo hay que esperar para limpiar una pared recién pintada en mate?",
+      "answer": "Aunque la pintura parezca seca al tacto en 2 horas, las resinas acrílicas o vinílicas necesitan entre 14 y 21 días para curar por completo y alcanzar su lavabilidad máxima. Antes de ese plazo, límpiala solo en seco con plumero suave."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-blancas-lavables-interior",
+    "mejores-pinturas-fachadas-exteriores-impermeables",
+    "mejores-pinturas-azulejos-bano-cocina",
+    "rust-oleum-pintura-pizarra-chalkboard-analisis"
+  ]
+}

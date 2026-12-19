@@ -1,0 +1,188 @@
+{
+  "id": 100,
+  "slug": "presupuesto-pintar-casa-tu-mismo-vs-pintor-profesional",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-escaleras-y-calculo",
+  "title": "Presupuesto Real: Pintar Tú Mismo vs Contratar Pintor",
+  "metaDescription": "Desglose completo de costes por m² en pintura, imprimación, protecciones, alquiler/compra de herramientas y horas de trabajo en España y Latam.",
+  "primaryKeyword": "cuanto cuesta pintar un piso tu mismo vs pintor",
+  "secondaryKeywords": [
+    "cuanto cuesta pintar un piso tu mismo vs pintor paso a paso",
+    "cuanto cuesta pintar un piso tu mismo vs pintor guia practica",
+    "consejos medidores escaleras y calculo"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1470,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Paredes y techos de vivienda completa (80 m² útiles / ~220 m² pintables)",
+    "coveragePerLiter": "10–12 m²/L por mano (38–45 m² por galón de 3,785 L)",
+    "coatsRecommended": "1 mano de imprimación (si procede) + 2 manos de acabado",
+    "dryingTime": "2–4 horas entre manos (repintado) según humedad relativa",
+    "keyAlert": "El coste oculto del bricolaje no es la pintura, sino las protecciones, masillas y el tiempo de preparación"
+  },
+  "directAnswer": "Pintar un piso de 80 m² útiles (~220 m² de paredes y techos) por tu cuenta cuesta entre 260 y 480 € (o 290–530 USD en Latam) sumando pintura de gama media-alta, imprimación, cinta de carrocero y herramienta decente. Contratar a un pintor profesional oscila entre 1.100 y 1.950 € según estado del soporte, repasos de yeso y ubicación.",
+  "sections": [
+    {
+      "id": "calculo-real-superficie-pintable",
+      "heading": "Cómo calcular los m² reales antes de pedir presupuesto",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al comparar cuánto cuesta pintar un piso tú mismo frente a contratar a un profesional es confundir los metros cuadrados de suelo con los metros cuadrados pintables. Una vivienda de 80 m² de planta con techos estándar de 2,50 m de altura no tiene 80 m² para pintar: al multiplicar el perímetro de cada estancia por la altura, descontando huecos de puertas y ventanas, y sumando los techos, la superficie real de trabajo ronda los 210 a 240 m².",
+        "Con un rendimiento realista de 10 m² por litro en pintura plástica lavable de buena cubrición (unos 38 m² por galón de 3,785 L), necesitarás entre 42 y 48 litros totales para aplicar dos manos completas. Si la pared está muy absorbente, cambia de un tono oscuro a blanco o presenta parches de masilla, habrá que sumar un bote o cubeta adicional de imprimación selladora."
+      ],
+      "bullets": [
+        "Fórmula rápida de obra: (Metros cuadrados de suelo × 2,8) = m² aproximados de paredes y techos en pisos estándar.",
+        "Regla de los huecos: descuenta 1,8 m² por cada puerta estándar y 1,5 m² por cada ventana media.",
+        "Reserva de seguridad: añade siempre un 10 % extra de pintura para recortes, absorciones irregulares y futuros retoques."
+      ]
+    },
+    {
+      "id": "desglose-costes-tu-mismo-vs-profesional",
+      "heading": "Desglose comparativo de costes: bricolaje vs pintor profesional",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un particular hace números, suele contar únicamente el precio de un bote de pintura de 15 litros. Sin embargo, en obra real casi el 35 % del gasto inicial en materiales se va en consumibles de preparación y enmascarado que el profesional ya amortiza en volumen o posee en su furgoneta."
+      ],
+      "table": {
+        "caption": "Comparativa de presupuesto para vivienda tipo de 80 m² útiles (~220 m² pintables, 2 manos)",
+        "headers": [
+          "Partida de gasto",
+          "Pintar tú mismo (España / Latam)",
+          "Pintor profesional (todo incluido)",
+          "Diferencia clave en obra"
+        ],
+        "rows": [
+          [
+            "Pintura plástica lavable mate (45 L / ~12 galones)",
+            "160 – 260 € (180 – 290 USD)",
+            "Incluida (gama profesional a granel)",
+            "El pintor compra cubetas de 15 L con descuento de gremio"
+          ],
+          [
+            "Imprimación / fijador y masilla de repaso",
+            "35 – 65 € (40 – 75 USD)",
+            "Incluida según estado del soporte",
+            "Imprescindible si hay grietas, rozas o parches de pladur/drywall"
+          ],
+          [
+            "Cinta de pintor, papel protector y plásticos",
+            "30 – 55 € (35 – 60 USD)",
+            "Incluido",
+            "Se consumen 4–6 rollos de cinta para rodapiés/zócalos y marcos"
+          ],
+          [
+            "Rodillos antigoteo, brochas, alargador y cubeta",
+            "45 – 95 € (50 – 105 USD)",
+            "0 € (amortizado por el equipo)",
+            "Si ya tienes herramienta de calidad, esta partida baja a 15 € en recambios"
+          ],
+          [
+            "Mano de obra (movimiento de muebles y aplicación)",
+            "0 € (28 a 40 horas propias)",
+            "850 – 1.550 € (900 – 1.700 USD)",
+            "Una cuadrilla de 2 pintores termina en 2,5–3 días"
+          ],
+          [
+            "Coste total estimado",
+            "270 – 475 € (305 – 530 USD)",
+            "1.100 – 1.950 € (1.200 – 2.150 USD)",
+            "Ahorro neto medio del bricolaje: 70 % – 75 %"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "partidas-ocultas-y-tiempos-reales",
+      "heading": "El coste oculto del tiempo y las reparaciones previas",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia económica es indiscutible, pero el cálculo cambia drásticamente cuando valoras tus horas de trabajo y la complejidad del soporte. Un principiante tarda entre 28 y 40 horas efectivas en pintar una vivienda de 80 m² vacía: el 50 % de ese tiempo se invierte en retirar lámparas y mecanismos de enchufes, encintar el rodapié o zócalo, lijar imperfecciones, emplastecer y fregar gotas al terminar.",
+        "Si el piso está amueblado, la productividad cae a la mitad. Mover sofás, armarios y camas obliga a pintar por estancias en varios fines de semana, limpiando rodillos y brochas repetidas veces o desperdiciando pintura seca en las rejillas. En cambio, dos pintores profesionales despejan el centro de cada habitación, cubren con fieltro absorbente y aplican dos manos en tres jornadas laborales."
+      ],
+      "callout": {
+        "label": "Consejo de maestro pintor",
+        "text": "Si decides pintar tú mismo, no ahorres en la cinta de carrocero ni en la pintura. Usar una pintura barata con baja concentración de dióxido de titanio te obligará a dar tres o cuatro manos en lugar de dos, duplicando tus horas en la escalera y anulando el ahorro."
+      }
+    },
+    {
+      "id": "cuando-compensa-contratar-profesional",
+      "heading": "Cuándo compensa contratar a un pintor y cuándo hacerlo tú mismo",
+      "level": 2,
+      "paragraphs": [
+        "Pintar por tu cuenta es una decisión excelente cuando las paredes están sanas, mantienes un color claro similar al existente, trabajas sobre techos de altura estándar (2,40–2,60 m) y dispones de la vivienda vacía o con poco mobiliario. En ese escenario, el ahorro supera fácilmente los 900 € con un acabado muy digno si respetas los tiempos de secado y usas rodillos de microfibra de 10–12 mm.",
+        "Por el contrario, conviene delegar en un profesional cuando hay gotelé o texturas que alisar, techos de más de 3 metros o huecos de escalera peligrosos, humedades por capilaridad o condensación que exigen bloqueadores específicos, o esmaltado de puertas y carpintería con pistola airless o turbina HVLP. En esos trabajos, un error de adherencia o una marca de empalme sale más caro de corregir que el presupuesto inicial del pintor."
+      ]
+    },
+    {
+      "id": "como-medir-sin-errores-para-presupuestar",
+      "heading": "Cómo verificar presupuestos y calcular cubetas exactas",
+      "level": 2,
+      "paragraphs": [
+        "Tanto si vas a comprar los botes en el almacén como si vas a pedir tres presupuestos a pintores de tu zona, mide siempre todas las estancias con un medidor láser antes de decidir. Conocer la cifra exacta de metros cuadrados te protege frente a presupuestos inflados a ojo y evita que compres una cubeta de 15 litros de más que acabará caducando en el trastero.",
+        "Además, exige en cualquier presupuesto profesional que quede por escrito la marca y gama exacta de la pintura (por ejemplo, lavabilidad Clase 1 según norma UNE-EN 13300), el número de manos garantizadas y si el emplastecido de grietas y la limpieza final están incluidos."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Bosch GLM 40 Medidor Láser Profesional",
+      "badge": "Herramienta clave de cálculo",
+      "bestFor": "Calcular m² exactos de paredes y techos en segundos antes de comprar pintura o pedir presupuesto",
+      "surfaceType": "Interiores de vivienda, locales y fachadas hasta 40 metros",
+      "coverage": "Alcance de 0,15 a 40 m con precisión de ± 1,5 mm",
+      "finishOrPower": "Cálculo automático de superficie, volumen y medición continua",
+      "priceRange": "75 – 95 € / 80 – 105 USD",
+      "keySpecs": [
+        "Función integrada de cálculo de área y suma automática de superficies de pared",
+        "Memoria de las últimas 10 mediciones para anotar habitaciones sin papel",
+        "Protección IP54 contra polvo de lija y salpicaduras de obra"
+      ],
+      "pros": [
+        "Evita comprar litros o galones de sobra al calcular el perímetro real en segundos",
+        "Pantalla retroiluminada muy legible en pisos sin luz eléctrica",
+        "Permite auditar con datos reales los m² que cobra un pintor profesional"
+      ],
+      "cons": [
+        "Láser rojo menos visible a pleno sol en exteriores que un láser verde",
+        "No incluye función de inclinómetro digital para techos abuhardillados complejos"
+      ],
+      "analysis": "Antes de gastar un euro en cubetas de pintura o aceptar un presupuesto cerrado, medir con cinta métrica habitación por habitación suele generar errores de hasta un 20 %. El Bosch GLM 40 resuelve este cuello de botella en cinco minutos: su modo de cálculo de superficie y suma de longitudes permite obtener los m² totales de cada estancia con precisión milimétrica, descontar huecos y saber exactamente cuántas cubetas de 15 L o galones necesitas.",
+      "queryES": "Bosch GLM 40 medidor laser",
+      "queryUS": "Bosch GLM40 laser measure"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto cobra un pintor profesional por metro cuadrado en 2026–2027?",
+      "answer": "En España, la tarifa habitual para pintar en blanco o color claro sobre pared lisa en buen estado oscila entre 6 y 10 €/m² con pintura incluida. Si requiere emplastecido previo, cambio de color intenso o montaje de andamio, sube a 11–16 €/m². En Latinoamérica suele situarse entre 4 y 9 USD/m² según país y calidad del acabado."
+    },
+    {
+      "question": "¿Cuánto tarda una persona sin experiencia en pintar un piso de 80 m²?",
+      "answer": "Si el piso está vacío, calcula un mínimo de 3 a 4 jornadas completas (entre 28 y 38 horas) contando preparación, encintado, dos manos de techo, dos manos de paredes y limpieza final. Con muebles dentro, el tiempo se alarga fácilmente a dos fines de semana completos."
+    },
+    {
+      "question": "¿Qué porcentaje del presupuesto se lleva la pintura frente a las herramientas?",
+      "answer": "Si partes de cero sin herramientas, la pintura supone aproximadamente el 55 %–60 % del gasto total, mientras que el 40 %–45 % restante corresponde a rodillos, brochas, alargador telescópico, cubetas, cintas de carrocero, plásticos protectores y masilla de reparación."
+    },
+    {
+      "question": "¿Merece la pena comprar pintura económica para ahorrar al pintar tú mismo?",
+      "answer": "No compensa. Las pinturas muy baratas tienen poca resina y bajo poder cubriente, lo que obliga a aplicar tres o cuatro manos para tapar el fondo anterior. Acabas gastando el mismo dinero en litros extra y trabajando el doble de horas sobre la escalera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-metros-cuadrados-pintura",
+    "mejores-escaleras-aluminio-bandeja-pintar-casa",
+    "mejores-medidores-humedad-paredes-antes-pintar",
+    "bosch-glm-50-27-cg-medidor-laser-analisis"
+  ]
+}

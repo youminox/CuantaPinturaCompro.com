@@ -1,0 +1,290 @@
+{
+  "id": 173,
+  "slug": "pinturas-termicas-aislantes-microesferas-ceramicas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "pinturas-interior-y-exterior",
+  "title": "Pinturas Térmicas Aislantes con Microesferas",
+  "metaDescription": "Comparamos las mejores pinturas térmicas anticondensación en Amazon: cómo actúan las microesferas huecas en paredes frías y cuándo funcionan de verdad.",
+  "primaryKeyword": "pintura termica aislante microesferas",
+  "secondaryKeywords": [
+    "pintura termica aislante microesferas amazon",
+    "pintura termica aislante microesferas opiniones",
+    "comparativa pintura termica aislante microesferas",
+    "guia pinturas interior y exterior"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "10 min de lectura",
+  "wordCount": 2050,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Paredes interiores frías, techos de baño, pilares y puentes térmicos",
+    "coveragePerLiter": "4–6 m²/L por mano (15–22 m²/galón de 3,785 L) para lograr espesor aislante",
+    "coatsRecommended": "Mínimo 2–3 manos espesas sin diluir en exceso",
+    "dryingTime": "2–4 horas al tacto; 6–8 horas entre manos; curado en 7 días",
+    "keyAlert": "No batas la pintura térmica con taladro a altas revoluciones ni la pases por filtros finos: rompes las microesferas huecas y pierde su efecto anticondensación"
+  },
+  "directAnswer": "Las pinturas térmicas con microesferas huecas cerámicas o de vidrio (Sopgal, Nazza, Juno Therm, Idroless) elevan entre 2 °C y 4 °C la temperatura superficial de una pared fría, evitando que el vapor ambiental alcance el punto de rocío y forme moho por condensación. No sustituyen un aislamiento grueso de obra (SATE o lana mineral), pero son la solución más eficaz sin obras para puentes térmicos.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores pinturas térmicas anticondensación con microesferas",
+    "headers": [
+      "Modelo",
+      "Tipo de microesfera",
+      "Rendimiento real",
+      "Acabado y protección",
+      "Uso principal"
+    ],
+    "rows": [
+      [
+        "Sopgal Pintura Térmica",
+        "Microesferas cerámicas huecas",
+        "4–5 m²/L (2–3 manos)",
+        "Mate blanco sedoso, antimoho integrado",
+        "Puentes térmicos, esquinas frías y dormitorios al norte"
+      ],
+      [
+        "Nazza Pintura Térmica Microesferas",
+        "Microesferas huecas vidrio/cerámica",
+        "5–6 m²/L por mano",
+        "Mate transpirable, buena lavabilidad",
+        "Techos de baño, cocinas y fachadas protegidas"
+      ],
+      [
+        "Juno Therm",
+        "Microesferas huecas + resina acrílica",
+        "5–7 m²/L (según soporte)",
+        "Mate liso mineral, alta blancura",
+        "Uso profesional interior/exterior en rehabilitación"
+      ],
+      [
+        "Idroless Térmica",
+        "Microesferas cerámicas + conservante",
+        "4–5 m²/L (película gruesa)",
+        "Mate rugoso muy cubriente y fungicida",
+        "Paredes con condensación severa y hongos recurrentes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sopgal Pintura Térmica",
+      "badge": "Mejor anticondensación",
+      "bestFor": "Dormitorios orientados al norte, pilares de hormigón y cajas de persiana con moho",
+      "surfaceType": "Yeso, pladur/drywall, cemento, ladrillo y pintura plástica mate sana",
+      "coverage": "4–5 m²/L por mano (aplicar mínimo 2 manos generosas)",
+      "finishOrPower": "Acabado blanco mate suave con textura microgranular muy discreta",
+      "priceRange": "55–75 € (cubeta 4 L) / 150–190 € (15 L)",
+      "keySpecs": [
+        "Formulación al agua rica en microesferas cerámicas huecas al vacío",
+        "Incorpora conservante antimoho de amplio espectro en la película seca",
+        "Permite la transpiración del vapor de agua desde el interior del muro"
+      ],
+      "pros": [
+        "Eleva notablemente la sensación térmica al tacto en paredes frías de hormigón",
+        "Cubre bien en 2 manos sin necesidad de imprimación previa sobre soportes sanos",
+        "Prácticamente inodora durante la aplicación en habitaciones habitadas"
+      ],
+      "cons": [
+        "El rendimiento real es inferior al de una plástica convencional: calcula bien los litros",
+        "Tiene un tacto ligeramente más áspero que un mate sedoso estándar"
+      ],
+      "analysis": "Sopgal se ha especializado en tratamientos antihumedad y su pintura térmica destaca por una densidad elevada de microesferas cerámicas por litro. Al aplicarla en dos o tres manos sin apenas diluir, crea una barrera de microcámaras de aire estanco que frena la transferencia rápida de calor cuando el aire cálido de la calefacción choca contra un pilar o un cerramiento mal aislado. En obra funciona especialmente bien en dormitorios donde el cabecero da a fachada exterior y aparecían manchas negras de moho cada invierno.",
+      "queryES": "Sopgal Pintura Termica Microesferas",
+      "queryUS": "Ceramic insulating thermal paint additive interior walls"
+    },
+    {
+      "name": "Nazza Pintura Térmica Microesferas",
+      "badge": "Mejor equilibrio precio-rendimiento",
+      "bestFor": "Techos de cuarto de baño, cocinas con vapor y paños amplios interiores",
+      "surfaceType": "Yeso, escayola, hormigón, mortero y tabiquería seca",
+      "coverage": "5–6 m²/L por capa (15–18 m² por bote de 4 L a dos manos)",
+      "finishOrPower": "Blanco mate transpirable, tacto fino y buena nivelación",
+      "priceRange": "45–60 € (4 L) / 120–150 € (15 L)",
+      "keySpecs": [
+        "Base acrílica al agua con microesferas huecas de baja conductividad térmica",
+        "Propiedades anticondensación y reductoras de reverberación acústica leve",
+        "Se puede teñir suavemente con tintes universales en tonos pastel"
+      ],
+      "pros": [
+        "Más fluida y fácil de extender a rodillo que otras pinturas térmicas pastosas",
+        "Excelente relación coste por metro cuadrado en envases de 15 litros",
+        "Buena adherencia sobre techos de escayola previamente limpiados"
+      ],
+      "cons": [
+        "Para condensación extrema en baños sin ventana conviene dar 3 manos finas",
+        "No admite lavado agresivo con estropajo en la primera semana"
+      ],
+      "analysis": "La pintura térmica de Nazza es una opción muy equilibrada cuando necesitas cubrir bastantes metros cuadrados —por ejemplo, todo el techo de un piso último bajo cubierta o las paredes de un salón esquinero— sin disparar el presupuesto. Su viscosidad permite trabajar cómodamente con rodillo de pelo medio de 12 mm sin dejar piel de naranja exagerada, manteniendo un blanco limpio y neutro que no amarillea con el paso de los años.",
+      "queryES": "Nazza Pintura Termica Microesferas",
+      "queryUS": "Thermal insulating anti condensation paint interior"
+    },
+    {
+      "name": "Juno Therm",
+      "badge": "Acabado profesional más fino",
+      "bestFor": "Pintores profesionales y clientes exigentes que buscan estética lisa de pared nueva",
+      "surfaceType": "Interior y exterior: yeso, cemento, fibrocemento y revestimientos",
+      "coverage": "5–7 m²/L por mano según rugosidad del soporte",
+      "finishOrPower": "Mate mineral de alta blancura y baja rugosidad",
+      "priceRange": "65–85 € (4 L) / 180–220 € (15 L)",
+      "keySpecs": [
+        "Fabricada por Pinturas Juno con microesferas huecas seleccionadas de grano fino",
+        "Apta tanto para paramentos interiores como para fachadas exteriores protegidas",
+        "Cumple estándares de baja emisión de COV para estancias interiores"
+      ],
+      "pros": [
+        "Deja el acabado más estético y uniforme de la comparativa, casi indistinguible de una plástica mate",
+        "Alta reflectancia térmica y luminosa gracias a su dióxido de titanio de calidad",
+        "Respaldo técnico claro con ficha de aplicación detallada para obra"
+      ],
+      "cons": [
+        "Precio por litro más elevado que las marcas exclusivamente online",
+        "Requiere respetar escrupulosamente el espesor mínimo para notar el efecto térmico"
+      ],
+      "analysis": "Muchas pinturas térmicas dejan la pared con un aspecto granulado similar a una arena fina que delata el parche si solo pintas una pared. Juno Therm resuelve este inconveniente empleando microesferas de granulometría controlada que se integran en una matriz acrílica muy fina. Es la elección predilecta cuando el cliente quiere frenar la condensación en un salón o dormitorio principal pero exige un acabado decorativo impecable a contraluz.",
+      "queryES": "Juno Therm pintura termica",
+      "queryUS": "Juno Therm thermal insulating paint"
+    },
+    {
+      "name": "Idroless Térmica",
+      "badge": "Máximo poder fungicida",
+      "bestFor": "Paredes problemáticas con historial grave de moho negro y humedad ambiental alta",
+      "surfaceType": "Muros fríos de ladrillo, hormigón, yeso y zonas de sótano ventilado",
+      "coverage": "4–5 m²/L por mano (capa gruesa de alto micraje)",
+      "finishOrPower": "Blanco mate de alta opacidad con aditivo antimoho reforzado",
+      "priceRange": "58–75 € (4 L) / 155–195 € (15 L)",
+      "keySpecs": [
+        "Alta concentración de microesferas cerámicas en suspensión espesa",
+        "Efecto fungicida y alguicida preventivo integrado en la resina",
+        "Alta elasticidad para absorber microfisuras térmicas del muro"
+      ],
+      "pros": [
+        "Excelente comportamiento en zonas costeras o viviendas con humedad relativa > 70 %",
+        "Cubre manchas residuales tras limpieza previa con muy pocas pasadas",
+        "Reduce de forma apreciable el goteo por condensación en techos fríos"
+      ],
+      "cons": [
+        "Textura algo densa en el bote: conviene remover despacio con espátula ancha",
+        "Menor disponibilidad de formatos pequeños de 1 litro para retoques"
+      ],
+      "analysis": "Idroless Térmica está pensada para el escenario más duro: habitaciones frías donde la condensación ya ha generado colonias de moho año tras año. Tras sanear la pared con un limpiador fungicida específico, aplicar dos o tres manos espesas de Idroless rompe el puente frío superficial y evita que las esporas vuelvan a encontrar agua líquida sobre la que germinar. Aunque su textura es más rústica que la de Juno Therm, su película gruesa ofrece una durabilidad sobresaliente en puntos críticos.",
+      "queryES": "Idroless Pintura Termica",
+      "queryUS": "Idroless thermal anti mold paint"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-real-de-las-microesferas",
+      "heading": "Cómo funcionan de verdad las microesferas huecas (y qué mitos debes descartar)",
+      "level": 2,
+      "paragraphs": [
+        "Conviene ser completamente honesto con la física térmica: una película de pintura de 0,3 a 0,5 milímetros de espesor nunca puede igualar la resistencia térmica (valor R) de 8 centímetros de poliestireno expandido o lana de roca. Si alguien te promete ahorrar un 40 % de calefacción solo pintando el salón, está exagerando.",
+        "Donde la pintura térmica con microesferas brilla de verdad es en la rotura del choque térmico superficial y el control de la condensación. Al incorporar millones de esferas microscópicas huecas (de vidrio o cerámica) rellenas de gas o vacío parcial, la pintura reduce drásticamente la conductividad superficial y refleja parte de la radiación infrarroja de la estancia. El resultado práctico medido con termómetro láser es que la superficie de la pared se mantiene entre 2 °C y 4 °C más templada que antes, suficiente para situarse por encima de la temperatura de rocío e impedir que el vapor de agua se condense en gotitas y crie moho."
+      ],
+      "callout": {
+        "label": "Regla de la temperatura de rocío",
+        "text": "En una habitación a 21 °C con 65 % de humedad relativa, el agua condensa sobre cualquier pared cuya superficie baje de 14,1 °C. Subir la cara interior del muro de 12,5 °C a 15,5 °C mediante pintura térmica elimina por completo el goteo y el moho sin necesidad de picar tabiques."
+      }
+    },
+    {
+      "id": "pintura-termica-vs-antimoho-vs-sate",
+      "heading": "Pintura térmica frente a pintura antimoho convencional y aislamiento SATE",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el sistema equivocado hace perder dinero. La siguiente tabla aclara qué problema resuelve exactamente cada solución:"
+      ],
+      "table": {
+        "caption": "Comparativa técnica según el tipo de problema térmico o de humedad",
+        "headers": [
+          "Solución",
+          "Espesor final",
+          "¿Elimina condensación?",
+          "¿Reduce factura térmica global?",
+          "Cuándo elegirla"
+        ],
+        "rows": [
+          [
+            "Pintura antimoho estándar",
+            "0,08–0,12 mm",
+            "No (la pared sigue fría; solo mata hongos temporalmente)",
+            "No",
+            "Baños bien ventilados con manchas leves"
+          ],
+          [
+            "Pintura térmica con microesferas",
+            "0,30–0,50 mm (2–3 manos)",
+            "Sí, en puentes térmicos moderados (+2 a +4 °C)",
+            "Leve (5–10 % por confort radiante)",
+            "Pilares, cajas de persiana, esquinas norte y techos fríos"
+          ],
+          [
+            "Trasdosado pladur + lana o SATE",
+            "50–100 mm",
+            "Sí, de forma definitiva",
+            "Sí (30–50 % real)",
+            "Viviendas completas sin cámara de aire ni aislamiento"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-que-destruyen-las-microesferas",
+      "heading": "Tres errores al aplicar pintura térmica que anulan su efecto aislante",
+      "level": 2,
+      "paragraphs": [
+        "Incluso comprando la mejor cubeta del mercado, una aplicación incorrecta arruina las propiedades de las microesferas huecas:"
+      ],
+      "bullets": [
+        "Agitar con varilla metálica de taladro a altas revoluciones: las aspas golpean las microesferas huecas de vidrio o cerámica y las fracturan. Remueve siempre a mano con una paleta plana ancha o a velocidad mínima.",
+        "Diluir en exceso para que rinda más: si añades un 20 % de agua para estirarla hasta 10 m²/L, reduces el espesor seco por debajo del umbral aislante. Aplica máximo un 5 % de agua solo en la primera mano si el soporte absorbe mucho.",
+        "Aplicar sobre moho vivo sin sanear: la pintura térmica no es un limpiador. Antes de pintar, elimina el hongo con agua oxigenada o fungicida específico (evita el exceso de lejía si no aclaras bien) y deja secar 24 horas."
+      ]
+    },
+    {
+      "id": "cuantas-manos-y-rodillo-usar",
+      "heading": "Qué rodillo utilizar y cuántas manos aplicar para lograr el espesor óptimo",
+      "level": 2,
+      "paragraphs": [
+        "Para depositar una capa rica en microesferas sin aplastarlas, utiliza un rodillo de microfibra o poliamida de pelo medio-largo (12 a 15 mm) y trabaja sin apretar en exceso contra la pared. Los rodillos de espuma porocero o pelo muy corto (5 mm) barren la carga y dejan una película demasiado delgada.",
+        "Si aplicas con equipo airless, retira el filtro de la pistola y usa una boquilla amplia (mínimo paso 521 o 523) a baja presión; de lo contrario, el paso estrecho obstruirá o triturará las esferas. Respeta el tiempo de secado de 6 horas entre manos y aplica al menos dos capas gruesas —tres en pilares de hormigón visto o cajas de persiana— para alcanzar el rendimiento especificado de 4–5 m²/L."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cómo elegir la pintura térmica adecuada para tu pared",
+    "paragraphs": [
+      "Antes de comprar, identifica la gravedad del puente térmico. Si solo necesitas tratar una pared de dormitorio donde aparece moho puntual tras un armario o junto a una ventana de aluminio sin rotura de puente térmico, un envase de 4 litros de Sopgal o Idroless aplicado en tres manos sobre ese paño frío suele ser suficiente (cubre unos 6–8 m² totales a tres manos). Si vas a pintar toda una habitación o un techo de baño completo, pasa directamente al formato de 15 litros de Nazza o Juno Therm, donde el coste por litro baja casi a la mitad.",
+      "Fíjate también en el acabado estético que esperas. En pasillos o salones con luz rasante de ventanales, la granulometría fina de Juno Therm evita que la pared se note ligeramente rugosa frente al resto de la estancia. Por último, recuerda que ninguna pintura térmica soluciona filtraciones de agua líquida por rotura de tubería o fachada agrietada ni humedades por capilaridad desde el suelo: su función exclusiva es combatir el frío superficial y la condensación ambiental."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede pintar encima de la pintura térmica con otro color?",
+      "answer": "Es posible dar una mano fina de pintura plástica mate transpirable de color encima, pero no es lo ideal: tapar parte de la superficie reduce ligeramente la reflexión térmica infrarroja. Si quieres un tono suave, es preferible teñir directamente la pintura térmica con un tinte universal al agua (máximo 2–3 %)."
+    },
+    {
+      "question": "¿Sirve la pintura térmica para humedades que suben del suelo por capilaridad?",
+      "answer": "No. La pintura térmica está diseñada para condensación superficial (agua del aire que choca con una pared fría). Si el agua entra desde el cimiento o desde la fachada exterior con presión, necesitas primero una barrera química o un mortero macroporoso transpirable, nunca una pintura térmica convencional."
+    },
+    {
+      "question": "¿Cuántos metros cuadrados cubre realmente un bote de 4 litros?",
+      "answer": "Aunque una pintura normal rinde 10–12 m²/L, una pintura térmica debe quedar gruesa para aislar, rindiendo unos 4 a 6 m²/L por mano. Por tanto, un bote de 4 litros te dará para cubrir aproximadamente 8 a 11 m² aplicando las dos manos reglamentarias."
+    },
+    {
+      "question": "¿Desaparece por completo el frío al tocar la pared?",
+      "answer": "Notarás una diferencia clara al apoyar la mano: la pared pierde esa sensación helada de piedra o cemento y se siente más templada, similar a una placa de pladur o corcho fino, porque las microesferas frenan el robo rápido de calor de tu piel."
+    }
+  ],
+  "relatedSlugs": [
+    "como-limpiar-paredes-pintadas-mate-sin-dejar-brillos",
+    "como-pintar-suelo-hormigon-garaje-epoxi-sin-levantar",
+    "como-pintar-pared-de-acento-agrandar-habitacion",
+    "blanco-puro-blanco-roto-tiza-calido-como-elegir"
+  ]
+}

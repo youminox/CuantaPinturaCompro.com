@@ -1,0 +1,173 @@
+{
+  "id": 250,
+  "slug": "como-tratar-carcoma-activa-muebles-antes-pintar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "esmaltes-madera-metal-y-muebles",
+  "title": "Cómo Tratar la Carcoma Activa Antes de Masillar y Pintar",
+  "metaDescription": "Cómo distinguir agujeros viejos de plaga activa, inyección de insecticida, envoltura hermética y masillado final de orificios.",
+  "primaryKeyword": "como quitar carcoma muebles antes de pintar",
+  "secondaryKeywords": [
+    "como quitar carcoma muebles antes de pintar paso a paso",
+    "como quitar carcoma muebles antes de pintar guia practica",
+    "consejos esmaltes madera metal y muebles"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1487,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Muebles y carpintería de madera maciza o chapada",
+    "coveragePerLiter": "3–5 m²/L en tratamiento curativo (200–300 ml/m²)",
+    "coatsRecommended": "2–3 manos a brocha + inyección directa en galerías",
+    "dryingTime": "48–72 horas de cámara hermética + 24 h de aireación",
+    "keyAlert": "Nunca masilles ni pintes sobre carcoma activa: la larva perforará el esmalte nuevo al emerger."
+  },
+  "directAnswer": "Para quitar la carcoma de un mueble antes de pintar, confirma primero si hay serrín fresco (polvo claro) bajo los orificios. Lija o decapa el barniz viejo para abrir el poro, inyecta insecticida con permetrina en cada agujero con jeringa, aplica dos manos generosas a brocha, envuelve el mueble en plástico sellado durante 72 horas y espera a que airee antes de masillar y esmaltar.",
+  "sections": [
+    {
+      "id": "diagnostico-plaga-activa-vs-historica",
+      "heading": "Cómo saber si la carcoma está activa o son agujeros antiguos",
+      "level": 2,
+      "paragraphs": [
+        "Antes de gastar en productos o tapar los agujeros con masilla, necesitas confirmar si las larvas de Anobium punctatum (la carcoma común del mobiliario) siguen comiendo madera por dentro. Un mueble antiguo puede tener decenas de orificios de salida y llevar veinte años libre de insectos.",
+        "La prueba definitiva dura entre 48 y 72 horas. Aspira a fondo la pieza y coloca debajo una cartulina negra o papel oscuro. Si al cabo de dos días aparece un polvillo muy fino de color crema o pajizo justo debajo de algún orificio, la plaga está viva. También delata actividad el borde del agujero: si el interior se ve claro y recién cortado frente al tono grisáceo u oxidado de la madera vieja, el escarabajo acaba de salir.",
+        "El silencio tampoco garantiza nada, aunque en noches cálidas de primavera y verano a veces se escucha un chasquido rítmico dentro de las piezas más gruesas. Si hay dudas, trata el mueble completo como si estuviera activo; el coste de un litro de curativo frente al trabajo perdido de tener que repintar un mueble perforado al año siguiente no admite discusión."
+      ],
+      "table": {
+        "caption": "Señales para diferenciar carcoma activa de un ataque antiguo ya extinguido",
+        "headers": [
+          "Indicador visual o físico",
+          "Carcoma activa",
+          "Ataque antiguo inactivo",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "Polvo bajo el mueble",
+            "Serrín fino color crema o blanco",
+            "Sin residuos tras aspirar 72 h",
+            "Inyección + impregnación total"
+          ],
+          [
+            "Borde del orificio",
+            "Madera clara recién astillada",
+            "Borde oscuro, sucio o barnizado",
+            "Si es antiguo, limpiar y masillar"
+          ],
+          [
+            "Época de emergencia",
+            "Mayo a septiembre (adultos salen)",
+            "Sin cambios estacionales",
+            "Aislar el mueble de otras piezas"
+          ],
+          [
+            "Sonido interno",
+            "Chasquidos leves en silencio",
+            "Silencio absoluto todo el año",
+            "Revisar patas, traseras y ensambles"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparacion-madera-abrir-poro",
+      "heading": "Preparación previa: por qué debes retirar el barniz o la pintura vieja",
+      "level": 2,
+      "paragraphs": [
+        "El error más repetido en bricolaje es aplicar el matacarcoma sobre un mueble barnizado a goma laca, poliuretano o esmalte sintético. El barniz forma una película impermeable que bloquea la penetración del líquido insecticida, dejando a la larva protegida a cinco milímetros de profundidad.",
+        "Para que el tratamiento penetre por capilaridad, tienes que dejar la madera desnuda o muy abierta de poro. Utiliza un decapante en gel seguido de lana de acero, o lija con grano 80 y 120 siguiendo la veta hasta eliminar el brillo superficial. Presta especial atención a las zonas donde la carcoma ataca primero: la trasera de contrachapado o tabla sin barnizar, los bajos de los cajones, las patas y las uniones de caja y espiga.",
+        "Una vez lijado, aspira todo el polvo de los agujeros con boquilla estrecha. Si los canales están taponados con serrín compacto, la cánula de la jeringa no podrá impulsar el líquido hacia el interior de la galería."
+      ],
+      "callout": {
+        "label": "Consejo de taller",
+        "text": "Revisa siempre la parte inferior de las patas y los largueros ocultos: la humedad que sube del suelo blandea la celulosa y convierte esas zonas en el foco principal de puesta de huevos."
+      }
+    },
+    {
+      "id": "inyeccion-impregnacion-y-camara-hermetica",
+      "heading": "Inyección, pincelado y cámara de plástico: el protocolo de 72 horas",
+      "level": 2,
+      "paragraphs": [
+        "Con la madera limpia y seca, llega el momento de combinar ataque directo e impregnación superficial. Casi todos los protectores curativos modernos emplean piretroides como la permetrina o la cipermetrina en base disolvente desaromatizado o en microemulsión al agua.",
+        "Si el envase incluye aerosol con cánula fina, introduce la punta en cada agujero y presiona un segundo hasta notar que el producto rebosa o aparece por un orificio vecino conectado a la misma galería. Para formatos en lata o garrafa, carga una jeringa veterinaria o de farmacia con aguja gruesa despuntada e inyecta unos 0,5 a 1 ml por perforación.",
+        "Terminada la inyección, da dos manos generosas a brocha o paletina por todas las caras del mueble, cargando especialmente las testas (los cortes transversales donde la fibra absorbe más líquido). Sin dejar que seque del todo la segunda mano, envuelve la pieza completa en plástico grueso de obra o bolsas de jardinería industriales y sella todas las juntas con cinta americana o cinta de embalar. Deja el mueble en cámara hermética entre 48 y 72 horas en un lugar ventilado o garaje. Los vapores del disolvente saturan las galerías internas y rematan las larvas a las que no llegó el líquido directo."
+      ],
+      "bullets": [
+        "Trabaja siempre con guantes de nitrilo y mascarilla con filtro para vapores orgánicos (tipo A1 o A2) si usas producto al disolvente.",
+        "Calcula un consumo real de 200 a 300 ml por m² de superficie tratada (equivalente a 3–5 m² por litro en dos manos).",
+        "Evita exponer el mueble envuelto al sol directo para no deformar chapas finas o encolados antiguos por efecto invernadero."
+      ]
+    },
+    {
+      "id": "aireacion-masillado-e-imprimacion-final",
+      "heading": "Aireación, masillado de orificios y compatibilidad con la pintura",
+      "level": 2,
+      "paragraphs": [
+        "Pasadas las 72 horas, retira el plástico al aire libre y deja que el mueble respire un mínimo de 24 a 48 horas. Si aplicaste un protector al disolvente y pintas demasiado pronto con pintura acrílica o pintura a la tiza (chalk paint), los restos de aguarrás atrapados en la madera provocarán ampollas, falta de adherencia o manchas amarillentas.",
+        "Cuando la madera esté seca al tacto y sin olor penetrante, rellena los agujeros con masilla para madera al agua o emplaste celulósico de dos componentes si hay zonas debilitadas. Empuja la masilla con espátula flexible haciendo presión en cruz para que entre unos milímetros en el orificio; al secar merma ligeramente, así que deja un pequeño copete y lija a ras con grano 180 o 220.",
+        "Antes de aplicar el esmalte definitivo, da una mano de imprimación selladora todoterreno (o bloqueadora de taninos si es roble, castaño o nogal). Así igualas la absorción entre la madera virgen y los puntos masillados, evitando rechupados mate sobre los parches de masilla."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Xylazel Carcomas Aerosol con Cánula 400 ml (o Garrafa 750 ml)",
+      "badge": "Estándar de taller",
+      "bestFor": "Inyección directa en muebles y tratamiento preventivo/curativo antes de esmaltar",
+      "surfaceType": "Madera maciza, contrachapado y carpintería interior",
+      "coverage": "4–5 m²/L en dos manos (el aerosol rinde para 1–2 muebles medianos)",
+      "finishOrPower": "Incoloro sin película superficial",
+      "priceRange": "12 € – 22 €",
+      "keySpecs": [
+        "Principio activo: permetrina 0,24 % en base disolvente penetrante",
+        "Incluye cánula inyectora de alta presión para galerías profundas",
+        "No altera el color de la madera ni crea capa plástica superficial",
+        "Compatible con esmaltes sintéticos, acrílicos y barnices tras 24–48 h de secado"
+      ],
+      "pros": [
+        "La cánula del aerosol entra en orificios de 1,5 mm sin necesidad de jeringa adicional",
+        "Penetra rápido en testa y madera porosa sin hinchar la fibra ni levantar el grano",
+        "Secado limpio que admite masilla al agua y selladora universal al día siguiente"
+      ],
+      "cons": [
+        "Olor fuerte a disolvente durante la aplicación; exige hacerlo en exterior o local muy ventilado",
+        "Para muebles grandes (armarios, cómodas altas) sale más rentable comprar el bote de 750 ml o 2,5 L y usar jeringa"
+      ],
+      "analysis": "En restauración de mobiliario previo al pintado, el formato con cánula de Xylazel resuelve de una sola vez la fase más crítica: llevar el insecticida al fondo del túnel sin reventar la chapa superficial. Al ser incoloro y no formar resina en superficie, no interfiere con el posterior agarre de imprimaciones al agua o sintéticas siempre que respetes el tiempo completo de evaporación del disolvente.",
+      "queryES": "Xylazel Carcomas aerosol canula tratamiento madera",
+      "queryUS": "woodworm killer spray injector permethrin furniture"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El frío o meter el mueble en un congelador mata la carcoma?",
+      "answer": "Sí, pero requiere al menos 72 horas continuas por debajo de -18 °C en piezas pequeñas para destruir huevos y larvas. En muebles completos resulta inviable en casa, por lo que la combinación de inyección de permetrina e impregnación en cámara sellada sigue siendo el método más fiable y económico."
+    },
+    {
+      "question": "¿Puedo usar pintura a la tiza (chalk paint) directamente después de tratar la carcoma?",
+      "answer": "Solo tras esperar 48 horas de aireación completa y dar una mano previa de imprimación bloqueadora. Si aplicas chalk paint directa sobre madera recién tratada con base disolvente, pueden aparecer manchas oscuras y desprendimientos en las zonas más impregnadas."
+    },
+    {
+      "question": "¿Sirve el vinagre o el gasoil para quitar la carcoma antes de pintar?",
+      "answer": "No. El vinagre no tiene efecto residual insecticida y el gasoil impregna la madera de hidrocarburos grasos que impiden para siempre que la masilla, la imprimación o el esmalte se adhieran, además de dejar olor permanente dentro de casa."
+    },
+    {
+      "question": "¿Cuándo hay que descartar un mueble por daños estructurales?",
+      "answer": "Si al presionar con un punzón en patas o travesaños principales la madera cede como si fuera cartón hueco y se hunde más de 5 mm, la estructura está comprometida. En piezas decorativas se puede consolidar con resina epoxi fluida, pero en sillas de uso diario conviene sustituir la pieza dañada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-chalk-paint-muebles",
+    "mejores-esmaltes-antioxido-hierro-metal",
+    "mejores-pinturas-sprays-rust-oleum-comparativa",
+    "pintura-spray-acrilica-secado-rapido-bricolaje"
+  ]
+}

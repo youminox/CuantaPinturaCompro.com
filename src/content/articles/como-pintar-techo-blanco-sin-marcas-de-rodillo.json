@@ -1,0 +1,179 @@
+{
+  "id": 70,
+  "slug": "como-pintar-techo-blanco-sin-marcas-de-rodillo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pinturas-interior-y-exterior",
+  "title": "Cómo Pintar un Techo Blanco Sin Marcas a Contraluz",
+  "metaDescription": "La regla de la luz natural de la ventana, mantenimiento del borde húmedo y elección de pintura extramate para lograr un techo uniforme.",
+  "primaryKeyword": "como pintar un techo sin marcas de rodillo",
+  "secondaryKeywords": [
+    "como pintar un techo sin marcas de rodillo paso a paso",
+    "como pintar un techo sin marcas de rodillo guia practica",
+    "consejos pinturas interior y exterior"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1481,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Techos de yeso, pladur (drywall) o temple",
+    "coveragePerLiter": "8 a 11 m²/L por mano (30–41 m²/galón)",
+    "coatsRecommended": "2 manos cruzadas o paralelas a la luz",
+    "dryingTime": "1 h al tacto / 4–6 h repintado",
+    "keyAlert": "Evita pinturas satinadas y mantén siempre el borde húmedo"
+  },
+  "directAnswer": "Para pintar un techo blanco sin marcas de rodillo ni empalmes visibles a contraluz, aplica pintura plástica extramate (brillo inferior al 3 % a 85°) en franjas de unos 80 cm de ancho comenzando junto a la ventana y avanzando hacia el interior de la habitación. Trabaja siempre sobre el borde húmedo sin repasar zonas que ya empezaron a tirar.",
+  "sections": [
+    {
+      "id": "por-que-salen-marcas-contraluz",
+      "heading": "Por qué se ven franjas y brillos en el techo a contraluz",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la luz natural entra rasante por una ventana o un balcón, cualquier mínima diferencia de espesor de película o de orientación del grano de la pintura proyecta microsombras. Ese efecto visual, conocido en obra como «empalme» o «solape», no suele deberse a falta de manos, sino a aplicar pintura nueva sobre un borde que ya perdió el agua superficial y empezó a formar película.",
+        "El segundo culpable habitual es el nivel de brillo. Una pintura mate estándar con un 7 % o 10 % de reflectancia a 85° delata cada pasada del rodillo cuando el sol incide de lado. En cambio, una pintura extramate (dead flat, por debajo del 3 %) dispersa la luz de forma difusa y oculta tanto los solapes como las pequeñas aguas del yeso o las juntas del pladur (drywall)."
+      ],
+      "callout": {
+        "label": "Regla de oro del pintor profesional",
+        "text": "Nunca pintes un techo con la calefacción encendida o con corrientes de aire cruzadas. Si la habitación supera los 24 °C o tiene baja humedad, el borde de la franja seca en menos de tres minutos y deja marcas inevitables aunque uses la mejor pintura."
+      }
+    },
+    {
+      "id": "regla-luz-ventana-direccion",
+      "heading": "La regla de la ventana: en qué dirección pasar el rodillo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de mojar el rodillo en la cubeta (o bote), observa de dónde proviene la fuente principal de luz natural. Empieza siempre por la franja pegada a la pared de la ventana y avanza hacia la pared opuesta. De este modo, trabajas con la luz a tu favor y ves al instante si queda algún hueco sin cubrir o exceso de carga.",
+        "La dirección de las pasadas finales debe ir perpendicular o paralela a la ventana según la técnica que domines, pero con una norma fija: la última mano completa debe peinarse en sentido perpendicular a la entrada de luz o, si prefieres trabajar en cuadrantes, terminar siempre peinando en dirección hacia la ventana. Al alinear las microcrestas del rodillo con el haz luminoso, las sombras laterales prácticamente desaparecen."
+      ],
+      "bullets": [
+        "Divide mentalmente el techo en franjas imaginarias de 80 a 100 cm de ancho para poder completar cada banda en menos de cuatro minutos.",
+        "Recorta primero el perímetro con brocha redonda o rodillo pequeño de 10 cm, pero no recortes toda la habitación de golpe: recorta solo el tramo que vas a rodar inmediatamente después.",
+        "Usa un alargador telescópico firme para aplicar presión constante desde el suelo; pintar desde una escalera te obliga a detenerte cada metro y rompe la continuidad del borde húmedo."
+      ]
+    },
+    {
+      "id": "eleccion-pintura-y-rodillo-techo",
+      "heading": "Qué pintura extramate y qué rodillo elegir según el soporte",
+      "level": 2,
+      "paragraphs": [
+        "No todas las pinturas blancas sirven para techos. Muchos botes etiquetados como «lavables» contienen resinas vinílicas o acrílicas con mayor brillo residual para resistir el roce en paredes, lo que resulta contraproducente arriba. Busca específicamente pinturas para techos con tiempo abierto prolongado (open time), que ralentizan la evaporación y permiten fundir una pasada con la siguiente.",
+        "Respecto a la herramienta, un rodillo de microfibra de pelo medio (11 a 13 mm) ofrece el mejor equilibrio entre carga de pintura y textura fina sobre yeso liso o pladur. Si el techo tiene gotelé o estuco fino, sube a un rodillo antigota de poliamida de 18 mm para llegar al fondo del relieve sin apretar en exceso."
+      ],
+      "table": {
+        "caption": "Configuración recomendada de pintura, rodillo y dilución para techos",
+        "headers": [
+          "Estado del techo",
+          "Pintura recomendada",
+          "Rodillo ideal",
+          "Dilución 1.ª mano"
+        ],
+        "rows": [
+          [
+            "Pladur nuevo o yeso proyectado",
+            "Imprimación acrílica + Extramate techos",
+            "Microfibra 11–12 mm",
+            "10–15 % de agua"
+          ],
+          [
+            "Techo ya pintado en buen estado",
+            "Plástica extramate (<3 % brillo)",
+            "Microfibra 12–13 mm",
+            "5–10 % de agua"
+          ],
+          [
+            "Techo con manchas de humo o nicotina",
+            "Imprimación bloqueadora + Extramate",
+            "Poliamida 12–14 mm",
+            "Sin diluir la imprimación"
+          ],
+          [
+            "Techo de baño con condensación",
+            "Antimoho mate transpirable",
+            "Microfibra 11–13 mm",
+            "5 % de agua"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-carga-borde-humedo",
+      "heading": "Técnica paso a paso para mantener el borde húmedo",
+      "level": 2,
+      "paragraphs": [
+        "Sumerge el rodillo en la cubeta con rejilla escurridora y descarga el exceso rodando dos o tres veces sobre la malla. El rodillo debe quedar saturado de forma homogénea, sin gotear ni estar medio seco. Uno de los errores más frecuentes es «estirar» demasiado la pintura intentando ahorrar material: cuando el rodillo empieza a sonar seco o a sisear contra el yeso, arranca la pintura recién aplicada y crea parches mateados.",
+        "Descarga el rodillo en forma de «W» o «M» dentro de una zona de aproximadamente 1 m², reparte la pintura en pasadas cruzadas y termina peinando con pasadas largas y suaves en una sola dirección, levantando el rodillo progresivamente al final de cada recorrido. Superpón cada nueva franja unos 10 cm sobre el borde todavía brillante y húmedo de la anterior."
+      ],
+      "bullets": [
+        "Si ves una gota o un pelo suelto cinco minutos después, déjalo secar por completo y líjalo suavemente con grano P220 antes de la segunda mano; repasarlo en semicurado arruina la textura.",
+        "Calcula la pintura con margen: para un salón de 25 m² necesitarás unos 5 a 6 litros (aproximadamente 1,5 galones) para dar dos manos generosas sin quedarte corto a mitad del techo.",
+        "Deja transcurrir entre 4 y 6 horas entre la primera y la segunda mano para que la base cure y no se reblandezca al rodar encima."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-en-obra",
+      "heading": "Errores frecuentes que delatan un techo mal pintado",
+      "level": 2,
+      "paragraphs": [
+        "Pintar sobre un techo viejo al temple sin fijador previo es garantía de desastre: la humedad de la pintura plástica reblandece el temple antiguo y lo levanta en escamas pegadas al rodillo. Si al pasar un trapo húmedo por el techo blanco este mancha de tiza, aplica primero una mano de fijador acrílico penetrante diluido según fabricante.",
+        "También conviene vigilar la presión sobre el alargador. Apretar demasiado para sacar hasta la última gota del rodillo deja dos cordones gruesos de pintura en los extremos del cilindro, conocidos como «carriles» o «vías de tren». Si notas marcas en los bordes del rodillo, limpia los extremos con un trapo húmedo, carga de nuevo y peina suavemente sin ejercer fuerza hacia arriba."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Bruguer Pintura Techos Blanco Extramate (o equivalente con indicador de secado)",
+      "badge": "Elección para Techos",
+      "bestFor": "Techos de salón y dormitorios expuestos a luz rasante de ventanas",
+      "surfaceType": "Yeso, escayola, pladur y cemento pintado",
+      "coverage": "9–11 m²/L por mano",
+      "finishOrPower": "Blanco extramate antirreflejos (<3 % brillo)",
+      "priceRange": "22 € – 38 € (4 L / ~1 galón)",
+      "keySpecs": [
+        "Acabado extramate que disimula empalmes y aguas del yeso",
+        "Alta opacidad desde la primera mano",
+        "Secado al tacto en 30–60 min y repintado en 4 h",
+        "Textura cremosa antisalpicaduras ideal para trabajar con alargador"
+      ],
+      "pros": [
+        "Disimula los solapes del rodillo incluso en techos con grandes ventanales",
+        "Apenas salpica si se trabaja con rodillo de microfibra de 12 mm",
+        "Blancura luminosa sin amarilleamiento con el paso de los años"
+      ],
+      "cons": [
+        "Al ser extramate no admite frotado húmedo agresivo como una pintura lavable de pared",
+        "Requiere fijador previo si el techo antiguo tiene pintura al temple"
+      ],
+      "analysis": "Para evitar marcas a contraluz, la formulación extramate específica para techos marca una diferencia abismal frente a una pintura plástica convencional. Su menor contenido en resinas brillantes y sus cargas minerales finas reducen la reflexión lateral de la luz, mientras su viscosidad equilibrada evita el descuelgue y las salpicaduras al rodar por encima de la cabeza. En dos manos sobre soporte firme ofrece un blanco uniforme y limpio.",
+      "queryES": "pintura techos blanco extramate bruguer titan",
+      "queryUS": "flat ceiling paint anti-spatter white gallon"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Con cuánta agua se diluye la pintura para pintar un techo?",
+      "answer": "En la primera mano conviene diluir entre un 10 % y un 15 % con agua limpia para facilitar el anclaje y alargar unos segundos el tiempo de secado del borde húmedo. En la segunda mano, limita la dilución al 5 % o aplícala tal como viene en el bote si la temperatura ambiente es suave (18–22 °C) para no perder poder cubriente."
+    },
+    {
+      "question": "¿Es mejor pintar el techo en una sola dirección o en manos cruzadas?",
+      "answer": "La técnica más segura para evitar brillos a contraluz es aplicar la primera mano perpendicular a la ventana y la segunda mano en paralelo a la entrada de luz, o bien peinar siempre la última pasada de cada mano hacia la ventana. Lo fundamental es mantener pasadas paralelas y ordenadas en la capa final."
+    },
+    {
+      "question": "¿Qué hago si ya pinté el techo y quedaron rayas o marcas de rodillo?",
+      "answer": "Deja que la pintura cure al menos 24 horas. Lija suavemente las crestas más marcadas con lija de grano P220 o P240, retira el polvo con un paño seco y aplica una mano adicional de pintura extramate específica para techos, ligeramente diluida al 5 % y manteniendo el borde húmedo por franjas estrechas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-blancas-lavables-interior",
+    "mejores-pinturas-fachadas-exteriores-impermeables",
+    "mejores-pinturas-azulejos-bano-cocina",
+    "mejores-pinturas-epoxi-suelos-garaje-terraza"
+  ]
+}

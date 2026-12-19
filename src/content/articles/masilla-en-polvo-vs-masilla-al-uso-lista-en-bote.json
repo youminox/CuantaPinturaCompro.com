@@ -1,0 +1,186 @@
+{
+  "id": 64,
+  "slug": "masilla-en-polvo-vs-masilla-al-uso-lista-en-bote",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lijadoras-decapadores-y-preparacion",
+  "title": "Masilla en Polvo vs Masilla al Uso: Ventajas y Usos",
+  "metaDescription": "Diferencias en dureza final, merma al secar, precio por kilo y tiempo de fraguado para elegir entre reparación puntual o alisado completo.",
+  "primaryKeyword": "masilla en polvo vs pasta lista al uso",
+  "secondaryKeywords": [
+    "masilla en polvo vs pasta lista al uso paso a paso",
+    "masilla en polvo vs pasta lista al uso guia practica",
+    "consejos lijadoras decapadores y preparacion"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1281,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Yeso, pladur/drywall, hormigón, ladrillo enlucido y gotelé",
+    "coveragePerLiter": "1 – 1,5 kg/m² por mm de espesor (en polvo rinde ~30 % más)",
+    "coatsRecommended": "1 a 2 manos de carga + 1 mano fina de acabado",
+    "dryingTime": "Fraguado polvo: 45 min–4 h · Secado pasta al uso: 6–24 h",
+    "keyAlert": "La pasta lista al uso merma y fisura si la aplicas en espesores superiores a 2–3 mm"
+  },
+  "directAnswer": "La masilla en polvo fragua por reacción química hidráulica, apenas merma, admite rellenos de hasta 10–30 mm y cuesta menos de la mitad por metro cuadrado, siendo ideal para tapar rozas y cubrir gotelé. La masilla al uso lista en bote seca por evaporación, es más blanda de lijar y resulta perfecta para capas finas (< 2 mm) y repasos puntuales.",
+  "sections": [
+    {
+      "id": "diferencia-quimica-fraguado",
+      "heading": "Reacción hidráulica frente a secado por evaporación: por qué se comportan distinto",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas sirven para nivelar paredes antes de pintar, su química es opuesta. La masilla en polvo (base yeso, sulfato cálcico o cemento blanco con resinas) endurece mediante fraguado hidráulico al mezclarse con agua: los cristales enlazan en todo el espesor a la vez, haya 2 milímetros o 2 centímetros.",
+        "La pasta lista al uso viene premezclada con agua y polímeros vinílicos o acrílicos. No fragua químicamente; solo endurece cuando esa agua se evapora al ambiente. Si aplicas una capa gruesa en un agujero hondo, la piel exterior seca rápido, atrapa humedad dentro y al cabo de dos días aparece el clásico hundimiento (merma) o grietas de retracción."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-masillas",
+      "heading": "Tabla comparativa técnica: masilla en polvo vs pasta lista al uso",
+      "level": 2,
+      "paragraphs": [
+        "Esta comparativa resume los valores reales de obra que determinan qué formato te ahorra tiempo, lija y dinero según el tipo de pared:"
+      ],
+      "table": {
+        "caption": "Comparativa de rendimiento, dureza y coste en obra",
+        "headers": [
+          "Criterio técnico",
+          "Masilla en polvo (en saco/caja)",
+          "Pasta lista al uso (en bote/cubeta)"
+        ],
+        "rows": [
+          [
+            "Espesor máximo por capa",
+            "5 a 50 mm (según versión estándar o relleno)",
+            "1 a 2 mm por mano"
+          ],
+          [
+            "Merma o contracción al secar",
+            "Casi nula (< 2 %)",
+            "Media-alta (15 – 25 % en rellenos)"
+          ],
+          [
+            "Dureza superficial final",
+            "Alta (resiste golpes y tornillos cerca)",
+            "Baja-media (muy fácil de marcar)"
+          ],
+          [
+            "Facilidad de lijado",
+            "Media-dura (requiere grano 120–180)",
+            "Muy blanda y suave (grano 180–240)"
+          ],
+          [
+            "Tiempo de uso en cubeta",
+            "45 min a 4 horas antes de fraguar",
+            "Meses si cierras bien el bote"
+          ],
+          [
+            "Coste por kg de pasta aplicada",
+            "0,90 – 1,80 € / $1.00 – $2.00",
+            "2,50 – 5,50 € / $2.80 – $6.00"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-elegir-masilla-en-polvo",
+      "heading": "Cuándo es obligatorio usar masilla en polvo",
+      "level": 2,
+      "paragraphs": [
+        "Siempre que tengas volumen que rellenar o más de 15 m² que alisar, el polvo gana por goleada en resistencia y presupuesto. Un saco de 15 kg de plaste en polvo rinde unos 22 kg de pasta fresca tras añadir agua, mientras que una cubeta de 15 kg lista al uso ya incluye entre 4 y 5 litros de agua en el peso que pagas."
+      ],
+      "bullets": [
+        "Tendido para cubrir gotelé o picado: necesitas 2–3 mm en primera mano sin que descuelgue ni tarde tres días en secar.",
+        "Rozas de electricidad, grietas profundas y huecos de tacos: la masilla de relleno en polvo rellena de una sola vez sin hundirse.",
+        "Primera y segunda mano en juntas de pladur/drywall: los compuestos de fraguado rápido (45 o 90 minutos) permiten encintar y dar carga el mismo día sin esperar 24 horas."
+      ]
+    },
+    {
+      "id": "cuando-elegir-pasta-al-uso",
+      "heading": "Cuándo compensa la masilla lista al uso en bote",
+      "level": 2,
+      "paragraphs": [
+        "La gran baza de la pasta lista al uso es la comodidad y la finura de grano. No levanta nube de polvo al amasar, no necesita taladro mezclador y no se te echa a perder en el cubo si suena el teléfono durante media hora.",
+        "Además, en trabajos de nivelación Q4 (acabado espejo con foco rasante), muchos pintores profesionales combinan ambos sistemas: dan la carga gruesa con masilla en polvo y aplican la última película ultrafina con pasta al uso lista para lijar sin esfuerzo con malla 220."
+      ],
+      "bullets": [
+        "Pequeños golpes de puertas, arañazos y agujeros de cuadros en pisos ya habitados.",
+        "Última mano de afinado (capa de 0,5 mm) sobre masilla de relleno antes de imprimar.",
+        "Repasos rápidos tras dar la primera mano de pintura con foco rasante."
+      ]
+    },
+    {
+      "id": "como-amasar-masilla-en-polvo",
+      "heading": "Cómo mezclar masilla en polvo sin grumos ni burbujas",
+      "level": 2,
+      "paragraphs": [
+        "El motivo número uno por el que muchos aficionados odian la masilla en polvo es amasarla al revés. Si echas agua sobre el polvo, se forman pelotas secas en el fondo de la cubeta que rayan la llana al extender.",
+        "Pon siempre primero el agua limpia en el cubo (aproximadamente 0,45–0,55 litros por cada kilo de polvo, según ficha) y espolvorea el polvo en forma de lluvia hasta que sobresalga una pequeña isla seca en el centro. Deja reposar 2–3 minutos para que el agua humecte todo el grano y bate suavemente con varilla a bajas revoluciones para no meter aire."
+      ],
+      "callout": {
+        "label": "Advertencia de tiempo abierto",
+        "text": "Nunca intentes reblandecer con más agua una masilla en polvo que ya ha empezado a ponerse dura o caliente: el fraguado químico ya está roto y esa pasta quedará arenosa, sin adherencia y se desprenderá al pasar el rodillo."
+      }
+    }
+  ],
+  "products": [
+    {
+      "name": "Beissier Aguaplast Standard en Polvo",
+      "badge": "Referencia profesional en polvo",
+      "bestFor": "Rellenar grietas, tapar rozas, nivelar desperfectos y alisar paredes antes de pintar",
+      "surfaceType": "Yeso, escayola, cemento, hormigón, pladur y pintura vieja firme",
+      "coverage": "1 kg de polvo por m² y mm de espesor (proporción 0,5 L agua / 1 kg)",
+      "finishOrPower": "Fraguado 4 – 6 h · Espesor máx. 50 mm en relleno · Blanco mate",
+      "priceRange": "12 – 26 € (según formato 5 o 15 kg) / $15 – $30",
+      "keySpecs": [
+        "Admite rellenos desde 1 mm hasta 50 mm sin mermar ni fisurar",
+        "Tiempo abierto largo (~2 horas) ideal para trabajar paños sin prisas",
+        "Acabado blanco fino fácil de lijar una vez seco",
+        "Compatible con pinturas plásticas, acrílicas y papeles pintados"
+      ],
+      "pros": [
+        "No se hunde en agujeros profundos ni hace bolsas al pintar encima",
+        "Coste por metro cuadrado muy inferior al de cualquier bote al uso",
+        "Gran adherencia sobre yeso y cemento bien limpios"
+      ],
+      "cons": [
+        "Requiere cubo limpio y batido previo antes de cada aplicación",
+        "Tarda unas horas más en secar que los plastes rápidos de 45 minutos"
+      ],
+      "analysis": "Beissier Aguaplast Standard en polvo es el estándar de obra en España por su equilibrio entre capacidad de relleno y finura de acabado. A diferencia de las pastas listas al uso que se contraen al pasar de 2 mm, este polvo mineral mantiene su volumen incluso en rozas profundas de hasta 5 centímetros, dejando un soporte duro y absorbente de forma homogénea. Su tiempo de trabajo cercano a las dos horas permite amasar cubetas generosas para alisar una habitación completa sin que la mezcla fragüe en la llana antes de terminar el paño.",
+      "queryES": "Beissier Aguaplast Standard polvo",
+      "queryUS": "USG Sheetrock Easy Sand joint compound"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede aplicar pasta lista al uso encima de masilla en polvo?",
+      "answer": "Sí, es una práctica muy habitual en obra. Una vez que la masilla en polvo ha fraguado y secado por completo, puedes dar una capa fina de acabado (0,5–1 mm) con pasta lista al uso para conseguir un lijado ultrasuave con grano 220–240 antes de imprimar."
+    },
+    {
+      "question": "¿Cuánto dura un saco de masilla en polvo abierto?",
+      "answer": "Si cierras la bolsa interior enrollándola bien y la guardas en un lugar seco lejos de la humedad del suelo, puede conservarse en buen estado entre 6 y 12 meses. Si notas grumos duros dentro del saco antes de mezclarlo, es señal de que ha absorbido humedad ambiental y conviene desecharlo."
+    },
+    {
+      "question": "¿Por qué salen burbujas pequeñas cuando aplico masilla al uso sobre pintura vieja?",
+      "answer": "Al extender pasta húmeda sobre una pintura plástica satinada o poco porosa, el aire atrapado en los microporos del rodillo anterior intenta salir hacia arriba atravesando la masilla fresca. La solución es dar una primera pasada muy fina apretando fuerte la llana para sellar el poro y repasar en una segunda mano."
+    },
+    {
+      "question": "¿Cuál de las dos aguanta mejor en baños o zonas húmedas?",
+      "answer": "Para baños, cocinas o exteriores cubiertos conviene usar una masilla en polvo específica antihumedad o de base cemento/resina (no yeso común) ni pasta vinílica estándar. Las masillas convencionales de interior pueden reblandecerse si sufren condensación constante sin una buena imprimación y pintura impermeable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lijadoras-pared-techo-jirafa",
+    "mejores-masillas-alisar-paredes-quitar-gotele",
+    "bosch-gtr-550-lijadora-pared-jirafa-analisis",
+    "einhell-te-dw-225-x-lijadora-jirafa-analisis"
+  ]
+}

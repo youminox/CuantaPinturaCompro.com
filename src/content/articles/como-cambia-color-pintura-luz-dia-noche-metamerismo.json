@@ -1,0 +1,176 @@
+{
+  "id": 102,
+  "slug": "como-cambia-color-pintura-luz-dia-noche-metamerismo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pinturas-interior-y-exterior",
+  "title": "Cómo Cambia el Color entre Luz de Día y Noche (2700K)",
+  "metaDescription": "Qué es el metamerismo cromático y por qué un gris o beige perfecto en la tienda se vuelve verdoso o amarillento bajo tus bombillas en casa.",
+  "primaryKeyword": "como cambia color pintura luz dia y noche",
+  "secondaryKeywords": [
+    "como cambia color pintura luz dia y noche paso a paso",
+    "como cambia color pintura luz dia y noche guia practica",
+    "consejos pinturas interior y exterior"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1452,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Paredes interiores de salón, dormitorios y pasillos con distinta orientación",
+    "coveragePerLiter": "10–12 m²/L (los colores oscuros o con base intensa requieren 2–3 manos)",
+    "coatsRecommended": "Prueba previa con 2 manos sobre cartón pluma de 50×50 cm antes de comprar cubetas",
+    "dryingTime": "Esperar 24 h de curado óptico para evaluar el tono real seco",
+    "keyAlert": "Nunca elijas un color bajo los tubos fluorescentes de la tienda; cambia hasta un 30 % en casa"
+  },
+  "directAnswer": "El color de una pared cambia del día a la noche debido al metamerismo cromático y a la temperatura de color de la luz (Kelvin). Un gris neutro bajo luz solar fría (5500K–6500K) puede volverse verdoso o amarillento por la noche bajo bombillas cálidas de 2700K, que emiten un espectro pobre en azules y rico en rojos y ámbar.",
+  "sections": [
+    {
+      "id": "que-es-metamerismo-en-pintura",
+      "heading": "Qué es el metamerismo cromático y por qué engaña a la vista",
+      "level": 2,
+      "paragraphs": [
+        "La pintura no tiene color por sí misma: lo que percibe el ojo humano son las longitudes de onda que los pigmentos de la pared logran reflejar hacia la retina. Una pintura gris o piedra «neutra» rara vez se fabrica solo con pigmento blanco y negro; los sistemas tintométricos mezclan dióxido de titanio con pastas de óxido amarillo, negro de humo, azul ftalo o rojo óxido para lograr matices cálidos o fríos.",
+        "El metamerismo ocurre cuando dos muestras parecen idénticas bajo una fuente de luz (por ejemplo, la iluminación LED fría de 4000K–5000K de un centro de bricolaje), pero muestran matices completamente distintos bajo otra fuente de luz (la lámpara de techo de 2700K de tu salón). Como las bombillas cálidas nocturnas apenas emiten luz azul, apagan los subtonos fríos y disparan los pigmentos amarillos o verdosos ocultos en la fórmula."
+      ]
+    },
+    {
+      "id": "tabla-temperatura-color-y-orientacion",
+      "heading": "Cómo reacciona cada gama cromática según la luz y la orientación",
+      "level": 2,
+      "paragraphs": [
+        "Antes de encargar un bote o cubeta de color preparado en máquina tintométrica, conviene cruzar la orientación de la habitación (luz natural de día) con la temperatura Kelvin y el Índice de Reproducción Cromática (IRC o CRI) de tus bombillas de noche."
+      ],
+      "table": {
+        "caption": "Comportamiento real de los colores populares entre luz natural y luz artificial nocturna",
+        "headers": [
+          "Tipo de iluminación",
+          "Temperatura / Espectro",
+          "Efecto en grises y blancos",
+          "Efecto en beiges, arenas y verdes"
+        ],
+        "rows": [
+          [
+            "Luz natural norte (día)",
+            "6000K – 7500K (azulada y difusa)",
+            "Enfría los grises; saca subtonos azulados o violáceos",
+            "Apaga los beiges y los vuelve más grisáceos o tristes"
+          ],
+          [
+            "Luz natural sur / oeste (tarde)",
+            "4500K – 5500K (dorada e intensa)",
+            "Suaviza los grises fríos y realza blancos rotos",
+            "Satura los arenas, terracotas y ocres haciéndolos muy cálidos"
+          ],
+          [
+            "LED cálido doméstico (noche)",
+            "2700K (muy rico en rojo/ámbar)",
+            "Los blancos puros se ven crema; el gris topo puede virar a verdoso",
+            "Multiplica el tono amarillo o rosado de los beiges suaves"
+          ],
+          [
+            "LED neutro de trabajo / cocina",
+            "4000K (equilibrado)",
+            "Mantiene fiel el gris neutro y el blanco nuclear",
+            "Respeta mejor los tonos piedra y verdes salvia sin amarillear"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "papel-del-lrv-y-cri-de-bombillas",
+      "heading": "El factor LRV y el CRI de las bombillas: dos datos que casi nadie mira",
+      "level": 2,
+      "paragraphs": [
+        "Además de la temperatura Kelvin, las cartas de pintura profesionales indican el LRV (Light Reflectance Value o Índice de Reflectancia Lumínica), una escala de 0 (negro absoluto) a 100 (blanco puro). En habitaciones interiores o pasillos con poca ventana, un color con LRV inferior a 45 absorberá tanta luz que por la noche parecerá dos tonos más oscuro que en la muestra de papel.",
+        "Por otro lado, si instalas bombillas LED económicas con un CRI inferior a 80, su espectro de luz tiene «huecos» en determinadas frecuencias rojas o verdes. Esto provoca que un beige elegante adquiera un matiz enfermizo o gris verdoso en cuanto cae el sol. Cambiar a bombillas de CRI ≥ 90 suele resolver el problema sin necesidad de repintar la estancia."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de comprar cubetas de 15 L",
+        "text": "Nunca pintes la muestra de prueba directamente sobre una pared con otro color alrededor: el contraste simultáneo con la pintura vieja engañará a tu cerebro. Pinta dos manos del tester sobre un cartón pluma blanco de 50×50 cm dejando un borde blanco de 3 cm y muévelo por cuatro paredes distintas a las 11:00 h y a las 22:00 h."
+      }
+    },
+    {
+      "id": "como-elegir-el-subtono-correcto",
+      "heading": "Cómo detectar el subtono oculto de un blanco roto, gris o greige",
+      "level": 2,
+      "paragraphs": [
+        "El truco de los decoradores para descubrir qué hará un color por la noche consiste en colocar la tarjeta de muestra junto a un folio blanco puro (DINA4) y junto a otra muestra del mismo grupo cromático. Al instante saltará a la vista si ese «blanco roto» tira hacia el amarillo vainilla, el rosa pálido o el gris azulado.",
+        "Asimismo, ten en cuenta el brillo del acabado. La pintura mate profunda absorbe y difumina la luz, manteniendo el tono más estable entre el día y la noche. En cambio, las pinturas satinadas o semibrillo reflejan directamente la luz de las ventanas y de las lámparas, creando cambios bruscos de tono entre las zonas iluminadas y las esquinas en sombra."
+      ],
+      "bullets": [
+        "Habitaciones con luz norte fría: compensa eligiendo blancos con subtono crema suave o grises cálidos (greige).",
+        "Salones muy soleados al sur: puedes usar grises puros, blancos neutros o azules empolvados sin que resulten fríos.",
+        "Pasillos sin ventana e iluminación 2700K: evita los grises con base verde o amarilla; apuesta por LRV > 65."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-para-probar-color",
+      "heading": "Protocolo en 4 pasos para acertar a la primera con el color",
+      "level": 2,
+      "paragraphs": [
+        "Invertir 10 € o 12 USD en botes de muestra (testers) y dedicar 24 horas a observarlos ahorra cientos de euros en pintura desperdiciada. Sigue este orden lógico antes de encargar los litros o galones definitivos:",
+        "1) Selecciona máximo tres candidatos de la carta y pinta dos manos sobre paneles móviles blancos. 2) Deja secar 24 horas completas, ya que la pintura acrílica húmeda siempre es un 10–15 % más oscura o saturada que seca. 3) Apoya el panel en la pared junto al suelo, rodapié o zócalo y sofá para ver cómo interactúa con los reflejos de la madera o el suelo. 4) Evalúa el resultado a mediodía, al atardecer y con todas las lámparas encendidas por la noche."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Datacolor ColorReader EZ Lector de Color Portátil",
+      "badge": "Precisión cromática",
+      "bestFor": "Identificar códigos exactos de pintura, medir el LRV y comparar subtonos reales sin engaños visuales",
+      "surfaceType": "Paredes pintadas, cartas de color, textiles y carpintería",
+      "coverage": "Base de datos con miles de cartas (RAL, NCS y marcas comerciales)",
+      "finishOrPower": "Sensor óptico calibrado con luz LED interna neutra vía Bluetooth",
+      "priceRange": "59 – 79 € / 59 – 69 USD",
+      "keySpecs": [
+        "Iluminación interna estandarizada que elimina el error de la luz ambiente al medir",
+        "Muestra equivalencias en cartas NCS, RAL y fabricantes principales en la app móvil",
+        "Indica valores Lab y LRV para saber cuánta luz refleja exactamente un tono"
+      ],
+      "pros": [
+        "Descubre al instante si un gris tiene exceso de componente amarillo o verde antes de pintar",
+        "Permite igualar el color exacto de una pared antigua para hacer retoques sin pintar todo el paño",
+        "Tamaño bolsillo y batería recargable por USB para llevar a la tienda de pinturas"
+      ],
+      "cons": [
+        "En paredes con gotelé muy grueso la lectura puede variar ligeramente si entra luz lateral",
+        "Requiere vincularse con la aplicación del teléfono para ver las equivalencias completas"
+      ],
+      "analysis": "Cuando dudas entre dos tonos de greige o quieres saber por qué una pared ya pintada se ve verdosa bajo tus lámparas de 2700K, el ojo humano falla con facilidad por culpa del entorno. El Datacolor ColorReader EZ utiliza su propia fuente de luz calibrada para leer el color real del soporte y mostrarte su composición exacta en la aplicación. Es especialmente útil para comprobar el valor LRV real de una muestra y evitar que una habitación poco iluminada acabe pareciendo una cueva al caer la noche.",
+      "queryES": "Datacolor ColorReader EZ lector color",
+      "queryUS": "Datacolor ColorReader EZ"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi pared pintada de gris parece verde o morada por la noche?",
+      "answer": "Se debe al metamerismo. Muchos grises se formulan con pigmentos amarillos o azules que equilibran el tono bajo luz solar. Al encender bombillas LED cálidas de 2700K (con muy poca luz azul), el pigmento amarillo o rojo domina el reflejo y el gris vira hacia verdoso, beige o malva según su base."
+    },
+    {
+      "question": "¿Qué temperatura de bombilla altera menos el color real de la pintura?",
+      "answer": "La luz neutra de 4000K con un Índice de Reproducción Cromática (CRI) de 90 o superior es la que reproduce los colores de forma más fiel a la carta del fabricante. En salones y dormitorios donde se busca calidez (2700K–3000K), conviene elegir bombillas CRI ≥ 90 para evitar tintes verdosos."
+    },
+    {
+      "question": "¿La pintura se aclara o se oscurece cuando termina de secar?",
+      "answer": "Por regla general, la pintura plástica y acrílica al agua se ve ligeramente más oscura y brillante cuando está recién aplicada, y se aclara y matiza al evaporar el agua. Espera siempre al menos 24 horas antes de juzgar el tono definitivo de una prueba."
+    },
+    {
+      "question": "¿Cómo influye el color del suelo en el tono de la pared?",
+      "answer": "Muchísimo. Un suelo de tarima o parqué en tono roble rojizo o miel proyecta un reflejo cálido hacia arriba que amarillea las paredes blancas. Por el contrario, un suelo porcelánico gris o azulado enfría visualmente cualquier color claro que apliques en las paredes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-blancas-lavables-interior",
+    "mejores-pinturas-fachadas-exteriores-impermeables",
+    "mejores-pinturas-azulejos-bano-cocina",
+    "bruguer-esmalte-azulejos-opiniones-analisis"
+  ]
+}

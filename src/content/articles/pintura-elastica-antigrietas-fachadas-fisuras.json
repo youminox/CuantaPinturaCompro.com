@@ -1,0 +1,297 @@
+{
+  "id": 205,
+  "slug": "pintura-elastica-antigrietas-fachadas-fisuras",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "pinturas-interior-y-exterior",
+  "title": "Pinturas Elásticas Antigrietas para Fachadas",
+  "metaDescription": "Ranking de revestimientos elastoméricos con alta elongación para puentear microfisuras dinámicas en muros exteriores sin que se vuelvan a abrir.",
+  "primaryKeyword": "pintura elastica antigrietas fachadas",
+  "secondaryKeywords": [
+    "pintura elastica antigrietas fachadas amazon",
+    "pintura elastica antigrietas fachadas opiniones",
+    "comparativa pintura elastica antigrietas fachadas",
+    "guia pinturas interior y exterior"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para pintura elastica antigrietas fachadas comparando modelos reales disponibles en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "SikaColor Elástico",
+    "Bruguer Fachadas Elástica",
+    "Montó Ovaldine Fachadas Elástica",
+    "Ceys Revestimiento Elástico"
+  ],
+  "paintSpecBadge": {
+    "surfaceType": "Mortero, hormigón, ladrillo visto pintado y monocapa",
+    "coveragePerLiter": "3 - 6 m²/L por mano (según espesor)",
+    "coatsRecommended": "2 a 3 manos (mín. 250 micras secas)",
+    "dryingTime": "2 - 4 h al tacto; 6 - 12 h repintado",
+    "keyAlert": "Sin alcanzar 250 micras secas la película no puentea fisuras"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "11 min de lectura",
+  "wordCount": 2118,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una pintura elástica antigrietas para fachadas es un revestimiento acrílico elastomérico formulado para estirarse entre un 150 % y un 350 % sin romperse, puenteando microfisuras dinámicas de hasta 1,5 mm provocadas por dilataciones térmicas. Para que funcione, exige aplicar un mínimo de 250 micras de espesor seco en dos o tres capas sobre un soporte saneado e imprimado.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de revestimientos elásticos antigrietas para fachadas",
+    "headers": [
+      "Producto",
+      "Elongación rotura",
+      "Rendimiento real",
+      "Acabado",
+      "Uso principal"
+    ],
+    "rows": [
+      [
+        "SikaColor Elástico",
+        "> 200 % (UNE-EN ISO 527)",
+        "4 - 5 m²/L por capa",
+        "Mate sedoso",
+        "Fachadas con fisuras activas y alta exposición a lluvia"
+      ],
+      [
+        "Bruguer Fachadas Elástica",
+        "~180 %",
+        "5 - 7 m²/L por capa",
+        "Mate liso",
+        "Rehabilitación residencial con microfisuras de retracción"
+      ],
+      [
+        "Montó Ovaldine Fachadas Elástica",
+        "> 250 %",
+        "4 - 6 m²/L por capa",
+        "Mate mineral",
+        "Muros exteriores con cambios térmicos bruscos y humedad"
+      ],
+      [
+        "Ceys Revestimiento Elástico",
+        "> 300 %",
+        "2,5 - 4 m²/L por capa",
+        "Satinado gomoso",
+        "Paramentos críticos, petos, medianeras y zonas con agua estancada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SikaColor Elástico",
+      "badge": "Mejor equilibrio técnico",
+      "bestFor": "Fachadas expuestas a lluvia batiente y cambios térmicos extremos",
+      "surfaceType": "Hormigón, revoco de cemento, fibrocemento y ladrillo",
+      "coverage": "4 - 5 m²/L por mano",
+      "finishOrPower": "Mate sedoso fotoreticulable",
+      "priceRange": "85 € - 115 € (15 L)",
+      "keySpecs": [
+        "Elongación a la rotura superior al 200 % incluso a 0 °C",
+        "Barrera anticarbonatación certificada para hormigón armado",
+        "Permeabilidad al vapor de agua Clase V2 según EN 1062-1",
+        "Resistencia al ensuciamiento por reticulación UV superficial"
+      ],
+      "pros": [
+        "Mantiene elasticidad real en climas fríos sin volverse quebradizo",
+        "Excelente tixotropía: no descuelga al cargar capas gruesas en vertical",
+        "Frena la carbonatación del hormigón y protege armaduras"
+      ],
+      "cons": [
+        "Precio por litro superior a los revestimientos acrílicos estándar",
+        "Requiere imprimación previa obligatoria en morteros monocapa caleados"
+      ],
+      "analysis": "SikaColor Elástico (habitualmente comercializado en gama SikaColor-670 W o equivalente elastomérico de la marca) destaca frente a pinturas plásticas convencionales por su comportamiento viscoelástico a baja temperatura. Muchas pinturas económicas se vuelven rígidas por debajo de los 5 °C, justo cuando el muro se contrae en invierno y abre las fisuras; esta formulación conserva capacidad de puenteo por encima del 200 % en frío. En obra se agradece su cuerpo cremoso: permite depositar entre 200 y 250 g/m² por mano sin que el rodillo de pelo largo salpique en exceso ni chorree en los recercados de ventanas. Además, incorpora tecnología fotoreticulable que endurece ligeramente la piel exterior bajo la radiación solar para evitar que el polvo urbano se quede pegado al elastómero blando. Si tu fachada presenta microfisuras en mapa o grietas capilares por dilatación de forjados, es la apuesta más fiable a largo plazo.",
+      "queryES": "SikaColor Elastico pintura fachada elastomera",
+      "queryUS": "Sika elastomeric exterior masonry wall coating"
+    },
+    {
+      "name": "Bruguer Fachadas Elástica",
+      "badge": "Más fácil de aplicar",
+      "bestFor": "Viviendas unifamiliares y patios con microfisuras de retracción",
+      "surfaceType": "Cemento, piedra, ladrillo y yeso exterior protegido",
+      "coverage": "5 - 7 m²/L por mano",
+      "finishOrPower": "Mate liso anti-salpicadura",
+      "priceRange": "65 € - 90 € (15 L)",
+      "keySpecs": [
+        "Resina acrílica elástica con conservante antimoho y antialgas",
+        "Impermeable al agua de lluvia pero transpirable al vapor interior",
+        "Secado rápido al tacto en 1 hora a 20 °C",
+        "Gran opacidad en blanco y colores de carta exterior"
+      ],
+      "pros": [
+        "Se extiende con suavidad usando rodillo antigoteo o pelo medio",
+        "Buena cubrición desde la primera mano sobre fondos contrastados",
+        "Fácil localización en cubetas de 4 L y 15 L para reposiciones"
+      ],
+      "cons": [
+        "Elongación más moderada (~180 %), no apta para grietas estructurales vivas",
+        "En paramentos muy soleados conviene aplicar tres manos para ganar micraje"
+      ],
+      "analysis": "Bruguer Fachadas Elástica está pensada para el pintor o propietario que busca resolver microfisuras superficiales sin pelearse con una pasta densa difícil de estirar. A diferencia de los cauchos puros, su viscosidad permite trabajar con fluidez en andamio o pértiga telescópica, dejando un acabado mate uniforme sin brillos gomosos que delaten parches anteriores. Incorpora aditivos biocidas de liberación lenta que retrasan la aparición de verdín y manchas negras en caras norte o zonas sombrías bajo aleros. Para sacarle rendimiento antigrietas real, no la diluyas en exceso: reserva una dilución máxima del 10 % con agua limpia para la primera mano sobre superficie saneada y aplica la segunda capa prácticamente pura. Es una solución muy equilibrada para fachadas pintadas anteriormente que presentan fisuración fina en el enfoscado.",
+      "queryES": "Bruguer Fachadas Elastica pintura exterior 15L",
+      "queryUS": "Dulux Bruguer elastomeric facade paint exterior"
+    },
+    {
+      "name": "Montó Ovaldine Fachadas Elástica",
+      "badge": "Favorita de pintores",
+      "bestFor": "Rehabilitación profesional de fachadas con contrastes térmicos",
+      "surfaceType": "Mortero tradicional, monocapa, hormigón y ladrillo",
+      "coverage": "4 - 6 m²/L por mano",
+      "finishOrPower": "Mate mineral de alta cubrición",
+      "priceRange": "75 € - 105 € (15 L)",
+      "keySpecs": [
+        "Elongación superior al 250 % con recuperación elástica",
+        "Autolimpiable con agua de lluvia gracias a baja pegajosidad residual",
+        "Clasificación W3 de baja permeabilidad al agua líquida",
+        "Disponible en sistema tintométrico para miles de colores estables"
+      ],
+      "pros": [
+        "Acabado mate muy natural que disimula imperfecciones del revoco",
+        "Excelente resistencia a la alcalinidad de morteros frescos curados",
+        "No amarillea ni tiza prematuramente bajo radiación UV intensa"
+      ],
+      "cons": [
+        "Tiempo de repintado algo más largo en ambientes húmedos (8 - 12 horas)",
+        "Exige respetar consumos altos para certificar su efecto antifisuras"
+      ],
+      "analysis": "Dentro de la gama profesional española, Montó Ovaldine Fachadas Elástica es una referencia habitual en comunidades de vecinos y rehabilitaciones integrales. Su punto fuerte radica en combinar una elongación superior al 250 % con un aspecto mate mineral muy elegante, evitando ese efecto plástico brillante que arruina la estética de las fachadas tradicionales. Químicamente resiste bien la alcalinidad residual de los morteros de cemento y posee pigmentos inorgánicos estables frente al sol del Mediterráneo o zonas de alta montaña. Al aplicarla con rodillo de fachadas de pelo largo (18-22 mm), rellena los poros del soporte y crea una membrana continua capaz de acompañar los movimientos diarios de dilatación y contracción entre el día y la noche. Conviene combinarla con un fijador acrílico penetrante si el enfoscado antiguo suelta polvillo al pasar la mano.",
+      "queryES": "Monto Ovaldine Fachadas Elastica 15L",
+      "queryUS": "elastic acrylic stucco masonry paint 5 gallon"
+    },
+    {
+      "name": "Ceys Revestimiento Elástico",
+      "badge": "Máxima elasticidad",
+      "bestFor": "Medianeras, petos de azotea y muros con fisuras exigentes",
+      "surfaceType": "Hormigón, cemento, teja, chapa imprimada y madera",
+      "coverage": "2,5 - 4 m²/L por mano",
+      "finishOrPower": "Satinado elástico de alto espesor",
+      "priceRange": "55 € - 80 € (15 kg / 12-15 L)",
+      "keySpecs": [
+        "Elongación extrema superior al 300 % (puenteo de fisuras hasta 1,5 mm)",
+        "Membrana impermeable continua apta incluso para zonas horizontales",
+        "Fibrado opcional en versiones reforzadas para puntos singulares",
+        "Gran adherencia directa sobre múltiples materiales de obra"
+      ],
+      "pros": [
+        "Capacidad de puenteo y estanqueidad muy superior a una pintura mate",
+        "Resiste agua estancada en remates, albardillas y encuentros críticos",
+        "Muy fácil de reforzar con malla de fibra de vidrio entre capas"
+      ],
+      "cons": [
+        "Acabado ligeramente satinado que atrapa más polvo en zonas bajas",
+        "Menor transpirabilidad al vapor que un revestimiento siloxánico o mate"
+      ],
+      "analysis": "Ceys Revestimiento Elástico juega en la frontera entre una pintura de fachadas y una membrana líquida impermeabilizante. Su densidad es notablemente mayor y su rendimiento por litro más bajo, precisamente porque deposita mucha más materia sólida en cada pasada. Eso la convierte en la opción más segura para medianeras castigadas por el viento y la lluvia, petos de cubierta, muros de contención o fachadas donde las grietas ya superan el medio milímetro y vuelven a marcarse cada invierno. Al tener un acabado más cerrado y ligeramente satinado, no es la ideal si buscas transpirabilidad máxima en un muro con humedad por capilaridad ascendente; en cambio, para frenar agua exterior que entra por fisuras dinámicas es imbatible. Si la refuerzas con banda de fibra de vidrio sobre las grietas abiertas previamente selladas con masilla de poliuretano, obtendrás un puenteo prácticamente definitivo.",
+      "queryES": "Ceys revestimiento elastico fachadas antigoteras",
+      "queryUS": "heavy duty elastomeric waterproofing wall coating"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-elastomero",
+      "heading": "Por qué falla la pintura normal y cómo puentea una elástica",
+      "level": 2,
+      "paragraphs": [
+        "Una fachada está sometida a un ciclo diario de expansión y contracción térmica. Un muro orientado al sur puede pasar de 4 °C al amanecer a más de 45 °C al mediodía, generando tensiones constantes entre el ladrillo, los pilares de hormigón y el mortero de revestimiento. Una pintura plástica convencional o un revestimiento pétreo rígido apenas tiene un 10 % a 20 % de elongación: en cuanto el soporte se mueve unas décimas de milímetro, la película se parte.",
+        "La pintura elástica antigrietas utiliza resinas acrílicas elastoméricas de baja temperatura de transición vítrea. En términos prácticos de obra, la película curada se comporta como una goma microporosa capaz de estirarse más del doble o triple de su longitud original y recuperar su forma sin despegarse del sustrato. De este modo, aunque el enfoscado siga teniendo una microfisura debajo, la membrana superficial permanece intacta e impide que entre agua de lluvia."
+      ],
+      "callout": {
+        "label": "Regla del espesor mínimo",
+        "text": "Una pintura elástica aplicada muy estirada (como si fuera pintura interior) pierde su capacidad antigrietas. Para que la membrana puentee fisuras reales necesitas depositar entre 400 y 600 g/m² en total entre dos o tres manos, logrando al menos 250 micras de película seca."
+      }
+    },
+    {
+      "id": "tipos-fisuras-tratamiento",
+      "heading": "Qué tamaño de grieta puede cubrir cada sistema",
+      "level": 2,
+      "paragraphs": [
+        "No todas las grietas se resuelven solo a golpe de rodillo. Antes de comprar botes o cubetas (galones de 3,785 L en formato americano), inspecciona el ancho y la profundidad del daño para elegir el protocolo correcto."
+      ],
+      "table": {
+        "caption": "Guía de actuación según el ancho de la fisura en fachada",
+        "headers": [
+          "Tipo de daño",
+          "Ancho aproximado",
+          "Preparación obligatoria",
+          "¿Basta la pintura elástica?"
+        ],
+        "rows": [
+          [
+            "Fisura capilar / mapa",
+            "< 0,3 mm",
+            "Limpieza con agua a presión e imprimación fijadora",
+            "Sí, 2 manos gruesas directas"
+          ],
+          [
+            "Microfisura dinámica",
+            "0,3 - 1,0 mm",
+            "Abrir ligeramente con rasqueta y sellar con masilla acrílica elástica",
+            "Sí, 2 - 3 manos cruzadas"
+          ],
+          [
+            "Grieta viva en encuentro",
+            "1,0 - 3,0 mm",
+            "Abrir en V, limpiar polvo, sellar con poliuretano y armar con malla",
+            "Requiere armadura de fibra de vidrio entre capas"
+          ],
+          [
+            "Grieta estructural",
+            "> 3,0 mm",
+            "Revisión técnica, grapado o mortero de reparación estructural",
+            "No, la pintura es solo acabado final"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pasos-aplicacion-fachada",
+      "heading": "Cómo aplicarla para que no se despegue ni atrape suciedad",
+      "level": 2,
+      "paragraphs": [
+        "El mayor enemigo de un revestimiento elástico es la falta de anclaje sobre fondos polvorientos o caleados. Si pintas directamente sobre un monocapa viejo que suelta arena, la membrana elástica hará efecto bolsa con la primera lluvia y se desprenderá en tiras enteras."
+      ],
+      "bullets": [
+        "Lava la fachada con hidrolimpiadora (sin acercar la boquilla a menos de 30 cm para no erosionar el mortero) y deja secar 48 horas.",
+        "Aplica una mano de fijador acrílico penetrante al agua o al disolvente según absorción para consolidar el soporte.",
+        "Repara fisuras mayores de 0,5 mm con sellador elastomérico pintable o masilla de poliuretano; evita el yeso o aquaplast interior porque se deshacen con la humedad.",
+        "Pinta la primera mano diluida un 5-10 % con agua usando un rodillo de pelo largo (18-22 mm) específico para fachadas.",
+        "Aplica la segunda y tercera mano sin diluir, cruzando las pasadas para garantizar espesor uniforme sin poros."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar pintura elástica para exterior",
+    "paragraphs": [
+      "Al comparar fichas técnicas de revestimientos elásticos en Amazon o tiendas de pintura, fíjate primero en la elongación a la rotura medida según norma (busca valores por encima del 180 % a 23 °C y comprueba que mantenga flexibilidad por debajo de 5 °C). Desconfía de envases que se anuncian como elásticos sin especificar porcentaje ni consumo recomendado por metro cuadrado.",
+      "El segundo factor decisivo es el equilibrio entre impermeabilidad al agua líquida (clase W3 es lo óptimo) y transpirabilidad al vapor de agua (clases V1 o V2). Si tu vivienda es antigua o tiene muros de piedra con humedad ascendente desde los cimientos, un revestimiento demasiado cerrado tipo caucho puro puede embolsar vapor desde el interior y provocar ampollas. En esos casos, prioriza acabados mate minerales elásticos como SikaColor Elástico o Montó Ovaldine Fachadas Elástica.",
+      "Por último, calcula siempre el metraje real contando con un rendimiento conservador de 4 a 5 m² por litro y mano (aproximadamente 15 a 19 m² por galón). En fachadas rugosas o tirolesas, el consumo puede aumentar hasta un 35 %. Comprar un bote de 15 litros pensando en rendimientos teóricos de pintura interior te dejará a medias y te obligará a repetir pedido con riesgo de cambio de lote de color."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La pintura elástica sirve para pintar suelos o terrazas transitables?",
+      "answer": "No todas. Aunque muchas comparten base elastomérica, las pinturas elásticas de fachada están formuladas para muros verticales y no resisten la abrasión de pisadas ni sillas. Para terrazas necesitas un impermeabilizante transitable específico o poliuretano alifático resistente al desgaste mecánico."
+    },
+    {
+      "question": "¿Puedo aplicar pintura elástica sobre pintura al silicato o cal?",
+      "answer": "Sobre pintura a la cal antigua o silicato puro en mal estado no conviene aplicar elastómero directo porque bloquea la transpiración mineral y puede despegarse. Primero debes eliminar las capas débiles y consolidar con imprimación penetrante compatible antes de revestir."
+    },
+    {
+      "question": "¿Cuántas manos de pintura elástica hacen falta para tapar microfisuras?",
+      "answer": "Como mínimo dos manos generosas, y en fachadas muy castigadas o orientadas al sur se recomiendan tres capas. El objetivo técnico no es solo cubrir el color anterior, sino alcanzar al menos 250 micras de espesor seco para que la goma trabaje sin rasgarse."
+    },
+    {
+      "question": "¿Se ensucia más una pintura elástica que una pintura pétrea mate?",
+      "answer": "Las versiones más gomosas y satinadas tienden a retener algo más de polvo en zonas urbanas si no llevan tecnología fotoreticulable. Si vives junto a carreteras o en zonas con mucho polvo, elige modelos con acabado mate mineral y reticulación UV superficial."
+    }
+  ],
+  "relatedSlugs": [
+    "por-que-quedan-marcas-rodillo-brillos-desiguales-flashing",
+    "por-que-salen-burbujas-ampollas-pintura-solucion",
+    "como-limpiar-paredes-pintadas-mate-sin-dejar-brillos",
+    "como-pintar-suelo-hormigon-garaje-epoxi-sin-levantar"
+  ]
+}

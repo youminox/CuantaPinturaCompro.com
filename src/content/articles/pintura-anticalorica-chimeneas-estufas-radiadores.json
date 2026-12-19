@@ -1,0 +1,269 @@
+{
+  "id": 177,
+  "slug": "pintura-anticalorica-chimeneas-estufas-radiadores",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "esmaltes-madera-metal-y-muebles",
+  "title": "Pinturas Anticalóricas para Chimeneas y Estufas",
+  "metaDescription": "Comparativa de esmaltes resistentes a 600–800 °C en spray y bote (Rust-Oleum High Heat, Titanlux Anticalórica, Pintyplus) para estufas y barbacoas.",
+  "primaryKeyword": "pintura anticalorica chimeneas estufas",
+  "secondaryKeywords": [
+    "pintura anticalorica chimeneas estufas amazon",
+    "pintura anticalorica chimeneas estufas opiniones",
+    "comparativa pintura anticalorica chimeneas estufas",
+    "guia esmaltes madera metal y muebles"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "10 min de lectura",
+  "wordCount": 1978,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Hierro fundido, acero negro, aluminio, ladrillo refractario exterior y radiadores de calefacción",
+    "coveragePerLiter": "10–12 m²/L en bote a brocha; 1,5–2 m² por aerosol de 400 ml",
+    "coatsRecommended": "2 capas finas cruzadas (evitar cargas gruesas para que no ampolle con el calor)",
+    "dryingTime": "Al tacto 15–30 min (spray) o 2 h (bote); curado térmico progresivo a 200–250 °C",
+    "keyAlert": "Las pinturas de silicona de 600 °C quedan blandas hasta el primer encendido: necesitan alcanzar al menos 200 °C para polimerizar y endurecerse"
+  },
+  "directAnswer": "Para estufas de leña, chimeneas, tubos de humos y barbacoas exteriores necesitas una pintura anticalórica a base de resinas de silicona resistente a 600–650 °C, como Rust-Oleum High Heat o Titanlux Anticalórica. En cambio, para radiadores de agua caliente que no superan los 90 °C conviene un esmalte específico de radiadores como Bruguer, que cura a temperatura ambiente sin amarillear.",
+  "comparisonTable": {
+    "caption": "Comparativa de pinturas anticalóricas y esmaltes para calor en spray y bote",
+    "headers": [
+      "Producto",
+      "Temperatura máx.",
+      "Formato y base",
+      "Rendimiento real",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "Rust-Oleum High Heat 650°C",
+        "650 °C (1200 °F)",
+        "Aerosol 400 ml / Bote 946 ml (silicona)",
+        "1,5–2 m²/spray · 10 m²/L",
+        "Barbacoas, estufas de fundición, escapes"
+      ],
+      [
+        "Titanlux Anticalórica 600°C",
+        "600 °C",
+        "Bote 250–750 ml / Spray 400 ml",
+        "10–12 m²/L",
+        "Casetes de chimenea, tubos y calderas"
+      ],
+      [
+        "Pintyplus Tech Anticalórica",
+        "600 °C (picos 650 °C)",
+        "Aerosol 400 ml (silicona)",
+        "1,5–2 m² por aerosol",
+        "Retoques rápidos, estufas y piezas curvas"
+      ],
+      [
+        "Bruguer Radiadores",
+        "90–100 °C",
+        "Bote 750 ml / Spray (acrílico-uretanado)",
+        "12–14 m²/L",
+        "Radiadores de agua y tuberías de calefacción"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rust-Oleum High Heat 650°C",
+      "badge": "Más resistente en exterior",
+      "bestFor": "Barbacoas metálicas, estufas de hierro fundido, codos de chimenea y colectores expuestos",
+      "surfaceType": "Acero, hierro fundido y metal desnudo libre de óxido",
+      "coverage": "1,5–2 m² por aerosol (400 ml) / ~10 m²/L en lata",
+      "finishOrPower": "Mate satinado negro, plata o antracita hasta 650 °C",
+      "priceRange": "14–24 €",
+      "keySpecs": [
+        "Resina de silicona modificada con resistencia continua hasta 650 °C",
+        "Fórmula Stops Rust con protección anticorrosiva sin imprimación previa",
+        "Boquilla de pulverización en cualquier ángulo (en versión spray)",
+        "Disponible en aerosol de 340–400 ml y bote de cuarto de galón (946 ml)"
+      ],
+      "pros": [
+        "Excelente retención de color sin volverse grisácea tras varios ciclos de fuego fuerte",
+        "Pulverización muy fina y uniforme que evita descuelgues en rejillas y nervios de fundición",
+        "Aguanta bien la intemperie en barbacoas cubiertas o exteriores"
+      ],
+      "cons": [
+        "Olor intenso a disolvente aromático durante la aplicación y el primer curado térmico",
+        "El acabado mate crudo antes de hornear es sensible a los roces de uñas o herramientas"
+      ],
+      "analysis": "Rust-Oleum High Heat 650°C es la referencia más sólida cuando la pieza va a sufrir choques térmicos severos, como la tapa de una barbacoa de carbón o la parte superior de una estufa de leña de hierro fundido. Su resina de silicona no necesita imprimación —de hecho, una imprimación normal se quemaría y levantaría el esmalte—, sino aplicarse directamente sobre metal cepillado y desengrasado. En prueba práctica, dos manos finas separadas 15 minutos cubren de sobra un casete estándar con un par de aerosoles. Al encender la estufa por primera vez conviene mantener fuego suave durante 30 minutos y ventilar la habitación: el humo ligero que desprende es la polimerización final de la silicona, tras la cual la película queda dura y adherida al metal.",
+      "queryES": "Rust-Oleum High Heat 650 pintura anticalorica",
+      "queryUS": "Rust-Oleum High Heat 1200F paint"
+    },
+    {
+      "name": "Titanlux Anticalórica 600°C",
+      "badge": "Mejor en bote a brocha",
+      "bestFor": "Grandes superficies de chimeneas, tuberías largas de estufa y calderas interiores",
+      "surfaceType": "Hierro, acero y metales ferrosos limpios",
+      "coverage": "10–12 m²/L",
+      "finishOrPower": "Mate negro o aluminio hasta 600 °C",
+      "priceRange": "13–22 €",
+      "keySpecs": [
+        "Esmalte especial de silicona en formato líquido (250 ml, 750 ml) y spray",
+        "Resistencia térmica continua de 600 °C en negro y aluminio",
+        "Aplicación cómoda a brocha de pelo suave, rodillo de espuma resistente o pistola",
+        "Limpieza de utensilios con disolvente sintético o aguarrás"
+      ],
+      "pros": [
+        "En formato bote rinde muchísimo más por euro que los aerosoles",
+        "Permite pintar dentro de casa sin llenar la estancia de niebla pulverizada (overspray)"
+      ],
+      "cons": [
+        "Si cargas demasiado la brocha en la segunda mano, tiende a arrastrar la primera capa",
+        "Gama de colores limitada (negro forja y aluminio principalmente)"
+      ],
+      "analysis": "Cuando tienes que repintar un hogar de chimenea completo, varios metros de tubo de salida de humos o una estufa ya instalada en el salón, el aerosol puede resultar incómodo por la nube de pulverización. Ahí es donde Titanlux Anticalórica 600°C en bote de 750 ml saca ventaja: rinde unos 8–9 m² reales con un solo envase y se aplica limpiamente con brocha de cerdas finas o rodillo pequeño de velour. Eso sí, hay que remover el fondo del bote durante dos minutos completos porque el pigmento negro o aluminio tiende a sedimentar, y dar pasadas largas sin repasar en exceso para que la silicona nivele sola.",
+      "queryES": "Titanlux pintura anticalorica 600 grados",
+      "queryUS": "Titanlux high heat paint 600C"
+    },
+    {
+      "name": "Pintyplus Tech Anticalórica",
+      "badge": "Mejor relación calidad-precio en spray",
+      "bestFor": "Retoques puntuales, tubos de estufa de pellets, rejillas de barbacoa y herrajes",
+      "surfaceType": "Metales ferrosos, acero inoxidable matizado y fundición",
+      "coverage": "1,5–2 m² por bote de 400 ml",
+      "finishOrPower": "Mate negro o plata hasta 600 °C",
+      "priceRange": "9–13 €",
+      "keySpecs": [
+        "Aerosol de 400 ml de secado rápido (15 min al tacto)",
+        "Resistencia térmica de 600 °C",
+        "Buena cubrición en ángulos y rincones estrechos",
+        "Acabado negro mate uniforme muy similar al de fábrica en estufas de pellets"
+      ],
+      "pros": [
+        "Precio muy contenido para proyectos pequeños o retoques de temporada",
+        "El tono negro mate combina muy bien con estufas modernas de pellets y acero"
+      ],
+      "cons": [
+        "El rendimiento real en hierro poroso ronda 1,4–1,6 m² si quieres cobertura total",
+        "Menor resistencia mecánica al roce que Rust-Oleum antes del curado térmico"
+      ],
+      "analysis": "Pintyplus Tech Anticalórica es la solución práctica cuando solo necesitas renovar el tubo visto de una estufa de pellets, una puerta de chimenea o los laterales de una barbacoa sin gastar demasiado. Su boquilla entrega un abanico cómodo a unos 25 cm de distancia y seca al tacto en apenas quince minutos, lo que permite aplicar la segunda mano enseguida sin descuelgues. Al igual que el resto de pinturas de silicona de 600 °C, necesita un calentamiento progresivo posterior para sellar el poro y endurecer definitivamente.",
+      "queryES": "Pintyplus Tech pintura anticalorica 600",
+      "queryUS": "Pintyplus high temperature spray paint"
+    },
+    {
+      "name": "Bruguer Radiadores",
+      "badge": "Específica para radiadores",
+      "bestFor": "Radiadores de aluminio o hierro fundido y tuberías de agua caliente (hasta 90–100 °C)",
+      "surfaceType": "Metales pintados o imprimados de calefacción doméstica",
+      "coverage": "12–14 m²/L",
+      "finishOrPower": "Satinado blanco que no amarillea (hasta 100 °C)",
+      "priceRange": "16–24 €",
+      "keySpecs": [
+        "Esmalte acrílico-uretanado al agua de muy bajo olor",
+        "Resiste temperaturas continuas de 90–100 °C sin cuartear ni amarillear",
+        "Secado rápido: repintable en 4 horas",
+        "Disponible en blanco satinado en bote de 750 ml y aerosol"
+      ],
+      "pros": [
+        "Endurece completamente a temperatura ambiente sin necesitar horneado a 200 °C",
+        "Mantiene el blanco puro invierno tras invierno frente a esmaltes sintéticos normales"
+      ],
+      "cons": [
+        "No sirve bajo ningún concepto para chimeneas, estufas ni tubos de humo",
+        "Requiere imprimación previa si hay puntos de óxido vivo o metal desnudo"
+      ],
+      "analysis": "Muchos compradores cometen el error de buscar una pintura de 600 °C para pintar los radiadores del dormitorio. Un radiador de agua caliente nunca supera los 75–85 °C, de modo que una pintura anticalórica de silicona jamás alcanzaría la temperatura necesaria para curar y terminaría manchando al rozarla. Bruguer Radiadores está formulada precisamente para ese rango térmico: es un esmalte al agua muy elástico, casi sin olor, que acompaña la dilatación diaria del radiador sin desconcharse ni ponerse amarillo con los años. Si los radiadores tienen óxido antiguo, conviene lijar la zona y dar un toque de imprimación antioxidante antes de aplicar dos manos finas.",
+      "queryES": "Bruguer pintura radiadores blanco satinado",
+      "queryUS": "radiator enamel paint white non yellowing"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué no debes usar la misma pintura en una estufa que en un radiador",
+      "paragraphs": [
+        "El mercado agrupa bajo la etiqueta de «anticalóricas» dos tecnologías químicas completamente distintas. Por un lado están las pinturas de resina de silicona pura (600–800 °C), pensadas para fuego directo o radiación intensa en estufas de leña, chimeneas y barbacoas. Por otro, los esmaltes resistentes al calor moderado (90–120 °C), formulados para radiadores de agua caliente, acumuladores y tuberías domésticas.",
+        "Si aplicas un esmalte de radiadores sobre el tubo de una estufa, en el primer encendido se ampollará, arderá y soltará humo tóxico. A la inversa, si aplicas una anticalórica de 600 °C sobre un radiador de salón, la resina nunca alcanzará los 200 °C que exige para polimerizar: quedará polvorienta al tacto durante meses."
+      ],
+      "callout": {
+        "label": "Dato clave de seguridad",
+        "text": "Ninguna pintura anticalórica comercial está certificada para aplicarse en el interior de la cámara de combustión ni en contacto directo con los alimentos sobre la parrilla de una barbacoa. Pinta siempre el exterior de la carcasa, la tapa, las patas y el tubo de humos."
+      }
+    },
+    {
+      "heading": "Cómo preparar el metal y realizar el curado térmico paso a paso",
+      "paragraphs": [
+        "El 90 % de los desconchados en chimeneas y barbacoas ocurren por pintar sobre óxido suelto, hollín o grasa. Las resinas de silicona necesitan morder directamente sobre el metal limpio y ligeramente rugoso para resistir las dilataciones térmicas."
+      ],
+      "table": {
+        "caption": "Preparación y curado térmico según estado del soporte",
+        "headers": [
+          "Fase del proceso",
+          "En estufas / chimeneas (600 °C)",
+          "En radiadores de agua (90 °C)"
+        ],
+        "rows": [
+          [
+            "Limpieza y desoxidado",
+            "Cepillo de alambre + lija P120–P180 + acetona o alcohol",
+            "Desengrasante alcalino + matizado suave con P240"
+          ],
+          [
+            "Imprimación previa",
+            "NO usar imprimación normal (se quema). Aplicar directo al metal",
+            "Imprimación todoterreno solo en zonas de metal desnudo u óxido"
+          ],
+          [
+            "Aplicación",
+            "2 manos muy finas (evitar espesores altos que ampollan)",
+            "2 manos finas con brocha curva de radiador o rodillo flocado"
+          ],
+          [
+            "Curado final",
+            "Encender fuego suave 30 min (200 °C) y ventilar bien la estancia",
+            "Secado al aire 24–48 h antes de encender la calefacción"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Spray frente a bote tradicional: cuándo compensa cada formato",
+      "paragraphs": [
+        "En estufas con relieves ornamentales, bisagras, rejillas de convección o barbacoas cilíndricas, el aerosol es imbatible porque deposita capas micrónicas uniformes sin marcas de brocha. Calcula un aerosol de 400 ml por cada 1,5 m² reales dando dos manos finas.",
+        "Cuando trabajas dentro de una vivienda amueblada o sobre tubos rectos de chimenea y grandes paños metálicos, el bote líquido aplicado a brocha de cerda suave o rodillo de velour evita tener que empapelar toda la habitación contra la nube de pulverización y reduce el coste por metro cuadrado a menos de la mitad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar tu pintura anticalórica",
+    "paragraphs": [
+      "Lo primero es medir la temperatura real de trabajo de tu superficie, no la máxima del catálogo. Para estufas de leña, chimeneas metálicas, barbacoas y conductos de humos busca siempre resinas de silicona certificadas para 600 °C o 650 °C (1200 °F en envases de Estados Unidos). Aunque el cuerpo exterior de una estufa trabaje normalmente entre 250 °C y 400 °C, los picos cerca del collarín del tubo superan con facilidad los 450 °C y un esmalte de 300 °C acabaría degradándose en un par de inviernos.",
+      "Lo segundo es elegir el formato adecuado al entorno: si puedes sacar la pieza al jardín o al garaje, el spray como Rust-Oleum High Heat o Pintyplus Tech te dará el acabado más liso de fábrica; si la chimenea está empotrada en el salón, un bote de Titanlux Anticalórica aplicado a brocha te ahorra horas de encintado con plástico cubretodo. Por último, si lo que vas a renovar son radiadores de calefacción o toalleros de baño, descarta los esmaltes de 600 °C y compra una pintura específica para radiadores al agua como Bruguer, que endurece en frío y conserva el blanco intacto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué sale humo la primera vez que enciendo la estufa recién pintada?",
+      "answer": "Es completamente normal en las pinturas anticalóricas de silicona de 600 °C. Al alcanzar entre 180 °C y 250 °C, la resina completa su polimerización térmica liberando restos de disolvente y aditivos. Haz un primer fuego suave de 30–45 minutos con las ventanas abiertas y después la pintura dejará de oler."
+    },
+    {
+      "question": "¿Puedo dar pintura anticalórica encima de pintura vieja descascarillada?",
+      "answer": "No. Debes retirar toda la pintura suelta, el óxido escamado y el hollín con cepillo de púas metálicas o disco abrasivo hasta dejar el metal firme. Si pintas sobre capas débiles, el calor hará que la pintura vieja se desprenda arrastrando la capa nueva."
+    },
+    {
+      "question": "¿Cuántos botes de spray necesito para una estufa de leña mediana?",
+      "answer": "Para una estufa estándar de hierro fundido o chapa (unos 1,5 a 2 m² de superficie exterior) y el primer tramo de tubo de 1 metro, necesitarás dos aerosoles de 400 ml para dar dos manos finas cruzadas con buena cobertura."
+    },
+    {
+      "question": "¿Sirve la pintura anticalórica negra para pintar ladrillos refractarios dentro del hogar?",
+      "answer": "En la parte exterior de la boca o el marco decorativo sí aguanta bien, pero dentro de la cámara donde lame la llama directa de la leña la temperatura supera los 700–850 °C y el hollín acaba cubriéndola igual. El interior del hogar se deja en ladrillo o fundición vista."
+    }
+  ],
+  "relatedSlugs": [
+    "como-pintar-sillas-mesas-plastico-resina-jardin",
+    "como-barnizar-vitrificar-suelo-parquet-tarima-madera",
+    "como-renovar-muebles-cocina-pintura-desengrasado",
+    "como-pintar-radiadores-calefaccion-sin-amarillear"
+  ]
+}

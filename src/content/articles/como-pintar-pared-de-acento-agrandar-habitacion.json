@@ -1,0 +1,169 @@
+{
+  "id": 134,
+  "slug": "como-pintar-pared-de-acento-agrandar-habitacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pinturas-interior-y-exterior",
+  "title": "Cómo Elegir una Pared de Acento para Agrandar Cuartos",
+  "metaDescription": "Reglas ópticas de proporción y color para decidir qué pared pintar en tono intenso según ventanas, cabecero o mueble principal.",
+  "primaryKeyword": "como elegir pared de acento para pintar",
+  "secondaryKeywords": [
+    "como elegir pared de acento para pintar paso a paso",
+    "como elegir pared de acento para pintar guia practica",
+    "consejos pinturas interior y exterior"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para responder como elegir pared de acento para pintar con datos reales de obra y enlace contextual a producto Amazon.",
+  "paintSpecBadge": {
+    "surfaceType": "Paredes interiores de yeso, pladur/drywall o gotelé fino",
+    "coveragePerLiter": "10–12 m²/L por mano en colores saturados",
+    "coatsRecommended": "2–3 manos (imprimación gris en tonos muy oscuros)",
+    "dryingTime": "4 h entre manos; retirar cinta en húmedo o a 45°",
+    "keyAlert": "En colores con LRV menor de 20 usa imprimación tintada o darás hasta 4 manos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1344,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para agrandar visualmente un cuarto con una pared de acento, pinta la pared opuesta a la entrada o la pared del fondo en habitaciones estrechas con un tono frío y medio-oscuro (azul pizarra, verde salvia o gris carbón suave) y mantén las otras tres paredes y el techo en blanco roto de alto LRV (>80). Nunca pintes de color oscuro la pared donde está la ventana principal.",
+  "sections": [
+    {
+      "id": "optica-del-color-y-lrv",
+      "heading": "Cómo el valor LRV y la temperatura del color cambian el tamaño percibido",
+      "level": 2,
+      "paragraphs": [
+        "El ojo humano juzga las dimensiones de una estancia por la cantidad de luz que rebotan sus planos verticales y por el contraste entre ellos. En pintura técnica, ese rebote se mide con el LRV (Light Reflectance Value, de 0 negro absoluto a 100 blanco puro). Una pared con LRV alto (75–88) refleja mucha luz hacia el centro del cuarto y hace que los límites parezcan más lejanos.",
+        "Sin embargo, pintar las cuatro paredes de blanco nuclear en un dormitorio pequeño sin luz natural no siempre lo agranda: a veces aplana la perspectiva y lo convierte en una caja sin profundidad. Al introducir una sola pared de acento en un tono frío o neutro profundo (LRV 15–35) frente a tres paredes claras, creas un plano de contraste que engaña al cerebro y genera sensación de profundidad tridimensional."
+      ]
+    },
+    {
+      "id": "que-pared-elegir-segun-geometria",
+      "heading": "Qué pared elegir según la forma del cuarto, ventanas y mobiliario",
+      "level": 2,
+      "paragraphs": [
+        "Elegir la pared equivocada puede encoger la habitación en lugar de ampliarla. La regla general es destacar una pared continua, sin puertas ni radiadores en medio, que actúe como punto focal natural al entrar en la estancia. En la siguiente tabla tienes el criterio exacto según la geometría del espacio."
+      ],
+      "table": {
+        "caption": "Guía óptica para elegir la pared de acento según el tipo de habitación",
+        "headers": [
+          "Geometría del cuarto",
+          "Pared recomendada",
+          "Tipo de color ideal",
+          "Efecto visual logrado"
+        ],
+        "rows": [
+          [
+            "Habitación estrecha y larga (efecto túnel)",
+            "La pared estrecha del fondo (opuesta a la puerta)",
+            "Tono medio-intenso cálido o neutro (terracota, topo, verde oliva)",
+            "Acerca visualmente el fondo y ensancha las paredes laterales"
+          ],
+          [
+            "Cuarto pequeño y cuadrado",
+            "La pared del cabecero o detrás del sofá",
+            "Tono frío medio-oscuro (azul petróleo, verde salvia, gris pizarra)",
+            "Retrocede el plano focal y aporta sensación de amplitud"
+          ],
+          [
+            "Salón con gran ventanal lateral",
+            "Pared perpendicular a la ventana (donde incide la luz de lado)",
+            "Mate profundo en tono saturado o tierra suave",
+            "Evita contraluces duros y muestra el matiz real del color"
+          ],
+          [
+            "Habitación con techo bajo (<2,40 m)",
+            "Pared principal con franja vertical o hasta el techo sin moldura",
+            "Tono medio con zócalo pintado del mismo color",
+            "Alarga la verticalidad y eleva visualmente el techo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-evitar-pared-de-ventana",
+      "heading": "Por qué no debes pintar de oscuro la pared de la ventana",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los fallos más repetidos al pintar un dormitorio es elegir como pared de acento el paño donde está la ventana. Cuando miras hacia una ventana durante el día, la luz exterior deslumbra tus pupilas y la pared oscura que la rodea se ve casi negra, perdiendo todo su matiz y encogiendo el hueco de luz.",
+        "Además, en esa pared apenas hay superficie continua por culpa de la persiana y el radiador debajo del alféizar. La luz natural debe entrar desde un lateral o desde atrás para bañar la pared de acento y revelar sus pigmentos reales, especialmente en verdes secos, azules grises o arenas oscuros."
+      ]
+    },
+    {
+      "id": "acabado-mate-vs-satinado-y-recorte",
+      "heading": "Acabado mate frente a satinado y cómo recortar esquinas sin dientes",
+      "level": 2,
+      "paragraphs": [
+        "En una pared de acento de color intenso, elige siempre pintura plástica mate profundo (brillo inferior a 5 unidades a 85°). Los acabados satinados o con brillo sedoso reflejan la luz rasante de las ventanas y delatan cada mínimo empaste de yeso, junta de pladur o empalme del rodillo.",
+        "Para que el contraste entre la pared oscura y las paredes blancas adyacentes quede limpio como una línea de bisturí, aplica cinta de pintor de baja adherencia en la esquina, séllala primero pasando una brocha casi seca con el blanco de las paredes contiguas (o con sellador acrílico muy fino) y, una vez seco ese sellado, da las manos del color de acento. Al retirar la cinta en ángulo de 45° cuando la última mano aún esté mordiente, no habrá ningún sangrado por debajo."
+      ],
+      "callout": {
+        "label": "Regla para colores muy oscuros",
+        "text": "Si vas a pintar un azul marino, verde bosque o rojo burdeos sobre una pared blanca, aplica primero una mano de imprimación gris medio. Ahorrarás una o dos manos completas de pintura cara y evitarás que el fondo blanco transparente deje manchas desiguales."
+      }
+    },
+    {
+      "id": "cuanta-pintura-necesitas-pared-acento",
+      "heading": "Cuánta pintura necesitas para una sola pared de acento",
+      "level": 2,
+      "paragraphs": [
+        "Una pared estándar de dormitorio mide entre 3 y 4 metros de ancho por 2,5 metros de alto, es decir, entre 7,5 y 10 m². Con una pintura interior mate de buena cubrición (10–12 m²/L por mano), necesitarás alrededor de 1,6 a 2 litros en total para dar dos manos completas. Por eso el formato de bote de 2,5 litros (aproximadamente 0,66 galones) es el tamaño exacto para una pared de acento sin que sobre medio cubo en el trastero.",
+        "Si vas a pintar un salón amplio de 5 metros de largo con techo alto (unos 15 m² de paño) en un color muy saturado a 3 manos, compra un bote de 4 litros (1 galón de 3,785 L) para trabajar con margen y guardar un poco para futuros retoques sobre roces o cuadros."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Bruguer Colores del Mundo Pintura Interior Mate (2,5 L)",
+      "badge": "Formato exacto 1 pared",
+      "bestFor": "Pintar una pared de acento de 8 a 14 m² a dos manos con acabado mate sedoso sin reflejos",
+      "keySpecs": [
+        "Envase de 2,5 litros (rinde 25–30 m² en una mano)",
+        "Acabado mate lavable que disimula imperfecciones del yeso",
+        "Lista al uso, sin olor fuerte y secado al tacto en 30 minutos",
+        "Amplia carta de tonos fríos y neutros calibrados para contraste"
+      ],
+      "pros": [
+        "El formato de 2,5 L evita desperdiciar pintura en botes de 4 o 15 L",
+        "Buena cubrición en dos manos sobre fondos claros o imprimados",
+        "No salpica en exceso al aplicar con rodillo de microfibra"
+      ],
+      "cons": [
+        "En tonos oscuros muy intensos sobre pared blanca pura conviene dar 3 manos",
+        "Precio por litro algo superior al formato de 4 L"
+      ],
+      "analysis": "El mayor acierto de la gama Colores del Mundo de Bruguer para hacer una pared de acento es el equilibrio entre pigmentación y formato de 2,5 litros. Su acabado mate profundo absorbe la luz lateral de las ventanas sin crear brillos plásticos que delaten las uniones del pladur o los empates del rodillo. Además, al venir lista al uso con una viscosidad muy equilibrada, permite recortar las esquinas con brocha angular y repasar el paño con rodillo de pelo corto sin dejar cercos de secado rápido.",
+      "queryES": "Bruguer Colores del Mundo pintura interior mate 2.5 L",
+      "queryUS": "Behr Marquee interior matte paint 1 gallon"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede pintar una pared de acento en un cuarto sin ventanas?",
+      "answer": "Sí, pero evita los tonos muy oscuros (LRV menor de 15) porque absorberán la poca luz artificial disponible. En cuartos interiores o pasillos sin luz natural funciona mejor un tono medio luminoso como verde salvia claro, azul grisáceo suave o greige cálido acompañado de iluminación LED cálida de 3000K."
+    },
+    {
+      "question": "¿El rodapié o zócalo de la pared de acento se pinta del mismo color o blanco?",
+      "answer": "Si el cuarto tiene techos bajos y quieres hacerlo parecer más alto, pinta el rodapié del mismo color que la pared de acento para no cortar la línea vertical. Si prefieres un contraste arquitectónico clásico y el rodapié es blanco en toda la casa, mantenlo blanco."
+    },
+    {
+      "question": "¿Es mejor pintar las puertas o muebles del mismo color de la pared?",
+      "answer": "Pintar una estantería o una puerta integrada en el mismo tono que la pared de acento elimina cortes visuales y hace que el mueble desaparezca visualmente, logrando que una habitación pequeña parezca más despejada y ancha."
+    },
+    {
+      "question": "¿Cuántas horas debo esperar entre mano y mano en colores oscuros?",
+      "answer": "Aunque la pintura esté seca al tacto en 30–45 minutos, espera siempre el tiempo de repintado completo indicado en el envase (normalmente 4 horas a 20 °C). Si das la segunda mano antes de tiempo, el rodillo levantará la primera capa húmeda y dejará calvas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-blancas-lavables-interior",
+    "mejores-pinturas-fachadas-exteriores-impermeables",
+    "mejores-pinturas-azulejos-bano-cocina",
+    "syntilor-renov-azulejos-opiniones-analisis"
+  ]
+}

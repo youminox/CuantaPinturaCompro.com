@@ -1,0 +1,184 @@
+{
+  "id": 192,
+  "slug": "por-que-se-emboza-papel-lija-pintura-acrilica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lijadoras-decapadores-y-preparacion",
+  "title": "Por Qué Se Emboza la Lija con Pintura Acrílica y Solución",
+  "metaDescription": "Efecto del calor por fricción sobre resinas termoplásticas, lijado a baja velocidad, bloques limpiadores de caucho y malla abierta.",
+  "primaryKeyword": "por que se tapa la lija con pintura solucion",
+  "secondaryKeywords": [
+    "por que se tapa la lija con pintura solucion paso a paso",
+    "por que se tapa la lija con pintura solucion guia practica",
+    "consejos lijadoras decapadores y preparacion"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para responder por que se tapa la lija con pintura solucion con datos reales de obra y enlace contextual a producto Amazon.",
+  "amazonBrandsModels": [],
+  "paintSpecBadge": {
+    "surfaceType": "Pinturas plásticas, látex, acrílicas al agua y esmaltes recientes",
+    "coveragePerLiter": "No aplica (preparación mecánica de soporte)",
+    "coatsRecommended": "Lijado en seco a baja velocidad o en húmedo con grano P120–P240",
+    "dryingTime": "Esperar 24–48 horas tras pintar antes de lijar capas nuevas",
+    "keyAlert": "Superar las 6.000 RPM o presionar la lijadora funde la resina acrílica en segundos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1433,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El papel de lija se emboza con pintura acrílica porque las resinas látex son termoplásticas: la fricción de lijar eleva la temperatura por encima de su punto de reblandecimiento (entre 45 °C y 65 °C), derritiendo el polvo de pintura hasta formar grumos gomosos pegados al grano. La solución combina bajar la velocidad de la lijadora, usar abrasivos de malla abierta con aspiración y limpiar el disco con un taco de caucho natural.",
+  "sections": [
+    {
+      "id": "fisica-calor-resinas-termoplasticas",
+      "heading": "La causa real: fricción térmica sobre resinas termoplásticas",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del yeso mineral o de un barniz antiguo de poliuretano curado, que se rompen en polvo fino y seco al contacto con el abrasivo, la pintura plástica o acrílica está formada por polímeros termoplásticos flexibles. Su función en la pared es estirarse sin agrietarse, pero esa misma elasticidad se vuelve en contra cuando intentas desbastarla.",
+        "Al pasar una lijadora orbital a máxima velocidad o apretar con fuerza un taco manual, la fricción dispara la temperatura en la punta de los granos minerales por encima de los 50 °C. En ese instante, la viruta de pintura se ablanda, se vuelve pegajosa y se suelda alrededor de los cristales de óxido de aluminio formando pequeñas bolitas duras (conocidas en obra como 'ojos de pez' o empastamiento). Una vez formados esos grumos, dejan de cortar y empiezan a rayar la pared con surcos profundos."
+      ]
+    },
+    {
+      "id": "errores-comunes-tapan-abrasivo",
+      "heading": "Cuatro errores de obra que disparan el embozamiento",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un disco de lija nuevo queda inutilizable en apenas un metro cuadrado de pared o puerta, casi siempre se debe a una combinación de prisa y elección incorrecta del soporte abrasivo."
+      ],
+      "bullets": [
+        "Lijar pintura recién aplicada antes de tiempo: aunque una pintura al agua se note seca al tacto en 2 horas, conserva agua retenida y disolventes coalescentes durante 24 a 72 horas, lo que mantiene la película blanda.",
+        "Trabajar al 100 % de velocidad en la lijadora rotorbital o jirafa: las revoluciones máximas generan calor instantáneo sin aumentar la capacidad de corte.",
+        "Usar lijas de papel cerrado sin recubrimiento antiestático ni estearato: el polvo acrílico se queda atrapado entre granos muy juntos porque no tiene vía de escape.",
+        "Presionar la máquina contra la pared: el peso propio de la lijadora basta; apretar frena el giro excéntrico y concentra toda la energía en fricción térmica."
+      ]
+    },
+    {
+      "id": "tabla-soluciones-abrasivos",
+      "heading": "Qué abrasivo elegir según el tipo de pintura y soporte",
+      "level": 2,
+      "paragraphs": [
+        "Cambiar el tipo de lija reduce el gasto en consumibles hasta en un 70 %. En lugar de papel estándar de ferretería con grano muy cerrado, existen estructuras abiertas diseñadas específicamente para evacuar virutas blandas."
+      ],
+      "table": {
+        "caption": "Eficacia de distintos abrasivos y métodos frente al embozamiento de pintura acrílica",
+        "headers": [
+          "Tipo de abrasivo / método",
+          "Resistencia al embozamiento",
+          "Grano recomendado",
+          "Uso ideal en obra"
+        ],
+        "rows": [
+          [
+            "Malla abrasiva abierta (ej. Mirka Abranet)",
+            "Muy alta (miles de microagujeros de extracción)",
+            "P120 – P240",
+            "Lijado con aspirador en paredes, pladur/drywall y puertas lacadas"
+          ],
+          [
+            "Papel al estearato de zinc (grano abierto)",
+            "Alta (lubricante seco antiadherente)",
+            "P150 – P320",
+            "Lijado manual entre manos de imprimación y esmalte acrílico"
+          ],
+          [
+            "Lija al agua de carburo de silicio (en húmedo)",
+            "Máxima (el agua refrigera y arrastra la viruta)",
+            "P240 – P400",
+            "Puertas, muebles y rodapiés sin aspiración; nunca en yeso vivo"
+          ],
+          [
+            "Papel corriente de óxido de aluminio cerrado",
+            "Muy baja (se tapa en menos de 2 minutos)",
+            "No recomendado para acrílica",
+            "Solo para madera cruda o masilla mineral bien curada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "soluciones-inmediatas-en-obra",
+      "heading": "Cinco soluciones prácticas para lijar pintura acrílica sin atascos",
+      "level": 2,
+      "paragraphs": [
+        "Si estás a mitad de una habitación o renovando unas puertas de paso y los discos se te siguen tapando, aplica estas cinco medidas en orden para recuperar el ritmo de trabajo."
+      ],
+      "bullets": [
+        "1. Baja el regulador de la lijadora al nivel 2 o 3 (entre 3.500 y 5.000 RPM): el grano muerde mejor la película fría y la vida útil del disco se triplica.",
+        "2. Conecta siempre un aspirador de taller: el caudal de aire continuo no solo retira la viruta antes de que se aglutine, sino que refrigera el plato de la máquina.",
+        "3. Pasa un bloque limpiador de caucho natural (crepé): apoyar durante 3 segundos una barra de caucho contra el disco en marcha arranca los grumos de resina adheridos y devuelve el mordiente a una lija que parecía muerta.",
+        "4. Usa discos de malla abierta: al tener una rejilla continua en lugar de 8 agujeros fijos, cualquier punto del plato aspira el polvo en el mismo instante en que se desprende.",
+        "5. Para capas gruesas o viejas, decapa primero: si hay cuatro capas de látex elástico acumuladas, usa una espátula térmica o decapante en gel antes de lijar."
+      ],
+      "callout": {
+        "label": "Truco rápido con bloques de caucho",
+        "text": "Una barra limpiadora de caucho natural cuesta unos pocos euros y dura años. Si no tienes una a mano en la obra, la suela limpia de una zapatilla vieja de goma crepé o un taco de goma blanda hacen un efecto similar sobre el disco en movimiento, limpiando el 80 % de la pintura embozada sin dañar el grano mineral."
+      }
+    },
+    {
+      "id": "lijado-en-humedo-cuando-usarlo",
+      "heading": "Cuándo conviene pasar al lijado en húmedo",
+      "level": 2,
+      "paragraphs": [
+        "En carpintería interior (puertas, marcos, muebles de cocina y zócalos pintados con esmalte acrílico), el lijado manual en húmedo con lija de carburo de silicio P320 o P400 elimina por completo el problema del calor. Al mojar la superficie con un pulverizador que lleve unas gotas de jabón neutro, el agua disipa la fricción al instante y mantiene en suspensión las partículas de resina.",
+        "Eso sí, nunca utilices agua sobre paredes de yeso, escayola o pladur/drywall con el cartón expuesto, ni con lijadoras eléctricas convencionales no estancas. En esos casos, el binomio de malla abrasiva abierta y aspiración seca sigue siendo el único método limpio y seguro."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Mirka Abranet Discos de Lija en Malla",
+      "badge": "Estándar profesional anti-embozo",
+      "bestFor": "Lijar pintura plástica, acrílica y masillas sin que se tape el grano",
+      "surfaceType": "Pinturas acrílicas, látex, masillas de renovación y madera lacada",
+      "coverage": "Dura entre 4 y 6 veces más que un disco de papel tradicional",
+      "finishOrPower": "Malla de poliamida con óxido de aluminio (diámetros 125 mm y 150 mm)",
+      "priceRange": "18 € – 32 € (caja de 10 a 25 unidades según diámetro)",
+      "keySpecs": [
+        "Estructura de malla abierta con miles de orificios de aspiración continua",
+        "Elimina la acumulación de grumos termoplásticos gracias a la refrigeración por aire",
+        "Fijación tipo velcro compatible con la mayoría de lijadoras orbitales y jirafas"
+      ],
+      "pros": [
+        "Evacua la viruta de pintura acrílica al instante cuando se conecta a un aspirador",
+        "No requiere alinear agujeros al colocar el disco en el plato",
+        "Deja un rayado uniforme sin surcos circulares producidos por bolitas de pintura"
+      ],
+      "cons": [
+        "Precio por unidad superior al del papel abrasivo convencional",
+        "Conviene usar un protector de plato (pad saver) para no desgastar los ganchos del velcro"
+      ],
+      "analysis": "Mirka Abranet cambió la forma de lijar pinturas al agua y masillas blandas en obra profesional. Al sustituir el respaldo de papel impermeable por una tela de malla tejida, el polvo no tiene superficie donde apelmazarse y el propio flujo del aspirador enfría el disco mientras trabaja. Aunque cada disco cuesta más que un pliego barato de ferretería, rinde lo mismo que cinco discos de papel cerrado y evita los arañazos profundos que obligan a emplastecer de nuevo.",
+      "queryES": "Mirka Abranet discos lija malla 150mm",
+      "queryUS": "Mirka Abranet mesh sanding discs"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se me hacen bolitas duras en la lija al pasarla por una pared pintada?",
+      "answer": "Esas bolitas se forman porque la fricción calienta la pintura acrílica o plástica por encima de unos 50 °C, ablandando su resina termoplástica hasta que se funde y se pega alrededor del grano de la lija. Reducir la velocidad de la máquina y no apretar el plato contra la pared corta el problema de raíz."
+    },
+    {
+      "question": "¿Se puede limpiar una lija embozada con pintura para seguir usándola?",
+      "answer": "Sí, siempre que los grumos no hayan arrancado el grano mineral. La forma más rápida es pasar un bloque limpiador de caucho natural (crepé) sobre el disco girando a baja velocidad durante unos segundos. En lijas al agua resistentes, también puedes cepillarlas en agua tibia con un cepillo de cerdas duras de nylon."
+    },
+    {
+      "question": "¿Cuánto tiempo debo esperar para lijar una pintura acrílica recién aplicada?",
+      "answer": "Para un matizado suave entre manos con lija manual P240–P320 al estearato, espera al menos 4 a 6 horas en condiciones normales de ventilación. Si necesitas un lijado más intenso con máquina orbital para corregir un descuelgue o una marca de rodillo, deja curar la película entre 24 y 48 horas."
+    },
+    {
+      "question": "¿Qué grano de lija se tapa menos con pintura plástica vieja?",
+      "answer": "Aunque parezca contradictorio, un grano demasiado basto (P40 o P60) arranca trozos grandes de resina blanda que se embozan muy rápido. Para pintura acrílica ya existente suele funcionar mejor empezar con P120 o P150 de malla abierta o grano al estearato a velocidad media-baja."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lijadoras-pared-techo-jirafa",
+    "mejores-masillas-alisar-paredes-quitar-gotele",
+    "espatulas-emplastecedoras-anchas-acero-inoxidable",
+    "esponjas-tacos-abrasivos-flexibles-molduras-puertas"
+  ]
+}

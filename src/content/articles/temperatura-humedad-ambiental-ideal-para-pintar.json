@@ -1,0 +1,193 @@
+{
+  "id": 260,
+  "slug": "temperatura-humedad-ambiental-ideal-para-pintar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-escaleras-y-calculo",
+  "title": "Temperatura y Humedad Ambiental Ideales para Pintar",
+  "metaDescription": "Por qué pintar por debajo de 8 °C, por encima de 32 °C o con > 80% de humedad relativa arruina el curado de pinturas al agua y fachadas.",
+  "primaryKeyword": "temperatura ideal y humedad para pintar paredes",
+  "secondaryKeywords": [
+    "temperatura ideal y humedad para pintar paredes paso a paso",
+    "temperatura ideal y humedad para pintar paredes guia practica",
+    "consejos medidores escaleras y calculo"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1539,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Paredes interiores (yeso, pladur/drywall) y fachadas exteriores",
+    "coveragePerLiter": "8–12 m²/L (30–45 m² por galón de 3,785 L) según dilución",
+    "coatsRecommended": "2 manos respetando ventana de repintado según clima",
+    "dryingTime": "1–2 h al tacto a 20 °C / 50 % HR (se duplica bajo 12 °C)",
+    "keyAlert": "Nunca pintes si la temperatura del soporte está a menos de 3 °C del punto de rocío"
+  },
+  "directAnswer": "La temperatura ideal para pintar paredes interiores y fachadas se sitúa entre 15 °C y 25 °C, con una humedad relativa (HR) del 40 % al 65 %. Por debajo de 8 °C la coalescencia de las resinas acrílicas se detiene y la película queda quebradiza; por encima de 32 °C el agua evapora antes de nivelar, dejando marcas de rodillo y empalmes visibles.",
+  "sections": [
+    {
+      "id": "fisica-del-secado-y-coalescencia",
+      "heading": "Física del secado: qué ocurre dentro de la pintura cuando cambia el clima",
+      "level": 2,
+      "paragraphs": [
+        "Una pintura plástica o acrílica al agua no seca únicamente por evaporación; cura mediante un proceso llamado coalescencia. A medida que el agua y los codisolventes abandonan el filme húmedo, las partículas esféricas de polímero (acrílico, vinílico o estireno-acrílico) se acercan hasta deformarse y fundirse en una red continua y lavable.",
+        "Cada resina posee una Temperatura Mínima de Formación de Film (MFFT). En la mayoría de pinturas decorativas, esa barrera ronda los 5 °C a 8 °C. Si aplicas el bote o cubeta con el termómetro por debajo de ese umbral, el agua se marcha lentamente, pero las esferas de resina quedan rígidas como canicas sin soldarse. El resultado es un revestimiento tizoso que se desprende al pasar un paño húmedo semanas después.",
+        "En el extremo opuesto, superar los 30 °C o trabajar bajo sol directo en fachada acelera la evaporación superficial antes de que el rodillo termine de nivelar. Se forma una piel seca encima mientras la capa inferior sigue húmeda, atrapando burbujas, reduciendo el tiempo abierto (open time) y provocando cortes de brillo o 'efecto marco' entre el recorte con brocha y el paño."
+      ],
+      "callout": {
+        "label": "Regla del punto de rocío en obra",
+        "text": "Mide siempre la temperatura de la pared, no solo la del aire. En muros exteriores orientados al norte o sótanos sin calefacción, el soporte puede estar 4 °C más frío que el ambiente. Exige un margen mínimo de 3 °C por encima del punto de rocío para evitar condensación microscópica bajo la pintura."
+      }
+    },
+    {
+      "id": "rangos-por-tipo-de-recubrimiento",
+      "heading": "Rangos óptimos de temperatura y humedad según el tipo de pintura",
+      "level": 2,
+      "paragraphs": [
+        "No todos los recubrimientos reaccionan igual ante el frío o la humedad ambiental. Los esmaltes sintéticos alcídicos secan por oxidación con el oxígeno del aire y toleran algo mejor la humedad moderada, mientras que las pinturas minerales al silicato necesitan humedad controlada pero sufren si llueve durante las primeras 24 horas de carbonatación.",
+        "La siguiente tabla resume los límites operativos reales que aplicamos en obra para evitar patologías de adherencia, ampollas y veladuras blancas (blushing):"
+      ],
+      "table": {
+        "caption": "Ventana climática recomendada por familia de pintura",
+        "headers": [
+          "Tipo de pintura",
+          "Temperatura ideal",
+          "Mínimo absoluto",
+          "Humedad relativa óptima",
+          "Riesgo si se incumple"
+        ],
+        "rows": [
+          [
+            "Plástica / acrílica interior mate",
+            "15 °C – 25 °C",
+            "8 °C",
+            "40 % – 65 % HR",
+            "Falta de coalescencia, cuarteo y baja lavabilidad"
+          ],
+          [
+            "Esmalte acrílico al agua",
+            "18 °C – 24 °C",
+            "10 °C",
+            "45 % – 60 % HR",
+            "Marcas de brocha por secado rápido o descuelgues en frío"
+          ],
+          [
+            "Revestimiento elástico de fachada",
+            "12 °C – 28 °C",
+            "7 °C",
+            "35 % – 75 % HR",
+            "Lavado por lluvia, eflorescencias y pérdida de elasticidad"
+          ],
+          [
+            "Esmalte sintético al disolvente",
+            "12 °C – 26 °C",
+            "5 °C",
+            "30 % – 75 % HR",
+            "Arrugamiento superficial y pegajosidad prolongada"
+          ],
+          [
+            "Epoxi bicomponente de suelos",
+            "15 °C – 25 °C",
+            "10 °C",
+            "< 70 % HR",
+            "Veladura blanca (amine blush) y fallo de curado químico"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-medir-soporte-y-ambiente-paso-a-paso",
+      "heading": "Protocolo en 4 pasos para verificar las condiciones antes de abrir el bote",
+      "level": 2,
+      "paragraphs": [
+        "Confiar en la sensación térmica personal es uno de los fallos más costosos al pintar una vivienda o un exterior. Una habitación ventilada puede parecer templada y, sin embargo, superar el 80 % de humedad relativa tras una semana de lluvias o presentar condensación en puentes térmicos.",
+        "Antes de encintar el rodapié o zócalo con cinta de pintor y remover la cubeta de 15 litros o el galón de 3,785 L, ejecuta este chequeo rápido:"
+      ],
+      "bullets": [
+        "1. Registra temperatura ambiente y HR con un termohigrómetro digital calibrado colocado en el centro de la estancia, lejos de radiadores o corrientes.",
+        "2. Comprueba la temperatura superficial del muro (especialmente en pladur/drywall sobre tabique exterior o en hormigón) con un termómetro infrarrojo sin contacto.",
+        "3. Calcula el punto de rocío: si el aire está a 16 °C con 80 % de HR, el punto de rocío es 12,5 °C. Cualquier pared por debajo de 15,5 °C corre peligro de condensación.",
+        "4. Revisa la previsión de las siguientes 12 horas en exteriores: la temperatura no debe caer por debajo de 8 °C durante la primera noche tras aplicar la última mano."
+      ]
+    },
+    {
+      "id": "ajustes-en-obra-cuando-el-clima-no-acompania",
+      "heading": "Cómo ajustar la pintura y la ventilación si hace demasiado calor o humedad",
+      "level": 2,
+      "paragraphs": [
+        "Cuando no es posible esperar a un día perfecto de primavera, existen maniobras técnicas válidas que salvan el acabado sin comprometer la resistencia de la resina. Si la humedad supera el 70 % en interiores, enciende un deshumidificador portátil o combina calefacción suave con ventilación cruzada moderada; nunca apuntes un calefactor de aire caliente directo contra la pared recién pintada, porque sellarás la superficie dejando humedad atrapada en el yeso.",
+        "Si pintas en verano a 29–31 °C, añade entre un 5 % y un 10 % de agua limpia (o retardante acrílico específico en esmaltes al agua, nunca más del porcentaje indicado por el fabricante) para recuperar unos segundos de tiempo abierto. Trabaja por paños estrechos manteniendo siempre el borde húmedo y evita abrir ventanas por donde entre aire seco a ráfagas mientras pasas el rodillo."
+      ]
+    },
+    {
+      "id": "errores-tipicos-por-pintar-fuera-de-rango",
+      "heading": "Cuatro patologías clásicas por ignorar el termohigrómetro",
+      "level": 2,
+      "paragraphs": [
+        "Identificar el origen climático de un defecto evita repetir el mismo error en la segunda mano. Estas son las señales inequívocas de que la temperatura o la humedad jugaron en contra:"
+      ],
+      "bullets": [
+        "Babado de caracol (surfactant leaching): rayas brillantes y pegajosas que aparecen en techos de baño o fachadas húmedas cuando el agua tarda demasiado en evaporarse y arrastra tensioactivos a la superficie.",
+        "Cuarteado en telaraña (mud cracking): grietas finas tras aplicar manos demasiado gruesas con frío húmedo; la capa externa contrae antes que el núcleo.",
+        "Embolsado y ampollas: pintura aplicada sobre pared recalentada por el sol o con humedad residual atrapada en el mortero.",
+        "Caleo prematuro: pintura mate que suelta polvo blanco al rozarla porque curó por debajo de su MFFT."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "ThermoPro TP50 Termohigrómetro Digital Interior",
+      "badge": "Control climático esencial",
+      "bestFor": "Medir temperatura y humedad relativa al instante antes de pintar interiores o garajes",
+      "keySpecs": [
+        "Rango de temperatura: -50 °C a 70 °C (precisión ±1 °C)",
+        "Rango de humedad: 10 % a 99 % HR (precisión ±2–3 %)",
+        "Registro de máximas y mínimas de las últimas 24 h",
+        "Imán trasero y soporte de mesa para lectura continua"
+      ],
+      "pros": [
+        "Lectura rápida cada 10 segundos para detectar picos de humedad al ventilar",
+        "Icono indicador de confort que alerta de ambientes demasiado húmedos (> 65 % HR)",
+        "Precio muy económico frente al coste de estropear una cubeta de pintura"
+      ],
+      "cons": [
+        "No mide temperatura superficial directa de la pared ni calcula punto de rocío automático",
+        "Requiere pila AAA incluida que conviene revisar antes de obra"
+      ],
+      "analysis": "Un termohigrómetro fiable como el ThermoPro TP50 cuesta menos que una brocha profesional y te evita el error más frecuente en obra: fiarte de la intuición. Colocarlo en la habitación 30 minutos antes de abrir el bote te permite confirmar si la humedad relativa ha bajado del 65 % tras ventilar o si conviene encender un deshumidificador antes de dar la imprimación o la segunda mano. El registro de mínimas nocturnas resulta igual de útil en reformas sin calefacción: si durante la madrugada el cuarto cae por debajo de 8 °C, sabrás que debes retrasar el pintado o cerrar la estancia para proteger la coalescencia de la pintura.",
+      "queryES": "ThermoPro TP50 termohigrometro digital",
+      "queryUS": "ThermoPro TP50 digital hygrometer thermometer"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede pintar en invierno si pongo la calefacción dentro de casa?",
+      "answer": "Sí, siempre que mantengas la estancia entre 15 °C y 22 °C de forma estable durante el pintado y las 12 horas posteriores. Evita apagar la calefacción de golpe por la noche si la temperatura exterior baja mucho, ya que el descenso brusco puede generar condensación sobre la película fresca y frenar el curado."
+    },
+    {
+      "question": "¿Qué pasa si pinto con un 80 % de humedad relativa?",
+      "answer": "Con un 80 % de humedad relativa el agua de la pintura apenas encuentra capacidad de evaporación en el aire. El tiempo de secado se triplica, aumentan los descuelgues en vertical, pueden aparecer manchas brillantes de tensioactivos (babado) y crece el riesgo de que la película quede blanda o atrape esporas de moho."
+    },
+    {
+      "question": "¿Cuánto tiempo debo esperar para pintar una fachada después de llover?",
+      "answer": "Depende de la absorción del mortero y de la insolación, pero como regla general espera entre 48 y 72 horas sin lluvia y comprueba que la pared esté seca al tacto y sin manchas oscuras. Pintar sobre un revoco saturado de agua provoca ampollas y descascarillado en cuanto salga el sol."
+    },
+    {
+      "question": "¿Es mejor abrir todas las ventanas o dejarlas entornadas al pintar?",
+      "answer": "Conviene mantener una ventilación suave y constante, nunca corrientes fuertes directas sobre la pared recién pintada. El viento seco acelera el secado superficial demasiado rápido y deja marcas de rodillo, mientras que cerrar herméticamente la habitación dispara la humedad ambiental por el agua que evapora la propia pintura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-metros-cuadrados-pintura",
+    "mejores-medidores-laser-bosch-calcular-pintura",
+    "mejores-escaleras-andamios-hailo-pintar",
+    "mezcladores-electricos-varillas-batidoras-pintura"
+  ]
+}

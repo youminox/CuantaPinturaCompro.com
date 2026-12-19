@@ -1,0 +1,177 @@
+{
+  "id": 282,
+  "slug": "como-lacar-muebles-puertas-pistola-hvlp-acabado-espejo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pistolas-de-pintar-y-equipos-airless",
+  "title": "Cómo Lacar Puertas y Muebles con Pistola HVLP en Casa",
+  "metaDescription": "Caballetes horizontales vs secado vertical, dilución exacta del esmalte al agua, lijado P320 entre manos y control de polvo ambiental.",
+  "primaryKeyword": "como lacar puertas con pistola hvlp",
+  "secondaryKeywords": [
+    "como lacar puertas con pistola hvlp paso a paso",
+    "como lacar puertas con pistola hvlp guia practica",
+    "consejos pistolas de pintar y equipos airless"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1679,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Puertas de madera maciza, DM/MDF, chapa natural o melamina previamente imprimada",
+    "coveragePerLiter": "10–12 m²/L por mano (considerar 15 % de merma por pulverización)",
+    "coatsRecommended": "1–2 manos imprimación selladora + 2–3 manos finas de laca poliuretano al agua",
+    "dryingTime": "2–3 h entre manos; 7–10 días curado total antes de golpes",
+    "keyAlert": "No superes 110–130 micras húmedas por pasada o aparecerán descuelgues y piel de naranja"
+  },
+  "directAnswer": "Para lacar puertas con pistola HVLP en casa con acabado liso sin piel de naranja, desmonta las hojas y trabájalas en horizontal sobre caballetes o en vertical con soportes giratorios de bisagra. Lija el soporte con P180-P220, aplica imprimación todoterreno al agua y lija con P320 antes de cada mano. Diluye la laca poliuretano al agua un 10-15 % (22-25 s en copa DIN 4) y pulveriza a 18 cm con boquilla de 1,8 mm.",
+  "sections": [
+    {
+      "id": "preparacion-del-espacio-y-control-de-polvo",
+      "heading": "Cabina casera y control de polvo ambiental antes de encender la turbina",
+      "paragraphs": [
+        "El mayor enemigo de un lacado en casa no es la pistola, sino las motas de polvo en suspensión que se pegan sobre la película húmeda mientras nivelan los tensoactivos. Antes de abrir el bote de laca, barre y aspira la habitación, nunca barras en seco justo antes de pintar. Crea una zona cerrada con plástico fino de pintor en paredes y suelo, y pulveriza una ligera neblina de agua limpia en el ambiente (o coloca un cubo de agua cerca) 20 minutos antes para precipitar el polvo flotante.",
+        "La temperatura ideal de trabajo oscila entre 18 °C y 24 °C con una humedad relativa del 45 % al 65 %. Por debajo de 14 °C la laca al agua tarda demasiado en evaporar y tiende a descolgarse en molduras; por encima de 28 °C o con corrientes de aire directo, la pintura seca en el aire antes de tocar la puerta y genera un tacto áspero conocido como pulverizado seco."
+      ],
+      "callout": {
+        "label": "Regla de oro del taller",
+        "text": "Pasa siempre un paño atrapapolvo (tack cloth) justo antes de apretar el gatillo, pero sin presionar en exceso para no transferir cera de la gasa. Coloca una luz rasante LED a 45 grados frente a la puerta: te permitirá ver si la capa queda húmeda y brillante de manera uniforme."
+      }
+    },
+    {
+      "id": "caballetes-horizontales-vs-secado-vertical",
+      "heading": "Caballetes horizontales frente a soportes verticales: qué método elegir",
+      "paragraphs": [
+        "Lacar una puerta tumbada sobre dos caballetes acolchados permite cargar la laca con mayor seguridad porque la gravedad juega a favor del nivelado y elimina el riesgo de descuelgues en los paños centrales. Sin embargo, tiene un inconveniente serio: solo puedes pintar una cara cada vez y debes esperar al menos 12–18 horas a que la película endurezca lo suficiente para darle la vuelta sin que el peso de la puerta marque la cara recién lacada sobre los caballetes.",
+        "En cambio, si atornillas dos listones de madera o escuadras metálicas en los cantos superior e inferior de la puerta (en los agujeros ocultos que luego no se ven, o usando tornillos largos en el canto inferior y superior), puedes suspenderla en vertical o apoyarla sobre puntas de caballete y rotarla. Así pintas ambas caras y los cuatro cantos en una sola sesión, ahorrando la mitad del tiempo y reduciendo la exposición al polvo en el aire porque la superficie vertical acumula un 70 % menos de partículas que una horizontal."
+      ]
+    },
+    {
+      "id": "dilucion-exacta-y-ajuste-de-boquilla-hvlp",
+      "heading": "Dilución exacta de la laca al agua y parámetros de la pistola HVLP",
+      "paragraphs": [
+        "La mayoría de esmaltes-laca de poliuretano al agua vienen formulados para brocha o rodillo (viscosidad alta de 40–60 segundos DIN 4). Si los metes sin diluir en una pistola HVLP doméstica, el equipo escupirá gotas gruesas y dejará piel de naranja imposible de nivelar. La siguiente tabla recoge los ajustes comprobados para turbinas HVLP eléctricas:"
+      ],
+      "table": {
+        "caption": "Parámetros técnicos de pulverización HVLP para esmalte-laca al agua",
+        "headers": [
+          "Parámetro",
+          "Imprimación selladora / todoterreno",
+          "Laca poliuretano al agua (acabado)"
+        ],
+        "rows": [
+          [
+            "Boquilla recomendada",
+            "2,0–2,2 mm",
+            "1,5–1,8 mm (boquilla fina)"
+          ],
+          [
+            "Dilución con agua destilada",
+            "5–10 % en volumen",
+            "10–15 % en volumen (medir con probeta)"
+          ],
+          [
+            "Viscosidad en copa DIN 4",
+            "26–30 segundos",
+            "21–24 segundos"
+          ],
+          [
+            "Distancia boquilla-puerta",
+            "20–22 cm perpendicular",
+            "16–20 cm perpendicular constante"
+          ],
+          [
+            "Solape entre pasadas",
+            "50 % sobre la pasada anterior",
+            "50 % en pasadas horizontales y cruzadas"
+          ],
+          [
+            "Lijado posterior",
+            "Esponja o disco P240–P280",
+            "P320–P400 entre manos (suave, sin comer cantos)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "secuencia-de-lijado-p320-y-manos-de-acabado",
+      "heading": "Lijado P320 entre manos y técnica para lograr acabado espejo",
+      "paragraphs": [
+        "El secreto de un lacado profesional no está en dar una mano gruesa, sino en construir dos o tres capas finas perfectamente niveladas. Tras la imprimación selladora (imprescindible si la puerta es de madera barnizada, melamina o DM con cantos porosos), deja secar 12 horas y lija toda la superficie con abrasivo P280–P320 hasta dejarla mate y suave al tacto de la palma de la mano. En los cantos y molduras ten cuidado de no atravesar la imprimación hasta el soporte.",
+        "Aplica la primera mano de laca con abanico vertical avanzando en pasadas horizontales de izquierda a derecha, solapando el 50 % de cada franja y soltando el gatillo al salir de los bordes de la puerta para evitar acumulaciones. Si pintas puertas con cuarterones o molduras, empieza siempre pulverizando el interior de las molduras en ángulo de 45 grados y termina con los paños lisos exteriores. Deja secar 4–6 horas, asienta el grano levantado con una esponja superfina P320–P400 (sin presionar) y aplica la segunda mano final. Si buscas brillo o satinado perfecto, una tercera mano diluida al 15 % deja una tensión superficial impecable."
+      ],
+      "bullets": [
+        "Filtra siempre la laca con un colador cónico de 190 micras antes de llenar el vaso de la pistola; un solo grumo atasca la aguja.",
+        "Usa agua destilada o desmineralizada para diluir: la cal del agua del grifo puede provocar veladuras en lacas oscuras o satinadas.",
+        "Limpia el cabezal con agua tibia inmediatamente después de cada mano o sumerge la boquilla en agua mientras seca la primera capa."
+      ]
+    },
+    {
+      "id": "errores-tipicos-y-como-corregirlos",
+      "heading": "Piel de naranja, descuelgues y veladuras: cómo corregir fallos sobre la marcha",
+      "paragraphs": [
+        "Si notas textura de piel de naranja al terminar una mano, no intentes pulverizar más laca encima en húmedo: solo añadirás espesor sin alisar el fondo. Deja secar 24 horas, lija en plano con taco semirrígido y lija P320 hasta eliminar los valles brillantes, aspira y da una mano nueva diluyendo un 2–3 % adicional de agua y acercando la boquilla a 16 cm.",
+        "Si aparece un descuelgue o cortina en un lateral, tampoco lo toques con el dedo ni con brocha mientras esté fresco. Espera a que cure por completo (24 horas), recorta la gota sobresaliente con una cuchilla de rascar plana o taco duro con lija P240 y afina con P320 antes de repintar esa cara."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Bosch PFS 5000 E Pistola de Pintar HVLP (1200 W)",
+      "badge": "La mejor turbina doméstica para lacar puertas",
+      "bestFor": "Lacar puertas de paso, frentes de armario y muebles de cocina con esmaltes-laca al agua",
+      "surfaceType": "Madera, DM, melamina, metal y paredes con sus 3 boquillas",
+      "coverage": "3 m²/minuto (depósito de 1000 ml con sistema ConstantFeed)",
+      "finishOrPower": "Turbina de 1200 W con boquilla específica negra para lacas y esmaltes",
+      "priceRange": "135–165 € / $150–$185 USD",
+      "keySpecs": [
+        "Potencia real de 1200 W capaz de atomizar lacas poliuretano al agua con dilución mínima (10 %)",
+        "Incluye 3 boquillas codificadas por color: esmaltes/lacas (negra), lasures (gris) y pared (blanca)",
+        "Manguera de aire de 4 metros que deja la turbina en el suelo y aligera el peso en la mano",
+        "Depósito ConstantFeed de 1 L que mantiene el flujo uniforme incluso inclinando la pistola"
+      ],
+      "pros": [
+        "Atomización muy fina con la boquilla negra que minimiza la piel de naranja en paños grandes",
+        "Al llevar la turbina separada por manguera de 4 m, no cansas la muñeca lacando 6 u 8 puertas",
+        "Control electrónico continuo del caudal de aire directamente desde la unidad"
+      ],
+      "cons": [
+        "La manguera de 4 m requiere espacio despejado alrededor de los caballetes para no rozar puertas frescas",
+        "Su limpieza completa tras usar laca densa lleva unos 10 minutos desmontando aguja y junta"
+      ],
+      "analysis": "Para lacar varias puertas o un frente de armario completo en casa, la potencia de atomización marca la diferencia entre un acabado granulado y una superficie lisa de taller. Mientras que las pistolas compactas de 400–500 W obligan a sobre-diluir la laca (perdiendo poder cubriente y aumentando el riesgo de descuelgues), los 1200 W de la Bosch PFS 5000 E rompen la gota de esmalte poliuretano al agua con apenas un 10 % de agua destilada. Su boquilla negra específica entrega un abanico estrecho y controlado perfecto para molduras y cantos, y al quedar la turbina en el suelo con manguera larga, el brazo trabaja ligero y mantiene la distancia constante de 18 cm sin fatiga.",
+      "queryES": "Bosch PFS 5000 E pistola pintar",
+      "queryUS": "Bosch PFS 5000 E HVLP paint sprayer"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánta laca necesito para lacar 6 puertas interiores por las dos caras?",
+      "answer": "Una puerta estándar de 203 × 72,5 cm suma unos 3,2 m² contando ambas caras, los cantos y el marco o tapajuntas. Seis puertas equivalen a unos 19–20 m² por mano. Contando la merma del 15 % propia de la pistola HVLP y dos manos de acabado, necesitarás unos 4 a 4,5 litros de laca (1 bote de 4 L más 1 bote pequeño de 750 ml, o poco más de 1 galón de 3,785 L), además de unos 2 litros de imprimación."
+    },
+    {
+      "question": "¿Es obligatorio dar imprimación si la puerta ya está barnizada o lacada de fábrica?",
+      "answer": "Sí, especialmente si la puerta tiene barniz brillante, poliuretano antiguo o recubrimiento de melamina/vinilo. La laca al agua no tiene mordiente químico sobre superficies cerradas; sin una mano de imprimación todoterreno al agua (tras matizar con lija P220), la laca nueva se levantará al menor golpe de uña o al retirar la cinta de pintor."
+    },
+    {
+      "question": "¿Cuánto tiempo hay que esperar antes de volver a colgar las puertas y poner los pomos?",
+      "answer": "Aunque la laca poliuretano al agua seca al tacto en 1–2 horas y permite manipular la puerta con cuidado a las 24 horas, el curado químico completo tarda entre 7 y 10 días. Espera al menos 48 horas para colgar las hojas y colocar manillas, y evita cerrar los burletes de goma o limpiar con productos químicos durante la primera semana."
+    },
+    {
+      "question": "¿Qué diferencia hay entre laca al agua y laca de poliuretano al disolvente?",
+      "answer": "La laca al disolvente de dos componentes (usada en cabinas industriales) ofrece algo más de dureza inicial, pero desprende vapores tóxicos de isocianatos incompatibles con una vivienda. Las lacas poliuretano-acrílicas al agua actuales logran una dureza muy alta, no amarillean con el tiempo en tonos blancos y permiten limpiar la pistola HVLP en casa solo con agua."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pistolas-de-pintar-electricas",
+    "mejores-maquinas-pintar-airless",
+    "bosch-pfs-5000-e-opiniones-analisis",
+    "wagner-control-pro-250-m-analisis"
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": 299,
+  "slug": "como-reparar-golpes-esquinas-muebles-mdf-masilla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "esmaltes-madera-metal-y-muebles",
+  "title": "Cómo Reparar Golpes y Esquinas en Muebles de MDF o Madera",
+  "metaDescription": "Cuándo usar masilla de poliéster de dos componentes frente a pasta de madera y cómo sellar los cantos porosos del MDF antes de lacar.",
+  "primaryKeyword": "como reparar esquinas rotas muebles mdf",
+  "secondaryKeywords": [
+    "como reparar esquinas rotas muebles mdf paso a paso",
+    "como reparar esquinas rotas muebles mdf guia practica",
+    "consejos esmaltes madera metal y muebles"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1423,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Tablero MDF (DM), aglomerado chapado y madera maciza antes de esmaltar o lacar",
+    "coveragePerLiter": "Imprimación selladora de cantos: 8–10 m²/L · Masilla 2K: relleno de hasta 10–15 mm sin merma",
+    "coatsRecommended": "1–2 cargas de masilla 2K + 1 mano de imprimación selladora + 2 manos de esmalte o laca",
+    "dryingTime": "Masilla 2K: lijable en 20–30 min · Pasta de madera al agua: 4–12 h",
+    "keyAlert": "El MDF hinchado o deshilachado absorbe la humedad de las masillas al agua como una esponja: consolida primero las fibras con cianoacrilato o selladora antes de reconstruir la esquina"
+  },
+  "directAnswer": "Para reparar una esquina rota o un golpe profundo en muebles de MDF que vas a pintar o lacar, usa masilla de poliéster de dos componentes (2K) porque no contiene agua, no hincha las fibras del DM, seca en 20 minutos y permite tallar aristas vivas al lijar. Reserva la pasta de madera al agua solo para rasguños planos que vayan barnizados.",
+  "sections": [
+    {
+      "id": "por-que-mdf-requiere-tecnica-propia",
+      "heading": "El problema oculto del MDF golpeado: fibras abiertas y efecto esponja",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la madera maciza, el MDF (tablero de fibra de densidad media o DM) está fabricado con fibras de madera prensadas con resinas sintéticas. Mientras la cara lisa está muy compactada, los cantos y las zonas donde un golpe ha saltado la melanina o la laca dejan al descubierto un núcleo blando y tremendamente poroso.",
+        "Si intentas reconstruir una esquina aplastada de MDF directamente con masilla al agua o aguaplast de pared, la humedad del producto penetra en las fibras sueltas y las hincha. Al secar, el canto queda abombado y quebradizo, y al primer roce con una silla la esquina postiza vuelve a saltar."
+      ],
+      "callout": {
+        "label": "Truco de ebanista para consolidar MDF deshilachado",
+        "text": "Antes de aplicar la masilla en una esquina rota de MDF, recorta con cúter afilado las fibras sueltas que sobresalgan por encima del plano del tablero y aplica unas gotas de cola blanca diluida muy poco, tapaporos nitro o adhesivo de cianoacrilato líquido sobre el cartón abierto. En dos minutos tendrás una base dura como el plástico donde la masilla morderá sin despegarse."
+      }
+    },
+    {
+      "id": "masilla-poliester-2k-vs-pasta-madera",
+      "heading": "Masilla de poliéster 2K frente a pasta de madera tradicional: cuándo elegir cada una",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el relleno equivocado es la causa número uno de que las esquinas reparadas se agrieten o se hundan semanas después de pintar el mueble. Esta comparativa aclara qué producto funciona en cada escenario:"
+      ],
+      "table": {
+        "caption": "Comparativa técnica entre masilla de poliéster 2K y pasta de madera al agua",
+        "headers": [
+          "Criterio",
+          "Masilla de poliéster 2K (con catalizador)",
+          "Pasta de madera al agua (monocomponente)",
+          "Mejor uso"
+        ],
+        "rows": [
+          [
+            "Contenido de agua",
+            "0 % (base resina + peróxido)",
+            "Alto (hincha el MDF si no se sella)",
+            "2K para MDF y cantos expuestos"
+          ],
+          [
+            "Merma al secar",
+            "Prácticamente nula",
+            "Media-alta en rellenos > 3 mm",
+            "2K para golpes profundos y aristas"
+          ],
+          [
+            "Tiempo hasta lijar",
+            "20 – 30 minutos a 20 °C",
+            "3 – 12 horas según espesor",
+            "2K para terminar el mueble en el día"
+          ],
+          [
+            "Resistencia mecánica en esquina",
+            "Muy alta (admite perfilado afilado)",
+            "Media (se desmorona con golpes)",
+            "2K para cantos de puertas, mesas y zócalos"
+          ],
+          [
+            "Acabado con barniz transparente",
+            "No (queda opaca gris/beige)",
+            "Sí (imita veta en tonos roble, pino, nogal)",
+            "Pasta de madera si vas a barnizar a poro visto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-reconstruir-esquina",
+      "heading": "Paso a paso para reconstruir una esquina rota con arista perfecta",
+      "level": 2,
+      "paragraphs": [
+        "Limpia el polvo del golpe y lija ligeramente el borde sano con grano 120 para crear mordiente. Si falta un buen bocado en la esquina, pega un trozo de cinta de carrocero/pintor dura o una tablilla plana envuelta en cinta de embalar haciendo tope en uno de los dos lados del canto: te servirá de encofrado para que la masilla no se escurra.",
+        "Mezcla sobre un cartón o espátula limpia una nuez de masilla de poliéster 2K con su catalizador (aproximadamente un 2–3 %, equivalente al tamaño de un guisante pequeño por cada cucharada de masilla) hasta lograr un color uniforme sin vetas. Tienes unos 4 a 6 minutos de tiempo abierto antes de que empiece a gelificar. Rellena la esquina presionando firme para sacar burbujas de aire y deja un ligero exceso de 1 mm sobre el nivel final."
+      ],
+      "bullets": [
+        "No añadas exceso de catalizador buscando que seque antes: la masilla se vuelve quebradiza y puede manchar el esmalte blanco posterior.",
+        "Trabaja en lugar ventilado y usa mascarilla A2 al mezclar y P2 al lijar el poliéster.",
+        "Si el hueco es muy grande, haz dos cargas finas de 15 minutos mejor que una bola gigante."
+      ]
+    },
+    {
+      "id": "lijado-con-taco-y-sellado-cantos",
+      "heading": "Cómo lijar sin redondear el canto y sellar el MDF antes de lacar",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al lijar una esquina reparada es sujetar la lija directamente con los dedos. La palma de la mano se adapta a la curva y acaba comiéndose la esquina, dejándola roma o con un hoyo alrededor del parche. Envuelve siempre el papel de lija (grano 120 primero para rebajar el exceso y grano 240–320 para afinar) en un taco rígido de corcho, goma dura o madera plana.",
+        "Desliza el taco plano apoyado sobre toda la cara del tablero y luego sobre el canto perpendicular hasta recuperar la arista viva, dando finalmente una micro-pasada suave de 45 grados para matar el filo cortante. Antes de aplicar la laca o chalk paint, da una mano generosa de imprimación selladora todo terreno o tapaporos en todos los cantos reparados y en las zonas de MDF desnudo; si no sellas el canto, absorberá el doble de esmalte y quedará mate y áspero frente al resto del mueble."
+      ]
+    },
+    {
+      "id": "cuando-usar-epoxi-dos-componentes",
+      "heading": "Alternativa para zonas de mucho trote: masilla epoxi moldeable",
+      "level": 2,
+      "paragraphs": [
+        "Si la esquina rota pertenece a una pata de silla que recibe patadas, a la esquina inferior de un mueble de baño cerca del suelo o a una bisagra arrancada donde hay que volver a atornillar, la masilla epoxi de dos componentes en barra (tipo plastilina que se amasa con los dedos) ofrece un plus de tenacidad frente al poliéster.",
+        "Se moldea con los dedos humedecidos para dar casi la forma definitiva sin necesidad de encofrado, cura en 15–30 minutos sin merma alguna y admite taladrado y roscado de tornillos sin rajarse. Tras lijarla con grano 180–240 y aplicar imprimación multiadherente, queda completamente invisible bajo cualquier esmalte acrílico o sintético."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Presto Masilla de Poliéster Universal 2 Componentes con Endurecedor (500 g)",
+      "badge": "Estándar 2K sin merma",
+      "bestFor": "Reconstruir esquinas rotas, cantos golpeados y hendiduras profundas en muebles de MDF, madera o metal antes de pintar",
+      "surfaceType": "MDF, aglomerado, madera maciza, metal, chapa y lacas antiguas bien lijadas",
+      "coverage": "Relleno de alto espesor sin contracción (500 g rinden para decenas de reparaciones de mobiliario)",
+      "finishOrPower": "Resina de poliéster tixotrópica bicomponente con catalizador peróxido incluido",
+      "priceRange": "12 € – 17 €",
+      "keySpecs": [
+        "Cero agua en su fórmula: no hincha las fibras del tablero MDF ni abre el canto",
+        "Secado ultrarrápido: se puede lijar y perfilar a los 20–30 minutos a temperatura ambiente",
+        "Excelente tixotropía para reconstruir aristas verticales sin que descuelgue",
+        "Admite cualquier imprimación selladora, esmalte al agua, laca de poliuretano o chalk paint encima"
+      ],
+      "pros": [
+        "Dureza muy superior a las pastas de madera al agua en esquinas expuestas a golpes",
+        "No merma ni se hunde tras el pintado, evitando que el parche se marque a contraluz",
+        "Se lija muy fino con taco rígido sin embozar rápido el papel de lija"
+      ],
+      "cons": [
+        "Olor intenso a estireno mientras cura: conviene aplicarla en estancia ventilada o con mascarilla",
+        "No sirve para barnices transparentes porque deja un parche beige/ocre opaco"
+      ],
+      "analysis": "Cuando vas a pintar o lacar un mueble de MDF con una esquina destrozada, la masilla de poliéster de dos componentes Presto juega en otra liga frente a las pastas de madera en tubo. Al curar por reacción química y no por evaporación de agua, mantiene intacta la geometría de la esquina, no abomba el tablero y te permite tallar un ángulo recto perfecto con taco de lija media hora después. Solo recuerda limpiar bien el polvo de lija y dar una mano de imprimación selladora antes del esmalte final para igualar la absorción.",
+      "queryES": "presto masilla poliester universal 2 componentes",
+      "queryUS": "bondo all purpose putty 2 part wood filler"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar masilla de pared (aguaplast) para arreglar una esquina de un mueble de MDF?",
+      "answer": "No es recomendable para esquinas ni cantos. Las masillas minerales de pared están pensadas para yeso y tienen poca resistencia a impactos: al primer golpe de aspiradora o silla se desconchan. Además, su base húmeda hincha las fibras del MDF desnudo si no se sella previamente."
+    },
+    {
+      "question": "¿Cómo evito que la esquina reparada absorba más pintura que el resto del mueble?",
+      "answer": "Aplica siempre una mano de imprimación selladora (todoterreno al agua o sintética) sobre el parche lijado y extiéndela un poco sobre la superficie sana. Una vez seca, pasa una lija muy fina de grano 320–400 para suavizar el tacto y ya podrás dar las dos manos de esmalte o laca con brillo uniforme."
+    },
+    {
+      "question": "¿Cuánto tiempo dura una mezcla de masilla 2K antes de endurecerse en la espátula?",
+      "answer": "A unos 20 °C tienes entre 4 y 6 minutos de margen para aplicarla. En verano o si añades más catalizador del 3 %, puede gelificar en 2 minutos. Prepara siempre porciones pequeñas del tamaño de una nuez en lugar de mezclar medio bote de golpe."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-chalk-paint-muebles",
+    "mejores-esmaltes-antioxido-hierro-metal",
+    "rust-oleum-chalked-vs-la-pajarita-chalk-paint",
+    "hammerite-vs-titanlux-oxirite-antioxido"
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": 132,
+  "slug": "cuanta-pintura-imprimacion-fachada-exterior-100-200-m2",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-escaleras-y-calculo",
+  "title": "Cuánta Pintura e Imprimación Lleva una Fachada Exterior",
+  "metaDescription": "Fórmula para muros revocados, ladrillo o monocapa rugoso, cálculo de fijador al 20% y reserva para salientes y cornisas.",
+  "primaryKeyword": "cuanta pintura necesito para fachada exterior",
+  "secondaryKeywords": [
+    "cuanta pintura necesito para fachada exterior paso a paso",
+    "cuanta pintura necesito para fachada exterior guia practica",
+    "consejos medidores escaleras y calculo"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para responder cuanta pintura necesito para fachada exterior con datos reales de obra y enlace contextual a producto Amazon.",
+  "paintSpecBadge": {
+    "surfaceType": "Mortero revocado, monocapa raspado, ladrillo visto y hormigón",
+    "coveragePerLiter": "4–8 m²/L en revestimiento; 8–12 m²/L en fijador diluido",
+    "coatsRecommended": "1 mano de imprimación fijadora + 2 manos de fachada",
+    "dryingTime": "4–6 h tras imprimación; 12 h entre manos de revestimiento",
+    "keyAlert": "El monocapa rugoso o gotelé exterior consume hasta un 40% más que un muro liso"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1437,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para una fachada exterior de 100 m² netos necesitas entre 10 y 15 litros de fijador preparado (o 2–3 litros de concentrado 1:4) y entre 28 y 50 litros de pintura de fachada para dos manos (7,5 a 13 galones de 3,785 L), según la rugosidad del muro. Para 200 m², duplica esas cantidades y añade un 10–15% de reserva para mochetas, aleros y cornisas.",
+  "sections": [
+    {
+      "id": "formula-calculo-fachada-100-200-m2",
+      "heading": "Fórmula exacta para calcular pintura de fachada en 100 y 200 m²",
+      "level": 2,
+      "paragraphs": [
+        "Calcular pintura de exterior usando los 10–12 m²/L de una pared interior es la causa número uno de quedarse a medias con el andamio alquilado. En fachadas reales intervienen tres variables que disparan el consumo: la porosidad del mortero, la profundidad del relieve y las pérdidas por recortes en jambas, vierteaguas y cornisas.",
+        "La fórmula fiable de obra es: Litros totales = [(Superficie neta × N.º de manos) ÷ Rendimiento real del soporte] × 1,12. Ese factor 1,12 añade un 12% de margen de seguridad para cubrir mochetas de ventanas, salientes de forjado y el inevitable desperdicio en bandeja o rodillo de pelo largo."
+      ],
+      "bullets": [
+        "Mide el ancho por el alto de cada paño de fachada con medidor láser y resta solo ventanas y puertas que superen 1,5 m².",
+        "Los huecos pequeños (ventanucos de baño o rejillas) no se descuentan porque el tiempo y la pintura extra de recortar sus recercados compensan su área.",
+        "Si vas a cambiar de un color oscuro o ladrillo a blanco puro, calcula 3 manos en lugar de 2 o aplica una primera mano de imprimación pigmentada."
+      ]
+    },
+    {
+      "id": "tabla-consumo-segun-tipo-muro",
+      "heading": "Tabla de consumo real para 100 m² y 200 m² según tipo de fachada",
+      "level": 2,
+      "paragraphs": [
+        "Un mismo revestimiento acrílico pétreo puede rendir 8 m²/L por mano sobre un revoco fratasado fino y bajar a 4 m²/L sobre un monocapa raspado o un bloque de hormigón visto. La siguiente tabla resume los litros reales necesarios para dar una mano de imprimación fijadora más dos manos de pintura de acabado."
+      ],
+      "table": {
+        "caption": "Litros totales estimados (incluye 10% de reserva para cornisas y recortes)",
+        "headers": [
+          "Tipo de soporte exterior",
+          "Rendimiento medio (1 mano)",
+          "Fijador diluido (100 m² / 200 m²)",
+          "Pintura 2 manos (100 m² / 200 m²)",
+          "Cubos de 15 L (100 / 200 m²)"
+        ],
+        "rows": [
+          [
+            "Revoco fino o pintura antigua sana",
+            "7–8 m²/L",
+            "10 L / 20 L",
+            "28–32 L / 56–64 L",
+            "2 cubos / 4 cubos"
+          ],
+          [
+            "Mortero monocapa raspado / gota",
+            "4,5–5,5 m²/L",
+            "13 L / 26 L",
+            "40–48 L / 80–96 L",
+            "3 cubos / 6 cubos"
+          ],
+          [
+            "Ladrillo cara vista poroso (sin pintar)",
+            "4–5 m²/L",
+            "15 L / 30 L",
+            "45–55 L / 90–110 L",
+            "3–4 cubos / 7 cubos"
+          ],
+          [
+            "Hormigón visto o bloque split",
+            "5–6 m²/L",
+            "12 L / 24 L",
+            "38–44 L / 76–88 L",
+            "3 cubos / 5–6 cubos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "calculo-imprimacion-fijador-al-20",
+      "heading": "Cómo calcular el fijador o imprimación acrílica al 20% sin malgastar",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir el bote de revestimiento, haz la prueba de la mano y del agua sobre la fachada: pasa la palma seca por el muro y pulveriza un poco de agua. Si te queda polvo blanco en la mano (caleo) o el agua se oscurece y se absorbe en menos de 15 segundos, aplicar pintura directa es tirar el dinero porque se pelará en dos inviernos.",
+        "La imprimación fijadora acrílica (o puente de adherencia penetrante) suele venderse en dos formatos: lista al uso (rinde unos 8–10 m²/L) o concentrada para diluir 1:4 en agua (un 20% de producto y 80% de agua, o según indique la ficha técnica del fabricante). Para 100 m² de muro absorbente necesitarás unos 12–15 litros de mezcla preparada (es decir, una garrafa de 4–5 litros de concentrado) y para 200 m², dos garrafas de 4–5 litros."
+      ],
+      "callout": {
+        "label": "Truco de obra para no pasarte con el fijador",
+        "text": "El fijador debe penetrar en el poro y consolidarlo, nunca formar una película brillante en superficie. Si al secar ves zonas plastificadas con brillo cristalino, significa que has aplicado demasiada carga o poca dilución; en esos puntos la pintura de acabado puede resbalar o descuelgar."
+      }
+    },
+    {
+      "id": "pintura-acrilica-siloxanica-elastica",
+      "heading": "Acrílica, siloxánica o elástica: cómo cambia el rendimiento por litro",
+      "level": 2,
+      "paragraphs": [
+        "No todas las pinturas de exterior cubren igual ni admiten la misma dilución. Un revestimiento liso acrílico estándar suele permitir hasta un 10–15% de agua en la primera mano para mojar bien el soporte y un 5% en la segunda, manteniendo un rendimiento medio de 6–7 m²/L por capa.",
+        "En cambio, si tu fachada tiene microfisuras activas y eliges una pintura elástica impermeable (antigoteras de fachada), el fabricante exige dejar un espesor seco alto para que la membrana puentee grietas. Eso reduce el rendimiento real a 3,5–4,5 m²/L por mano (casi 10 litros por cada 40 m² en una sola capa). Si usas pintura al siloxano o silicato en zonas muy húmedas, respeta su dilución específica con fijador siloxánico para no sellar la transpirabilidad del muro."
+      ]
+    },
+    {
+      "id": "errores-que-disparan-presupuesto",
+      "heading": "Errores de cálculo y aplicación que disparan el consumo en exteriores",
+      "level": 2,
+      "paragraphs": [
+        "El error más caro en fachadas es comprar los cubos justos sin contar los lotes de fabricación (tintadas). Si compras un color arena o terracota teñido en máquina y te faltan 10 litros al final, el siguiente bote puede tener un matiz ligeramente distinto que se notará en mitad del paño principal. Compra siempre todo el volumen estimado de una sola vez y mezcla los cubos entre sí en un bidón grande si vas a pintar un paño continuo.",
+        "También disparas el consumo hasta un 20% si pintas con el muro caliente a pleno sol (el agua se evapora al instante y el rodillo arrastra pintura espesa) o si eliges un rodillo de pelo corto de 10 mm sobre un revoco rugoso: acabarás apretando el rodillo contra la pared y dejando espesores irregulares que obligan a dar una tercera mano."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Bosch GLM 40 Medidor Láser Profesional (hasta 40 m)",
+      "badge": "Cálculo sin errores",
+      "bestFor": "Medir fachadas altas de 100 a 200 m² desde el suelo en segundos sin cinta métrica",
+      "keySpecs": [
+        "Alcance de medición de 0,15 a 40 metros con precisión ±1,5 mm",
+        "Cálculo automático de superficie (m²) y suma de paños",
+        "Protección IP54 contra polvo y salpicaduras de obra",
+        "Memoria de las últimas 10 mediciones para anotar ventanas"
+      ],
+      "pros": [
+        "Mides alturas de 6 a 8 metros desde la acera sin subir a escaleras",
+        "La función de suma de áreas calcula toda la fachada en 2 minutos",
+        "Pantalla retroiluminada legible en exteriores con sombra"
+      ],
+      "cons": [
+        "A pleno sol directo más allá de 15 m cuesta ver el punto rojo sin tarjeta receptora",
+        "Funciona con pilas AAA (no lleva batería recargable USB)"
+      ],
+      "analysis": "Calcular a ojo la superficie de una fachada de dos plantas suele acabar en errores de 25 o 30 m², lo que se traduce en comprar un cubo de 15 litros de más o quedarse corto con el andamio montado. El Bosch GLM 40 cabe en el bolsillo del pantalón de pintor y resuelve la medición de toda la casa en cinco minutos: apuntas al alero, multiplicas por el ancho del paño con su función integrada de m² y vas restando los huecos grandes de garaje o ventanales. Su carcasa IP54 aguanta el polvo de mortero y las gotas de lluvia ligera sin problema.",
+      "queryES": "Bosch GLM 40 medidor laser",
+      "queryUS": "Bosch GLM40 laser distance measure 130 ft"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos botes de 15 litros necesito para una fachada de 100 m²?",
+      "answer": "Para una fachada de 100 m² a dos manos necesitarás 2 cubos de 15 litros (30 L) si el muro es liso o ya estuvo pintado y está en buen estado. Si es mortero monocapa raspado, gotelé exterior o ladrillo poroso sin pintar, compra 3 cubos de 15 litros (45 L) más el fijador previo."
+    },
+    {
+      "question": "¿Es obligatorio dar imprimación o fijador en toda la fachada?",
+      "answer": "Es obligatorio en morteros nuevos, ladrillo visto, superficies caleando (que sueltan polvillo al frotar) y fachadas muy absorbentes. Solo puedes saltarte el fijador si la pintura anterior es mate acrílica, está perfectamente adherida sin ampollas y no suelta polvo ni tiza."
+    },
+    {
+      "question": "¿Cuánto rinde un galón (3,785 L) en pintura de fachada exterior?",
+      "answer": "En exteriores sobre revoco medio, un galón de 3,785 litros rinde entre 18 y 26 m² en una sola mano (unos 5 a 7 m²/L). Por tanto, para dar dos manos completas a 100 m² de fachada necesitarás entre 8 y 11 galones de pintura según la textura del muro."
+    },
+    {
+      "question": "¿Puedo diluir la primera mano de pintura con agua en vez de usar fijador?",
+      "answer": "Diluir la primera mano al 15–20% con agua ayuda a mojar un soporte ligeramente poroso que ya estaba pintado, pero no sustituye a un fijador acrílico cuando hay polvo, mortero disgregado o cambio de material. La resina del fijador tiene partícula mucho más fina para penetrar y consolidar el sustrato."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-metros-cuadrados-pintura",
+    "brennenstuhl-md-medidor-humedad-pared-analisis",
+    "mejores-plataformas-trabajo-plegables-andamios",
+    "mejores-escaleras-aluminio-bandeja-pintar-casa"
+  ]
+}

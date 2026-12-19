@@ -1,0 +1,167 @@
+{
+  "id": 182,
+  "slug": "por-que-salen-burbujas-ampollas-pintura-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pinturas-interior-y-exterior",
+  "title": "Por Qué Salen Burbujas y Ampollas al Pintar y Solución",
+  "metaDescription": "Las 5 causas reales de ampollamiento (polvo, calor extremo, temple previo, humedad o grasa) y cómo sanear solo la zona afectada.",
+  "primaryKeyword": "por que salen burbujas en la pintura pared",
+  "secondaryKeywords": [
+    "por que salen burbujas en la pintura pared paso a paso",
+    "por que salen burbujas en la pintura pared guia practica",
+    "consejos pinturas interior y exterior"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1421,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Paredes de yeso, pladur/drywall, escayola y fachadas pintadas",
+    "coveragePerLiter": "Imprimación fijadora/selladora: 10–14 m²/L (38–53 m²/galón de 3,785 L)",
+    "coatsRecommended": "1 mano de imprimación selladora tras raspar + 2 manos de acabado",
+    "dryingTime": "Esperar 4–6 h tras emplastecer/lijar y 2–4 h tras imprimar",
+    "keyAlert": "Nunca pintes encima de una ampolla esperando que se estire al secar: la tensión de la nueva capa arrancará un trozo aún más grande"
+  },
+  "directAnswer": "Las burbujas y ampollas al pintar aparecen cuando algo impide que la película húmeda se ancle al soporte o cuando un gas (aire o vapor de agua) empuja la pintura desde atrás antes de curar. Las cinco causas reales son polvo de lijado o caleo sin fijar, calor directo sobre la pared, temple antiguo reblandecido, humedad atrapada y grasa superficial. Se reparan raspando solo el área hueca, fijando con imprimación y nivelando con masilla.",
+  "sections": [
+    {
+      "id": "diferencia-burbuja-fresca-y-ampolla-tardia",
+      "heading": "Burbujas al pasar el rodillo vs. ampollas que brotan horas después",
+      "level": 2,
+      "paragraphs": [
+        "Antes de raspar la pared conviene distinguir en qué momento aparece el defecto, porque el origen físico es distinto. Las microburbujas que ves justo detrás del rodillo mientras pintas suelen ser aire atrapado mecánicamente: ocurren al rodar demasiado rápido con un rodillo de espuma o pelo muy largo, o al diluir en exceso una pintura satinada que genera espuma al batirla.",
+        "En cambio, las ampollas (bolsas abombadas del tamaño de una moneda o de la palma de la mano) surgen cuando la pintura empieza a tirar y contraerse al secar. Si debajo hay un punto sin adherencia —polvo, temple débil, grasa o humedad—, la película se despega del sustrato como una piel suelta."
+      ]
+    },
+    {
+      "id": "cinco-causas-reales-de-ampollamiento",
+      "heading": "Las 5 causas reales de que salgan burbujas y ampollas en la pared",
+      "level": 2,
+      "paragraphs": [
+        "En obra y reformas domésticas, más del 90 % de los casos de ampollamiento responden a uno de estos cinco fallos de preparación o ambiente:"
+      ],
+      "bullets": [
+        "1. Polvo fino de lijado o pintura vieja caleada: tras lijar masilla de pladur/drywall o emplaste, el polvillo blanco actúa como harina sobre la masa. La pintura se pega al polvo, no al yeso, y al secar se levanta en placas finas.",
+        "2. Calor extremo o sol directo durante la aplicación: en fachadas al sol o habitaciones con radiadores encendidos por encima de 30 °C, la superficie de la pintura seca en minutos formando una piel cerrada mientras los disolventes o el agua del fondo siguen evaporándose y empujan hacia fuera.",
+        "3. Pintura plástica o látex sobre temple antiguo sin fijar: el temple tradicional es soluble en agua. Al aplicar pintura plástica al agua encima, la humedad reblandece el temple inferior, que se hincha y forma ampollas gigantes a los 20 o 30 minutos.",
+        "4. Humedad ascendente o vapor atrapado desde atrás: ocurre en bajos, baños mal ventilados o muros que dan al exterior. Si usas una pintura poco transpirable sobre un muro húmedo, la presión del vapor despega la película formando bolsas a menudo acompañadas de salitre blanco.",
+        "5. Grasa, siliconas o restos de limpiadores en cocinas y cabeceros: el aceite de cocina, la crema de manos cerca de interruptores o las ceras domésticas repelen el látex al agua, creando ojos de pez y levantamientos puntuales."
+      ]
+    },
+    {
+      "id": "tabla-diagnostico-ampollas",
+      "heading": "Cómo diagnosticar la causa mirando el interior de la ampolla",
+      "level": 2,
+      "paragraphs": [
+        "Pincha o abre una de las ampollas con la punta de una espátula y observa qué hay en la cara trasera de la escama que se desprende y cómo se ve la pared debajo:"
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido según el aspecto de la ampolla al abrirla",
+        "headers": [
+          "Qué ves al abrir la ampolla",
+          "Causa más probable",
+          "Solución obligatoria antes de repintar"
+        ],
+        "rows": [
+          [
+            "Solo se levanta la capa nueva; la antigua está firme y brillante",
+            "Grasa, silicona o pintura brillante sin lijar",
+            "Desengrasar, lijar grano 180–220 e imprimar"
+          ],
+          [
+            "La cara trasera lleva polvo blanco harinoso",
+            "Polvo de lijado, temple débil o pintura caleada",
+            "Raspar lo suelto y aplicar fijador penetrante"
+          ],
+          [
+            "Pared oscura, fría o con gotas/cristales blancos dentro",
+            "Humedad capilar, filtración o condensación",
+            "Cortar origen de humedad; usar pintura transpirable"
+          ],
+          [
+            "Ampollas múltiples en paño soleado pintado al mediodía",
+            "Secado epidérmico por exceso de temperatura",
+            "Lijar el paño y repintar a la sombra (<25 °C)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-reparar-solo-la-zona-afectada",
+      "heading": "Cómo sanear solo la zona afectada sin decapar toda la pared",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta raspar la habitación entera si el problema está localizado en dos o tres parches. Espera a que la pintura termine de secar por completo (al menos 24 horas) para que las zonas débiles terminen de soltarse y las firmes queden estables. Con una espátula de acero de 5 o 10 cm, raspa con suavidad los bordes de cada ampolla hasta que la cuchilla choque contra pintura bien adherida y ya no salten escamas.",
+        "Después, lija el escalón perimetral entre la pared desnuda y la pintura sana con una esponja abrasiva de grano 180 para suavizar el salto y que no se note a contraluz. Aspira o pasa un paño ligeramente húmedo para retirar todo el polvo. Aplica una imprimación selladora fijadora (imprescindible si había temple o yeso polvoriento) extendiéndola unos centímetros sobre el borde sano. Cuando seque, iguala el hueco con una capa fina de aguaplast o masilla al uso, lija con grano 220, vuelve a dar un toque de imprimación sobre el parche emplastecido para igualar la absorción y aplica dos manos de tu pintura de acabado."
+      ],
+      "callout": {
+        "label": "Evita el efecto parche brillante",
+        "text": "Si emplasteces una ampolla y pintas directamente encima con pintura plástica sin imprimar la masilla, esa zona absorberá más agua y se verá más mate o de distinto tono a contraluz. Da siempre una mano fina de imprimación o pintura diluida al 15 % sobre el emplaste antes de la mano final."
+      }
+    },
+    {
+      "id": "prevencion-antes-de-abrir-el-bote",
+      "heading": "Checklist rápido para que no vuelva a salir ni una burbuja",
+      "level": 2,
+      "paragraphs": [
+        "Antes de volver a cargar el rodillo, comprueba tres detalles sencillos: pasa la mano seca por la pared (si sale blanca como tiza, necesita fijador), frota un paño húmedo durante diez segundos (si mancha de blanco lechoso y se deshace, es temple y exige imprimación al disolvente o fijador penetrante), y evita pintar con corrientes de aire caliente o bajo sol directo. Si usas un rodillo nuevo de pelo sintético, no lo batas dentro del bote ni lo gires a toda velocidad sobre la pared."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Zinsser Peel Stop Imprimación Fijadora Transparente",
+      "badge": "Fijador específico para descascarillados",
+      "bestFor": "Sellar bordes de pintura levantada, temple antiguo y yeso polvoriento tras raspar ampollas",
+      "keySpecs": [
+        "Imprimación acrílica elástica transparente de alta penetración",
+        "Secado rápido al tacto en 30 minutos y repintable en 2 horas",
+        "Apta para interior y exterior bajo pinturas látex, plásticas o esmaltes"
+      ],
+      "pros": [
+        "Pega literalmente los bordes escalonados de pintura vieja para que no sigan pelándose",
+        "Acabado elástico que absorbe pequeños movimientos sin agrietarse",
+        "Bajo olor y limpieza de brocha con agua y jabón"
+      ],
+      "cons": [
+        "No detiene humedades activas por filtración ni presión hidrostática",
+        "Al ser transparente, conviene fijarse bien dónde se ha aplicado para no dejar huecos"
+      ],
+      "analysis": "Cuando ya has raspado las ampollas y te queda un borde irregular entre la masilla nueva y la pintura antigua, el punto crítico es ese escalón: si la pintura nueva tira de él, puede volver a levantarse. Zinsser Peel Stop está formulado precisamente para penetrar bajo esos microbordes sueltos, aglomerar el polvo residual y crear un puente flexible de adherencia antes de emplastecer o dar la mano final.",
+      "queryES": "Zinsser Peel Stop imprimacion",
+      "queryUS": "Zinsser Peel Stop clear binding primer"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las burbujas pequeñas que salen al pasar el rodillo desaparecen al secar?",
+      "answer": "Algunas microburbujas de aire en pinturas plásticas mates de buena nivelación explotan solas en los primeros 5 a 10 minutos mientras la película aún está líquida. Sin embargo, si la pintura es de secado muy rápido o satinada, pueden quedarse fijadas como pequeños cráteres. Si las ves aparecer, reduce la velocidad del rodillo y peina suavemente en una sola dirección sin apretar."
+    },
+    {
+      "question": "¿Puedo pinchar una ampolla con una aguja y aplastarla para no raspar?",
+      "answer": "No funciona casi nunca. Al pincharla sale el aire, pero debajo sigue sin haber adhesivo ni anclaje firme; cuando la pintura termine de curar o cambie la humedad ambiental, el parche se volverá a ahuecar o se agrietará. Es mucho más rápido y definitivo raspar solo la zona hueca con espátula."
+    },
+    {
+      "question": "¿Cómo sé si mi pared tiene temple antiguo antes de empezar a pintar?",
+      "answer": "Moja un dedo o un trapo húmedo y frótalo en círculo durante unos segundos sobre la pared. Si la pintura se oscurece, se vuelve viscosa al tacto y mancha el trapo de pasta blanca, es temple o pintura a la cola. En ese caso nunca apliques pintura plástica al agua directa: sella antes con un fijador acrílico penetrante o imprimación al disolvente."
+    },
+    {
+      "question": "¿Por qué salen ampollas solo en la pared del baño después de ducharme?",
+      "answer": "El vapor caliente penetra en pinturas estándar porosas o en zonas mal selladas cerca del techo, condensándose detrás de la película. Para baños y cocinas sin ventana conviene usar pintura plástica antihumedad específica de baño con buena permeabilidad al vapor o esmalte acrílico resistente a la condensación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-blancas-lavables-interior",
+    "mejores-pinturas-fachadas-exteriores-impermeables",
+    "mejores-pinturas-azulejos-bano-cocina",
+    "pinturas-termicas-aislantes-microesferas-ceramicas"
+  ]
+}

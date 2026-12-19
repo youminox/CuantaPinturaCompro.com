@@ -1,0 +1,176 @@
+{
+  "id": 274,
+  "slug": "como-hacer-lineas-dos-colores-geometricas-paredes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cintas-proteccion-y-seguridad",
+  "title": "Cómo Pintar Líneas Rectas y Formas Geométricas en Pared",
+  "metaDescription": "Trazado con nivel láser, elección de cinta washi, orden de colores claros a oscuros y sellado de borde para un resultado de revista.",
+  "primaryKeyword": "como pintar lineas rectas dos colores pared",
+  "secondaryKeywords": [
+    "como pintar lineas rectas dos colores pared paso a paso",
+    "como pintar lineas rectas dos colores pared guia practica",
+    "consejos cintas proteccion y seguridad"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1329,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Paredes lisas de yeso, pladur/drywall o con gotelé muy fino bien adherido",
+    "coveragePerLiter": "10–12 m²/L por mano en colores de contraste con buena opacidad",
+    "coatsRecommended": "1 mano de sellado de cinta + 2 manos del color de contraste",
+    "dryingTime": "Retirar la cinta con la última mano aún ligeramente húmeda (15–30 min)",
+    "keyAlert": "Nunca uses cinta de carrocero beige económica: filtra pintura por capilaridad y arranca la base"
+  },
+  "directAnswer": "Para pintar líneas rectas y formas geométricas sin sangrado de pintura bajo la cinta, traza las guías con nivel láser o tiralíneas y aplica siempre primero el color más claro dejando secar 24 horas. Coloca cinta de papel de arroz (washi) de baja adherencia, presiona el borde con una espátula plástica y sella la unión con una capa fina del color base antes de dar dos manos del segundo color.",
+  "sections": [
+    {
+      "id": "por-que-se-filtra-la-pintura-debajo-de-la-cinta",
+      "heading": "Por qué se filtra la pintura bajo la cinta y cómo evitarlo al 100 %",
+      "level": 2,
+      "paragraphs": [
+        "Incluso sobre una pared aparentemente lisa, el rodillo deja una microtextura de piel de naranja o poros diminutos en el yeso. Cuando pegas cinta de carrocero/pintor crepada tradicional (la cinta beige rugosa de toda la vida), su papel grueso no se adapta a esos valles microscópicos y su adhesivo agresivo puede arrancar la pintura base al tirar.",
+        "La pintura nueva penetra por esos microcanales por capilaridad y deja bordes dentados imposibles de disimular. Para conseguir líneas de corte nítidas como hechas con impresora, necesitas combinar dos elementos: una cinta técnica plana de papel washi (arroz japonés) o con polímero activado por humedad, y la técnica profesional del sellado de borde."
+      ]
+    },
+    {
+      "id": "eleccion-de-cinta-segun-superficie-y-tiempo-de-obra",
+      "heading": "Qué cinta de pintor elegir según tu pared y proyecto",
+      "level": 2,
+      "paragraphs": [
+        "No todas las cintas de precisión sirven para lo mismo. Si acabas de pintar el color claro de fondo hace menos de 48 horas, usar una cinta de adherencia media puede levantar desconchones al despegarla. Revisa esta tabla antes de encintar tu diseño geométrico."
+      ],
+      "table": {
+        "caption": "Comparativa de cintas de pintor para líneas rectas y diseños geométricos",
+        "headers": [
+          "Tipo de cinta",
+          "Adherencia",
+          "Pared recomendada",
+          "Resistencia UV / días puesta",
+          "Riesgo de sangrado"
+        ],
+        "rows": [
+          [
+            "Papel Washi morada / rosa (delicada)",
+            "Baja",
+            "Pintura recién aplicada (24–48 h) o papel pintado",
+            "Hasta 7 días en interior",
+            "Muy bajo si se presiona el borde"
+          ],
+          [
+            "Papel Washi amarilla / dorada (precisión)",
+            "Media",
+            "Paredes lisas curadas (>7 días) y lacados",
+            "Hasta 14–30 días",
+            "Mínimo; borde extrafino sin escalón"
+          ],
+          [
+            "Cinta con tecnología PaintBlock (verde)",
+            "Media",
+            "Paredes lisas o con ligera textura",
+            "Hasta 21 días",
+            "Casi nulo (el gel sella microhuecos)"
+          ],
+          [
+            "Cinta crepada beige estándar",
+            "Alta / variable",
+            "Solo para sujetar plásticos en obra gruesa",
+            "1–2 días máximo",
+            "Alto; deja borde dentado y residuo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "trazado-con-nivel-laser-y-orden-de-colores",
+      "heading": "Trazado con nivel láser y orden correcto de colores",
+      "level": 2,
+      "paragraphs": [
+        "No te fíes nunca del techo ni del rodapié/zócalo para medir con metro y lápiz: en el 90 % de las viviendas los techos tienen caídas de entre 1 y 3 centímetros entre extremos. Si mides desde el techo, la línea se verá torcida respecto a los muebles. Coloca un nivel láser autonivelante en el centro de la habitación para líneas horizontales y verticales, o usa una regla larga de aluminio apoyada en dos marcas medidas para diagonales y triángulos geométricos.",
+        "Respeta siempre el orden de claro a oscuro. Pinta primero toda la pared (o la franja correspondiente) con el color más claro y déjalo curar al menos 24 horas antes de pegar la cinta encima. Los tonos oscuros cubren con facilidad los claros, mientras que intentar tapar un azul marino o verde botella con blanco exige tres o cuatro manos que engrosan el escalón junto a la cinta."
+      ]
+    },
+    {
+      "id": "tecnica-del-sellado-de-borde-paso-a-paso",
+      "heading": "La técnica maestra: sellado del borde con el color base",
+      "level": 2,
+      "paragraphs": [
+        "Este truco de pintor profesional garantiza un corte perfecto incluso si la pared tiene ligera textura de rodillo:"
+      ],
+      "bullets": [
+        "Pega la cinta washi siguiendo el haz del láser en tramos largos sin estirarla en exceso (si la tensas al pegar, luego se encoge y despega en las esquinas).",
+        "Presiona firmemente el borde que va a recibir la pintura nueva pasando una espátula de plástico, una tarjeta rígida o un paño seco.",
+        "Aplica con brocha o rodillo mini una mano muy fina y casi seca del color BASE (el color que está debajo de la cinta) justo sobre el borde de unión entre la cinta y la pared. Si algo se filtra por algún poro, será del mismo color del fondo y quedará invisible.",
+        "Espera 30–45 minutos a que esa capa de sellado seque al tacto y aplica dos manos del segundo color, cargando poco el rodillo cerca de la cinta y peinando siempre hacia fuera de ella, nunca empujando pintura hacia el borde."
+      ],
+      "callout": {
+        "label": "Cuándo retirar la cinta",
+        "text": "Retira la cinta justo después de terminar la segunda mano del color de contraste, cuando la pintura aún está húmeda o mordiente (a los 15–20 minutos). Tira lentamente en un ángulo de 45 grados respecto a la línea pintada para no arrastrar el filo seco."
+      }
+    },
+    {
+      "id": "materiales-recomendados-para-acabado-de-revista",
+      "heading": "Rodillo, brocha y cálculo de pintura para formas geométricas",
+      "level": 2,
+      "paragraphs": [
+        "En formas geométricas con varios colores no compres botes grandes innecesarios. Mide la superficie exacta de cada polígono (base por altura dividido entre dos para triángulos) y recuerda que la mayoría de pinturas plásticas mate de calidad rinden entre 10 y 12 m²/L por mano (unos 38–45 m² por galón de 3,785 L). Para recortar sobre la cinta, un minirodillo de microfibra de pelo corto (5–6 mm) de 10 cm deja una textura mucho más uniforme y rápida que la brocha."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Tesa Precision Mask 4334 Cinta de Pintor Washi (30 mm x 50 m)",
+      "badge": "Estándar de corte limpio",
+      "bestFor": "Líneas rectas de dos colores, zócalos pintados y diseños geométricos en pared lisa",
+      "surfaceType": "Paredes lisas curadas, pladur/drywall, madera lacada y carpintería",
+      "coverage": "Rollo de 50 metros lineales (cubre 3–4 habitaciones completas de franjas)",
+      "finishOrPower": "Soporte extrafino de papel washi japonés con adhesivo acrílico equilibrado",
+      "priceRange": "8–13 € / $10–$15",
+      "keySpecs": [
+        "Espesor ultrafino de 90 micras que evita escalones gruesos de pintura",
+        "Resiste hasta 6 meses en interior y 8 semanas en exterior sin dejar restos",
+        "Adhesivo acrílico que no reblandece con pinturas plásticas al agua"
+      ],
+      "pros": [
+        "Borde completamente plano que impide la filtración por capilaridad",
+        "Se corta limpio con la mano y no se desgarra al retirarla en tiras largas",
+        "Apta tanto para pinturas plásticas como para esmaltes al agua y al disolvente"
+      ],
+      "cons": [
+        "Sobre pintura fresca aplicada hace menos de 24 h conviene optar por la versión 4333 Sensitive rosa",
+        "Precio por rollo superior a la cinta crepada convencional"
+      ],
+      "analysis": "La Tesa Precision Mask 4334 amarilla es una de las cintas favoritas de los pintores decorativos para hacer líneas geométricas y cambios de color en pared. Su secreto está en el soporte de papel washi: a diferencia de las cintas crepadas con arrugas transversales, el papel de arroz es liso y extrafino, de modo que asienta plano sobre la pared y permite pasar el rodillo sin acumular un cordón grueso de pintura en el borde. Si aplicas además la técnica del sellado previo con el color base, el resultado es una arista afilada sin dientes de sierra. Para paredes recién pintadas el día anterior, basta con cambiarla por su hermana rosa (Tesa 4333 Sensitive) de menor agarre.",
+      "queryES": "Tesa Precision Mask 4334 cinta pintor washi",
+      "queryUS": "Tesa Precision Mask 4334 painter tape"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo debo esperar para pegar cinta sobre un color recién pintado?",
+      "answer": "Lo ideal es esperar un mínimo de 24 horas en condiciones normales de ventilación y temperatura (20 °C). Aunque la pintura plástica esté seca al tacto en 2 horas, la resina tarda al menos un día en ganar cohesión frente al adhesivo de la cinta. Si tienes prisa, usa cinta de baja adherencia específica para superficies delicadas."
+    },
+    {
+      "question": "¿Se pueden hacer líneas rectas en una pared con gotelé o relieve?",
+      "answer": "Sí, pero el gotelé exige sí o sí la técnica de sellado de borde con el color base (o con sellador acrílico transparente en el filo de la cinta). Sin ese sellado previo, los huecos entre las gotas dejarán pasar el segundo color y la línea se verá borrosa de cerca."
+    },
+    {
+      "question": "¿Qué hago si ya retiré la cinta y se coló un poco de pintura en un tramo?",
+      "answer": "No intentes raspar con cuchilla porque levantarás la pintura de fondo. Espera a que el fallo seque del todo, coloca un trozo corto de cinta washi justo alineado con el borde bueno y da un toque mínimo del color original con un pincel fino de artista o un bastoncillo sin exceso de carga."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cintas-carrocero-precision-pintor",
+    "mejores-mascarillas-filtros-pintar-pistola",
+    "tesa-sensitive-4333-vs-3m-scotchblue-delicate",
+    "tesa-precision-mask-4334-vs-frogtape-verde"
+  ]
+}

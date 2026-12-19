@@ -1,0 +1,180 @@
+{
+  "id": 56,
+  "slug": "como-calcular-metros-cuadrados-paredes-techo-descontando-huecos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-escaleras-y-calculo",
+  "title": "Cómo Calcular m² de Paredes y Techo Descontando Huecos",
+  "metaDescription": "Fórmula maestra paso a paso con ejemplo real de habitación, descuento exacto de puertas/ventanas y cuándo NO descontar huecos pequeños.",
+  "primaryKeyword": "como calcular metros cuadrados paredes para pintar",
+  "secondaryKeywords": [
+    "como calcular metros cuadrados paredes para pintar paso a paso",
+    "como calcular metros cuadrados paredes para pintar guia practica",
+    "consejos medidores escaleras y calculo"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1298,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Medición geométrica de estancias rectangulares, irregulares y techos",
+    "coveragePerLiter": "Rendimiento base: 10 m²/L (38 m²/galón de 3,785 L) por mano",
+    "coatsRecommended": "Multiplica los m² netos por 2 manos + 10 % margen",
+    "dryingTime": "No aplica (fase previa de cubicación)",
+    "keyAlert": "No descuentes ventanas menores de 1,5 m²: sus jambas y recortes consumen casi igual"
+  },
+  "directAnswer": "Para calcular los metros cuadrados de paredes, suma el largo de las cuatro paredes (perímetro) y multiplícalo por la altura de suelo a techo. Al resultado réstale los huecos grandes de puertas (~1,6 m² cada una) y ventanas mayores de 1,5 m². El techo se calcula aparte multiplicando largo por ancho.",
+  "sections": [
+    {
+      "id": "formula-maestra-paredes-y-techo",
+      "heading": "La fórmula maestra: perímetro por altura para paredes y largo por ancho para techo",
+      "level": 2,
+      "paragraphs": [
+        "Medir cada pared por separado y apuntar cuatro multiplicaciones distintas multiplica los errores. En obra profesional se mide siempre el perímetro completo de la estancia y se multiplica de una sola vez por la altura libre desde el rodapié o zócalo hasta la escayola.",
+        "La fórmula exacta para una habitación estándar es: Superficie bruta de paredes = (Largo 1 + Ancho 1 + Largo 2 + Ancho 2) × Altura. Si la planta es en L o tiene pilares salientes, suma simplemente los centímetros de cada quiebro al perímetro total antes de multiplicar por la altura. El techo, al tener un color o tipo de pintura distinta en la mayoría de reformas, se calcula aparte: Superficie de techo = Largo × Ancho."
+      ],
+      "callout": {
+        "label": "Regla de pintor profesional",
+        "text": "Mide siempre la altura en dos esquinas opuestas. En viviendas antiguas o falsos techos de pladur/drywall es habitual encontrar diferencias de 2 a 4 cm entre un extremo y otro de la misma habitación."
+      }
+    },
+    {
+      "id": "descuento-puertas-ventanas-regla",
+      "heading": "Cuándo descontar puertas y ventanas (y cuándo NO hacerlo)",
+      "level": 2,
+      "paragraphs": [
+        "Aquí es donde mucha gente se queda corta al comprar el bote o cubeta de pintura. Aunque una ventana o un radiador ocupen superficie sin pintar, sus alrededores exigen recortar con brocha, pintar las mochetas laterales y cargar más pintura en las esquinas, lo que compensa parte del ahorro teórico.",
+        "Aplica el criterio práctico de obra: descuenta el 100 % de los huecos grandes (puertas de paso, armarios empotrados de suelo a techo y ventanales correderos de terraza), descuenta solo la mitad en ventanas medianas y NO descuentes ventanas pequeñas de baño, ojos de buey ni radiadores."
+      ],
+      "table": {
+        "caption": "Criterio real de descuento de huecos para calcular pintura",
+        "headers": [
+          "Elemento en la pared",
+          "Medida orientativa",
+          "Superficie real",
+          "Qué descontar en el cálculo"
+        ],
+        "rows": [
+          [
+            "Puerta interior estándar",
+            "0,82 m × 2,03 m",
+            "1,66 m²",
+            "Descontar 1,6 m² completos"
+          ],
+          [
+            "Ventanal / puerta terraza",
+            "2,00 m × 2,10 m",
+            "4,20 m²",
+            "Descontar 4,0 m² completos"
+          ],
+          [
+            "Ventana estándar dormitorio",
+            "1,20 m × 1,20 m",
+            "1,44 m²",
+            "Descontar 0,7 m² (o 0 si tiene mocheta)"
+          ],
+          [
+            "Ventana pequeña de baño",
+            "0,60 m × 0,60 m",
+            "0,36 m²",
+            "No descontar nada (0 m²)"
+          ],
+          [
+            "Armario empotrado completo",
+            "2,40 m × 2,50 m",
+            "6,00 m²",
+            "Descontar 6,0 m² completos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ejemplo-practico-habitacion-real",
+      "heading": "Ejemplo resuelto paso a paso: habitación de 4 × 3 metros",
+      "level": 2,
+      "paragraphs": [
+        "Imagina un dormitorio rectangular de 4,00 metros de largo por 3,00 metros de ancho y 2,60 metros de altura. Tiene una puerta de entrada estándar, una ventana mediana de 1,40 × 1,20 m y un armario empotrado de 2,00 m de ancho que llega hasta el techo.",
+        "Primero calculamos el perímetro: 4,00 + 3,00 + 4,00 + 3,00 = 14,00 metros lineales. Multiplicamos por la altura: 14,00 × 2,60 = 36,40 m² brutos de pared. Ahora restamos los huecos: 1,66 m² de la puerta + 1,68 m² de la ventana + 5,20 m² del armario empotrado (2,00 × 2,60) = 8,54 m² de descuento. La superficie neta de paredes queda en 36,40 - 8,54 = 27,86 m² (redondeamos a 28 m²). El techo aparte mide 4,00 × 3,00 = 12 m²."
+      ]
+    },
+    {
+      "id": "convertir-metros-cuadrados-a-litros",
+      "heading": "Cómo pasar de m² netos a litros o galones de pintura sin quedarte corto",
+      "level": 2,
+      "paragraphs": [
+        "Una vez tienes los m² netos, multiplica por el número de manos (casi siempre 2 manos, o 3 si pasas de un rojo o azul intenso a blanco) y divide entre el rendimiento real de la pintura elegida (en pintura plástica mate estándar, usa 10 m²/L como cifra conservadora). A ese resultado súmale un 10 % de margen de seguridad para recortes, absorción del pladur y pequeños retoques futuros.",
+        "Siguiendo el ejemplo anterior: 28 m² de paredes × 2 manos = 56 m² a cubrir. Dividido entre 10 m²/L nos da 5,6 litros. Con el 10 % de margen necesitas 6,16 litros (un bote de 4 L más otro de 2,5 L, o dos galones de 3,785 L en Latinoamérica si quieres guardar sobrante). Para el techo de 12 m² × 2 manos = 24 m², necesitarás unos 2,6 litros."
+      ],
+      "bullets": [
+        "Si pintas gotelé o piedra vista, multiplica la superficie neta por 1,35 antes de calcular litros: el relieve aumenta el área real a cubrir.",
+        "En techos altos o paredes nuevas sin pintar, añade una mano previa de imprimación o fijador calculada a 12 m²/L.",
+        "Apunta el código de color y guarda al menos 300 ml en un tarro hermético para futuros roces."
+      ]
+    },
+    {
+      "id": "herramientas-medicion-rapida-sin-escalera",
+      "heading": "Flexómetro tradicional vs. medidor láser para cubicar un piso completo",
+      "level": 2,
+      "paragraphs": [
+        "Para una sola habitación, una cinta métrica metálica de 5 metros y papel bastan en cinco minutos. Pero cuando vas a presupuestar o comprar pintura para una vivienda entera de 80 o 100 m², medir techos de 2,80 m con cinta flexible doblándose en el aire es lento e impreciso.",
+        "Un medidor láser de bolsillo proyecta el punto rojo desde el suelo hasta el techo en medio segundo con precisión de ±1,5 mm y muchos modelos integran función directa de cálculo de área mural: mides la altura una vez, vas disparando a cada pared y el aparato suma automáticamente los metros cuadrados totales descontando si lo necesitas."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Bosch GLM 50-27 CG Medidor Láser Profesional",
+      "badge": "Herramienta recomendada",
+      "bestFor": "Calcular m² de paredes y techos en segundos sin ayuda ni escalera",
+      "surfaceType": "Interiores y exteriores luminosos (láser verde)",
+      "coverage": "Alcance hasta 50 metros · precisión ±1,5 mm",
+      "finishOrPower": "Láser verde de alta visibilidad + Bluetooth",
+      "priceRange": "125 € – 155 € / 140 – 170 USD",
+      "keySpecs": [
+        "Diodo láser verde 4 veces más visible que el rojo bajo luz de ventana",
+        "Función integrada de superficie de pared y suma continua de longitudes",
+        "Carcasa reforzada con protección IP65 frente a polvo de obra y salpicaduras",
+        "Conexión Bluetooth con app MeasureOn para dibujar el plano con cotas"
+      ],
+      "pros": [
+        "Mide alturas de techo y pasillos largos una sola persona en segundos",
+        "Calcula automáticamente m² sumando paredes con la misma altura",
+        "Resiste caídas accidentales sobre suelo de obra hasta 1,5 metros"
+      ],
+      "cons": [
+        "Inversión alta si solo vas a pintar un dormitorio cada cinco años",
+        "Funciona con 2 pilas AA (o batería Li-Ion opcional aparte)"
+      ],
+      "analysis": "Si vas a pintar tu vivienda completa o realizas reformas con frecuencia, el Bosch GLM 50-27 CG elimina el error humano al medir. Su función de superficie de pared guarda la altura una sola vez y suma automáticamente el largo de cada tabique conforme apuntas con el láser verde, entregándote los metros cuadrados exactos al instante.",
+      "queryES": "Bosch GLM 50-27 CG medidor laser",
+      "queryUS": "Bosch GLM 50-27 CG laser measure"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo se calculan los metros cuadrados de una pared abuhardillada o en triángulo?",
+      "answer": "Divide la pared mentalmente en un rectángulo inferior y un triángulo superior. Calcula el rectángulo multiplicando el ancho por la altura más baja, y suma el triángulo multiplicando ese mismo ancho por la diferencia de altura dividido entre dos. Es exacto al centímetro."
+    },
+    {
+      "question": "¿Los metros cuadrados de pintura se miden de suelo construido o de superficie de pared?",
+      "answer": "Siempre de superficie real de pared y techo, nunca de metros cuadrados útiles del piso. Como orientación rápida, un piso de 80 m² de suelo suele tener entre 200 y 240 m² de paredes pintables más 80 m² de techos, dependiendo de cuántos tabiques tenga."
+    },
+    {
+      "question": "¿Cuánto rendimiento pierdo si paso de un color oscuro a blanco?",
+      "answer": "No pierdes rendimiento por litro en la brocha, pero sí necesitarás pasar de 2 a 3 manos (o 1 mano de imprimación cubriente más 2 de acabado). En tu cálculo de m² totales, multiplica la superficie neta por 3 en lugar de por 2 para no quedarte a medias."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-metros-cuadrados-pintura",
+    "bosch-glm-50-27-cg-medidor-laser-analisis",
+    "leica-disto-d2-medidor-laser-analisis",
+    "cuantos-litros-pintura-piso-departamento-60-80-100-m2"
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "id": 68,
+  "slug": "cuanta-pintura-absorbe-pared-gotele-estuco-rugoso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-escaleras-y-calculo",
+  "title": "Cuánta Pintura Absorbe una Pared con Gotelé o Estuco",
+  "metaDescription": "Por qué el relieve aumenta el área real entre un 35% y un 50% y cómo ajustar tus botes o galones en la calculadora.",
+  "primaryKeyword": "cuanta pintura absorbe pared con gotele",
+  "secondaryKeywords": [
+    "cuanta pintura absorbe pared con gotele paso a paso",
+    "cuanta pintura absorbe pared con gotele guia practica",
+    "consejos medidores escaleras y calculo"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1374,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Paredes interiores de gotelé al temple/plástico, picado, tirolesa y estucos rugosos",
+    "coveragePerLiter": "5,5–8 m²/L por mano (21–30 m²/galón de 3,785 L) según grosor del grano",
+    "coatsRecommended": "2 manos (1 mano previa de fijador al agua si el gotelé es al temple poroso)",
+    "dryingTime": "1–2 h al tacto / 4–6 h entre manos (evitar estirar en exceso para no levantar temple)",
+    "keyAlert": "Multiplica siempre los m² planos medidos por 1,35 (gotelé fino) hasta 1,50 (gota gruesa o tirolesa)"
+  },
+  "directAnswer": "Una pared con gotelé o estuco rugoso absorbe entre un 35% y un 50% más de pintura que una pared lisa de pladur/drywall con los mismos metros planos. Mientras una pared lisa rinde 10–12 m²/L por mano, en gotelé fino el rendimiento real cae a 7–8 m²/L y en gota gruesa o tirolesa baja hasta 5,5–6,5 m²/L.",
+  "sections": [
+    {
+      "id": "fisica-del-relieve-por-que-gastas-mas",
+      "heading": "Por qué una pared rugosa tiene muchos más metros cuadrados reales de los que mides",
+      "level": 2,
+      "paragraphs": [
+        "Cuando mides una pared con metro o medidor láser multiplicando ancho por alto, estás calculando únicamente su proyección plana. Sin embargo, la pintura no cubre un plano bidimensional: tiene que envolver cada gota, cada cráter y cada cresta tridimensional del relieve.",
+        "En un gotelé medio, cada gota semiesférica sobresale entre 1,5 y 3 milímetros. Si desplegáramos geométricamente toda esa piel arrugada sobre una mesa, descubriríamos que 10 m² de pared con gotelé equivalen en realidad a entre 13,5 y 15 m² de superficie desarrollable. A ese incremento geométrico se suma la absorción capilar si el soporte nunca ha sido sellado con pintura plástica."
+      ],
+      "callout": {
+        "label": "Dato clave de obra",
+        "text": "Si la etiqueta de tu cubo/cubeta promete 12 m²/L, ese ensayo de laboratorio está hecho sobre cartulina lisa sellada. En una pared de gotelé grueso, dividir los metros del salón entre 12 te dejará sin pintura a mitad de la segunda mano."
+      }
+    },
+    {
+      "id": "tabla-factores-multiplicadores-segun-textura",
+      "heading": "Tabla de rendimientos reales y factores de corrección según la textura",
+      "level": 2,
+      "paragraphs": [
+        "No todas las paredes rugosas tragan igual. Un gotelé fino pintado varias veces con pintura plástica satinada tiene el poro cerrado y solo penaliza por geometría; en cambio, un estuco rústico mineral o un gotelé al temple antiguo absorbe agua como una esponja en la primera pasada.",
+        "Usa esta tabla para corregir el cálculo antes de ir a comprar tus botes o galones de 3,785 litros:"
+      ],
+      "table": {
+        "caption": "Consumo real de pintura plástica según el tipo de relieve",
+        "headers": [
+          "Tipo de pared / textura",
+          "Factor sobre m² planos",
+          "Rendimiento real por mano",
+          "Litros para 50 m² (2 manos)"
+        ],
+        "rows": [
+          [
+            "Pared lisa pintada (referencia)",
+            "× 1,00 (0% extra)",
+            "10–12 m²/L",
+            "8,5 – 10 L"
+          ],
+          [
+            "Gotelé fino ya plastificado",
+            "× 1,35 (+35%)",
+            "7,5–8,5 m²/L",
+            "12 – 13,5 L"
+          ],
+          [
+            "Gotelé medio / picado estándar",
+            "× 1,40 (+40%)",
+            "6,5–7,5 m²/L",
+            "13,5 – 15,5 L"
+          ],
+          [
+            "Gota gruesa, tirolesa o estuco rústico",
+            "× 1,50 (+50%)",
+            "5,5–6,5 m²/L",
+            "15,5 – 18 L"
+          ],
+          [
+            "Gotelé al temple virgen sin sellar",
+            "× 1,60 (+60% en 1ª mano)",
+            "5–6 m²/L (1ª mano)",
+            "15 L + 4 L de fijador"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "formula-paso-a-paso-para-tu-calculo",
+      "heading": "Fórmula exacta para calcular botes o galones en paredes con gotelé",
+      "level": 2,
+      "paragraphs": [
+        "Para no quedarte corto ni comprar un cubo de 15 litros que acabará secándose en el trastero, aplica esta fórmula sencilla en tres pasos:",
+        "1. Mide el área plana neta: suma (ancho × alto) de todas las paredes y resta puertas (aprox. 1,6 m² cada una) y ventanas grandes. Supongamos que obtienes 48 m² netos.",
+        "2. Aplica el factor de relieve: si tienes gotelé estándar, multiplica 48 m² × 1,40 = 67,2 m² de superficie real equivalente.",
+        "3. Calcula los litros para dos manos: divide 67,2 m² entre el rendimiento real de una pintura plástica de calidad media-alta (unos 10 m²/L en base lisa equivalente) y multiplica por 2 manos: (67,2 ÷ 10) × 2 = 13,44 litros. Con un cubo de 15 litros (o cuatro galones de 3,785 L) terminas la obra con un pequeño margen para futuros retoques."
+      ]
+    },
+    {
+      "id": "peligro-del-gotele-al-temple-sin-fijador",
+      "heading": "El error invisible: pintar directamente sobre gotelé al temple",
+      "level": 2,
+      "paragraphs": [
+        "En muchas viviendas construidas entre los años setenta y noventa en España y Latinoamérica, el gotelé no se proyectó con pasta plástica, sino con temple (una mezcla de carbonato cálcico y cola vegetal soluble en agua). Si pasas un dedo húmedo por la pared y el dedo se mancha de blanco o la gota se reblandece, tienes temple.",
+        "Si intentas aplicar pintura plástica directamente encima para ahorrar tiempo, el agua de la pintura disolverá la cola del temple en la primera pasada: verás cómo las gotas se arrancan y se quedan pegadas al pelo del rodillo formando calvas imposibles de reparar. En ese caso, el ahorro real pasa por dar primero una mano de fijador acrílico al agua (o imprimación penetrante al disolvente), que penetra en el poro, petrifica la gota y reduce la absorción de la pintura de acabado en un 20%."
+      ]
+    },
+    {
+      "id": "rodillo-y-tecnica-para-no-desperdiciar",
+      "heading": "Qué rodillo usar en gotelé para meter pintura en el fondo del poro",
+      "level": 2,
+      "paragraphs": [
+        "Pintar gotelé con un rodillo de pelo corto de 8–10 mm es desesperante: el rodillo solo toca la cresta de las gotas y deja los valles sin cubrir, obligándote a apretar contra la pared y a dar tres manos en lugar de dos."
+      ],
+      "bullets": [
+        "Elige siempre un rodillo de poliamida texturada o hilo antigoteo de pelo largo (18 a 22 mm): sus fibras largas penetran entre las gotas sin aplastarse.",
+        "Diluye la primera mano un 10–15% con agua limpia para que la pintura fluya hacia la base de cada gota por capilaridad; la segunda mano aplícala casi pura (máximo 5% de agua) para lograr cubrición sólida.",
+        "Carga el rodillo de forma generosa y descarga en tramos cortos de 1 metro cuadrado sin estirar en exceso: en gotelé, estirar el rodillo seco deja microhuecos blancos visibles a contraluz."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Bosch Professional GLM 40 Medidor Láser 40 m",
+      "badge": "Herramienta clave de cálculo",
+      "bestFor": "Medir con precisión milimétrica paredes y techos en segundos antes de aplicar el factor de gotelé",
+      "keySpecs": [
+        "Alcance de hasta 40 metros con precisión de ±1,5 mm",
+        "Función integrada de cálculo automático de superficie en m² (suma de paredes)",
+        "Memoria de las últimas 10 mediciones y pantalla retroiluminada",
+        "Protección IP54 contra polvo de obra y salpicaduras de pintura"
+      ],
+      "pros": [
+        "Evita errores de cálculo con la cinta métrica cuando trabajas solo en habitaciones altas",
+        "La función de suma continua de áreas calcula el perímetro por altura en un minuto",
+        "Muy compacto y resistente para llevar en el bolsillo del pantalón de pintor"
+      ],
+      "cons": [
+        "No incluye inclinómetro digital para techos abuhardillados (disponible en el GLM 50-27)",
+        "En exteriores a pleno sol sin tarjeta reflectante cuesta ver el punto láser"
+      ],
+      "analysis": "Cuando pintas paredes de gotelé o estuco rugoso, un error de apenas 15% al medir el salón se multiplica al aplicar el factor de rugosidad del 40%, pudiendo dejarte corto en un bote entero de 4 litros o hacerte gastar de más. El Bosch GLM 40 resuelve ese primer paso en dos minutos: mides el largo y el alto de cada paño con un clic y su calculadora interna va sumando los metros cuadrados totales. Con esa cifra exacta en pantalla, solo tienes que restar los huecos de ventanas y multiplicar por 1,40 para saber los litros reales que necesitas antes de pasar por caja.",
+      "queryES": "Bosch Professional GLM 40 medidor laser 40m",
+      "queryUS": "Bosch GLM 40 laser distance measure 135 ft"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos metros cuadrados cubre un bote de 15 litros en pared con gotelé?",
+      "answer": "En condiciones reales sobre gotelé medio, un bote de 15 litros de pintura plástica de buena calidad rinde entre 95 y 115 m² a una sola mano, lo que equivale a pintar unos 48 a 57 m² de pared dando las dos manos recomendadas. Si el gotelé es muy grueso o está sin sellar, bajará a unos 40–45 m² a dos manos."
+    },
+    {
+      "question": "¿Se gasta más pintura en gotelé blanco sobre blanco o al cambiar de color?",
+      "answer": "Al cambiar de un color oscuro o intenso a blanco sobre gotelé se gasta aproximadamente un 15–20% más, porque cualquier valle entre gotas que quede sombreado trasluce el color antiguo y suele exigir una tercera mano localizada o el uso de una pintura monocapa de muy alta opacidad."
+    },
+    {
+      "question": "¿Cuánta pintura extra absorbe un estuco exterior o revestimiento monocapa?",
+      "answer": "Los revestimientos rugosos de fachada (monocapa raspado, tirolesa o mortero rústico) tienen mayor porosidad mineral que el gotelé interior. Su factor de absorción suele situarse entre el 45% y el 60% extra, con rendimientos reales de 4,5 a 6 m²/L por mano con revestimiento elástico de fachadas."
+    },
+    {
+      "question": "¿Qué pasa si diluyo mucho la pintura para que rinda más en el gotelé?",
+      "answer": "Diluir por encima del 15–20% es contraproducente: la pintura pierde poder cubriente (opacidad) y pigmento por metro cuadrado, descuelga por las gotas formando lágrimas y al final te obliga a dar tres o cuatro manos, gastando el mismo volumen de pintura y el doble de horas de trabajo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-metros-cuadrados-pintura",
+    "bosch-glm-50-27-cg-medidor-laser-analisis",
+    "leica-disto-d2-medidor-laser-analisis",
+    "como-calcular-metros-cuadrados-paredes-techo-descontando-huecos"
+  ]
+}

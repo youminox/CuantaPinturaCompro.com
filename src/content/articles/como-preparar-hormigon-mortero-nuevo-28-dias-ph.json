@@ -1,0 +1,175 @@
+{
+  "id": 224,
+  "slug": "como-preparar-hormigon-mortero-nuevo-28-dias-ph",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lijadoras-decapadores-y-preparacion",
+  "title": "Cómo Preparar Cemento y Mortero Nuevo (Regla de 28 Días)",
+  "metaDescription": "Por qué la alcalinidad elevada (pH > 10) saponifica y quema la pintura fresca, y cuándo aplicar imprimación resistente a álcalis.",
+  "primaryKeyword": "cuanto esperar para pintar cemento mortero nuevo",
+  "secondaryKeywords": [
+    "cuanto esperar para pintar cemento mortero nuevo paso a paso",
+    "cuanto esperar para pintar cemento mortero nuevo guia practica",
+    "consejos lijadoras decapadores y preparacion"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1378,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Revocos de mortero de cemento, soleras, muros de hormigón nuevo y monocapa",
+    "coveragePerLiter": "8–12 m²/L por mano (30–45 m²/galón de 3,785 L) en imprimación antialcalina",
+    "coatsRecommended": "1 mano de imprimación resistente a álcalis + 2 manos de acabado transpirable",
+    "dryingTime": "28 días de curado estándar del cemento (o 10–14 días con imprimación antialcalina y pH < 10)",
+    "keyAlert": "Un mortero fresco supera un pH de 12,5: si pintas antes de que carbonatice y baje el pH, la alcalinidad quema el pigmento y saponifica la resina"
+  },
+  "directAnswer": "Debes esperar al menos 28 días antes de pintar cemento, hormigón o mortero nuevo. Durante ese primer mes el fraguado libera humedad residual y mantiene un pH muy alcalino (12–13) que quema los colores y despega la pintura convencional. Si necesitas pintar antes (a los 10–14 días), comprueba que la superficie esté seca y aplica una imprimación 100 % acrílica resistente a álcalis hasta pH 12–13.",
+  "sections": [
+    {
+      "id": "por-que-28-dias-quimica-del-cemento",
+      "heading": "Por qué se esperan 28 días: hidratación, humedad y alcalinidad extrema",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un albañil termina un enfoscado de mortero o vierte una solera de hormigón, a simple vista la pared parece dura y seca a las 48 horas. Sin embargo, por dentro el cemento Portland sigue reaccionando químicamente con el agua durante semanas. Al hidratarse, los silicatos de calcio liberan hidróxido de calcio (cal libre), elevando el pH del soporte hasta valores de 12,5 a 13,5 —casi tan cáustico como la sosa.",
+        "Al mismo tiempo, ese agua sobrante del amasado necesita evaporarse hacia el exterior. Si tapas el poro demasiado pronto con una pintura plástica estándar o un esmalte sintético, quedan atrapadas dos bombas de relojería: la presión de vapor de agua que empuja desde dentro formando ampollas, y la alcalinidad alta que ataca químicamente la resina de la pintura."
+      ],
+      "callout": {
+        "label": "Qué es la saponificación y cómo reconocerla",
+        "text": "Si aplicas una pintura alquídica (sintética) o un vinilo barato sobre cemento fresco con pH > 10, los álcalis reaccionan con los ésteres de la resina convirtiéndola literalmente en jabón. La película se ablanda, se vuelve pegajosa, cambia de tono hacia manchas amarillentas o blanquecinas y se desprende en tiras al pasar un trapo."
+      }
+    },
+    {
+      "id": "tabla-curado-ph-y-humedad",
+      "heading": "Evolución real del pH y la humedad en mortero y hormigón nuevo",
+      "level": 2,
+      "paragraphs": [
+        "Conforme pasan los días, el dióxido de carbono del aire penetra en los poros superficiales y reacciona con el hidróxido de calcio formando carbonato cálcico neutro (carbonatación). Ese proceso natural hace caer el pH desde 13 hasta niveles seguros por debajo de 9–10, siempre que el muro esté ventilado y no llueva encima."
+      ],
+      "table": {
+        "caption": "Guía de tiempos de espera, pH estimado y actuación segura según días de fraguado",
+        "headers": [
+          "Tiempo desde el revoco / vertido",
+          "pH superficial habitual",
+          "Humedad interna",
+          "Acción recomendada en obra"
+        ],
+        "rows": [
+          [
+            "1 a 7 días",
+            "12,5 – 13,5",
+            "Muy alta (>10 %)",
+            "Prohibido pintar: solo curado y ventilación"
+          ],
+          [
+            "7 a 14 días",
+            "11 – 12,5",
+            "Media-alta (5–8 %)",
+            "Solo si hay urgencia: pintura mineral al silicato o imprimación antialcalina certificada"
+          ],
+          [
+            "14 a 27 días",
+            "10 – 11",
+            "Media (4–5 %)",
+            "Medir humedad y pH; aplicar fijador acrílico resistente a álcalis"
+          ],
+          [
+            "28 días o más",
+            "< 9,5",
+            "Seco (< 4 %)",
+            "Lijado suave, desempolvado, imprimación acrílica y 2 manos de pintura"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-medir-humedad-y-ph-en-obra",
+      "heading": "Dos pruebas baratas para saber si el cemento ya admite pintura",
+      "level": 2,
+      "paragraphs": [
+        "En invierno, en sótanos poco ventilados o en muros gruesos de hormigón, 28 días pueden quedarse cortos. En cambio, en un revoco fino de 1,5 cm en pleno verano ventilado puede estar listo antes. Por eso no conviene fiarse solo del calendario; haz estas dos comprobaciones caseras antes de abrir el bote/cubeta:"
+      ],
+      "bullets": [
+        "Prueba del plástico (humedad residual): pega un trozo de plástico transparente de 50×50 cm sellando los cuatro bordes con cinta de carrocero/pintor. Déjalo 24 horas. Si al retirarlo hay gotitas de condensación dentro o el cemento debajo está más oscuro, aún expulsa agua y debes esperar.",
+        "Prueba de pH con tiras indicadoras o lápiz de fenolftaleína: humedece ligeramente una zona limpia del mortero con agua destilada (nunca del grifo) y apoya una tira de papel tornasol durante 30 segundos. Si marca pH 10 o superior, necesitas obligatoriamente imprimación antialcalina o esperar más días."
+      ]
+    },
+    {
+      "id": "preparacion-mecanica-lechada-superficial",
+      "heading": "Limpieza de la lechada superficial y apertura de poro antes de imprimar",
+      "level": 2,
+      "paragraphs": [
+        "Además del pH, el hormigón nuevo fratasado o vibrado suele presentar en la cara externa una fina capa pulverulenta llamada lechada de cemento (cemento fino y sales que subieron al vibrar). Si pintas encima sin retirarla, la pintura agarrará sobre ese polvo suelto y se despegará en placas aunque hayan pasado dos meses.",
+        "En paredes de mortero, pasa una lija de grano 80–100 o cepillo de púas metálicas suaves y aspira todo el polvo. En suelos de hormigón nuevo de garaje o terraza, realiza un lijado mecánico con disco abrasivo o un lavado ácido suave (mordentado con ácido cítrico o clorhídrico diluido, seguido de aclarado abundante con agua) hasta que la textura quede como lija fina."
+      ]
+    },
+    {
+      "id": "que-imprimacion-elegir-si-hay-prisa",
+      "heading": "Qué imprimación o pintura usar si no puedes esperar los 28 días",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una reforma tiene fecha de entrega ajustada y no puedes esperar cuatro semanas completas, la solución técnica pasa por dos caminos. El primero es usar una imprimación selladora 100 % acrílica formulada específicamente para soportar pH elevados (hasta 12,5–13), como las imprimaciones todoterreno acrílicas de alta adherencia. Estas resinas no contienen aceites saponificables y dejan respirar el vapor residual.",
+        "El segundo camino, habitual en fachadas y sótanos de obra nueva, es aplicar directamente una pintura mineral al silicato potásico. Al contrario que las pinturas orgánicas, el silicato necesita precisamente un soporte mineral alcalino para petrificarse por silicificación, por lo que puede aplicarse a partir de los 10–14 días sin riesgo de quemado."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Zinsser Bulls Eye 1-2-3 Imprimación Selladora Universal al Agua",
+      "badge": "Resistente a pH 12,5",
+      "bestFor": "Sellar hormigón y mortero curado parcialmente (a partir de 7–14 días) sin saponificación",
+      "surfaceType": "Cemento, mortero, hormigón, ladrillo, yeso, madera y metal",
+      "coverage": "10–12 m²/L por mano (38–45 m²/galón de 3,785 L)",
+      "finishOrPower": "Imprimación 100 % acrílica al agua resistente a álcalis altos (hasta pH 12,5)",
+      "priceRange": "22–38 € (bote de 1 L / 2,5 L)",
+      "keySpecs": [
+        "Resiste alcalinidad elevada de hasta pH 12,5 en hormigón y estuco nuevo",
+        "Transpirable al vapor de agua, evitando ampollas por humedad residual ligera",
+        "Secado ultrarrápido: repintable en 1 hora con cualquier pintura al agua o disolvente",
+        "Bloquea manchas de eflorescencias ligeras y ofrece agarre sobre superficies lisas"
+      ],
+      "pros": [
+        "Permite adelantar el pintado de cemento o mortero nuevo de forma segura",
+        "No desprende olor fuerte y se limpia con agua y jabón",
+        "Ancla con firmeza tanto en morteros porosos como en hormigón fratasado"
+      ],
+      "cons": [
+        "No detiene humedades líquidas activas o muros recién revocados con menos de 7 días",
+        "Precio por litro superior al de un fijador acrílico estándar"
+      ],
+      "analysis": "Zinsser Bulls Eye 1-2-3 es una de las pocas imprimaciones al agua del mercado que especifica en ficha técnica su resistencia real a soportes alcalinos de hasta pH 12,5. En obra nueva o reparaciones de albañilería donde esperar 28 días completos resulta inviable, aplicar una mano de Bulls Eye 1-2-3 a partir de los 10–14 días (siempre tras pasar la prueba del plástico sin condensación) protege la pintura de acabado frente a la saponificación y evita que los colores oscuros queden manchados a rodales blancos. Su resina acrílica estirenada seca en apenas 60 minutos y deja una película microporosa que permite que el muro siga terminando su secado interno sin levantar ampollas.",
+      "queryES": "Zinsser Bulls Eye 1-2-3 imprimacion",
+      "queryUS": "Zinsser Bulls Eye 1-2-3 water base primer"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo pintar un parche pequeño de cemento o aguaplast de cemento antes de 28 días?",
+      "answer": "En parches finos (menos de 5 mm de espesor) realizados con mortero de reparación rápida o cemento cola, el secado completo ocurre en 3 a 7 días. Aun así, conviene aplicar una mano previa de imprimación selladora antes de pintar para que no absorba más pintura que el resto de la pared y no quede un cerco mate."
+    },
+    {
+      "question": "¿Qué pasa si pinto el hormigón nuevo a los 5 días porque ya se ve seco por fuera?",
+      "answer": "Aunque la superficie parezca clara y seca, el agua del interior seguirá saliendo durante semanas junto con sales alcalinas. Aparecerán manchas blancas de salitre (eflorescencias), decoloración en tonos vivos y ampollas que acabarán pelando la pintura en pocos meses."
+    },
+    {
+      "question": "¿El yeso o el pladur/drywall nuevo también necesitan esperar 28 días?",
+      "answer": "No. El yeso y las pastas de juntas de pladur/drywall tienen un pH neutro cercano a 7, por lo que no saponifican la pintura. Solo necesitan estar completamente secos (habitualmente entre 2 y 7 días según espesor y ventilación) y recibir un fijador o imprimación tapaporos."
+    },
+    {
+      "question": "¿Sirve el vinagre o ácido para neutralizar un cemento nuevo y pintar antes?",
+      "answer": "El lavado ácido abre el poro en suelos de hormigón fratasado, pero solo neutraliza las primeras décimas de milímetro superficiales; la alcalinidad profunda vuelve a aflorar si queda humedad. Es mucho más seguro respetar el secado y usar una imprimación resistente a álcalis."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lijadoras-pared-techo-jirafa",
+    "mejores-masillas-alisar-paredes-quitar-gotele",
+    "quitapinturas-decapantes-gel-sin-cloruro-metileno",
+    "masillas-acrilicas-elasticas-cartucho-juntas-rodapies"
+  ]
+}

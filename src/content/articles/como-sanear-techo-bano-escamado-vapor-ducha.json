@@ -1,0 +1,173 @@
+{
+  "id": 297,
+  "slug": "como-sanear-techo-bano-escamado-vapor-ducha",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lijadoras-decapadores-y-preparacion",
+  "title": "Cómo Sanear un Techo de Baño Escamado por el Vapor",
+  "metaDescription": "Raspado hasta soporte firme, masilla resistente a humedad, imprimación penetrante y acabado antimoho transpirable.",
+  "primaryKeyword": "como reparar techo bano descascarillado vapor",
+  "secondaryKeywords": [
+    "como reparar techo bano descascarillado vapor paso a paso",
+    "como reparar techo bano descascarillado vapor guia practica",
+    "consejos lijadoras decapadores y preparacion"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1373,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Techos de baño en yeso, escayola o pladur hidrófugo sometidos a condensación",
+    "coveragePerLiter": "Fijador: 8–12 m²/L · Pintura antimoho transpirable: 10–12 m²/L (38–45 m²/galón)",
+    "coatsRecommended": "1 mano de imprimación fijadora al agua + 2 manos de pintura antimoho mate o satinada",
+    "dryingTime": "Masilla: 4–12 h según espesor · Fijador: 4 h · Entre manos de acabado: 6 h",
+    "keyAlert": "No pintes nunca encima de bordes levantados ni uses masilla de yeso estándar en un baño sin ventana: volverá a abolsarse en el primer invierno"
+  },
+  "directAnswer": "Para sanear un techo de baño escamado por el vapor, raspa con espátula toda la pintura suelta hasta llegar a soporte firme, aplica una imprimación fijadora penetrante para consolidar el yeso o la escayola, nivela los escalones con masilla resistente a la humedad, lija fino y remata con dos manos de pintura antimoho transpirable.",
+  "sections": [
+    {
+      "id": "por-que-se-escama-techo-bano",
+      "heading": "Por qué se despelleja el techo justo encima de la ducha",
+      "level": 2,
+      "paragraphs": [
+        "El vapor caliente de la ducha sube directo hacia el punto más frío de la habitación: el forjado del techo. Al condensar en gotas microscópicas, el agua penetra por cualquier microfisura o poro de una pintura plástica vieja o de temple antiguo.",
+        "Cuando esa humedad empapa el yeso o la escayola de abajo hacia arriba, la película de pintura pierde adherencia, se abomba en burbujas y acaba colgando en escamas. Si cometes el error habitual de lijar solo por encima y dar una mano rápida de pintura plástica nueva, la humedad atrapada detrás volverá a despegar el parche en pocos meses arrastrando la capa nueva."
+      ],
+      "callout": {
+        "label": "Diagnóstico previo de temple o plástico",
+        "text": "Moja un trapo con agua tibia y frótalo sobre la zona sana del techo. Si la pintura se disuelve y mancha el trapo de blanco cremoso, tienes temple antiguo (pintura a la cola). En ese caso no basta con raspar los desconchones: hay que lavar o raspar todo el temple o sellar toda la superficie con un fijador acrílico penetrante antes de emplastecer."
+      }
+    },
+    {
+      "id": "raspado-y-limpieza-esporas",
+      "heading": "Paso 1: Raspado hasta soporte firme y desinfección de moho",
+      "level": 2,
+      "paragraphs": [
+        "Protege el plato de ducha o la bañera, el inodoro y el espejo con plástico cubretodo y cinta de carrocero/pintor. Con una espátula rígida de acero de 6–8 cm en ángulo bajo (unos 20 grados para no clavar las esquinas en la escayola), levanta toda la pintura hueca, abolsada o cuarteada hasta que el filo encuentre resistencia sólida.",
+        "Si ves manchas negras o verdosas de moho en el yeso descubierto o en las esquinas, no las tapes directamente con pintura. Pulveriza una solución fungicida o lejía doméstica diluida al 20 % en agua, deja actuar 20 minutos, frota con estropajo suave y aclara con bayeta bien escurrida. Deja secar el techo al menos 24 horas con ventilación o un deshumidificador antes de aplicar cualquier producto."
+      ],
+      "bullets": [
+        "Si un borde sigue cediendo al pasar la uña, sigue raspando unos centímetros más allá.",
+        "En techos de pladur/drywall ten especial cuidado de no desgarrar el cartón verde hidrófugo al raspar.",
+        "Usa gafas de seguridad cerradas y mascarilla P2: trabajar mirando hacia arriba hace caer polvo y escamas directo a los ojos."
+      ]
+    },
+    {
+      "id": "tabla-materiales-techo-humedo",
+      "heading": "Qué productos usar (y cuáles evitar) en techos con condensación",
+      "level": 2,
+      "paragraphs": [
+        "La mitad de las reparaciones fallan por mezclar materiales pensados para un dormitorio seco con un cuarto húmedo. Esta tabla resume la elección correcta en cada fase:"
+      ],
+      "table": {
+        "caption": "Guía de materiales para sanear techos de baño frente a humedad por vapor",
+        "headers": [
+          "Fase de obra",
+          "Producto recomendado",
+          "Producto a evitar",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "Consolidación",
+            "Imprimación fijadora acrílica penetrante al agua",
+            "Pintura diluida con agua como fondo",
+            "La resina micronizada penetra en el poro y amarra el yeso pulverulento"
+          ],
+          [
+            "Relleno de escalones",
+            "Masilla antihumedad al uso o en polvo resistente al vapor",
+            "Yeso vivo o aguaplast estándar interior",
+            "La masilla estándar se reblandece con la condensación diaria"
+          ],
+          [
+            "Lijado",
+            "Lija grano 180–220 con taco o lijadora con aspiración",
+            "Lija gruesa grano 80",
+            "El grano 80 raya el borde de la pintura sana y se nota tras pintar"
+          ],
+          [
+            "Acabado final",
+            "Pintura antimoho transpirable (mate mineral o satinada baño)",
+            "Pintura plástica barata no transpirable",
+            "Permite evacuar vapor sin formar ampollas e inhibe esporas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fijador-masilla-y-lijado",
+      "heading": "Paso 2: Imprimación fijadora, emplastecido en capas finas y lijado",
+      "level": 2,
+      "paragraphs": [
+        "Antes de dar masilla sobre los cráteres raspados, aplica una mano de imprimación fijadora acrílica en las zonas descubiertas y en los bordes cortados de la pintura vieja. Si aplicas masilla directamente sobre yeso polvoriento, el agua de la pasta se absorbe de golpe y el parche acaba despegándose en bloque.",
+        "Cuando el fijador esté seco (unas 4 horas), extiende masilla especial para baños con una llana o espátula ancha de 15–20 cm, apurando los bordes a cero para matar el escalón entre la pintura antigua y el hueco. Si el descascarillado supera los 2 mm de profundidad, da dos manos finas mejor que una gruesa. Una vez seca, lija suavemente con grano 180–220 haciendo círculos suaves hasta que al pasar la mano con los ojos cerrados no notes ningún resalte."
+      ]
+    },
+    {
+      "id": "acabado-antimoho-y-ventilacion",
+      "heading": "Paso 3: Pintado antimoho y hábitos para que no vuelva a ocurrir",
+      "level": 2,
+      "paragraphs": [
+        "Limpia el polvo del lijado con un paño de microfibra ligeramente húmedo, deja secar media hora y aplica dos manos de pintura especial para cocinas y baños con conservante antimoho integrado. Recorta primero el perímetro con brocha de recorte o rodillo pequeño de espuma/flocado y cubre el paño completo con rodillo de pelo corto antigota (8–10 mm) cruzando las pasadas.",
+        "Respeta al menos 48 horas de curado completo antes de usar la ducha con agua muy caliente: la película recién pintada necesita perder toda su humedad interna para cerrar poro y alcanzar resistencia al vapor. Si el baño es ciego, revisa que el extractor funcione durante la ducha y 15 minutos después, o deja la puerta entreabierta para bajar la humedad relativa por debajo del 65 %."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Aguaplast Baños y Cocinas Masilla Antihumedad Lista al Uso (1 kg)",
+      "badge": "Masilla específica para zonas húmedas",
+      "bestFor": "Alisar escalones, desconchones y grietas en techos y paredes de baños sometidos a vapor frecuente",
+      "surfaceType": "Yeso, escayola, cemento, pladur hidrófugo y pinturas plásticas antiguas firmes",
+      "coverage": "Aprox. 1,6 kg/m² por cada milímetro de espesor (un bote de 1 kg cubre sobradamente 1–2 m² de parches)",
+      "finishOrPower": "Pasta acrílica blanca lista al uso con aditivos antimoho y alta resistencia a la humedad",
+      "priceRange": "9 € – 14 €",
+      "keySpecs": [
+        "Formulación hidrófuga y transpirable que no se reblandece con la condensación del vapor",
+        "Contiene agente fungicida integrado para frenar la reaparición de manchas negras",
+        "Admite espesores de hasta 2–3 mm por capa sin descuelgues en techos",
+        "Lista para usar directa del bote, sin batir polvo ni errores de proporción de agua"
+      ],
+      "pros": [
+        "Se extiende con suavidad y permite apurar el borde a cero para que no se note el parche",
+        "Adherencia excelente sobre fijador acrílico y pintura mate antigua bien lijada",
+        "Se lija con facilidad con grano 180–220 una vez seca (en unas 4–6 horas en capa fina)"
+      ],
+      "cons": [
+        "Tarda más en secar que una masilla en polvo de fraguado rápido si cargas capas gruesas",
+        "Envase de 1 kg pensado para reparaciones puntuales; para alisar un techo entero sale más a cuenta el formato de 5 kg"
+      ],
+      "analysis": "Cuando saneas un techo de baño descascarillado, usar una masilla multiusos corriente es comprar papeletas para repetir el trabajo al año siguiente. Aguaplast Baños y Cocinas viene formulada con resinas resistentes a la humedad ambiental y protección antimoho en masa, por lo que soporta los ciclos diarios de vapor caliente y enfriamiento sin ablandarse ni despegarse del soporte. Su textura cremosa facilita mucho trabajar en techo sin que caigan pegotes al suelo y deja una base fina y uniforme lista para recibir la pintura antimoho.",
+      "queryES": "aguaplast banos y cocinas masilla antihumedad",
+      "queryUS": "mold resistant bathroom spackle joint compound"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar pintura plástica normal si le echo aditivo antimoho en el bote?",
+      "answer": "El aditivo antimoho ayuda a frenar los hongos superficiales, pero no convierte una pintura económica poco lavable y sin resistencia al vapor en una pintura para baños. Si el techo sufre condensación intensa encima de la ducha, es preferible usar directamente una pintura formulada para baños y cocinas o una pintura mineral/al silicato transpirable."
+    },
+    {
+      "question": "¿Es mejor pintura mate o satinada para el techo del baño?",
+      "answer": "Depende de la planitud del techo y la ventilación. El acabado satinado o cáscara de huevo repele mejor las gotas de condensación y se limpia fácil, pero saca a relucir cualquier irregularidad o parche de masilla bajo la luz del techo. El mate especial baños disimula mucho mejor las reparaciones siempre que sea transpirable y antimoho."
+    },
+    {
+      "question": "¿Cuánto tiempo debo esperar para ducharme después de pintar el techo del baño?",
+      "answer": "Aunque la pintura esté seca al tacto en 1 o 2 horas y repintable a las 6 horas, la reticulación completa de la resina tarda entre 24 y 48 horas. Evita duchas de vapor intenso durante al menos 48 horas tras la última mano para que la humedad no ablande la película fresca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lijadoras-pared-techo-jirafa",
+    "mejores-masillas-alisar-paredes-quitar-gotele",
+    "bosch-gtr-550-vs-einhell-te-dw-225-x",
+    "mejores-herramientas-pintura-einhell-catalogo"
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "id": 40,
+  "slug": "cuando-es-obligatorio-aplicar-imprimacion-antes-pintar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "humedades-imprimaciones-e-impermeabilizantes",
+  "title": "Cuándo Es Obligatorio Usar Imprimación y Cuándo No",
+  "metaDescription": "Tabla de decisión según soporte y color previo para ahorrar tiempo y dinero sin comprometer la adherencia ni el rendimiento de la pintura.",
+  "primaryKeyword": "cuando usar imprimacion antes de pintar",
+  "secondaryKeywords": [
+    "cuando usar imprimacion antes de pintar paso a paso",
+    "cuando usar imprimacion antes de pintar guia practica",
+    "consejos humedades imprimaciones e impermeabilizantes"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1245,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Pladur/drywall nuevo, yeso pulverulento, madera con taninos, metal y azulejo",
+    "coveragePerLiter": "10–14 m²/L (38–53 m²/galón de 3,785 L) según porosidad del soporte",
+    "coatsRecommended": "1 mano uniforme de imprimación específica (2 en manchas severas)",
+    "dryingTime": "1–4 horas en base agua; 45 min en goma laca antes de pintar",
+    "keyAlert": "Pintar pladur nuevo o yeso sin sellar dispara el consumo de pintura y provoca caleo"
+  },
+  "directAnswer": "Es obligatorio usar imprimación antes de pintar sobre soportes vírgenes o muy porosos (pladur/drywall nuevo, yeso, madera cruda), superficies sin poro (melamina, azulejo, PVC, aluminio), metal desnudo, temple antiguo o manchas rebeldes de humo y humedad. No es necesaria en paredes ya pintadas con pintura plástica mate sana y de tono similar.",
+  "sections": [
+    {
+      "id": "para-que-sirve-realmente-imprimacion",
+      "heading": "Para qué sirve realmente una imprimación (y por qué no es un simple gasto extra)",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente piensa que la imprimación es solo una pintura blanca barata para dar fondo, pero su formulación química cumple funciones que una pintura de acabado no puede hacer bien. Por un lado, regula la absorción de los soportes porosos para que la pintura final no se chupe a parches ni pierda lavabilidad; por otro, crea un puente de adherencia molecular sobre materiales lisos donde el esmalte normal resbalaría.",
+        "Además, las imprimaciones específicas bloquean sustancias solubles que migran desde el interior —como los taninos de la madera, la nicotina, los cercos de humedad seca o el hollín— y protegen el hierro frente a la oxidación. Invertir en un buen bote o cubeta de imprimación suele ahorrarte la tercera o cuarta mano de pintura cara."
+      ]
+    },
+    {
+      "id": "tabla-decision-soporte-y-estado",
+      "heading": "Tabla de decisión definitiva según el soporte y el estado previo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de empezar a rodar pintura plástica o esmalte, comprueba en qué fila encaja tu superficie. Esta matriz de obra te dice cuándo es innegociable imprimar, cuándo basta con hacerlo en zonas puntuales y qué tipo de sellador necesitas:"
+      ],
+      "table": {
+        "caption": "Matriz de decisión: cuándo es obligatorio usar imprimación antes de pintar",
+        "headers": [
+          "Soporte y estado actual",
+          "¿Imprimación obligatoria?",
+          "Tipo recomendado",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "Pladur / drywall nuevo o yeso proyectado sin pintar",
+            "Sí, obligatoria",
+            "Fijador acrílico o imprimación al agua",
+            "Iguala absorción entre cartón y pasta de juntas"
+          ],
+          [
+            "Pared con temple antiguo o pintura que suelta polvo (caleo)",
+            "Sí, obligatoria",
+            "Fijador penetrante al disolvente o acrílico de grano fino",
+            "Consolida el polvo para que la nueva pintura no descascarille"
+          ],
+          [
+            "Pared ya pintada en plástica mate sana y firme (mismo tono)",
+            "No necesaria",
+            "Ninguna (solo lavado y lija suave si hay brillo)",
+            "La película existente ya actúa como soporte sellado"
+          ],
+          [
+            "Melamina, azulejo, PVC, cristal o barniz brillante",
+            "Sí, obligatoria",
+            "Imprimación todoterreno adherente",
+            "Crea puente de anclaje químico en superficie no porosa"
+          ],
+          [
+            "Madera de roble, sapelly, pino con nudos o manchas de humo",
+            "Sí, obligatoria",
+            "Imprimación bloqueadora de goma laca o sintética",
+            "Evita el sangrado amarillo de taninos y resinas"
+          ],
+          [
+            "Hierro o acero desnudo (rejas, barandillas)",
+            "Sí, obligatoria",
+            "Imprimación anticorrosiva (minío sin plomo / fosfato de zinc)",
+            "Frena la oxidación por humedad ambiental"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cinco-casos-donde-saltarse-imprimacion-sale-caro",
+      "heading": "Los cinco casos en los que saltarse la imprimación sale muy caro",
+      "level": 2,
+      "paragraphs": [
+        "El primer caso clásico es el pladur/drywall recién encintado: la pasta de juntas absorbe distinto que el cartón. Si pintas directo con pintura plástica, a contraluz se marcarán todas las bandas y tornillos aunque des tres manos. El segundo caso son las paredes con parches grandes de aguaplast o masilla: cada parche chupará más agua y quedará con un brillo distinto al resto del paño.",
+        "El tercer caso es pasar de un color muy oscuro (rojo, azul marino, granate) a blanco puro; una mano de imprimación pigmentada bloquea el fondo por la mitad de precio que una pintura decorativa de gama alta. El cuarto y quinto caso son los muebles lacados o de melamina y las manchas de humedad seca o nicotina: sin sellador, la pintura se levanta con la uña o la mancha reaparece intacta al secar."
+      ]
+    },
+    {
+      "id": "cuando-no-hace-falta-imprimar",
+      "heading": "Cuándo puedes ahorrarte la imprimación con total seguridad",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas imprimar paredes interiores que ya tienen pintura plástica mate o satinada bien adherida, limpia y sin manchas rebeldes, especialmente si vas a repintar en blanco sobre blanco o en un tono parecido. Tampoco es obligatorio imprimar en retoques de mantenimiento donde la pintura anterior conserva su firmeza.",
+        "En pinturas de fachada o interior que incluyen tecnología autoadherente o '2 en 1', puedes prescindir de imprimación únicamente cuando el fabricante lo indique para soportes ligeramente porosos o ya pintados, pero nunca sobre metal oxidado ni manchas de grasa."
+      ],
+      "callout": {
+        "label": "Prueba rápida de la cinta de carrocero",
+        "text": "Si dudas de si una pared vieja necesita fijador, pega un trozo de cinta de carrocero/pintor de 15 cm, presiónala bien y tira de golpe. Si salen escamas de pintura o polvo pegado al adhesivo, es obligatorio lijar lo suelto y aplicar imprimación fijadora."
+      }
+    },
+    {
+      "id": "como-elegir-imprimacion-agua-sintetica-goma-laca",
+      "heading": "Cómo elegir entre imprimación al agua, sintética o de goma laca",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el tipo equivocado de sellador es casi tan problemático como no darlo. Ten en cuenta estas diferencias prácticas antes de comprar:"
+      ],
+      "bullets": [
+        "Imprimación acrílica al agua (multisuperficie): ideal para pladur, yeso, PVC, azulejo y madera sin taninos; seca en 1–2 horas, casi no huele y se limpia con agua.",
+        "Imprimación de goma laca (base alcohol): imbatible contra humedad seca, nicotina, nudos de pino y taninos de roble/sapelly; seca en 45 minutos y exige buena ventilación.",
+        "Imprimación sintética o epoxi al disolvente: recomendada en exteriores castigados, temple degradado o metales expuestos a lluvia constante."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Zinsser Bulls Eye 1-2-3 Imprimación Multisuperficie al Agua",
+      "badge": "Estándar Multisoporte",
+      "bestFor": "Sellar pladur/drywall, yeso, madera, PVC, azulejos y paredes ya pintadas con brillos difíciles",
+      "surfaceType": "Madera, metal no oxidado, azulejo, PVC, pladur, yeso y albañilería",
+      "coverage": "10–12 m²/L por mano",
+      "finishOrPower": "Mate liso al agua, bajo olor y secado en 30–60 min",
+      "priceRange": "20–26 € (750 ml / 1 L)",
+      "keySpecs": [
+        "Adherencia directa sin necesidad de lijado agresivo en superficies lisas",
+        "Repintable en 1 hora con cualquier pintura al agua o esmalte sintético",
+        "Incluye conservante antimoho en la película seca para baños y cocinas"
+      ],
+      "pros": [
+        "Sirve tanto para sellar parches de yeso como para anclar sobre azulejo o melamina",
+        "Secado ultrarrápido que permite aplicar las manos de acabado el mismo día",
+        "Fácil limpieza de rodillos y brochas con agua y jabón"
+      ],
+      "cons": [
+        "Ante taninos muy agresivos (sapelly oscuro o nudos resinosos) o manchas graves de humo rinde mejor la goma laca Zinsser B-I-N",
+        "En superficies vítreas requiere esperar 7 días para alcanzar su adherencia mecánica máxima"
+      ],
+      "analysis": "Zinsser Bulls Eye 1-2-3 es la imprimación de referencia cuando buscas resolver varios soportes en una misma reforma sin llenar el garaje de botes distintos. Su resina acrílica estirénica se agarra sobre pinturas satinadas antiguas, PVC y pladur nuevo reduciendo drásticamente el consumo de la pintura de acabado. Aplica una mano fina y uniforme, evita cargar en exceso en esquinas y respeta al menos 1 hora antes de dar la primera mano de pintura plástica o esmalte.",
+      "queryES": "Zinsser Bulls Eye 1-2-3 imprimacion",
+      "queryUS": "Zinsser Bulls Eye 1-2-3 primer"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo diluir pintura plástica con agua en lugar de comprar imprimación?",
+      "answer": "En yeso o pladur nuevo mucha gente da una primera mano de pintura plástica diluida al 15–20 % con agua. Aunque funciona como apaño económico en paredes sanas, no consolida soportes polvorientos, no bloquea manchas ni se adhiere a superficies lisas como sí lo hace un fijador o imprimación específica."
+    },
+    {
+      "question": "¿Cuánto tiempo puede pasar entre aplicar la imprimación y pintar encima?",
+      "answer": "Lo ideal es respetar el tiempo mínimo de repintado (entre 1 y 4 horas en base agua) y pintar dentro de las siguientes 48–72 horas. Si pasan semanas con la imprimación expuesta al polvo o grasa de cocina, conviene limpiar con un trapo húmedo y dar una lija muy suave antes de pintar."
+    },
+    {
+      "question": "¿La imprimación siempre tiene que ser blanca?",
+      "answer": "No necesariamente. Para colores pastel o blancos se usa imprimación blanca, pero si vas a pintar una pared en rojo intenso, verde botella o gris antracita, pedir que te tinten la imprimación en gris medio ahorra una o dos manos completas de pintura de acabado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-antimoho-anticondensacion",
+    "mejores-impermeabilizantes-terrazas-caucho-liquido",
+    "zinsser-bin-imprimacion-goma-laca-analisis",
+    "zinsser-perma-white-antimoho-analisis"
+  ]
+}

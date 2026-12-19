@@ -1,0 +1,179 @@
+{
+  "id": 212,
+  "slug": "cuantos-litros-son-15-kilos-pintura-densidad-kg-l",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-escaleras-y-calculo",
+  "title": "Cuántos Litros Son 4 kg, 15 kg o 25 kg de Pintura (Densidad)",
+  "metaDescription": "Conversión exacta según la densidad media (1,35–1,65 kg/L) cuando el fabricante vende pintura plástica o fachadas en kilos y no en litros.",
+  "primaryKeyword": "cuantos litros son 15 kilos de pintura",
+  "secondaryKeywords": [
+    "cuantos litros son 15 kilos de pintura paso a paso",
+    "cuantos litros son 15 kilos de pintura guia practica",
+    "consejos medidores escaleras y calculo"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1481,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Pintura plástica, temple, revestimientos de fachada, epoxi y esmaltes",
+    "coveragePerLiter": "Fórmula exacta: Litros = Peso en kg ÷ Densidad (kg/L)",
+    "coatsRecommended": "Densidad media plástica mate blanca: 1,45 – 1,60 kg/L",
+    "dryingTime": "15 kg de pintura plástica equivalen habitualmente a 9,4 – 10,5 litros",
+    "keyAlert": "1 kilo de pintura NUNCA equivale a 1 litro (error típico del 35 % al 60 % al calcular m²)"
+  },
+  "directAnswer": "Un bote o cubeta de 15 kilos de pintura plástica mate estándar equivale a entre 9,4 y 10,7 litros reales, nunca a 15 litros. Esto ocurre porque la pintura pesa más que el agua: su densidad media oscila entre 1,40 y 1,60 kg/L debido a los pigmentos y cargas minerales como el carbonato cálcico o el dióxido de titanio. Para convertir cualquier envase, divide los kilos entre la densidad indicada en la ficha técnica.",
+  "products": [
+    {
+      "name": "Juego de Cubos Medidores Graduados para Pintura y Resinas (5 L / 1 L)",
+      "badge": "Control exacto de dilución y volumen",
+      "bestFor": "Medir litros reales al trasvasar cubetas vendidas por peso y dosificar el % exacto de agua o disolvente",
+      "keySpecs": [
+        "Escalas grabadas en relieve en litros, mililitros y proporciones de mezcla (2:1, 3:1, 4:1)",
+        "Polipropileno translúcido resistente a agua, aguarrás, xileno y catalizadores epoxi",
+        "Borde vertedor antigoteo con asa ergonómica"
+      ],
+      "pros": [
+        "Permite comprobar al instante cuántos litros reales trae una cubeta vendida en kilos",
+        "Evita pasarse con el agua de dilución (5–15 %) cuando se pinta con rodillo o pistola airless",
+        "Fácil de limpiar dejando secar la pintura plástica en el fondo y despegando la película"
+      ],
+      "cons": [
+        "En pinturas de fachada muy densas conviene remover primero antes de trasvasar",
+        "Los formatos de 1 litro obligan a hacer varias mediciones si preparas una cubeta de 15 litros"
+      ],
+      "analysis": "Cuando compras una cubeta de 15 kg o 25 kg y necesitas diluir exactamente un 10 % para la primera mano sobre pladur o drywall nuevo, calcular el porcentaje a ojo suele arruinar la cubrición. Con un cubo medidor graduado en litros y mililitros sabes exactamente cuántos litros de pintura has echado en la cubeta de trabajo y puedes añadir el volumen preciso de agua o disolvente. Además, resulta imprescindible en resinas epoxi y poliuretanos bicomponente cuyas proporciones de mezcla vienen expresadas por volumen y no por peso.",
+      "queryES": "cubo medidor graduado pintura litros mezcla",
+      "queryUS": "graduated paint mixing cups bucket liters"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-kilos-no-son-litros-en-pintura",
+      "heading": "Por qué 15 kilos de pintura no son 15 litros: la física de la densidad",
+      "paragraphs": [
+        "Con el agua pura, la equivalencia es directa porque su densidad es 1,00 kg/L: un litro pesa exactamente un kilo. Sin embargo, una pintura arquitectónica es una dispersión de resinas, pigmentos blancos como el dióxido de titanio (densidad ~4,2 kg/L) y cargas minerales inertes como el carbonato cálcico o el talco (densidad ~2,7 kg/L).",
+        "Al mezclar estos sólidos pesados dentro de un vehículo líquido, la densidad final del envase sube notablemente. Si compras una cubeta etiquetada como «15 kg» pensando que equivale a una cubeta de «15 litros» (o casi 4 galones de 3,785 L), estarás calculando un 35 % a 50 % más de superficie de la que realmente vas a poder cubrir."
+      ],
+      "callout": {
+        "label": "Truco rápido para saber si te falta pintura",
+        "text": "Si el fabricante indica un rendimiento de 10 m²/L por mano y solo publica el peso del bote (por ejemplo, 15 kg), nunca multipliques 15 × 10 = 150 m². Convierte primero esos 15 kg a ~10 litros y calcula sobre 100 m² por mano; te ahorrarás quedarte a medias en la última pared."
+      }
+    },
+    {
+      "id": "tabla-conversion-4kg-15kg-25kg",
+      "heading": "Tabla de conversión: cuántos litros son 4 kg, 15 kg, 20 kg y 25 kg",
+      "paragraphs": [
+        "Para calcular los litros exactos sin calculadora, utiliza la fórmula Litros = Peso (kg) ÷ Densidad (kg/L). La siguiente tabla muestra la equivalencia real según el tipo de pintura y su peso específico habitual en ficha técnica."
+      ],
+      "table": {
+        "caption": "Conversión de envases comerciales de pintura de kilos a litros y galones (3,785 L)",
+        "headers": [
+          "Tipo de pintura (densidad media)",
+          "Envase 4 kg",
+          "Envase 15 kg",
+          "Envase 20 kg",
+          "Envase 25 kg"
+        ],
+        "rows": [
+          [
+            "Esmalte / Barniz al agua (~1,15 kg/L)",
+            "3,48 L (0,92 gal)",
+            "13,04 L (3,45 gal)",
+            "17,39 L (4,59 gal)",
+            "21,74 L (5,74 gal)"
+          ],
+          [
+            "Pintura plástica satinada (~1,35 kg/L)",
+            "2,96 L (0,78 gal)",
+            "11,11 L (2,94 gal)",
+            "14,81 L (3,91 gal)",
+            "18,52 L (4,89 gal)"
+          ],
+          [
+            "Pintura plástica mate estándar (~1,50 kg/L)",
+            "2,67 L (0,70 gal)",
+            "10,00 L (2,64 gal)",
+            "13,33 L (3,52 gal)",
+            "16,67 L (4,40 gal)"
+          ],
+          [
+            "Revestimiento fachadas / Temple (~1,65 kg/L)",
+            "2,42 L (0,64 gal)",
+            "9,09 L (2,40 gal)",
+            "12,12 L (3,20 gal)",
+            "15,15 L (4,00 gal)"
+          ],
+          [
+            "Pintura rugosa / Antigrietas / Epoxi alto espesor (~1,80 kg/L)",
+            "2,22 L (0,59 gal)",
+            "8,33 L (2,20 gal)",
+            "11,11 L (2,94 gal)",
+            "13,89 L (3,67 gal)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-encontrar-densidad-ficha-tecnica",
+      "heading": "Dónde mirar la densidad exacta antes de comprar la cubeta",
+      "paragraphs": [
+        "En España y gran parte de Europa, la pintura de obra y profesional suele venderse en kilos (4 kg, 15 kg, 25 kg) o en litros (4 L, 12 L, 15 L) según la marca, mientras que en Latinoamérica y Norteamérica predomina el galón (3,785 L) y la cubeta de 5 galones (18,9 L). Cuando el envase solo muestra kilos en la etiqueta frontal, tienes dos formas de conocer su volumen real:",
+        "La primera es buscar el apartado «Peso específico» o «Densidad a 20 °C» en la ficha técnica PDF del fabricante (siempre viene expresado en g/cm³ o kg/L, ambos valores son numéricamente iguales). La segunda es revisar la letra pequeña de la etiqueta trasera: muchas marcas indican el rendimiento en m² por kilo directamente, lo que te evita convertir a litros."
+      ],
+      "bullets": [
+        "Pintura blanca vs. colores oscuros: una base blanca cargada de dióxido de titanio pesa más (1,50–1,60 kg/L) que una base transparente o un color intenso tintado en máquina (1,20–1,35 kg/L).",
+        "Pintura barata con exceso de cargas: algunas pinturas económicas añaden mucho carbonato cálcico para abaratar el coste; pesan 1,70 kg/L o más, pero rinden menos metros cuadrados por kilo que una pintura acrílica rica en resina.",
+        "Al comparar precios entre dos marcas, divide siempre el precio del bote entre los litros reales (no entre los kilos) y compáralo con el rendimiento en m²/L."
+      ]
+    },
+    {
+      "id": "ejemplo-practico-calculo-metros-cuadrados",
+      "heading": "Ejemplo práctico en obra: calcular m² reales a partir de una cubeta de 15 kg",
+      "paragraphs": [
+        "Supongamos que vas a pintar un salón de 65 m² de paredes (descontando ventanas y puertas) a dos manos, lo que suma 130 m² totales a cubrir. Ves en oferta una cubeta de pintura plástica mate de 15 kg con un rendimiento teórico de 10 m²/L por mano y una densidad de 1,55 kg/L en su ficha.",
+        "Dividimos 15 kg ÷ 1,55 kg/L = 9,68 litros reales dentro de la cubeta. Multiplicando 9,68 L × 10 m²/L obtenemos 96,8 m² de cobertura total en una mano. Como necesitas cubrir 130 m² entre las dos manos, una sola cubeta de 15 kg se quedará corta en unos 3,3 litros; necesitarás comprar una cubeta de 15 kg más un bote adicional de 4 kg (2,6 litros) para terminar sin cambios de tono ni cortes."
+      ]
+    },
+    {
+      "id": "conversion-inversa-litros-a-kilos-y-dilucion",
+      "heading": "Cómo calcular el peso si tienes los litros y cómo diluir sin errores",
+      "paragraphs": [
+        "Si conoces el volumen de un bote en litros y quieres comprobar cuánto debería pesar en una báscula para saber si está lleno o si ya se ha usado la mitad, multiplica los litros por la densidad media (Peso = Litros × Densidad). Por ejemplo, 10 litros de pintura plástica de densidad 1,50 kg/L pesarán 15 kg netos de producto, más unos 0,6–0,8 kg del envase plástico.",
+        "A la hora de diluir con agua (en pinturas al agua) o aguarrás (en sintéticos), respeta la unidad que marca el fabricante. Si recomienda diluir un 10 % en volumen sobre una cubeta de 15 kg (que equivale a 10 litros reales), debes añadir 1 litro de agua (10 % de 10 L) y no 1,5 litros (que sería el 10 % de 15 kg y dejaría la pintura demasiado aguada)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos litros tiene un bote de pintura de 15 kg?",
+      "answer": "Un bote de 15 kg de pintura plástica mate estándar contiene aproximadamente entre 9,4 y 10,7 litros, dependiendo de su densidad (1,40 a 1,60 kg/L). Si es una pintura satinada más ligera ronda los 11 litros, y si es un revestimiento de fachada muy denso puede bajar a 9 litros exactos."
+    },
+    {
+      "question": "¿Cuántos metros cuadrados se pintan con 15 kilos de pintura?",
+      "answer": "Con una cubeta de 15 kg (unos 10 litros reales) y un rendimiento medio de 9 a 11 m²/L por mano, cubrirás entre 90 y 110 m² a una sola capa, o entre 45 y 55 m² aplicando las dos manos reglamentarias. Si la pared es nueva, absorbente o lleva gotelé, el rendimiento puede bajar un 25 %."
+    },
+    {
+      "question": "¿Cuántos litros son 25 kilos de pintura de fachada?",
+      "answer": "Los revestimientos acrílicos y elásticos para exteriores suelen tener una densidad alta, de entre 1,55 y 1,70 kg/L. Dividiendo 25 kg entre esa densidad, una cubeta grande de 25 kg equivale a unos 14,7 a 16,1 litros reales (aproximadamente 4 galones americanos)."
+    },
+    {
+      "question": "¿Pesa lo mismo 1 litro de esmalte que 1 litro de pintura plástica?",
+      "answer": "No. Un esmalte sintético o barniz transparente tiene menos cargas minerales y más resinas o disolventes ligeros, por lo que su densidad suele estar entre 0,95 y 1,20 kg/L. En cambio, una pintura plástica mate blanca lleva mucho pigmento y carga mineral, alcanzando entre 1,45 y 1,60 kg/L."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-metros-cuadrados-pintura",
+    "escaleras-huecos-escalera-desnivel-patas-regulables",
+    "escaleras-articuladas-multiposicion-4x3-andamio",
+    "higrometros-sin-agujas-pinless-yeso-madera"
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": 52,
+  "slug": "como-reparar-agujeros-tacos-grietas-pared-sin-hundir",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lijadoras-decapadores-y-preparacion",
+  "title": "Cómo Reparar Agujeros de Tacos y Grietas Sin Que Se Hundan",
+  "metaDescription": "Retirada limpia del taco plástico, humedecido del polvo interior, rellenado en dos tiempos y lijado rasante invisible.",
+  "primaryKeyword": "como tapar agujeros tacos y grietas pared",
+  "secondaryKeywords": [
+    "como tapar agujeros tacos y grietas pared paso a paso",
+    "como tapar agujeros tacos y grietas pared guia practica",
+    "consejos lijadoras decapadores y preparacion"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1175,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Yeso, ladrillo enlucido, pladur/drywall y tabiques pintados",
+    "coveragePerLiter": "1 bote de 750 ml tapa más de 150 agujeros de taco de 6–8 mm",
+    "coatsRecommended": "2 tiempos en agujeros > 5 mm de profundidad; 2 capas sobre cinta en grietas",
+    "dryingTime": "1–2 h en masilla ligera; 4–12 h en pasta de relleno estándar",
+    "keyAlert": "Nunca tapes sobre un taco plástico al ras: acabará empujando la masilla hacia fuera"
+  },
+  "directAnswer": "Para reparar agujeros de tacos sin que se hundan, extrae primero el taco plástico por completo, limpia y humedece ligeramente el polvo interior, y rellena en dos tiempos si supera 5 mm de profundidad (dejando secar la primera carga antes de enrasar). En grietas, ábrelas en V, limpia el polvo, coloca cinta de fibra si son vivas y lija al ras tras el secado.",
+  "sections": [
+    {
+      "id": "por-que-se-hunden-los-parches-de-masilla",
+      "heading": "Por qué se hunden los parches de masilla al secar (retracción y succión)",
+      "level": 2,
+      "paragraphs": [
+        "Todo pintor ha visto ese cráter delator que aparece al día siguiente de tapar un agujero de taco de cortina o cuadro. Las masillas convencionales al agua contienen entre un 25 % y un 35 % de humedad en volumen; al evaporarse esa agua hacia el ambiente y hacia el ladrillo seco, la masa sólida pierde volumen y se contrae hacia el fondo del hueco.",
+        "Si intentas llenar un taladro de 4 cm de profundidad de una sola vez con pasta convencional, la superficie seca rápido mientras el corazón sigue húmedo, generando una concavidad marcada o una fisura perimetral en cuanto tiras la pintura encima."
+      ]
+    },
+    {
+      "id": "retirada-limpia-taco-y-saneado-grietas",
+      "heading": "Paso 1: Retirada limpia del taco plástico y apertura de grietas en V",
+      "level": 2,
+      "paragraphs": [
+        "El error común es empujar el taco hacia dentro o cortarlo a ras. Con los cambios térmicos, el plástico se dilata distinto al yeso y termina expulsando la masilla. Para sacarlo limpio, rosca un tornillo tres o cuatro vueltas dentro del taco y tira recto con alicates apoyados sobre una madera fina para no marcar la pared.",
+        "En grietas lineales, no apliques masilla sobre la fisura cerrada. Pasa la esquina de una espátula para abrirla en «V» (4–5 mm de ancho y fondo) y retira todo el yeso suelto de los bordes."
+      ],
+      "bullets": [
+        "Si un taco en pladur/drywall gira loco y no sale, corta únicamente la valona exterior 2 mm por debajo del nivel del cartón y húndelo con un botador.",
+        "En grietas que reaparecen cada invierno en encuentros de pilares o techos, usa cinta de malla de fibra de vidrio autoadhesiva o cinta de papel microperforada."
+      ]
+    },
+    {
+      "id": "humedecido-interior-y-relleno-dos-tiempos",
+      "heading": "Paso 2: Humedecido del polvo interior y rellenado en dos tiempos",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de un taladro siempre queda harina de yeso o ladrillo que actúa como antiadherente. Aspira el hueco y pasa una brocha húmeda dentro del orificio: esa mínima humedad fija el polvo residual y evita que la pared seca deshidrate la masilla de golpe.",
+        "Para tacos de 6 a 10 mm, presiona la primera carga al fondo con la punta de una espátula para expulsar burbujas, dejándola 1 mm hundida. Cuando seque (30 minutos en masilla ligera o 3 horas en pasta estándar), da una segunda pasada dejando un leve exceso para lijar al ras."
+      ],
+      "callout": {
+        "label": "Truco para huecos muy profundos (> 3 cm)",
+        "text": "Si el agujero es enorme por un taco arrancado en ladrillo hueco, no lo rellenes solo con masilla blanda: mete un taco de papel prensado o yeso rápido al fondo y deja los últimos 5 mm para la masilla de acabado."
+      }
+    },
+    {
+      "id": "que-masilla-elegir-segun-dano",
+      "heading": "Qué masilla usar según el tamaño del agujero o tipo de grieta",
+      "level": 2,
+      "paragraphs": [
+        "No todas las pastas sirven para lo mismo. Usar masilla fina de acabado en un agujero de 10 mm garantiza que se hunda, mientras que usar cemento cola en un roce superficial te hará imposible el lijado posterior."
+      ],
+      "table": {
+        "caption": "Elección de masilla de reparación según profundidad y comportamiento del soporte",
+        "headers": [
+          "Tipo de desperfecto",
+          "Masilla recomendada",
+          "Tiempos / capas",
+          "Por qué funciona"
+        ],
+        "rows": [
+          [
+            "Agujeros de taco (6–10 mm)",
+            "Masilla ligera sin merma (pluma)",
+            "1–2 pasadas rápidas",
+            "Microesferas huecas que no contraen al secar"
+          ],
+          [
+            "Desconchones profundos (>15 mm)",
+            "Pasta de relleno en polvo (fraguado)",
+            "Relleno base + capa fina",
+            "Fragua por reacción química sin retracción"
+          ],
+          [
+            "Grietas estáticas en yeso",
+            "Masilla acrílica o pasta de juntas",
+            "Apertura en V + 2 capas",
+            "Buena adherencia y lijado sencillo"
+          ],
+          [
+            "Grietas vivas (tabique/pilar)",
+            "Cinta fibra vidrio + masilla elástica",
+            "Cinta + 2 capas anchas",
+            "Absorbe micro-movimientos sin reabrirse"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lijado-rasante-e-imprimacion-parche",
+      "heading": "Paso 3: Lijado rasante invisible e imprimación para evitar el efecto «mapa»",
+      "level": 2,
+      "paragraphs": [
+        "Seco el parche, pasa un taco rígido envuelto en papel P150–P180 (nunca lijes solo con los dedos para no excavar hoyos). Mueve el taco en círculos amplios apoyado plano sobre la pared sana y comprueba con la palma que no queda ningún escalón al tacto.",
+        "Antes de pintar el paño completo, da una pincelada de pintura diluida un 10–15 % (o imprimación) solo sobre cada parche. Si saltas este toque previo en pintura lavable o satinada, la masilla porosa absorberá más agua y dejará brillos distintos tipo «mapa»."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Aguaplast Pluma Masilla Ligera Lista al Uso (750 ml)",
+      "badge": "Cero retracción",
+      "bestFor": "Tapar agujeros de tacos, clavos y grietas de una pasada sin que se hundan",
+      "surfaceType": "Yeso, pladur/drywall, pintura plástica, ladrillo y madera",
+      "coverage": "Espesor máximo en una sola aplicación hasta 15–20 mm sin merma",
+      "finishOrPower": "Pasta ultraligera con microesferas blancas · secado exprés",
+      "priceRange": "9 € – 13 € / equivalente DAP DryDex 8 – 12 USD",
+      "keySpecs": [
+        "Fórmula sin retracción ni fisuración incluso en huecos profundos",
+        "Textura ligera tipo mousse que no descuelga en techos ni paredes",
+        "Secado rápido (pintable en 1–2 horas en reparaciones medianas)",
+        "Lijado extremadamente suave con lija P180–P220 sin esfuerzo"
+      ],
+      "pros": [
+        "Evita el hundimiento típico de las masillas acrílicas pesadas en tacos de 8 mm",
+        "Se puede pintar encima casi sin esperar un día completo",
+        "No pesa en la espátula y deja un blanco limpio fácil de cubrir"
+      ],
+      "cons": [
+        "No es apta para soportar carga estructural ni volver a taladrar encima un peso grande",
+        "Si dejas el bote mal cerrado se seca en pocas semanas por su baja densidad"
+      ],
+      "analysis": "Aguaplast Pluma (y su equivalente norteamericano DAP DryDex o 3M High Strength Hole Repair) resuelve el problema del hundimiento gracias a sus cargas minerales huecas de baja densidad. Rellena agujeros de tacos en una o dos pasadas rápidas sin encogerse al evaporar el agua, y se lija en segundos sin rayar la pintura sana de alrededor.",
+      "queryES": "Aguaplast Pluma masilla ligera 750 ml",
+      "queryUS": "DAP DryDex spackling lightweight 32 oz"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo volver a taladrar exactamente en el mismo sitio después de tapar un agujero?",
+      "answer": "Con masilla ligera o aguaplast convencional, no es recomendable colgar pesos fuertes en el mismo punto porque no tienen resistencia mecánica al cizallamiento. Si necesitas fijar de nuevo en ese punto exacto, rellena el hueco con pasta de relleno de alta dureza o taco químico de poliéster y deja curar 24 horas antes de taladrar."
+    },
+    {
+      "question": "¿Cómo imito la textura de la pared lisa o de rodillo sobre un parche muy grande?",
+      "answer": "En parches anchos donde el yeso liso canta demasiado junto a una pared con varias manos de rodillo antiguo, aplica la imprimación del parche con un minirodillo de microfibra o poliamida de pelo medio bien escurrido. Ese micro-punteado de pintura iguala la textura del resto de la habitación."
+    },
+    {
+      "question": "¿Por qué se vuelve a abrir una grieta días después de taparla y pintarla?",
+      "answer": "Porque es una grieta estructural o térmica viva (típica en encuentros de pilar de hormigón con tabique de ladrillo o juntas de pladur mal encintadas). La masilla rígida por sí sola no tiene elasticidad para absorber el movimiento; necesitas colocar cinta de fibra de vidrio o malla puente sobre la grieta antes de masillar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lijadoras-pared-techo-jirafa",
+    "mejores-masillas-alisar-paredes-quitar-gotele",
+    "bosch-gtr-550-lijadora-pared-jirafa-analisis",
+    "einhell-te-dw-225-x-lijadora-jirafa-analisis"
+  ]
+}

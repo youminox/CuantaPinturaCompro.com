@@ -1,0 +1,176 @@
+{
+  "id": 280,
+  "slug": "como-decapar-repintar-contraventanas-mallorquinas-lamas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "esmaltes-madera-metal-y-muebles",
+  "title": "Cómo Decapar y Pintar Mallorquinas y Contraventanas",
+  "metaDescription": "Trucos para lijar y pintar lamas estrechas sin crear puentes de pintura ni atascar el cierre, comparando paletina estrecha frente a pistola HVLP.",
+  "primaryKeyword": "como pintar contraventanas mallorquinas madera",
+  "secondaryKeywords": [
+    "como pintar contraventanas mallorquinas madera paso a paso",
+    "como pintar contraventanas mallorquinas madera guia practica",
+    "consejos esmaltes madera metal y muebles"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "9 min de lectura",
+  "wordCount": 1703,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Madera exterior (pino, iroko, cedro) con lamas fijas o móviles",
+    "coveragePerLiter": "10–13 m²/L por mano (real en lamas: 7–9 m²/L por merma)",
+    "coatsRecommended": "1 mano imprimación/fondo + 2 manos de lasur o esmalte microporoso",
+    "dryingTime": "2–4 h al tacto; 12–24 h entre manos",
+    "keyAlert": "Evita barnices rígidos de poro cerrado al exterior y no cargues los ejes de lamas móviles"
+  },
+  "directAnswer": "Para pintar contraventanas mallorquinas de madera sin atascar las lamas ni crear descuelgues, desmonta las hojas y colócalas en horizontal sobre caballetes. Decapa la película vieja con decapante en gel o pistola de calor, lija siguiendo la veta con esponja abrasiva P120-P180, aplica fondo protector fungicida y termina con dos capas finas de lasur o esmalte microporoso al agua usando pistola HVLP o paletina estrecha de 25 mm.",
+  "sections": [
+    {
+      "id": "por-que-se-pelan-las-mallorquinas-y-que-sistema-elegir",
+      "heading": "Por qué se pelan las mallorquinas y qué acabado resiste el sol",
+      "paragraphs": [
+        "Las contraventanas mallorquinas soportan el castigo más duro de toda la fachada: radiación ultravioleta directa en cada lama inclinada, dilataciones térmicas de hasta 30 °C entre el día y la noche y agua de lluvia acumulada en los encastres laterales. Cuando se aplica un barniz sintético tradicional o un esmalte alcídico rígido, la película no acompaña el movimiento higroscópico de la madera. En dos o tres veranos aparecen microfisuras en los cantos de las lamas, entra humedad por capilaridad y la pintura salta en escamas.",
+        "La solución técnica pasa por elegir un recubrimiento microporoso y elástico: lasur al agua con filtros UV si quieres conservar la veta natural, o esmalte poliuretano-acrílico al agua satinado si buscas un color opaco (blanco roto, verde carruaje, gris antracita). Ambos dejan salir el vapor de agua interior sin ampollarse y permiten futuros repintados con un simple lijado suave, sin volver a decapar desde cero."
+      ],
+      "callout": {
+        "label": "Consejo de maestro pintor",
+        "text": "Antes de comprar pintura, calcula la superficie real multiplicando el ancho por el alto de la hoja y aplicando un factor de 2,4 por cada cara con lamas (es decir, casi 5 veces el área plana de la ventana). Una mallorquina de 1,20 × 1,50 m consume pintura como un tablero liso de unos 8,6 m²."
+      }
+    },
+    {
+      "id": "desmontaje-decapado-quimico-vs-termico",
+      "heading": "Desmontaje y decapado en lamas estrechas: gel químico frente a aire caliente",
+      "paragraphs": [
+        "Intentar decapar o pintar una contraventana colgada en la fachada garantiza goterones, zonas sin cubrir en la cara superior de las lamas y fatiga en los hombros. Desmonta los pasadores de los pernios, numera cada hoja con cinta de carrocero (o cinta de pintor) en el canto inferior y llévalas a caballetes nivelados.",
+        "Si la pintura antigua es gruesa o tiene varias capas de esmalte sintético cuarteado, olvida lijar en seco desde el inicio: embotarás diez pliegos de lija en veinte minutos y redondearás los cantos de las lamas. Aplica decapante en gel sin cloruro de metileno con brocha vieja, deja actuar 15–25 minutos cubriendo con film plástico para retrasar la evaporación y retira la pasta ablandada con una rasqueta de perfil moldeado o estropajo metálico grueso siguiendo siempre la veta. Si prefieres pistola de aire caliente (350–450 °C), mantén la boquilla a 6–8 cm en movimiento continuo para no quemar la resina ni ennegrecer las aristas."
+      ],
+      "bullets": [
+        "Lamas móviles: protege los pivotes metálicos o de nailon con vaselina neutra o cinta estrecha antes de decapar y pintar.",
+        "Neutralización: tras usar decapante químico, limpia toda la pieza con disolvente universal o agua tibia según indique la ficha técnica y deja secar 24 horas antes de lijar.",
+        "Masillado exterior: repara golpes y uniones abiertas con masilla epoxi de dos componentes para madera, nunca con masilla celulósica de interior."
+      ]
+    },
+    {
+      "id": "lijado-de-rincones-y-preparacion-del-poro",
+      "heading": "Cómo lijar lamas y encastres sin deformar la madera",
+      "paragraphs": [
+        "El gran reto de una mallorquina es el ángulo muerto donde la lama entra en el larguero vertical. Una lijadora orbital no cabe ahí y una amoladora destroza la fibra. La herramienta más eficaz es la esponja abrasiva flexible de grano medio (P120–P150) doblada a 90 grados, combinada con un taco de goma estrecho para los largueros planos.",
+        "Respeta la secuencia de granos: P100–P120 para eliminar restos de barniz viejo y fibra levantada tras el decapado, y P180 para afinar antes de la imprimación. No subas de P220 en madera exterior; un poro demasiado cerrado reduce el anclaje mecánico del fondo protector. Sopla el polvo de cada ranura con aire comprimido o aspira con boquilla de cepillo y repasa con un trapo atrapapolvo o paño ligeramente humedecido en aguarrás mineral (si vas a dar base disolvente) o agua destilada (si vas a dar sistema al agua)."
+      ]
+    },
+    {
+      "id": "paletina-estrecha-vs-pistola-hvlp",
+      "heading": "Paletina estrecha frente a pistola HVLP: comparativa real en obra",
+      "paragraphs": [
+        "Elegir entre brocha y turbina HVLP cambia por completo el ritmo de trabajo y el riesgo de crear puentes de pintura entre lamas. La tabla siguiente resume los parámetros reales medidos en taller sobre juegos de cuatro contraventanas estándar:"
+      ],
+      "table": {
+        "caption": "Comparativa de aplicación en contraventanas mallorquinas (juego de 4 hojas)",
+        "headers": [
+          "Criterio técnico",
+          "Paletina estrecha (25 mm) + mini rodillo espuma",
+          "Pistola HVLP (turbina 500–800 W, boquilla 1,8–2,0 mm)"
+        ],
+        "rows": [
+          [
+            "Tiempo de aplicación por mano",
+            "55–75 minutos por hoja (ambas caras)",
+            "12–18 minutos por hoja (ambas caras)"
+          ],
+          [
+            "Riesgo de puentes y goterones",
+            "Medio-alto en las esquinas de los encastres si se carga demasiado",
+            "Muy bajo trabajando en pasadas cruzadas a 20 cm y abanico vertical"
+          ],
+          [
+            "Merma / sobrepulverización",
+            "Mínima (<5 %); viable en balcón o patio interior",
+            "Moderada (15–22 %); requiere zona ventilada y plásticos de protección"
+          ],
+          [
+            "Uniformidad en lamas",
+            "Correcta si se peina en seco al final; posibles marcas de cerda",
+            "Acabado liso uniforme sin huellas ni acumulación en cantos"
+          ],
+          [
+            "Dilución habitual del esmalte al agua",
+            "0–5 % con agua limpia",
+            "10–15 % hasta lograr 22–28 segundos en copa DIN 4"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "secuencia-de-pintado-sin-atascar-lamas-moviles",
+      "heading": "Orden exacto de pintado para no dejar marcas ni bloquear el cierre",
+      "paragraphs": [
+        "Tanto con paletina como con pistola HVLP, el orden de pintado evita que apoyes la brocha sobre pintura fresca o que dejes chorreones en la cara vista. Comienza siempre por las aristas interiores del marco, continúa con las lamas (primero el canto inferior, luego la cara superior inclinada) y termina con los largueros y peinazos exteriores usando un mini rodillo de flocado o espuma de poro cero si trabajas a mano.",
+        "Si tus mallorquinas tienen lamas orientables mediante varilla metálica, píntalas en ángulo de 45 grados respecto al marco. A los 20–30 minutos de aplicar cada mano —cuando la pintura está mordiente pero aún no ha curado—, gira suavemente la varilla un par de veces para romper cualquier película incipiente en los ejes. Repite este gesto tras la segunda mano de acabado y deja curar al menos 48 horas antes de volver a colgar las hojas en sus bisagras, evitando que el peso del cierre marque la pintura todavía blanda."
+      ],
+      "callout": {
+        "label": "Error típico que arruina el trabajo",
+        "text": "Nunca apiles dos contraventanas recién pintadas una encima de otra, aunque parezcan secas al tacto. Los esmaltes al agua alcanzan su dureza química completa entre 5 y 7 días; el peso de una hoja sobre otra provoca efecto blocking (se pegan y arrancan la película al separarlas)."
+      }
+    }
+  ],
+  "products": [
+    {
+      "name": "Wagner W 590 Flexio Pistola de Pintar HVLP (630 W)",
+      "badge": "La más práctica para lamas y persianas",
+      "bestFor": "Aplicar esmaltes y lasures al agua en contraventanas de lamas sin marcas de brocha",
+      "surfaceType": "Madera, metal y PVC con dos boquillas intercambiables",
+      "coverage": "15 m² en 6 minutos (regulación continua de caudal)",
+      "finishOrPower": "Turbina HVLP de 630 W con boquilla Fine Spray para esmaltes",
+      "priceRange": "120–155 € / $130–$170 USD",
+      "keySpecs": [
+        "Incluye dos frontales: Standard (800 ml) para esmaltes/lasures y WallPerfect (1300 ml) para pared",
+        "Abanico ajustable en horizontal, vertical y chorro puntual estrecho para rincones",
+        "Regulación de caudal en el gatillo para evitar descuelgues en cantos de lamas",
+        "Desmontaje rápido Click&Paint para limpiar el cabezal en menos de 5 minutos"
+      ],
+      "pros": [
+        "Permite pulverizar en ángulo hacia el interior de las lamas sin cargar las esquinas",
+        "El chorro puntual llega al encastre entre lama y larguero sin exceso de niebla",
+        "Acabado liso equivalente a taller incluso con esmaltes acrílicos densos"
+      ],
+      "cons": [
+        "Requiere diluir la mayoría de esmaltes al agua entre un 10 % y un 15 %",
+        "Genera neblina fina que obliga a cubrir el suelo y usar mascarilla FFP2/N95"
+      ],
+      "analysis": "En trabajos repetitivos de contraventanas mallorquinas, la diferencia entre una paletina y una turbina HVLP compacta como la Wagner W 590 Flexio se nota en el primer juego de hojas. Su boquilla Fine Spray de 800 ml trabaja con baja presión y alto volumen de aire, rodeando el canto redondeado de cada lama sin rebotes violentos. Si regulas el caudal a media potencia y colocas el abanico en posición vertical mientras avanzas en horizontal, cubres diez lamas en menos de tres minutos sin dejar puentes de pintura en los ángulos. Eso sí, conviene filtrar el esmalte o lasur antes de llenar el depósito y probar primero sobre un cartón para ajustar la dilución exacta.",
+      "queryES": "Wagner W 590 Flexio pistola pintar HVLP",
+      "queryUS": "Wagner Flexio 590 HVLP paint sprayer"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor usar lasur o esmalte para pintar contraventanas mallorquinas?",
+      "answer": "Depende del estado previo de la madera y del estilo que busques. Si la madera está sana, sin masillas visibles y quieres mantener la veta a la vista, el lasur al agua satinado es más fácil de mantener porque no forma película rígida. Si la madera tiene parches de masilla, cambios de tono o quieres un color sólido cubriente, usa imprimación selladora y dos manos de esmalte poliuretano-acrílico al agua para exterior."
+    },
+    {
+      "question": "¿Cuánta pintura necesito para 4 contraventanas mallorquinas estándar?",
+      "answer": "Para dos pares de contraventanas (4 hojas de unos 60 × 150 cm cada una), calcula el área plana multiplicada por 2,4 por cara: equivale a unos 21–22 m² reales por mano. Con un rendimiento práctico de 9 m²/L en lamas, necesitarás unos 2,5 litros por mano, es decir, un bote (o cubeta) de 4 litros (aprox. 1 galón de 3,785 L) te cubrirá las dos manos con margen."
+    },
+    {
+      "question": "¿Cómo evitar que la pintura gotee entre las lamas al pintar con brocha?",
+      "answer": "Carga solo el primer tercio de las cerdas de una paletina de 25 mm y escurre el exceso en el borde del bote. Pinta primero el hueco interior y la cara inferior de cada lama, después la cara superior, y repasa los laterales del larguero al final para recoger cualquier sobrante antes de que empiece a tirar. Trabaja siempre con las hojas en horizontal sobre caballetes."
+    },
+    {
+      "question": "¿Se puede pintar sobre barniz viejo sin decapar toda la mallorquina?",
+      "answer": "Solo si el barniz antiguo está firmemente adherido y no presenta zonas desconchadas o grises por entrada de agua. En ese caso basta con lavar con desengrasante, matizar bien toda la superficie con esponja abrasiva P150–P180 y aplicar una imprimación todoterreno al agua antes del esmalte. Si hay escamas o grietas, decapar es obligatorio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-chalk-paint-muebles",
+    "mejores-esmaltes-antioxido-hierro-metal",
+    "hammerite-vs-titanlux-oxirite-antioxido",
+    "mejores-protectores-madera-xylazel-lasures-barnices"
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": 35,
+  "slug": "como-pintar-encima-pintura-al-temple-sin-arrancarla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pinturas-interior-y-exterior",
+  "title": "Cómo Pintar Encima de Pintura al Temple Sin Fallos",
+  "metaDescription": "Protocolo paso a paso para identificar el temple antiguo, aplicar fijador penetrante y evitar que el rodillo levante escamas al pintar con plástica.",
+  "primaryKeyword": "como pintar encima de pintura al temple",
+  "secondaryKeywords": [
+    "como pintar encima de pintura al temple paso a paso",
+    "como pintar encima de pintura al temple guia practica",
+    "consejos pinturas interior y exterior"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para responder como pintar encima de pintura al temple con datos reales de obra y enlace contextual a producto Amazon.",
+  "amazonBrandsModels": [],
+  "paintSpecBadge": {
+    "surfaceType": "Paredes y techos antiguos con temple liso o gotelé al temple",
+    "coveragePerLiter": "Fijador: 10–14 m²/L (38–53 m²/galón); Plástica final: 9–11 m²/L",
+    "coatsRecommended": "1 mano generosa de fijador penetrante + 2 manos de pintura plástica",
+    "dryingTime": "Fijador: 3–4 h (al agua) o 12 h (al disolvente) antes de pintar encima",
+    "keyAlert": "Si el temple tiene varias capas gruesas mal adheridas o burbujas, el fijador no lo salvará: hay que rascar"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1247,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para pintar encima de pintura al temple sin arrancarla, primero comprueba con una espátula que esté firme y elimina el polvo en seco. Después aplica una mano uniforme de fijador acrílico penetrante (o sellador al disolvente si es gotelé antiguo débil), deja curar de 4 a 12 horas y pinta dos manos de pintura plástica sin repasar en húmedo.",
+  "products": [
+    {
+      "name": "Zinsser Gardz Imprimación Selladora Penetrante",
+      "badge": "Sellador específico para temple y yeso friable",
+      "bestFor": "Consolidar pintura al temple, paredes polvorientas, cartón yeso dañado o restos de cola de papel pintado",
+      "surfaceType": "Temple liso, gotelé al temple, yeso muerto, pladur/drywall rasgado",
+      "coverage": "10–12 m²/L por mano (38–45 m² por galón de 3,785 L)",
+      "finishOrPower": "Resina acrílica de micro-partícula que penetra y cristaliza con acabado transparente duro",
+      "priceRange": "28–42 € (bote de 1 L a 3,78 L según formato)",
+      "keySpecs": [
+        "Penetración profunda en soportes calcáreos y colas solubles sin hinchar el temple",
+        "Secado rápido al tacto en 30 min; repintable con pintura plástica en 3 horas",
+        "Base agua de bajo olor que sella manchas de cola y unifica la absorción",
+        "Forma una película dura resistente a la tensión de la pintura plástica superior"
+      ],
+      "pros": [
+        "Evita que el agua de la pintura plástica posterior disuelva la cola del temple",
+        "Apto también para sellar parches de pladur donde se rasgó el cartón exterior",
+        "No amarillea ni altera el color del blanco final"
+      ],
+      "cons": [
+        "Su consistencia es muy líquida (como leche), por lo que salpica si cargas demasiado el rodillo",
+        "No consolida capas de temple que ya estén huecas o despegadas del yeso"
+      ],
+      "analysis": "Los fijadores baratos con demasiada agua libre reblandecen la cola celulósica justo al pasar el rodillo. Zinsser Gardz usa una dispersión acrílica de partícula ultrafina diseñada para superficies calcáreas y solubles en agua. Aplicado con rodillo de pelo corto en pasadas rápidas, penetra en el temple y seca creando una costra plástica continua impermeable a la humedad posterior. Un bote de 3,78 litros rinde cerca de 40 m² reales en una mano.",
+      "queryES": "Zinsser Gardz imprimacion selladora superficies porosas",
+      "queryUS": "Zinsser Gardz problem surface sealer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-levanta-el-temple",
+      "heading": "Por qué el rodillo arranca el temple al pintar con pintura plástica",
+      "paragraphs": [
+        "La pintura al temple combina carbonato cálcico y una cola soluble en agua. Mientras está seca permanece firme, pero al pasar un rodillo con pintura plástica, el agua penetra y disuelve la cola al instante.",
+        "Al mismo tiempo, la pintura plástica seca por fuera formando una película que se contrae y tira del temple reblandecido, arrancando escamas enteras en la segunda pasada del rodillo."
+      ]
+    },
+    {
+      "id": "paso-1-inspeccion-y-limpieza",
+      "heading": "Paso 1: Inspección de firmeza y limpieza en seco sin mojar la pared",
+      "paragraphs": [
+        "Antes de abrir el bote, golpea con los nudillos. Si el temple suena hueco o suelta placas al pasar una espátula sin fuerza, ningún fijador lo pegará al yeso: toca rascar y sanear esas zonas.",
+        "Para limpiar, olvídate del cubo con agua y jabón: mojar un temple acelera su desprendimiento. Barre con cepillo suave o aspira para quitar el polvo superficial en seco."
+      ],
+      "bullets": [
+        "Prueba de la cinta adhesiva: pega 15 cm de cinta de pintor (cinta de carrocero) presionando bien y tira de golpe. Si arranca polvo superficial es normal; si arranca láminas enteras de temple, toca rascar esa pared.",
+        "Saneado de desconchones: rasca únicamente los bordes sueltos hasta llegar a temple firme, aplica una mano de fijador en los bordes y nivela con aguaplast o masilla de renovación."
+      ]
+    },
+    {
+      "id": "paso-2-elegir-fijador",
+      "heading": "Paso 2: Qué fijador usar según el estado del temple (agua vs disolvente)",
+      "paragraphs": [
+        "Existen fijadores acrílicos al agua y penetrantes al disolvente. La elección depende del grosor del temple y de si es liso o gotelé.",
+        "Un fijador al agua huele poco y seca en 3–4 horas, pero debe aplicarse en una pasada ágil sin empapar la cola. En techos de cocina o pasillos con temple grueso muy debilitado, el fijador al disolvente (tipo Pliolite) no contiene agua y no reblandece la cola ni un milímetro."
+      ],
+      "table": {
+        "caption": "Comparativa de estrategias para pintar sobre temple antiguo",
+        "headers": [
+          "Método",
+          "Cuándo elegirlo",
+          "Tiempo de espera",
+          "Riesgo de levantamiento",
+          "Ventilación necesaria"
+        ],
+        "rows": [
+          [
+            "Sellador acrílico penetrante al agua",
+            "Temple firme de 1–2 manos en dormitorios y salones",
+            "3–4 horas",
+            "Bajo si no se repasa en húmedo",
+            "Baja (casi sin olor)"
+          ],
+          [
+            "Fijador penetrante al disolvente",
+            "Gotelé al temple grueso o techos con temple muy absorbente",
+            "12 horas",
+            "Muy bajo (no lleva agua)",
+            "Alta (olor fuerte a disolvente)"
+          ],
+          [
+            "Retirada completa con agua y espátula",
+            "Temple desconchado, abombado o con múltiples capas huecas",
+            "24–48 h de secado de yeso",
+            "Cero (se parte de yeso limpio)",
+            "Normal"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-3-aplicacion-sin-arrastrar",
+      "heading": "Paso 3: Técnica de aplicación del fijador y las manos de plástica",
+      "paragraphs": [
+        "Tanto al dar el fijador como al aplicar la primera mano de pintura plástica, la clave está en la velocidad y en evitar el sobrerrodillado. Empieza recortando los ángulos del techo, esquinas y alrededor de enchufes con brocha plana, descargando sin frotar diez veces el mismo punto.",
+        "Carga el rodillo de microfibra de 10–12 mm (o 18 mm si es gotelé al temple), escurre en la rejilla para que no gotee y extiende en paños de un metro cuadrado de arriba hacia abajo. Si notas que una esquina empieza a quedar ligeramente seca, NO vuelvas atrás con el rodillo mientras esté húmeda: deja que cure por completo y repásala en la segunda mano."
+      ],
+      "callout": {
+        "label": "Truco de pintor profesional",
+        "text": "Diluye la primera mano de pintura plástica un 10 % con agua limpia aunque ya hayas dado fijador. Una pintura demasiado espesa y pastosa ejerce más tracción mecánica sobre el rodillo y aumenta el riesgo de arrastre en puntos débiles."
+      }
+    },
+    {
+      "id": "errores-en-gotele-al-temple",
+      "heading": "Cuidado especial al pintar encima de gotelé al temple",
+      "paragraphs": [
+        "El gotelé al temple es traicionero porque cada gota tiene relieve y una base estrecha adherida a la pared. Si pasas un rodillo de espuma o pelo corto apretando para cubrir los valles, arrancarás las puntas de la gota.",
+        "Usa un rodillo de pelo largo (18–22 mm) de poliamida o microfibra mullida, que deposita fijador y pintura sin cizallar. Si alguna gota aislada se reblandece con el fijador, espera 12 horas a que endurezca antes de dar la primera mano."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo diluir pintura plástica con mucha agua y usarla como fijador sobre temple?",
+      "answer": "Es una práctica de obra antigua que falla con frecuencia. La pintura plástica diluida al 30 % tiene partículas de polímero demasiado grandes para penetrar en el poro del temple y demasiada agua libre, por lo que suele formar una película superficial quebradiza que acaba pelándose al año siguiente. Usa siempre un fijador específico."
+    },
+    {
+      "question": "¿Cuánto tiempo debo esperar entre el fijador y la primera mano de pintura plástica?",
+      "answer": "Con un fijador acrílico al agua a 20 °C, espera un mínimo de 3 a 4 horas (y hasta 6 horas si hay humedad ambiental alta). Si utilizas un fijador penetrante al disolvente, respeta 12 horas completas para que evapore todo el disolvente antes de cerrar el poro con pintura plástica."
+    },
+    {
+      "question": "¿Si ya he pintado encima del temple y se están levantando escamas, tiene arreglo?",
+      "answer": "Sí, pero debes parar de pintar de inmediato. Deja secar 24 horas, rasca con espátula todas las placas levantadas hasta encontrar borde firme, aplica fijador penetrante en los parches descubiertos, emplastece con masilla fina para igualar el escalón, lija con grano 180, vuelve a fijar la masilla y continúa pintando."
+    },
+    {
+      "question": "¿Qué hago si quiero alisar el temple además de pintarlo?",
+      "answer": "Si quieres eliminar el gotelé al temple, nunca pintes antes con plástica, porque la impermeabilizarás y luego te costará el triple humedecerla para rascarla. En ese caso, pulveriza agua tibia con un poco de lavavajillas, espera 15 minutos y retira el temple con llana o espátula ancha antes de aplicar imprimación sobre el yeso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-blancas-lavables-interior",
+    "mejores-pinturas-fachadas-exteriores-impermeables",
+    "mejores-pinturas-azulejos-bano-cocina",
+    "bruguer-ultra-resist-opiniones-rendimiento"
+  ]
+}

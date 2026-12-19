@@ -1,0 +1,180 @@
+{
+  "id": 298,
+  "slug": "que-pinturas-nunca-meter-pistola-hvlp-domestica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pistolas-de-pintar-y-equipos-airless",
+  "title": "Qué Pinturas NUNCA Debes Meter en una Pistola HVLP",
+  "metaDescription": "Pinturas con árido, fibras de vidrio, caucho espeso, cal gruesa o silicato abrasivo: qué daña irreversiblemente el motor y las juntas.",
+  "primaryKeyword": "que pinturas no usar en pistola electrica",
+  "secondaryKeywords": [
+    "que pinturas no usar en pistola electrica paso a paso",
+    "que pinturas no usar en pistola electrica guia practica",
+    "consejos pistolas de pintar y equipos airless"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1432,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Turbinas HVLP domésticas (300–1200 W) con vaso inferior o superior de succión/presión",
+    "coveragePerLiter": "Viscosidad máxima orientativa: 25–45 segundos en copa DIN 4 (según boquilla de 1,8 a 2,5 mm)",
+    "coatsRecommended": "Solo recubrimientos fluidos o diluibles dentro del límite del fabricante (máx. 10–15 %)",
+    "dryingTime": "Limpieza inmediata en <15 min tras terminar; los restos curados bloquean aguja y válvula",
+    "keyAlert": "Los revestimientos con árido, fibras, caucho impermeabilizante o silicato alcalino atascan la boquilla en segundos y pueden quemar o corroer el equipo"
+  },
+  "directAnswer": "Nunca metas en una pistola HVLP doméstica pinturas con árido o textura (gotelet, estuco, revestimiento pétreo), impermeabilizantes fibrados con fibra de vidrio, caucho acrílico espeso para terrazas, pintura a la cal sin tamizar ni silicatos abrasivos. Sus partículas y alta viscosidad atascan la aguja, rayan la boquilla y sobrecalientan la turbina.",
+  "sections": [
+    {
+      "id": "limites-fisicos-pistola-hvlp",
+      "heading": "Por qué una pistola HVLP tiene límites físicos tan estrictos",
+      "level": 2,
+      "paragraphs": [
+        "Una pistola HVLP (High Volume, Low Pressure) doméstica no bombea la pintura a alta presión hidráulica como un equipo airless. Funciona mediante una turbina de aire que presuriza ligeramente el depósito (0,1 a 0,3 bares) para empujar el líquido por el tubo de succión y atomizarlo con un gran caudal de aire a la salida de una boquilla de entre 1,5 y 2,5 mm.",
+        "Ese diseño ofrece un acabado finísimo en esmaltes, lacas, barnices y pintura plástica bien diluida, pero impone dos barreras infranqueables: el tamaño de partícula sólida que puede atravesar el paso entre aguja y boquilla, y la viscosidad máxima que la presión de aire logra aspirar desde la cubeta o depósito."
+      ],
+      "callout": {
+        "label": "La prueba de la copa de viscosidad DIN 4",
+        "text": "Casi todas las pistolas HVLP incluyen un embudo medidor. Llénalo de pintura y cronometra cuánto tarda en vaciarse por el orificio inferior hasta que el chorro se corta. Si supera los 40–45 segundos en una turbina potente (o 25–30 s en una pistola de 400 W), la pintura es demasiado densa para atomizar sin escupir goterones."
+      }
+    },
+    {
+      "id": "lista-negra-pinturas-prohibidas",
+      "heading": "Las 5 pinturas que destrozan una pistola HVLP doméstica",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez te planteas pulverizar uno de los siguientes productos con tu pistola eléctrica de turbina, ahorra tiempo y dinero pasando directamente al rodillo de fachada o a un equipo airless profesional:"
+      ],
+      "bullets": [
+        "Pinturas con árido, arena de cuarzo o efecto gotelé/texturizado: los granos minerales actúan como papel de lija sobre la aguja y el asiento de latón o plástico de la boquilla, además de taponar el paso en el primer gatillazo.",
+        "Impermeabilizantes fibrados para cubiertas y terrazas: contienen miles de microfibras de vidrio o polipropileno en suspensión diseñadas para armar grietas; se enredan alrededor de la aguja y bloquean la válvula antirretorno.",
+        "Caucho líquido espeso y elastómeros puros de fachada: tienen una viscosidad altísima (parecida al yogur griego) y forman película elástica instantánea en la punta de la boquilla en cuanto les da el aire caliente de la turbina.",
+        "Pintura al silicato potásico puro y cal artesanal mal tamizada: su pH muy alcalino ataca piezas de aluminio sin anodizar, y los grumos de cal apagada obturan los conductos internos.",
+        "Pinturas de dos componentes epoxi o poliuretano sin limpiar en ventana de trabajo: si supera su tiempo de vida de mezcla (pot-life) dentro del vaso o del tubo de succión, polimeriza como piedra y deja la pistola para tirar."
+      ]
+    },
+    {
+      "id": "tabla-compatibilidad-pinturas-hvlp",
+      "heading": "Tabla de compatibilidad real: qué entra en HVLP y qué exige rodillo o airless",
+      "level": 2,
+      "paragraphs": [
+        "Antes de verter el contenido de un bote o galón (3,785 L) en el depósito, comprueba en esta tabla si el producto es apto para tu turbina o si necesitas dilución o cambio de herramienta:"
+      ],
+      "table": {
+        "caption": "Compatibilidad de recubrimientos en pistolas HVLP domésticas (300–1200 W)",
+        "headers": [
+          "Tipo de recubrimiento",
+          "¿Apto para HVLP?",
+          "Dilución orientativa",
+          "Alternativa correcta si no es apto"
+        ],
+        "rows": [
+          [
+            "Esmalte al agua, laca PU 1K y lasur",
+            "Sí (excelente acabado)",
+            "0 % – 10 % agua",
+            "Boquilla fina 1,5–1,8 mm"
+          ],
+          [
+            "Esmalte sintético al disolvente",
+            "Sí (revisar juntas)",
+            "5 % – 15 % aguarrás/disolvente",
+            "Comprobar que la pistola admita disolventes"
+          ],
+          [
+            "Pintura plástica mate de pared",
+            "Solo en HVLP >= 600–1200 W",
+            "10 % – 20 % agua según densidad",
+            "Si es muy tixotrópica, usar airless o rodillo"
+          ],
+          [
+            "Caucho impermeabilizante / fibrado",
+            "NO (prohibido)",
+            "Diluirlo destruye su espesor estanco",
+            "Rodillo de lana o brocha de fachada"
+          ],
+          [
+            "Revestimiento pétreo / árido / gotelé",
+            "NO (atasca y raya)",
+            "No diluible para pulverizar en HVLP",
+            "Pistola tolva de aire comprimido (4–6 mm)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "peligro-diluir-en-exceso-y-disolventes",
+      "heading": "El peligro oculto de sobrediluir pinturas espesas o usar disolventes agresivos",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente intenta sortear la falta de potencia añadiendo un 30 % o un 40 % de agua a una pintura plástica densa o a un revestimiento de fachada hasta dejarlo líquido como leche. El resultado en la pared es desastroso: la pintura pierde poder cubriente, descuelga en cortinas verticales y la resina queda tan pobre que se levanta al primer lavado.",
+        "Otro fallo grave en pistolas HVLP económicas de gama básica es meter disolventes fuertes como acetona, disolvente nitrocelulósico o xileno puro. Muchas máquinas domésticas montan juntas tóricas de goma estándar y vasos de polipropileno que se hinchan, se agrietan o se derriten con disolventes agresivos. Revisa siempre el manual para confirmar si las juntas son compatibles con base disolvente o solo base agua."
+      ]
+    },
+    {
+      "id": "que-hacer-si-ya-se-atasco",
+      "heading": "Protocolo si ya metiste pintura espesa y la pistola escupe o se atascó",
+      "level": 2,
+      "paragraphs": [
+        "Si notas que la turbina cambia de sonido, se calienta en exceso o la boquilla empieza a escupir gotas gruesas en lugar de abanico fino, suelta el gatillo al instante. Nunca sigas insistiendo porque el motor refrigerado por aire puede quemarse si trabaja forzado.",
+        "Desenchufa la unidad de la corriente, vacía el depósito de vuelta a la cubeta, desmonta el cabezal frontal, retira la aguja y sumerge las piezas desmontables en agua tibia jabonosa (si era base agua) o en el disolvente recomendado durante 15 minutos. Limpia los orificios de aire con un cepillo de cerdas suaves —jamás metas alambres o clavos metálicos en la boquilla porque deformarás el cono de pulverización— y cuela siempre cualquier pintura vieja con un filtro de malla de 190–250 micras antes de volver a cargar."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Bosch PFS 5000 E Pistola de Pintar Eléctrica 1200 W (Sistema ALLPaint)",
+      "badge": "Máxima potencia en HVLP doméstico",
+      "bestFor": "Pulverizar pintura plástica de pared diluida al 10 %, esmaltes, lacas y barnices sin cambiar de máquina",
+      "surfaceType": "Paredes interiores de yeso/pladur, techos, madera, puertas, vallas y radiadores",
+      "coverage": "Hasta 3 m²/min de rendimiento con depósito de 1.000 ml (incluye 2 vasos intercambiables)",
+      "finishOrPower": "Turbina de 1.200 W · Sistema SDS de cambio rápido y 3 boquillas codificadas por color",
+      "priceRange": "135 € – 175 €",
+      "keySpecs": [
+        "Motor de 1.200 W capaz de atomizar pintura de pared estándar con mínima dilución (5–10 %)",
+        "Incluye boquilla blanca (pared), gris (lasur/barniz) y negra (esmalte/laca)",
+        "Manguera flexible de 4 metros con turbina en el suelo con ruedas para no cargar peso en la muñeca",
+        "Depósito ConstantFeed de 1.000 ml que permite inclinar la pistola hacia techos o suelos"
+      ],
+      "pros": [
+        "Mucha mayor capacidad de succión que las pistolas compactas de 350–450 W",
+        "Las 3 boquillas diferenciadas evitan errores de calibración al pasar de laca fina a pintura plástica",
+        "Limpieza rápida gracias al sistema SDS y manguera independiente de la unidad motora"
+      ],
+      "cons": [
+        "Sigue sin ser apta para pinturas con árido, fibras, caucho espeso ni revestimientos de fachada rugosos",
+        "Hace ruido notable en interiores cerrados (similar a un aspirador potente)"
+      ],
+      "analysis": "Si quieres pintar paredes interiores con pintura plástica sin sufrir los atascos constantes de las pistolas pequeñas de 400 W, la Bosch PFS 5000 E marca el techo de lo que puede hacer una HVLP doméstica. Sus 1.200 W y la boquilla blanca de paso ancho mueven sin problema pinturas plásticas mates y satinadas ligeramente diluidas, además de dejar acabados lacados muy finos en puertas y muebles con la boquilla negra. Eso sí, respeta sus límites físicos: nada de áridos, fibras ni cauchos espesos; para esos materiales toca rodillo o equipo airless.",
+      "queryES": "bosch pfs 5000 e pistola de pintar",
+      "queryUS": "wagner flexio 5000 hvlp paint sprayer"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar pintura plástica de pared normal en una pistola HVLP barata de 400 W?",
+      "answer": "En la mayoría de pistolas HVLP de 300 a 500 W cuesta muchísimo pulverizar pintura plástica de pared sin diluirla en exceso (más del 20–25 % de agua), lo que reduce su cubrición y provoca descuelgues. Para pared con pistola eléctrica necesitas una turbina potente (800–1200 W con boquilla de pared) o dar el salto a un equipo airless."
+    },
+    {
+      "question": "¿Qué pasa si meto imprimación o esmalte al disolvente en una pistola pensada solo para agua?",
+      "answer": "Los disolventes aromáticos o sintéticos pueden reblandecer las juntas tóricas de goma, agrietar el vaso translúcido o atascar la válvula antirretorno de aire. Comprueba en la ficha técnica del fabricante si la pistola admite disolventes minerales o solo pinturas acrílicas base agua."
+    },
+    {
+      "question": "¿Por qué es obligatorio colar la pintura antes de llenar el depósito de la pistola?",
+      "answer": "Incluso en un bote recién abierto puede haber pieles secas de la tapa o pequeños grumos de pigmento aglomerado. Un solo pellejo de 2 milímetros basta para obstruir la boquilla HVLP y hacer que escupa gotas. Pasar la pintura por un colador cónico o una media de nailon tarda treinta segundos y evita el 90 % de los atascos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pistolas-de-pintar-electricas",
+    "mejores-maquinas-pintar-airless",
+    "bosch-pfs-5000-e-opiniones-analisis",
+    "wagner-control-pro-250-m-analisis"
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "id": 218,
+  "slug": "tecnica-pintar-con-spray-sin-chorretones-piel-naranja",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "esmaltes-madera-metal-y-muebles",
+  "title": "Cómo Pintar con Spray Sin Chorretones ni Piel de Naranja",
+  "metaDescription": "Distancia exacta (25 cm), temperatura del bote, pasadas cruzadas empezando fuera de la pieza y purgado invertido de la boquilla.",
+  "primaryKeyword": "como pintar con spray sin gotas ni chorretones",
+  "secondaryKeywords": [
+    "como pintar con spray sin gotas ni chorretones paso a paso",
+    "como pintar con spray sin gotas ni chorretones guia practica",
+    "consejos esmaltes madera metal y muebles"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1302,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Metal, madera imprimada, plástico con promotor de adherencia y muebles",
+    "coveragePerLiter": "1,5 a 2 m² por aerosol estándar de 400 ml (equivale a ~4-5 m²/L)",
+    "coatsRecommended": "3 capas finas (1 de anclaje + 2 de cubrición) en pasadas cruzadas",
+    "dryingTime": "Entre capas: 5 a 15 minutos (húmedo sobre húmedo) | Curado: 24-48 h",
+    "keyAlert": "Nunca empieces ni sueltes el pulsador encima de la pieza; purga invertido al terminar"
+  },
+  "directAnswer": "Para pintar con spray sin chorretones ni piel de naranja debes trabajar con el bote templado (20-25 °C), mantener una distancia constante de 20 a 25 cm en paralelo a la pieza, pulsar siempre fuera del borde antes de entrar y aplicar tres capas finas cruzadas con 5 a 10 minutos entre manos en lugar de intentar cubrir de una sola pasada.",
+  "sections": [
+    {
+      "id": "fisica-del-chorreton-y-piel-naranja",
+      "heading": "Por qué salen chorretones y piel de naranja al usar aerosol",
+      "level": 2,
+      "paragraphs": [
+        "Los dos defectos clásicos del aerosol nacen de extremos opuestos. El chorretón o descuelgue aparece cuando depositas más espesor húmedo del que la tensión superficial de la pintura puede sostener en vertical, normalmente por acercar el bote a menos de 15 cm, mover el brazo demasiado lento o intentar tapar el color de fondo en la primera mano.",
+        "La piel de naranja o textura granulada ocurre por lo contrario: pulverizar a más de 35 cm, trabajar con demasiado viento o calor extremo (por encima de 30 °C) o usar un bote frío con poca presión de gas propelente. En esos casos, las microgotas llegan parcialmente secas a la superficie y no logran nivelarse formando una película continua."
+      ],
+      "callout": {
+        "label": "Truco de temperatura del bote",
+        "text": "Si hace fresco en el garaje, sumerge el bote de spray cerrado en un cubo con agua tibia (nunca caliente ni hirviendo, máximo 30-35 °C) durante 5 minutos antes de agitar. El aumento de presión atomiza la pintura mucho más fina y reduce la piel de naranja."
+      }
+    },
+    {
+      "id": "tabla-diagnostico-defectos-spray",
+      "heading": "Diagnóstico rápido de fallos en pintura en aerosol y cómo corregirlos",
+      "level": 2,
+      "paragraphs": [
+        "Si ves aparecer alguno de estos defectos mientras pintas, detente de inmediato. Corregir sobre húmedo con más spray solo empeora el espesor."
+      ],
+      "table": {
+        "caption": "Causas y soluciones de los defectos habituales al pintar con spray",
+        "headers": [
+          "Defecto visible",
+          "Causa principal",
+          "Prevención en obra",
+          "Cómo repararlo si ya ocurrió"
+        ],
+        "rows": [
+          [
+            "Chorretones / lágrimas",
+            "Distancia < 15 cm o pasada lenta",
+            "Mantener 25 cm y capas finas",
+            "Dejar secar 24 h, lijar al agua P600-P800 y repintar"
+          ],
+          [
+            "Piel de naranja rugosa",
+            "Bote frío, > 35 cm o mucho calor",
+            "Templar bote a 22 °C y acercar a 20-25 cm",
+            "Lijado suave P1000 en húmedo y mano niveladora"
+          ],
+          [
+            "Escupitajos / gotas gordas",
+            "Boquilla sucia o poco agitado",
+            "Agitar 2 minutos y limpiar difusor",
+            "Limpiar boquilla con disolvente o cambiar cap"
+          ],
+          [
+            "Cráteres (ojos de pez)",
+            "Grasa, silicona o polvo en pieza",
+            "Desengrasar con alcohol isopropílico",
+            "Lijar zona, limpiar bien y aplicar capa fina"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparacion-y-agitado-correcto",
+      "heading": "Preparación de la pieza y agitado real del aerosol",
+      "level": 2,
+      "paragraphs": [
+        "Ninguna técnica de muñeca salva una pieza mal desengrasada. Antes de agitar el bote, lija suavemente con grano 320-400 (o estropajo abrasivo fino en molduras) y limpia con un paño de microfibra humedecido en alcohol isopropílico o desengrasante antisiliconas.",
+        "Al agitar el aerosol, no cuentes diez segundos desde que suena la bola mezcladora. El pigmento pesado se deposita en el fondo del envase y necesita mínimo dos minutos completos de agitado vigoroso desde que la bola se suelta, además de unas sacudidas breves cada 30 o 40 segundos de uso."
+      ]
+    },
+    {
+      "id": "tecnica-pasadas-cruzadas-y-distancia",
+      "heading": "Distancia de 25 cm, muñeca bloqueada y pasadas cruzadas",
+      "level": 2,
+      "paragraphs": [
+        "El movimiento correcto al pintar con spray no es un abanico girando la muñeca: si doblas la muñeca en arco, el centro de la pieza queda a 15 cm (exceso de pintura) y los extremos a 35 cm (polvo seco). Desplaza todo el antebrazo paralelo a la superficie manteniendo siempre la boquilla perpendicular y a unos 25 cm."
+      ],
+      "bullets": [
+        "Empieza la pulsación unos 10 cm antes de entrar en la pieza y suelta el dedo 10 cm después de salir por el lado contrario.",
+        "Solapa cada pasada horizontal aproximadamente un 50 % sobre la anterior para evitar franjas con distinto brillo.",
+        "Primera mano (capa de anclaje): muy ligera y traslúcida, no intentes cubrir el color de fondo todavía; sirve para que la segunda agarre sin descolgar.",
+        "Espera entre 5 y 10 minutos (según indique la etiqueta) y da la segunda mano en sentido vertical perpendicular a la primera.",
+        "Aplica una tercera mano fina de acabado si hace falta cubrición total, respetando la ventana de repintado húmedo sobre húmedo."
+      ]
+    },
+    {
+      "id": "purgado-invertido-y-ventana-repintado",
+      "heading": "Ventana de repintado y purgado invertido de la boquilla",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle crítico que arruina muchos muebles pintados con esmalte sintético en spray es esperar dos horas entre manos. La mayoría de los aerosoles acrílicos o alquídicos exigen dar todas las capas dentro de los primeros 30-45 minutos o esperar 24-48 horas a que curen por completo. Si aplicas una mano nueva a las tres horas, los disolventes remueven la capa semicurada inferior y la arrugan como piel de pasa.",
+        "Al terminar la sesión, gira el bote boca abajo sobre un cartón viejo y pulsa el difusor durante 3 segundos hasta que solo salga gas transparente sin pintura. Ese purgado invertido limpia el tubo interno y la válvula para que el spray vuelva a pulverizar fino meses después."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Rust-Oleum Painter's Touch 2X Ultra Cover Spray",
+      "badge": "Mejor nivelación y cubrición",
+      "bestFor": "Muebles de madera, sillas metálicas, macetas, plásticos imprimados y proyectos DIY de acabado fino",
+      "keySpecs": [
+        "Envase de 340 g / 400 ml con tecnología Double Cover de alta carga de pigmento",
+        "Boquilla ergonómica de pulsación suave que funciona desde cualquier ángulo (360°)",
+        "Secado rápido al tacto en 20 minutos; ventana de repintado dentro de 1 hora o tras 48 h",
+        "Disponible en acabado mate, satinado y brillo en carta amplia de colores"
+      ],
+      "pros": [
+        "Pulverización muy fina y estable que perdona pequeños errores de distancia mejor que sprays baratos",
+        "Cubre en dos manos finas gracias a su mayor densidad de resina y pigmento",
+        "Válvula cómoda que evita la fatiga del dedo índice en piezas medianas"
+      ],
+      "cons": [
+        "Ventana de repintado estricta: si pasas de 1 hora debes esperar 48 h para no arrugar la capa",
+        "Olor intenso a disolvente; obligatorio pintar en exterior o cabina muy ventilada"
+      ],
+      "analysis": "Cuando un usuario se queja de piel de naranja o goterones al pintar con spray, la mitad de las veces el culpable es una boquilla barata que escupe gotas desiguales y la otra mitad es dar demasiada carga intentando que tape. Rust-Oleum Painter's Touch 2X resuelve ambos frentes con un difusor ancho muy bien calibrado y una fórmula con el doble de poder cubriente frente a aerosoles básicos. Eso permite dar manos verdaderamente finas y rápidas a 25 cm logrando ya opacidad en la segunda pasada cruzada. Un punto clave en su uso es respetar a rajatabla su ventana de secado: aplica tus dos o tres manos seguidas con intervalos de 10 minutos, o si te quedaste corto, ten paciencia y deja curar 48 horas completas antes de dar otra capa.",
+      "queryES": "Rust-Oleum Painters Touch 2X spray pintura",
+      "queryUS": "Rust-Oleum Painter's Touch 2X Ultra Cover spray paint"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la distancia exacta para pintar con spray sin chorretones?",
+      "answer": "La distancia óptima para la mayoría de aerosoles de esmalte o laca es de 20 a 25 cm (aproximadamente un palmo abierto desde la boquilla hasta la pieza). A menos de 15 cm se acumula demasiado líquido y descuelga; a más de 30-35 cm la pintura llega seca creando textura áspera de piel de naranja."
+    },
+    {
+      "question": "¿Cuánto cubre un bote de spray de 400 ml en metros cuadrados?",
+      "answer": "Un aerosol estándar de 400 ml rinde entre 1,5 y 2 m² aplicados a dos manos finas (dependiendo de si el soporte es liso o poroso). Parte de la pintura se pierde en el aire al iniciar y terminar las pasadas fuera de la pieza, por lo que para una mesa o dos sillas suele hacer falta 1 o 2 botes."
+    },
+    {
+      "question": "¿Se puede usar pistola de agarre o gatillo acoplable para mejorar el acabado?",
+      "answer": "Sí, los adaptadores tipo gatillo que se acoplan al cuello del bote ayudan mucho en trabajos de más de diez minutos porque evitan que el dedo se canse y manche el borde de la boquilla. Solo asegúrate de que el gatillo quede centrado para que no obstruya el abanico de salida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-chalk-paint-muebles",
+    "mejores-esmaltes-antioxido-hierro-metal",
+    "aceite-teca-vs-lasur-muebles-jardin-tarimas",
+    "esmalte-epoxi-renovar-baneras-platos-ducha"
+  ]
+}

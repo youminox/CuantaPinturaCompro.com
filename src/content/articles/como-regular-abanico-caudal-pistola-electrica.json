@@ -1,0 +1,168 @@
+{
+  "id": 46,
+  "slug": "como-regular-abanico-caudal-pistola-electrica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pistolas-de-pintar-y-equipos-airless",
+  "title": "Cómo Regular Abanico y Caudal en una Pistola Eléctrica",
+  "metaDescription": "Posición horizontal, vertical y circular del cabezal, prueba en cartón previo y ajuste fino del gatillo para cero descuelgues.",
+  "primaryKeyword": "como regular abanico y caudal pistola pintar",
+  "secondaryKeywords": [
+    "como regular abanico y caudal pistola pintar paso a paso",
+    "como regular abanico y caudal pistola pintar guia practica",
+    "consejos pistolas de pintar y equipos airless"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1273,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Paredes, techos, puertas, celosías, radiadores y muebles de madera o metal",
+    "coveragePerLiter": "Ajuste fino ahorra hasta un 25 % de pintura frente a caudal abierto al máximo",
+    "coatsRecommended": "2 manos ligeras con solape del 50 % entre pasadas",
+    "dryingTime": "Prueba previa en cartón de 30 segundos antes de tocar la pared",
+    "keyAlert": "Nunca gires el cabezal de aire con el gatillo pulsado ni dejes la boquilla a menos de 15 cm"
+  },
+  "directAnswer": "Para regular una pistola eléctrica, primero gira el cabezal de aire para elegir el abanico perpendicular a tu movimiento (orejetas horizontales para pasadas de izquierda a derecha; verticales para arriba y abajo). Luego abre el caudal desde el mínimo sobre un cartón de prueba a 20 cm hasta lograr una franja uniforme sin gotas gruesas en los bordes ni descuelgues.",
+  "sections": [
+    {
+      "id": "tres-posiciones-cabezal-aire",
+      "heading": "Las tres posiciones del abanico y cómo se orienta según la pasada",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las pistolas eléctricas HVLP tienen dos orejetas móviles en la boquilla delantera (llamadas cuernos de aire). La regla confunde al principio porque funciona al revés de lo que parece: cuando colocas las orejetas en horizontal, el chorro de aire aplasta la pintura formando un abanico vertical alto; cuando las colocas en vertical, el abanico sale horizontal y ancho.",
+        "La orientación debe ser siempre perpendicular al movimiento de tu brazo. Si vas a pintar una pared desplazando la mano de izquierda a derecha, necesitas un abanico vertical (orejetas horizontales) para cubrir una franja ancha en cada barrido. Si vas a pintar de arriba abajo o los listones verticales de una valla, coloca las orejetas en vertical para proyectar un abanico horizontal."
+      ],
+      "table": {
+        "caption": "Orientación correcta del cabezal de aire según la superficie y el movimiento",
+        "headers": [
+          "Posición de orejetas",
+          "Forma del abanico",
+          "Movimiento del brazo",
+          "Superficies ideales"
+        ],
+        "rows": [
+          [
+            "Horizontales (—)",
+            "Óvalo vertical alto",
+            "Barrido horizontal (izq. ↔ dcha.)",
+            "Paredes, puertas lisas, tableros grandes"
+          ],
+          [
+            "Verticales (|)",
+            "Óvalo horizontal ancho",
+            "Barrido vertical (arriba ↕ abajo)",
+            "Vallas, lamas verticales, estanterías"
+          ],
+          [
+            "Diagonal a 45°",
+            "Chorro cónico / redondo",
+            "Guiado puntual por contorno",
+            "Esquinas, radiadores, molduras, patas de silla"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ajuste-caudal-ruleta-gatillo",
+      "heading": "Cómo regular la ruleta de caudal (y por qué nunca empezar al máximo)",
+      "level": 2,
+      "paragraphs": [
+        "Detrás del gatillo encontrarás una rueda numerada o un tope roscado que limita cuánto retrocede la aguja interna. Cuanto más abres el caudal, más pintura entra en el flujo de aire. El fallo clásico del primer día es dejar la ruleta al máximo creyendo que avanzarás el doble de rápido.",
+        "Si abres demasiado el caudal respecto a la potencia de la turbina, el aire no alcanza a romper todo el líquido y escupe gotas pesadas que acaban formando lágrimas y descuelgues en cinco segundos. Empieza siempre con la ruleta al 30–40 % de apertura (posición 3 o 4 en una escala de 10) y ve subiendo punto a punto hasta que la pintura moje de forma continua sin encharcar."
+      ],
+      "callout": {
+        "label": "Velocidad de mano y caudal van ligados",
+        "text": "Si te sientes cómodo moviendo el brazo despacio, baja un punto el caudal. Si trabajas rápido en paredes amplias de pladur/drywall, puedes subir el caudal un par de clics sin riesgo de descuelgues."
+      }
+    },
+    {
+      "id": "prueba-en-carton-paso-a-paso",
+      "heading": "La prueba de 30 segundos en cartón antes de tocar la pared o el mueble",
+      "level": 2,
+      "paragraphs": [
+        "Ningún pintor profesional apunta directo al mueble recién lijado sin calibrar antes el disparo. Pega un trozo grande de cartón o papel kraft en vertical y realiza tres disparos de un segundo a 20 cm de distancia para leer la huella:"
+      ],
+      "bullets": [
+        "Huella en forma de reloj de arena (muy cargada arriba y abajo, seca en el centro): falta presión o sobra dilución; cierra un poco el ancho de abanico o baja el caudal.",
+        "Huella moteada con puntitos separados como gotelé fino: pintura demasiado espesa para ese caudal; añade un 5 % de agua o abre un punto la ruleta.",
+        "Huella con goterones cayendo al instante: caudal excesivo o distancia menor de 15 cm; cierra un clic el tope del gatillo y aléjate a 20–25 cm.",
+        "Huella ovalada densa en el centro y difuminada suave en los extremos: ajuste perfecto para solapar pasadas al 50 %."
+      ]
+    },
+    {
+      "id": "tecnica-muñeca-distancia-y-solape",
+      "heading": "Distancia, paralelismo de muñeca y solape para evitar franjas",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve un abanico bien regulado si arqueas la muñeca al final de cada pasada. Cuando giras la muñeca, los extremos del barrido quedan a 35 cm de la pared (secos y polvorientos) y el centro a 10 cm (cargado y con riesgo de descuelgue). Mantén el antebrazo firme y desplaza todo el cuerpo en paralelo al tabique.",
+        "La distancia óptima para la mayoría de pistolas eléctricas HVLP es de 15 a 25 cm. Pulsa el gatillo justo antes de entrar en el borde de la pieza y suéltalo un instante después de salir de ella; nunca arranques ni frenes con el gatillo apretado sobre el centro del mueble. Solapa cada nueva línea exactamente un 50 % sobre la anterior para igualar el espesor."
+      ]
+    },
+    {
+      "id": "limpieza-boquilla-durante-el-trabajo",
+      "heading": "Qué hacer si el abanico se tuerce o escupe a mitad de jornada",
+      "level": 2,
+      "paragraphs": [
+        "Con esmaltes al agua y pinturas de secado rápido es normal que, tras 15 o 20 minutos pulverizando, se forme una pequeña costra seca en la punta de la aguja o en los orificios de los cuernos de aire. El síntoma inmediato es un abanico torcido hacia un lado o un siseo irregular.",
+        "No intentes compensarlo abriendo más el caudal. Detente, desconecta la pistola, limpia la punta de la boquilla y los orificios laterales con un paño húmedo (o un pincel humedecido en el disolvente correspondiente) y en diez segundos volverás a tener un abanico simétrico y limpio."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Bosch PFS 3000-2 Pistola de Pintar Eléctrica HVLP (650 W)",
+      "badge": "Control de caudal preciso",
+      "bestFor": "Regular abanico y caudal con precisión en muebles, puertas y paredes interiores",
+      "surfaceType": "Madera, metal, paredes lisas y techos con boquilla doble SDS",
+      "coverage": "Hasta 2 m²/min · depósito de 1000 ml con sistema ConstantFeed",
+      "finishOrPower": "Motor de 650 W con selector de 2 niveles (madera / pared)",
+      "priceRange": "110 € – 140 € / 125 – 155 USD",
+      "keySpecs": [
+        "Cabezal ALLPaint con regulación de abanico en 3 posiciones (horizontal, vertical y puntual)",
+        "Rueda selectora de caudal en el gatillo de 5 posiciones bien escalonadas",
+        "Manguera flexible de aire con turbina al hombro para no cargar peso en la muñeca",
+        "Sistema ConstantFeed que mantiene el flujo uniforme incluso inclinando la pistola hacia el techo"
+      ],
+      "pros": [
+        "Muy fácil mantener la muñeca paralela a la pared gracias a que el motor no va en la mano",
+        "La escala de caudal por pasos evita descuelgues por aperturas accidentales",
+        "Cambia de esmalte a pintura plástica cambiando solo el tapón de aire"
+      ],
+      "cons": [
+        "El depósito de 1 litro requiere recargas frecuentes en salones muy grandes",
+        "La manguera de aire puede resultar algo rígida hasta que coge temperatura"
+      ],
+      "analysis": "La Bosch PFS 3000-2 destaca precisamente por lo fácil que resulta dominar su abanico y su caudal desde el primer uso. Al separar la turbina de 650 W de la empuñadura, la pistola pesa muy poco en la mano, lo que facilita mantener los 20 cm de distancia constante sin arquear la muñeca ni cansar el brazo en puertas o techos.",
+      "queryES": "Bosch PFS 3000-2 pistola pintar",
+      "queryUS": "Bosch PFS 3000-2 HVLP paint sprayer"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi pistola eléctrica solo echa aire y no sale pintura?",
+      "answer": "Comprueba tres puntos en orden: primero, que la pintura no esté demasiado espesa para el paso de boquilla; segundo, que el tubo de aspiración dentro del depósito esté bien encajado y sin grietas por donde entre aire; y tercero, que la tapa del vaso esté bien roscada (muchas HVLP presurizan ligeramente el vaso para empujar la pintura)."
+    },
+    {
+      "question": "¿A qué distancia exacta debo pintar con pistola eléctrica?",
+      "answer": "Mantén entre 15 y 25 cm desde la punta de la boquilla hasta la superficie. A menos de 15 cm acumularás demasiada pintura y aparecerán descuelgues; a más de 30 cm las gotas empezarán a secarse en el aire antes de llegar, dejando un tacto áspero y polvoriento."
+    },
+    {
+      "question": "¿Cómo evito que queden rayas entre pasada y pasada en una pared?",
+      "answer": "Usa el abanico en posición vertical (orejetas horizontales) y solapa cada pasada un 50 % sobre la franja anterior. Al tener el óvalo menos densidad en los bordes, el solape al 50 % suma dos medias capas y deja el espesor totalmente homogéneo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pistolas-de-pintar-electricas",
+    "mejores-maquinas-pintar-airless",
+    "bosch-pfs-5000-e-opiniones-analisis",
+    "wagner-control-pro-250-m-analisis"
+  ]
+}

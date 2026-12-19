@@ -1,0 +1,181 @@
+{
+  "id": 84,
+  "slug": "cuantos-litros-pasar-color-oscuro-a-blanco",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-escaleras-y-calculo",
+  "title": "Cuántos Litros Necesitas para Pasar de Color Oscuro a Blanco",
+  "metaDescription": "Por qué 4 manos de blanco directo salen más caras que dar 1 mano de imprimación gris perla + 2 manos de blanco cubriente.",
+  "primaryKeyword": "cuantas manos pintura pasar color oscuro a blanco",
+  "secondaryKeywords": [
+    "cuantas manos pintura pasar color oscuro a blanco paso a paso",
+    "cuantas manos pintura pasar color oscuro a blanco guia practica",
+    "consejos medidores escaleras y calculo"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "8 min de lectura",
+  "wordCount": 1482,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Paredes interiores pintadas en rojo, azul marino, verde botella, burdeos, negro o marrón oscuro",
+    "coveragePerLiter": "Imprimación opaca / gris perla: 10-12 m²/L | Blanco mate clase 1: 10-12 m²/L por mano",
+    "coatsRecommended": "1 mano de imprimación selladora opaca + 2 manos de pintura blanca de alta cubrición",
+    "dryingTime": "Repintado de imprimación: 2-4 h | Entre manos de blanco: 4-6 h",
+    "keyAlert": "Intentar tapar un rojo intenso o azul oscuro a base de 4 manos de pintura blanca barata duplica el gasto en litros, carga la pared de película blanda y deja sombras."
+  },
+  "directAnswer": "Para pasar una pared de un color muy oscuro (rojo, azul marino, verde o gris antracita) a blanco sin gastar de más, calcula 1 litro por cada 10-12 m² de imprimación selladora opaca (o gris perla) más 1 litro por cada 5-6 m² de pintura blanca cubriente repartido en dos manos. En una habitación estándar de 40 m² de pared, son unos 3,5-4 litros de imprimación y 7-8 litros (aprox. 2 galones) de blanco.",
+  "sections": [
+    {
+      "id": "por-que-blanco-directo-falla-sobre-oscuro",
+      "heading": "Por qué dar 4 manos de blanco directo es un error de cálculo y dinero",
+      "level": 2,
+      "paragraphs": [
+        "Cuando intentas cubrir una pared granate, azul petróleo o marrón chocolate aplicando pintura plástica blanca directamente del bote (cubeta), ocurre un fenómeno óptico inevitable: los pigmentos blancos, incluso el dióxido de titanio de gama alta, tienen cierto grado de translucidez en capas finas. Las dos primeras manos dejan el muro grisáceo o rosado, la tercera sigue mostrando vetas en las zonas donde estiraste un poco más el rodillo, y acabas dando cuatro o cinco manos completas.",
+        "Más allá del cansancio físico, ese camino sale mucho más caro. Una pintura plástica blanca de buena calidad cuesta entre 5 € y 9 € por litro. Cuatro manos sobre 40 m² de tabique consumen unos 15-16 litros de pintura de acabado. Si sustituyes las dos primeras manos de blanco por una sola mano de imprimación fijadora opaca o gris claro (que cuesta la mitad por litro y bloquea el contraste cromático), terminas con dos manos de blanco impecable gastando un 35 % menos de dinero y la mitad de tiempo."
+      ],
+      "callout": {
+        "label": "El truco del gris perla",
+        "text": "Si el color base es rojo vivo, teja o amarillo intenso, los pintores profesionales añaden unas gotas de tinte negro o compran imprimación en gris perla muy suave antes del blanco. El gris neutraliza los tonos cálidos mucho más rápido que el blanco puro y evita que el rojo 'sangre' a través de la primera capa."
+      }
+    },
+    {
+      "id": "formula-exacta-litros-y-galones",
+      "heading": "Fórmula exacta para calcular litros (y galones) según los m² de pared",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar los botes, mide el perímetro de la estancia y multiplícalo por la altura del techo (restando solo ventanas grandes o puertas de más de 1,5 m²; las pequeñas déjalas como margen de seguridad). Con la superficie neta en metros cuadrados, aplica esta fórmula en dos bloques:"
+      ],
+      "bullets": [
+        "Bloque 1 — Imprimación bloqueadora (1 mano): Divide los m² totales entre 10 m²/L (o entre 38 m² por galón de 3,785 L). Ejemplo: para 40 m² de pared necesitas 4 litros de imprimación.",
+        "Bloque 2 — Blanco mate cubriente (2 manos): Divide los m² totales entre 11 m²/L y multiplica por 2 manos. Ejemplo: (40 / 11) × 2 = 7,3 litros de blanco (un bote de 8 L o dos cubetas de 4 L / 1 galón).",
+        "Margen por absorción o relieve: Si la pared tiene gotelé fino o pintura vieja muy mate y porosa, suma un 15 % adicional al cálculo de la primera mano."
+      ]
+    },
+    {
+      "id": "tabla-calculo-rapido-habitaciones",
+      "heading": "Tabla de litros necesarios según tamaño de habitación y color previo",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente tabla compara el consumo real aproximado para pasar a blanco paredes lisas según la intensidad del color existente, usando el método combinado de imprimación + blanco Clase 1:"
+      ],
+      "table": {
+        "caption": "Cálculo real de pintura para pasar de color oscuro o medio a blanco",
+        "headers": [
+          "Superficie neta de pared",
+          "Color actual",
+          "Imprimación opaca (1 mano)",
+          "Blanco cubriente (2 manos)",
+          "Total sin imprimación (4 manos)"
+        ],
+        "rows": [
+          [
+            "25 m² (dormitorio pequeño)",
+            "Gris oscuro / Verde",
+            "2,5 L",
+            "4,5 - 5 L",
+            "9 - 10 L de blanco"
+          ],
+          [
+            "40 m² (habitación estándar)",
+            "Azul marino / Burdeos",
+            "4 L (1 galón aprox.)",
+            "7,5 - 8 L (2 galones)",
+            "15 - 16 L de blanco"
+          ],
+          [
+            "65 m² (salón comedor)",
+            "Rojo / Chocolate / Negro",
+            "6 - 7 L",
+            "12 L",
+            "24 - 26 L de blanco"
+          ],
+          [
+            "40 m² (habitación estándar)",
+            "Tono medio (crema / pastel)",
+            "No necesaria",
+            "7 - 7,5 L (2 manos)",
+            "7 - 7,5 L de blanco"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reglas-de-aplicacion-sin-transparencias",
+      "heading": "Técnica de rodillo para no dejar sombras ni cercos en los recortes",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo habitual al pasar de oscuro a blanco aparece en las esquinas y alrededor de los interruptores. Al recortar con brocha, solemos dejar menos espesor de película que con el rodillo de pelo medio (10-12 mm), creando un halo más oscuro justo en el perímetro de la pared.",
+        "Para evitarlo, recorta primero con la imprimación y, en la primera mano de blanco, pasa un rodillo pequeño de 10 cm lo más cerca posible de la cinta de carrocero (cinta de pintor) inmediatamente después de recortar con la brocha. No estires la pintura en exceso: carga el rodillo de forma uniforme en la rejilla y trabaja por paños verticales de un metro de ancho respetando siempre el tiempo de secado de 4-6 horas entre manos."
+      ]
+    },
+    {
+      "id": "cuando-usar-imprimacion-antimanchas",
+      "heading": "Cuidado con los rojos antiguos, nicotina o rotuladores bajo el color oscuro",
+      "level": 2,
+      "paragraphs": [
+        "Si la pared oscura que vas a tapar fue pintada hace años con esmalte sintético brillante, o si debajo hay manchas de nicotina, humedad seca o pigmentos orgánicos muy intensos (como ciertos rojos o fucsias baratos), una imprimación acrílica normal al agua puede no bastar: los pigmentos solubles migran hacia la superficie al mojarse y tiñen el blanco de rosa o amarillo.",
+        "En esos casos concretos, aplica una mano previa de imprimación selladora bloqueadora de manchas (base goma laca o sintética mate de secado rápido) antes de dar las dos manos de blanco plástico. Ahorrarás horas de frustración."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Bosch GLM 40 Medidor Láser de Distancias (hasta 40 m) para Cálculo de m²",
+      "badge": "Herramienta clave para no comprar litros de más ni quedarte corto",
+      "bestFor": "Medir en segundos el perímetro y la altura de cada habitación y calcular automáticamente los m² exactos de pintura",
+      "surfaceType": "Medición de interiores: paredes, techos, pasillos y fachadas cortas",
+      "coverage": "Alcance de 0,15 a 40 metros con precisión de ±1,5 mm",
+      "finishOrPower": "Función integrada de cálculo automático de superficie (m²) y suma de longitudes",
+      "priceRange": "75 € - 95 €",
+      "keySpecs": [
+        "Cálculo instantáneo de metros cuadrados multiplicando ancho por alto con un botón",
+        "Memoria interna de las últimas 10 mediciones para sumar varias paredes sin papel",
+        "Carcasa compacta con protección IP54 frente a polvo de lija y salpicaduras",
+        "Pantalla retroiluminada legible en habitaciones sin lámparas instaladas"
+      ],
+      "pros": [
+        "Elimina errores de cinta métrica al medir techos altos de 2,70-3,20 m tú solo",
+        "Te permite calcular los litros exactos de imprimación y blanco antes de ir a la tienda",
+        "Cabe en el bolsillo del pantalón de trabajo y resiste caídas de obra"
+      ],
+      "cons": [
+        "Láser rojo estándar: en exteriores a pleno sol pierde visibilidad frente a modelos verdes",
+        "No incluye función específica de resta automática de ventanas como el GLM 50-27 CG"
+      ],
+      "analysis": "Cuando vas a cambiar toda una vivienda de colores oscuros a blanco, equivocarte en 15 m² de cálculo supone comprar una cubeta extra de pintura de 4 litros que no podrás devolver si la abriste, o quedarte corto a mitad del salón y arriesgarte a un cambio de lote de fábrica. El Bosch GLM 40 resuelve la medición de una habitación entera en menos de treinta segundos: apuntas al techo desde el suelo, apuntas de pared a pared y su función de superficie te entrega los m² netos listos para dividir entre el rendimiento del bote. Es la forma más rápida de clavar el presupuesto de imprimación y blanco desde el primer viaje.",
+      "queryES": "Bosch GLM 40 medidor laser",
+      "queryUS": "Bosch GLM 40 laser measure"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas manos de pintura blanca hacen falta para tapar una pared negra o azul oscuro?",
+      "answer": "Si aplicas blanco directamente sin base previa, necesitarás entre 4 y 5 manos para eliminar por completo el tono frío del fondo. Si das primero 1 mano de imprimación blanca opaca o gris perla y encima 2 manos de pintura plástica blanca mate de alta cubrición (Clase 1), conseguirás un blanco puro en solo 3 manos totales."
+    },
+    {
+      "question": "¿Puedo usar pintura blanca barata como primera mano en lugar de imprimación?",
+      "answer": "Se puede hacer sobre colores medios, pero sobre rojo, negro o azul intenso es mala idea. Las pinturas económicas tienen muy poco dióxido de titanio y mucha carga de carbonato cálcico: no tapan el color oscuro y dejan una base polvorienta que absorbe más de la segunda mano. Una imprimación selladora opaca cubre mejor y sella el poro."
+    },
+    {
+      "question": "¿Es mejor pintura mate o satinada para tapar un color oscuro?",
+      "answer": "El blanco mate profundo (especialmente los mates minerales o acrílicos Clase 1) cubre mucho mejor que el satinado y disimula los posibles solapes de rodillo o empalmes entre pasadas. El acabado satinado refleja la luz rasante y delata cualquier zona donde haya quedado un milímetro menos de espesor."
+    },
+    {
+      "question": "¿Cuánto tarda en secar entre mano y mano al pasar de oscuro a blanco?",
+      "answer": "Respeta siempre el tiempo de repintado indicado en el bote, que suele ser de 2 a 4 horas para imprimaciones al agua y de 4 a 6 horas para pintura plástica blanca. Si das la segunda mano antes de tiempo, el rodillo arrastrará la capa inferior húmeda y dejará calvas donde volverá a asomar el color oscuro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-laser-metros-cuadrados-pintura",
+    "mejores-medidores-humedad-paredes-antes-pintar",
+    "bosch-glm-50-27-cg-medidor-laser-analisis",
+    "leica-disto-d2-medidor-laser-analisis"
+  ]
+}

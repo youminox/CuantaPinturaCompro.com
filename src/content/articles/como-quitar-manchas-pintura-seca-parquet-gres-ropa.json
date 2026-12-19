@@ -1,0 +1,168 @@
+{
+  "id": 226,
+  "slug": "como-quitar-manchas-pintura-seca-parquet-gres-ropa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cintas-proteccion-y-seguridad",
+  "title": "Cómo Quitar Manchas de Pintura Seca en Suelo, Cristal y Ropa",
+  "metaDescription": "Soluciones específicas para pintura plástica y esmalte en tarima de madera, gres porcelánico, ventanas y tapicería sin dañar el brillo.",
+  "primaryKeyword": "como quitar manchas pintura seca suelo ropa",
+  "secondaryKeywords": [
+    "como quitar manchas pintura seca suelo ropa paso a paso",
+    "como quitar manchas pintura seca suelo ropa guia practica",
+    "consejos cintas proteccion y seguridad"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1338,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Parquet barnizado, tarima laminada, gres porcelánico, vidrio y algodón",
+    "coveragePerLiter": "Limpieza puntual por gota o salpicadura",
+    "coatsRecommended": "1 a 2 aplicaciones de reblandecido (5–15 min)",
+    "dryingTime": "Actúa sobre película seca (>24 h)",
+    "keyAlert": "Nunca uses acetona sobre tarima sintética ni cuchillas metálicas en suelos porcelánicos pulidos o madera."
+  },
+  "directAnswer": "Para quitar pintura seca sin dañar el soporte, identifica primero si la mancha es plástica al agua o esmalte sintético. La pintura plástica en suelos y cristales sale ablandándola con alcohol isopropílico o agua tibia jabonosa y retirándola con rasqueta plástica o cuchilla en ángulo de 30°. En ropa y esmaltes secos, conviene reblandecer con disolvente específico o decapante suave antes de lavar.",
+  "sections": [
+    {
+      "heading": "Diferenciar pintura plástica al agua de esmalte sintético seco",
+      "paragraphs": [
+        "Antes de frotar con el primer producto que tengas en el armario, haz una prueba rápida con un bastoncillo humedecido en alcohol etílico o isopropílico sobre un borde de la gota seca. Si la pintura se vuelve gomosa, pierde brillo y empieza a despegarse en escamas al pasar la uña, estás ante pintura plástica o acrílica al agua.",
+        "Si el alcohol no la ablanda ni tiñe ligeramente el algodón tras 30 segundos, casi con seguridad se trata de un esmalte sintético alquídico, poliuretano o pintura epoxi. Estas resinas curan por oxidación o reacción química, por lo que necesitan disolventes más activos o acción mecánica controlada."
+      ],
+      "callout": {
+        "label": "Regla de oro en obra",
+        "text": "Haz siempre una prueba de compatibilidad en una esquina oculta del rodapié o detrás de una puerta. Un disolvente universal o la acetona pura disuelven en segundos la capa superior de melamina de una tarima flotante y dejan una mancha blanca irreversible."
+      }
+    },
+    {
+      "heading": "Eliminar gotas de pintura en parquet, tarima y suelos de madera",
+      "paragraphs": [
+        "La madera barnizada y el suelo laminado son los soportes más delicados porque cualquier arañazo rompe el sellado protector. Para pintura plástica reciente o seca de pocos días, empapa un paño de microfibra en agua tibia con unas gotas de lavavajillas neutro y déjalo apoyado sobre la salpicadura durante 10 minutos para hidratar el látex.",
+        "Una vez blanda la gota, empújala lateralmente con una espátula de plástico rígido o una tarjeta bancaria vieja, nunca con cúter ni estropajo verde. Si la mancha es de esmalte sintético sobre parquet de madera natural barnizada, aplica una cantidad mínima de aguarrás mineral (white spirit) con un bastoncillo justo encima de la gota, retira con rasqueta plástica y limpia de inmediato con un paño húmedo."
+      ]
+    },
+    {
+      "heading": "Limpieza de gres porcelánico, terrazo y baldosas texturizadas",
+      "paragraphs": [
+        "En gres esmaltado y porcelánico mate, la dificultad no está en la dureza del suelo sino en el relieve antideslizante que atrapa la pintura en los microporos. Para salpicaduras finas de rodillo (ese punteado molesto junto al rodapié o zócalo), humedece la zona con alcohol de limpieza o un eliminador de pintura específico y frota en círculos con un estropajo blanco de fibra no abrasiva.",
+        "Si el gres es totalmente liso y tiene goterones gruesos, puedes utilizar una rasqueta de cuchilla plana siempre que la hoja sea nueva, esté libre de óxido y trabaje muy tumbada, a unos 25 o 30 grados respecto al suelo, deslizando siempre hacia adelante sobre superficie mojada."
+      ],
+      "table": {
+        "caption": "Guía rápida de disolventes y herramientas según soporte",
+        "headers": [
+          "Superficie",
+          "Pintura plástica seca",
+          "Esmalte sintético seco",
+          "Herramienta segura"
+        ],
+        "rows": [
+          [
+            "Parquet y tarima laminada",
+            "Agua tibia + jabón / alcohol diluido",
+            "White spirit puntual (evitar acetona)",
+            "Espátula de plástico y microfibra"
+          ],
+          [
+            "Gres porcelánico y azulejo",
+            "Alcohol isopropílico o limpiador neutro",
+            "Eliminador específico o acetona en mate",
+            "Estropajo blanco o cuchilla en liso"
+          ],
+          [
+            "Cristal y ventanas",
+            "Agua jabonosa o limpiacristales",
+            "Disolvente en el vidrio (lejos de PVC)",
+            "Rasqueta rascavidrios a 30°"
+          ],
+          [
+            "Ropa de algodón / poliéster",
+            "Alcohol isopropílico + raspado suave",
+            "Quitaesmalte sin acetona o aguarrás",
+            "Cepillo de cerdas blandas y lavado"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo quitar pintura seca en cristales, marcos y tapicerías",
+      "paragraphs": [
+        "El vidrio de las ventanas es la superficie más agradecida para limpiar, siempre que nunca rasques en seco. Pulveriza agua con unas gotas de jabón sobre el cristal, coloca la rasqueta rascavidrios a 30 grados y desliza en pasadas rectas sin retroceder, porque arrastrar arena o restos secos hacia atrás puede rayar el vidrio.",
+        "Ten especial cuidado si la pintura cayó sobre el marco de aluminio lacado o PVC blanco. En esos perfiles, evita los disolventes fuertes y trabaja con alcohol isopropílico y paciencia, o el disolvente arrancará también el lacado de fábrica del ventanal."
+      ]
+    },
+    {
+      "heading": "Rescatar ropa de trabajo y tejidos con pintura endurecida",
+      "paragraphs": [
+        "Cuando la pintura plástica se ha secado en unos vaqueros o una camiseta de algodón, el lavado normal en lavadora solo la fija más si usas agua caliente. Empapa la mancha por el reverso y el anverso con alcohol isopropílico o un quitamanchas enzimático, deja actuar 15 minutos y raspa suavemente con el lomo de una cuchara o un cepillo dental viejo.",
+        "Si la mancha corresponde a esmalte sintético o pintura al óleo seca, aplica un eliminador específico para tejidos o trementina mineral colocando papel absorbente debajo de la prenda para que el pigmento disuelto transfiera al papel en lugar de extenderse. Aclara a mano con jabón neutro antes de meter la prenda en la lavadora."
+      ],
+      "bullets": [
+        "No metas la prenda en la secadora mientras quede rastro de pintura: el calor sella el pigmento en la fibra.",
+        "En tejidos sintéticos delicados como acetato o rayón, evita la acetona porque derrite literalmente el hilo.",
+        "Si la mancha es extensa y lleva meses curada en poliuretano o epoxi, el daño químico en la fibra suele ser irreversible."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Motsenbocker's Lift Off Eliminador de Pintura Látex",
+      "badge": "Seguro en madera y tela",
+      "bestFor": "Despegar pintura plástica, acrílica y látex seca sin disolventes agresivos",
+      "surfaceType": "Madera barnizada, alfombras, ropa, azulejos y ladrillo",
+      "coverage": "Formato pulverizador de 473 ml / 650 ml para múltiples manchas",
+      "finishOrPower": "Fórmula base agua biodegradable de baja toxicidad",
+      "priceRange": "14 € – 22 € / $10 – $15",
+      "keySpecs": [
+        "Rompe el enlace molecular entre la pintura látex seca y el soporte",
+        "No contiene cloruro de metileno ni disolventes cáusticos",
+        "Seguro sobre tarimas selladas, tejidos lavables y plásticos duros",
+        "Actúa en 60 a 120 segundos antes de frotar o raspar"
+      ],
+      "pros": [
+        "Evita que el barniz del parquet pierda brillo o se decolore",
+        "Permite despegar salpicaduras en ropa tras varios días secas",
+        "Sin vapores tóxicos fuertes en habitaciones cerradas"
+      ],
+      "cons": [
+        "Eficacia limitada frente a esmaltes epoxi o poliuretanos de dos componentes",
+        "En manchas muy gruesas requiere repetir la aplicación dos o tres veces"
+      ],
+      "analysis": "A diferencia de los decapantes convencionales pensados para arrancar capas enteras de esmalte en hierro, Motsenbocker's Lift Off trabaja rompiendo la adhesión superficial de las pinturas al agua y látex sin disolver el barniz original del suelo ni quemar las fibras de la ropa. En obra resulta especialmente práctico cuando descubres salpicaduras olvidadas en una tarima flotante o en la tapicería del sofá semanas después de terminar la habitación. Basta con pulverizar, esperar un par de minutos a que la gota se ablande y levantarla con un paño o espátula plástica.",
+      "queryES": "Motsenbockers Lift Off eliminador pintura",
+      "queryUS": "Motsenbockers Lift Off Latex Paint Remover"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve la acetona para quitar pintura seca del suelo laminado o parquet?",
+      "answer": "No es recomendable en tarima laminada ni en suelos vinílicos porque la acetona ataca la resina melamínica superior y deja un cerco blanquecino permanente. En madera natural barnizada también puede levantar el barniz; usa primero agua tibia con jabón o alcohol isopropílico en cantidades mínimas."
+    },
+    {
+      "question": "¿Cómo quitar el punteado diminuto de pintura del rodillo en gres mate?",
+      "answer": "El gres mate atrapa la niebla del rodillo en su microrrelieve. Pulveriza alcohol de limpieza o un eliminador base agua, deja actuar 5 minutos para ablandar las microgotas y frota con un cepillo de cerdas de nailon duro o estropajo blanco no abrasivo, aclarando con agua limpia."
+    },
+    {
+      "question": "¿Se puede usar una rasqueta metálica en ventanas con tratamiento térmico?",
+      "answer": "En vidrios normales funciona bien si la cuchilla es nueva, está limpia y trabaja con agua jabonosa a 30 grados. Sin embargo, en cristales con lámina solar interior, vidrio esmerilado o recubrimientos bajo emisivos debes usar rasqueta de plástico para no rayar el tratamiento."
+    },
+    {
+      "question": "¿Qué hago si la pintura seca lleva meses en una prenda de ropa?",
+      "answer": "Cuanto más tiempo pasa, más reticulada está la resina. Aplica alcohol isopropílico o aceite de eucalipto en manchas al agua, o aguarrás mineral si es esmalte, presiona con papel absorbente y raspa suavemente. Si el pigmento ya tiñó la fibra interna del algodón, quedará una sombra tenue."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cintas-carrocero-precision-pintor",
+    "mejores-mascarillas-filtros-pintar-pistola",
+    "mejores-mascarillas-cintas-3m-pintura",
+    "mejores-cintas-protectores-tesa-pintar"
+  ]
+}

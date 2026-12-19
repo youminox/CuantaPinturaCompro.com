@@ -1,0 +1,170 @@
+{
+  "id": 92,
+  "slug": "como-limpiar-pistola-pintar-electrica-airless-sin-atascos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pistolas-de-pintar-y-equipos-airless",
+  "title": "Cómo Limpiar una Pistola Eléctrica o Airless en 10 Minutos",
+  "metaDescription": "Protocolo inmediato tras terminar con agua o disolvente, limpieza de aguja y tobera, y qué error común destruye las juntas de goma.",
+  "primaryKeyword": "como limpiar pistola de pintar electrica",
+  "secondaryKeywords": [
+    "como limpiar pistola de pintar electrica paso a paso",
+    "como limpiar pistola de pintar electrica guia practica",
+    "consejos pistolas de pintar y equipos airless"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1295,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Pistolas eléctricas HVLP y equipos airless de alta presión",
+    "coveragePerLiter": "Limpieza inmediata en <10 min tras terminar la pulverización",
+    "coatsRecommended": "2 ciclos de enjuague (agua limpia o disolvente específico)",
+    "dryingTime": "Lubricación de vástago y juntas antes de guardar",
+    "keyAlert": "Nunca sumerjas el motor ni uses aguarrás o acetona en juntas de goma estándar; las hincha y deja la pistola inutilizable."
+  },
+  "directAnswer": "Para limpiar una pistola de pintar eléctrica o un equipo airless sin atascos debes purgar el circuito en cuanto termines de pulverizar, antes de que la pintura empiece a curar. Vacía el sobrante al bote, llena el depósito o aspira con agua limpia (pinturas al agua) o disolvente específico (esmaltes sintéticos), pulveriza en un cubo hasta que salga claro y desmonta aguja, boquilla y filtro para cepillarlos con cerdas blandas.",
+  "sections": [
+    {
+      "id": "regla-de-oro-de-los-diez-minutos",
+      "heading": "La ventana crítica de 10 minutos tras soltar el gatillo",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de los atascos irreversibles en pistolas HVLP y equipos airless no ocurren mientras pintas, sino durante los quince minutos posteriores. Las resinas acrílicas actuales secan al tacto en menos de media hora y, dentro de un paso calibrado de 0,015 pulgadas (0,38 mm) como una boquilla airless o la tobera de una turbina, una gota olvidada forma un tapón sólido en cuestión de minutos.",
+        "Si vas a parar más de 20 minutos para comer o esperar entre manos, no dejes la pistola al aire. En una HVLP basta con sumergir el cabezal desmontado en un cubo con agua; en un equipo airless, gira la boquilla reversible 180 grados a la posición de desatasco, despresuriza la manguera y envuelve la pistola en una bolsa de plástico cerrada con cinta de pintor para cortar el contacto con el oxígeno."
+      ],
+      "callout": {
+        "label": "Seguridad airless obligatoria",
+        "text": "Antes de tocar la boquilla, el filtro de la empuñadura o cualquier racor de una máquina airless, bloquea el gatillo, apaga el motor, gira la válvula a modo cebado/retorno y presiona el gatillo contra un cubo metálico para liberar toda la presión residual."
+      }
+    },
+    {
+      "id": "limpieza-pistola-electrica-hvlp-paso-a-paso",
+      "heading": "Protocolo paso a paso para pistolas eléctricas HVLP",
+      "level": 2,
+      "paragraphs": [
+        "Las pistolas eléctricas de turbina (como las Bosch PFS o Wagner Flexio) trabajan a baja presión y alto volumen de aire. Son sencillas de limpiar porque todo el circuito húmedo se concentra en el cabezal frontal y el vaso."
+      ],
+      "bullets": [
+        "Paso 1: Desenchufa la turbina y desenrosca el vaso. Vierte la pintura sobrante de vuelta al bote o cubeta original usando una espátula de goma.",
+        "Paso 2: Llena un tercio del vaso con agua templada (para pintura plástica o esmalte acrílico) o con aguarrás/disolvente sintético (si usaste barniz o esmalte al disolvente). Enrosca, agita suavemente con el orificio tapado y vuelve a conectar.",
+        "Paso 3: Pulveriza dentro de un cubo de desecho durante 15–20 segundos hasta que el chorro salga limpio, limpiando así el tubo de succión y el paso de la aguja.",
+        "Paso 4: Desmonta la tuerca de unión, el cabezal de aire, la boquilla y la aguja. Lávalos con un cepillo de cerdas de nylon suaves (nunca alambres metálicos) y seca bien todas las piezas antes de montar."
+      ]
+    },
+    {
+      "id": "limpieza-equipo-airless-sin-desperdiciar-pintura",
+      "heading": "Cómo purgar un equipo airless (manguera de 7,5 a 15 m)",
+      "level": 2,
+      "paragraphs": [
+        "En una bomba airless hay entre 150 ml y 400 ml de pintura atrapados dentro de la manguera de alta presión. Si empiezas a limpiar directamente tirando al desagüe, desperdiciarás casi medio litro de pintura en cada sesión.",
+        "Para recuperar esa pintura, coloca la manguera de aspiración en un cubo con agua limpia, pon la pistola sobre el bote original de pintura, retira la boquilla de la guarda (sin boquilla sale un chorro recto a baja presión) y acciona el gatillo a mínima presión. En cuanto notes que el chorro empieza a aclararse o salpicar agua, desvía inmediatamente la pistola al cubo de agua sucia."
+      ]
+    },
+    {
+      "id": "tabla-disolventes-y-cuidado-juntas",
+      "heading": "Qué líquido usar según la pintura y qué destruye las juntas",
+      "level": 2,
+      "paragraphs": [
+        "El error mecánico más costoso es limpiar una pistola con un disolvente agresivo incompatible con sus retenes de elastómero. Las juntas tóricas de goma nitrílica (NBR) o EPDM se hinchan, se ablandan o se cuartean si entran en contacto con acetona o disolvente universal nitrocelulósico."
+      ],
+      "table": {
+        "caption": "Guía de líquidos de limpieza y compatibilidad de juntas",
+        "headers": [
+          "Tipo de pintura aplicada",
+          "Agente de limpieza correcto",
+          "Error que daña la pistola"
+        ],
+        "rows": [
+          [
+            "Plástica mate / satinada / acrílica al agua",
+            "Agua templada + gota de lavavajillas neutro",
+            "Dejar secar dentro o usar agua hirviendo (deforma plásticos)"
+          ],
+          [
+            "Esmalte sintético / barniz alquídico",
+            "Aguarrás mineral o white spirit",
+            "Usar acetona o disolvente nitrocelulósico sobre juntas NBR"
+          ],
+          [
+            "Pintura poliuretano / epoxi 2K",
+            "Disolvente específico del fabricante",
+            "Esperar >30 min (polimeriza y bloquea bomba de pistón)"
+          ],
+          [
+            "Conservación larga (>1 mes parada)",
+            "Líquido protector tipo Pump Armor o aceite ligero",
+            "Guardar con agua del grifo (cal y corrosión en válvulas)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "almacenamiento-y-lubricacion-preventiva",
+      "heading": "Cómo guardarla para que arranque a la primera dentro de seis meses",
+      "level": 2,
+      "paragraphs": [
+        "Una vez seca la boquilla y el filtro de malla (el de 60 o 100 mesh que va dentro de la empuñadura o del vaso), aplica una gota de vaselina líquida o aceite fino para máquinas en el vástago de la aguja y en la junta del vaso. En equipos airless de pistón, deja bombeado un poco de fluido conservante anticorrosión para evitar que las bolas de las válvulas de admisión se queden pegadas por restos secos o humedad."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Kit de Limpieza Universal para Pistolas de Pintura (Agujas y Cepillos)",
+      "badge": "Imprescindible anti-atascos",
+      "bestFor": "Desatascar toberas, limpiar pasos internos de HVLP y cepillar filtros airless sin rayar",
+      "surfaceType": "Boquillas de latón, acero inoxidable y plástico técnico",
+      "coverage": "Incluye 5–10 cepillos calibrados + juego de agujas finas",
+      "finishOrPower": "Cerdas de nylon de alta densidad sobre vástago de acero inoxidable",
+      "priceRange": "9 € – 16 €",
+      "keySpecs": [
+        "Cepillos cilíndricos de varios diámetros para tubos de succión y cuerpo de pistola",
+        "Agujas finas para desobstruir orificios de aire sin agrandar el calibre",
+        "Estuche compacto resistente a disolventes suaves"
+      ],
+      "pros": [
+        "Evita rayar el asiento cónico de la aguja, algo habitual al improvisar con destornilladores",
+        "Llega al interior del tubo de aspiración donde no alcanza un trapo",
+        "Válido tanto para turbinas eléctricas HVLP como para pistolas airless y aerográficas"
+      ],
+      "cons": [
+        "Las agujas metálicas finas deben usarse con suavidad extrema en boquillas de latón",
+        "Si el producto ya curó por completo, requerirá remojo previo en disolvente"
+      ],
+      "analysis": "Limpiar una pistola eléctrica a chorro con el grifo casi nunca basta para eliminar los restos que se acumulan en la rosca del cabezal y en el conducto de aireación del vaso (la pequeña válvula antirretorno que suele atascarse y cortar el caudal). Contar con un juego específico de cepillos de nylon calibrados y escobillas finas reduce el mantenimiento a menos de diez minutos y evita la tentación de meter un alambre duro en la boquilla, lo que deformaría el abanico de pulverización para siempre.",
+      "queryES": "kit cepillos limpieza pistola pintar",
+      "queryUS": "paint spray gun cleaning kit brushes needles"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar disolvente universal para limpiar una pistola después de pintar con pintura plástica?",
+      "answer": "No tiene sentido y es perjudicial. El disolvente universal no disuelve bien la pintura plástica húmeda (al contrario, la coagula en grumos gomosos que atascan el filtro) y además ataca las juntas tóricas de goma de la pistola. Usa siempre agua templada para pinturas al agua."
+    },
+    {
+      "question": "¿Qué hago si ya se ha secado pintura acrílica dentro de la boquilla?",
+      "answer": "Desmonta la boquilla y déjala en remojo entre 1 y 2 horas en agua caliente con un poco de alcohol de quemar o un limpiador específico para pintura acrílica seca. Después cepilla con cerdas de nylon sin forzar con objetos metálicos punzantes."
+    },
+    {
+      "question": "¿Por qué mi pistola airless escupe gotas gruesas después de limpiarla?",
+      "answer": "Casi siempre se debe a un resto seco en el filtro de malla de la empuñadura, a una junta mal asentada en el portaboquillas que deja pasar aire, o a que la válvula antirretorno quedó parcialmente obstruida. Revisa el filtro y comprueba el apriete de la junta de goma."
+    },
+    {
+      "question": "¿Es obligatorio lubricar el pistón de una airless después de cada uso?",
+      "answer": "Sí, especialmente si la vas a guardar más de una semana. Dos o tres gotas de aceite lubricante específico en el vaso de engrase o en el vástago protegen los retenes de cuero o teflón y evitan que el motor arranque forzado la próxima vez."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pistolas-de-pintar-electricas",
+    "mejores-maquinas-pintar-airless",
+    "bosch-pfs-5000-e-opiniones-analisis",
+    "wagner-control-pro-250-m-analisis"
+  ]
+}

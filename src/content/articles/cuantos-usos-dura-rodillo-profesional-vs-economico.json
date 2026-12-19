@@ -1,0 +1,177 @@
+{
+  "id": 254,
+  "slug": "cuantos-usos-dura-rodillo-profesional-vs-economico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodillos-brochas-y-extensores",
+  "title": "Cuántos Usos Aguanta un Rodillo Profesional vs Barato",
+  "metaDescription": "Coste real por metro cuadrado pintado, señales de fibras apelmazadas y cuándo conviene lavar frente a estrenar funda.",
+  "primaryKeyword": "cuanto dura un rodillo de pintar reutilizable",
+  "secondaryKeywords": [
+    "cuanto dura un rodillo de pintar reutilizable paso a paso",
+    "cuanto dura un rodillo de pintar reutilizable guia practica",
+    "consejos rodillos brochas y extensores"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1305,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Paredes lisas, gotelé y fachadas (pintura al agua o esmalte)",
+    "coveragePerLiter": "8–12 m²/L con funda de microfibra o poliamida de calidad",
+    "coatsRecommended": "Vida útil de 300–600 m² en funda profesional bien lavada",
+    "dryingTime": "12–24 h de secado vertical tras lavado antes del siguiente uso",
+    "keyAlert": "Un rodillo barato suelta pelusa desde el segundo lavado y aplasta el pelo, reduciendo el rendimiento de pintura hasta un 20 %."
+  },
+  "directAnswer": "Un rodillo barato de ferretería suele aguantar 1 o 2 usos (unos 40–80 m²) antes de apelmazarse y soltar pelusa. En cambio, una funda profesional de poliamida tejida o microfibra termofusionada resiste entre 6 y 12 lavados completos (de 300 a 600 m² pintados) con pintura plástica al agua, siempre que se escurra y lave justo al terminar y no se deje secar con resina en la base.",
+  "sections": [
+    {
+      "id": "diferencia-estructural-profesional-vs-economico",
+      "heading": "Por qué un rodillo profesional dura hasta diez veces más que uno barato",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista dos rodillos de 22 cm pueden parecer idénticos en la estantería, pero su construcción interna determina cuántas habitaciones podrás pintar con ellos. Los recambios económicos suelen fabricarse con fibra de poliéster corta pegada con adhesivo convencional sobre un tubo de cartón fino.",
+        "Cuando lavas ese rodillo barato con agua templada o lo sometes a fricción contra una pared de yeso, el pegamento se reblandece, el tubo interior se hincha y el pelo se aplasta formando mechones duros. A partir de la segunda habitación deja marcas de rayado, escupe gotas y obliga a dar más pasadas para cubrir.",
+        "Un rodillo profesional utiliza núcleo de polipropileno rígido resistente a disolventes y tejido de poliamida continua o microfibra de alta densidad fijada mediante termofusión. La fibra recupera su esponjosidad original tras cada aclarado y mantiene intacta la capacidad de carga y descarga uniforme."
+      ],
+      "table": {
+        "caption": "Comparativa de vida útil y coste real por metro cuadrado pintado (pintura plástica al agua)",
+        "headers": [
+          "Tipo de funda (22 cm)",
+          "Precio medio",
+          "Usos / lavados reales",
+          "Superficie total pintada",
+          "Coste por m² pintado"
+        ],
+        "rows": [
+          [
+            "Poliéster económico (pack multipack)",
+            "2,50 € – 4 €",
+            "1–2 usos",
+            "40–70 m²",
+            "0,05 € – 0,08 €/m²"
+          ],
+          [
+            "Microfibra gama media",
+            "6 € – 9 €",
+            "4–6 usos",
+            "150–250 m²",
+            "0,035 € – 0,045 €/m²"
+          ],
+          [
+            "Poliamida tejida profesional (termofusión)",
+            "11 € – 16 €",
+            "8–12 usos",
+            "350–600 m²",
+            "0,025 € – 0,032 €/m²"
+          ],
+          [
+            "Rodillo espuma / velour para esmalte",
+            "3 € – 6 €",
+            "1–2 usos (esmalte)",
+            "15–30 m²",
+            "0,15 € – 0,25 €/m²"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuanto-dura-segun-pintura-y-superficie",
+      "heading": "La pintura y la pared mandan: cuándo se acorta la vida útil",
+      "level": 2,
+      "paragraphs": [
+        "No todas las pinturas castigan el tejido por igual. Con pintura plástica mate estándar en paredes lisas de pladur o yeso proyectado, una buena funda de microfibra o poliamida supera con holgura los 400 m² acumulados.",
+        "Sin embargo, las pinturas al silicato, la cal, los revestimientos elásticos de fachada y los epoxis de dos componentes son muy abrasivos o reticulan dentro de la fibra. En fachadas de monocapa rugoso o ladrillo visto, el rozamiento físico desgasta las puntas del hilo y reduce la vida útil de la mejor poliamida a unos 120–180 m².",
+        "En el caso de esmaltes sintéticos al aguarrás o barnices de poliuretano, lavar un rodillo de 4 euros cuesta más en disolvente de limpieza y tiempo que estrenar uno nuevo. Los pintores de oficio reservan la reutilización larga para látex y acrílicos al agua, y tratan las fundas pequeñas de velour o espuma para disolventes como consumibles de una sola jornada."
+      ],
+      "callout": {
+        "label": "Truco para pausas de 24 horas",
+        "text": "Si vas a seguir pintando al día siguiente con el mismo color, no laves el rodillo. Envuélvelo bien apretado en film transparente o dentro de una bolsa zip sacando todo el aire y guárdalo en un lugar fresco: aguanta hasta 48 horas listo para rodar sin gastar ni una gota de agua."
+      }
+    },
+    {
+      "id": "senales-de-que-toca-jubilar-la-funda",
+      "heading": "Cinco señales inequívocas de que debes tirar el rodillo",
+      "level": 2,
+      "paragraphs": [
+        "Estirar una funda agotada es una falsa economía que se paga en mano de obra y pintura desperdiciada. Revisa estos cinco síntomas antes de mojarlo en la cubeta:"
+      ],
+      "bullets": [
+        "Pelo apelmazado en la raíz: si al pasar la mano notas una costra dura cerca del tubo de plástico, la pintura seca impedirá que cargue de forma homogénea.",
+        "Pérdida de hilos o pelusa suelta: prueba a frotar el rodillo seco contra un pantalón oscuro; si deja fibras blancas, las dejará pegadas en tu pared.",
+        "Bordes redondeados y calvos: el desgaste desigual hace que los extremos marquen surcos visibles (cordones) a cada pasada.",
+        "Holgura en la varilla: cuando el casquillo interior baila sobre el mango metálico, el rodillo gira a trompicones y salpica.",
+        "Olor agrio o moho: señal de humedad atrapada tras un mal secado que puede contaminar un bote de pintura nuevo."
+      ]
+    },
+    {
+      "id": "como-lavar-y-secar-para-multiplicar-usos",
+      "heading": "Protocolo de lavado rápido para llegar a los 10 usos",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia entre un rodillo que dura dos fines de semana y uno que dura dos años está en los primeros diez minutos tras acabar la última mano. Empieza siempre escurriendo al máximo la pintura sobrante con una rasqueta curva de pintor (peine multiusos) directamente sobre el bote o la cubeta; así recuperas casi 150 ml de pintura útil y reduces el agua sucia.",
+        "Después, aclara bajo el grifo con agua tibia mientras pasas la mano desde el centro hacia los extremos, o utiliza un centrifugador manual en el interior de un cubo vacío para expulsar el pigmento atrapado en la base del tejido. Cuando el agua salga limpia, sacude con fuerza y deja secar el rodillo de pie o colgado por la varilla, nunca tumbado sobre un estante donde el peso aplasta las fibras húmedas."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Pentrilo Rodillo Microfibra Excelent / Antigota 22 cm (Termofusión)",
+      "badge": "Referencia profesional",
+      "bestFor": "Pintura plástica mate o satinada en paredes lisas y techos buscando 8–12 usos reales",
+      "surfaceType": "Paredes lisas, yeso, pladur y gotelé fino",
+      "coverage": "10–12 m²/L con descarga uniforme y mínima salpicadura",
+      "finishOrPower": "Microfibra de 11 mm con extremos biselados antigoteo",
+      "priceRange": "11 € – 15 €",
+      "keySpecs": [
+        "Tejido de microfibra de alta densidad fijado por termofusión sin colas",
+        "Tubo interior de polipropileno rígido de 50 mm indeformable al lavado",
+        "Extremos recortados para evitar marcas de cordón en los solapes",
+        "Apto para pinturas plásticas, acrílicas, esmaltes al agua e imprimaciones"
+      ],
+      "pros": [
+        "Carga mucha pintura sin gotear al subir el extensor hacia el techo",
+        "Recupera el volumen original tras cada lavado sin soltar pelusa",
+        "Deja un acabado fino muy cercano al de pistola en paredes lisas"
+      ],
+      "cons": [
+        "No está pensado para fachadas muy rugosas de monocapa (ahí conviene poliamida de pelo largo de 18–22 mm)",
+        "Requiere mango/varilla estándar de 8 mm si compras solo el recambio"
+      ],
+      "analysis": "Frente a los rodillos baratos de pack, la gama termofusionada de Pentrilo en microfibra demuestra por qué pagar el triple al principio ahorra dinero a medio plazo. Su núcleo rígido no se ablanda en cubos con agua y la fibra mantiene el rebote elástico después de lavar toda una vivienda, ofreciendo además un acabado mucho más liso y con menos salpicaduras.",
+      "queryES": "Pentrilo rodillo microfibra antigota 22 cm",
+      "queryUS": "Wooster Pro Doo-Z microfiber paint roller 9 inch"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Conviene lavar un rodillo cuando se ha pintado con esmalte sintético?",
+      "answer": "En trabajos domésticos no suele compensar. Necesitarías entre 300 y 500 ml de aguarrás o disolvente universal limpio para dejar la fibra libre de resina, lo que cuesta casi lo mismo que un recambio nuevo de espuma o velour y genera residuos tóxicos difíciles de gestionar."
+    },
+    {
+      "question": "¿Cuántos metros cuadrados se pueden pintar con un rodillo antes de cambiarlo por desgaste en una misma obra?",
+      "answer": "En una reforma completa, una funda profesional de poliamida o microfibra soporta jornadas continuas de 150 a 250 m² sin perder rendimiento si no se deja secar entre manos. El cambio suele venir motivado por cambiar de color o pasar a una pared mucho más rugosa."
+    },
+    {
+      "question": "¿Qué hago si el rodillo ha quedado un poco tieso después de lavarlo y secarlo?",
+      "answer": "Antes de meterlo en pintura nueva, pásale un cepillo de púas suaves o las manos secas en sentido contrario al pelo para abrir las fibras. Si la dureza está pegada al tubo interior y no cede, la pintura curó dentro y es mejor estrenar funda."
+    },
+    {
+      "question": "¿Los rodillos de espuma duran menos que los de pelo o microfibra?",
+      "answer": "Sí. La espuma de poro fino se desgarra con facilidad ante cualquier grano de yeso o roce con esquinas metálicas y suele aguantar un único trabajo pequeño de esmaltado o lacado de puertas antes de empezar a soltar trocitos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rodillos-antigoteo-paredes-techos",
+    "mejores-brochas-profesionales-recorte-lacado",
+    "mejores-rodillos-brochas-wooster-comparativa",
+    "mejores-brochas-rodillos-purdy-guia-amazon"
+  ]
+}

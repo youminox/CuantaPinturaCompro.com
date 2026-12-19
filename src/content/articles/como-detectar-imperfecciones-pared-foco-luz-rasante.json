@@ -1,0 +1,173 @@
+{
+  "id": 300,
+  "slug": "como-detectar-imperfecciones-pared-foco-luz-rasante",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lijadoras-decapadores-y-preparacion",
+  "title": "Truco del Foco de Luz Rasante Antes de Dar Color",
+  "metaDescription": "Cómo colocan los pintores profesionales una lámpara LED paralela al muro para marcar con lápiz cada defecto antes de lijar y pintar.",
+  "primaryKeyword": "truco luz rasante detectar fallos pared alisar",
+  "secondaryKeywords": [
+    "truco luz rasante detectar fallos pared alisar paso a paso",
+    "truco luz rasante detectar fallos pared alisar guia practica",
+    "consejos lijadoras decapadores y preparacion"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "8 min de lectura",
+  "wordCount": 1501,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Paredes y techos de pladur/drywall (acabado Q3–Q4), yeso enlucido o gotelé recién alisado",
+    "coveragePerLiter": "Ángulo de inspección: haz de luz paralelo a 0–15° respecto al plano de la pared",
+    "coatsRecommended": "Inspección obligatoria tras cada mano de masilla/lijado y antes de la última mano de pintura",
+    "dryingTime": "Marcado inmediato sobre masilla seca; esperar 24 h tras imprimar para evaluar absorción real",
+    "keyAlert": "No marques los fallos con rotulador ni bolígrafo (sangran a través de la pintura plástica): usa siempre lápiz de grafito blando 2B o HB suave"
+  },
+  "directAnswer": "El truco de la luz rasante consiste en apoyar un foco LED potente (2.000–3.500 lúmenes, luz fría 5000–6500 K) casi pegado a la pared o al techo, proyectando el haz paralelo al muro (ángulo de 5–15°). Cualquier relieve de masilla, junta de pladur o cráter proyectará una sombra alargada para marcarla con lápiz antes de lijar o pintar.",
+  "sections": [
+    {
+      "id": "fisica-luz-rasante-sombras",
+      "heading": "Por qué una pared que parece lisa a simple vista falla al salir el sol",
+      "level": 2,
+      "paragraphs": [
+        "Cuando inspeccionas una pared con la luz de la lámpara del techo encendida en el centro de la habitación, la iluminación incide casi perpendicular al muro. Esa luz frontal aplana las sombras y oculta panzas de yeso, bordes de masilla mal apurados y arañazos de lija.",
+        "Sin embargo, al día siguiente, cuando entra el sol bajo por la ventana o enciendes unos apliques pegados a la pared, los rayos golpean en ángulo rasante (casi paralelo a la superficie). Un simple resalte de 0,5 milímetros proyecta una sombra de varios centímetros. Si ya diste dos manos de pintura satinada o de color intenso, arreglar esos defectos te obligará a emplastecer, lijar y repintar todo el paño completo."
+      ],
+      "callout": {
+        "label": "Prohibido usar bolígrafo o rotulador para marcar",
+        "text": "Un error clásico de principiante es rodear los fallos con rotulador permanente, bolígrafo o lápiz de carpintero rojo. Las tintas y ceras se disuelven con el agua de la pintura plástica y vuelven a aflorar tras dos o tres manos. Marca siempre con lápiz de grafito estándar (HB o 2B) haciendo un círculo suave que luego borrarás al lijar."
+      }
+    },
+    {
+      "id": "como-colocar-foco-paso-a-paso",
+      "heading": "Cómo colocar el foco paso a paso para no dejar ni un fallo sin ver",
+      "level": 2,
+      "paragraphs": [
+        "Baja las persianas o trabaja al caer la tarde para evitar que la luz ambiente compita con el foco. Apoya la lámpara LED portátil directamente contra la pared o súbela en un trípode a unos 10–20 cm del plano del muro, orientando el haz hacia un lado en un ángulo de entre 5 y 15 grados.",
+        "Barre la pared en franjas verticales de arriba abajo, desde el techo hasta el rodapié/zócalo, desplazándote cada metro y medio. Después repite el barrido desde el lado contrario (de derecha a izquierda y de abajo hacia arriba en techos) porque ciertos surcos verticales solo cantan cuando la luz viene perpendicular a ellos. Ten el lápiz en la mano derecha y ve anotando códigos sencillos: una cruz para bultos altos que hay que lijar, y un círculo para cráteres o rechupes que necesitan una gota de masilla fina."
+      ],
+      "bullets": [
+        "Lleva el foco en una mano mientras pasas la palma de la otra mano suavemente para confirmar si la sombra es un hoyo o un grano alto.",
+        "Presta máxima atención a las juntas horizontales y verticales del pladur/drywall y a los encuentros entre pared y techo.",
+        "En techos con ventanales grandes hasta el suelo, coloca el foco apuntando desde la ventana hacia el interior: es exactamente el ángulo crítico que tendrá la luz natural."
+      ]
+    },
+    {
+      "id": "tabla-niveles-calidad-y-luz",
+      "heading": "Qué foco elegir y qué nivel de perfección exigir según la estancia",
+      "level": 2,
+      "paragraphs": [
+        "No todas las paredes necesitan el mismo nivel de obsesión (en construcción en seco se clasifica de Q1 a Q4). Usar un foco de 5.000 lúmenes a 2 cm de un pasillo sin ventanas te hará perder horas lijando micro-texturas invisibles en el uso diario. Esta guía ajusta el criterio:"
+      ],
+      "table": {
+        "caption": "Criterio profesional de inspección con luz rasante según estancia y acabado",
+        "headers": [
+          "Estancia o situación",
+          "Foco recomendado",
+          "Distancia al muro",
+          "Nivel exigido tras inspección"
+        ],
+        "rows": [
+          [
+            "Pared con ventanal rasante o tira LED empotrada",
+            "LED 2.500–4.000 lm (5000–6500 K)",
+            "5 – 10 cm paralelo",
+            "Nivel Q4: cero escalones en juntas ni rayas de lija"
+          ],
+          [
+            "Salón o dormitorio tras quitar gotelé",
+            "LED 1.500–2.500 lm (luz neutra/fría)",
+            "15 – 25 cm en ángulo 15°",
+            "Nivel Q3: paño uniforme sin bultos ni cráteres > 0,5 mm"
+          ],
+          [
+            "Pasillo oscuro o garaje sin luz natural",
+            "Lámpara portátil 1.000–1.500 lm",
+            "20 – 30 cm",
+            "Nivel Q2–Q3: revisar parches puntuales y esquinas"
+          ],
+          [
+            "Pintura satinada o semibrillo",
+            "LED potente 3.000+ lm",
+            "5 – 10 cm paralelo",
+            "Máximo rigor: el brillo multiplica cualquier defecto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "momento-exacto-inspeccion",
+      "heading": "Los dos momentos clave en los que debes pasar la luz rasante",
+      "level": 2,
+      "paragraphs": [
+        "El primer control se hace después del primer lijado completo de la masilla de acabado (grano 180–220) y antes de abrir la cubeta de imprimación o pintura. Aquí corriges los escalones grandes, las rebabas de la llana y los poros abiertos.",
+        "El segundo control —el que distingue un trabajo doméstico de uno de pintor oficial— se realiza justo después de dar la imprimación o la primera mano de pintura mate diluida. La humedad de la primera mano levanta pelillos de fibra del cartón en el pladur y revela pequeños rechupes que eran invisibles sobre la masilla blanca mate. Dar un repaso rápido con foco rasante, emplastecer esos últimos poros con pasta fina de acabado y lijar suave con esponja de grano 240 garantiza que la mano final quede de revista."
+      ]
+    },
+    {
+      "id": "errores-tipicos-con-foco-rasante",
+      "heading": "Errores típicos al inspeccionar y cómo evitar el síndrome de nunca acabar",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente es usar una linterna de haz concentrado o la linterna del teléfono móvil: su punto de luz pequeño crea reflejos engañosos y te obliga a hacer cientos de pasadas. Necesitas un proyector LED de haz ancho (110–120 grados) y temperatura fría (5000–6500 K), porque la luz blanca azulada define mucho mejor los bordes de las sombras que una bombilla cálida de 2700 K.",
+        "Por último, recuerda la distancia de observación normal de una vivienda: si un micro-poro solo se ve poniendo el foco a 2 centímetros y mirando de perfil a un palmo del muro, pero desaparece a metro y medio de distancia con la luz encendida, no te obsesiones lijando hasta perforar el cartón del pladur. La pintura plástica mate de buena cubrición rellena de forma natural las micro-marcas de lija de grano 220–240."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Brennenstuhl Foco LED de Obra Portátil IP65 30 W (3000 Lúmenes, 6500 K)",
+      "badge": "Luz fría ideal para rasante",
+      "bestFor": "Inspeccionar paredes y techos en ángulo rasante antes de lijar, imprimar o dar la mano final de color",
+      "surfaceType": "Paredes de yeso, pladur/drywall, techos y zonas de obra con polvo en suspensión",
+      "coverage": "Flujo luminoso de 3.000 lm con ángulo de apertura amplio (120°) y luz día fría de 6.500 K",
+      "finishOrPower": "Proyector LED de 30 W con carcasa de aluminio, cristal de seguridad y soporte orientable",
+      "priceRange": "24 € – 36 €",
+      "keySpecs": [
+        "Temperatura de color de 6.500 K (luz blanca fría) que maximiza el contraste de sombras en masilla blanca",
+        "Grado de protección IP65 hermético al polvo fino de lijado de yeso y salpicaduras de pintura",
+        "Soporte abatible y asa para apoyarlo plano contra el muro o colgarlo en trípode telescópico",
+        "Cable de goma resistente de obra (H07RN-F) preparado para tiradas largas por la habitación"
+      ],
+      "pros": [
+        "Los 3.000 lúmenes a 6.500 K revelan al instante cualquier defecto de llana o junta de pladur",
+        "Sellado IP65: el polvo de lijadora jirafa no estropea el reflector ni el interruptor",
+        "Apenas emite calor frente a los antiguos focos halógenos de 500 W"
+      ],
+      "cons": [
+        "Al ser con cable, necesitas alargador si la habitación aún no tiene enchufes montados",
+        "No incluye trípode de serie (se apoya en el suelo/escalera o se atornilla a un trípode universal)"
+      ],
+      "analysis": "Para aplicar el truco de la luz rasante con fiabilidad necesitas un haz ancho, plano y frío, justo lo contrario de una linterna puntual o una bombilla cálida colgada de un casquillo. Este foco Brennenstuhl de 30 W entrega 3.000 lúmenes en blanco frío (6.500 K), lo que hace que incluso una masilla blanca recién lijada proyecte sombras nítidas cuando apoyas el soporte paralelo a la pared. Su protección IP65 frente a polvo de obra evita que el serrín de yeso lo inutilice en dos tardes.",
+      "queryES": "brennenstuhl foco led obra 30w 6500k",
+      "queryUS": "led work light 3000 lumen 6500k drywall inspection"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve la linterna del móvil para hacer la prueba de luz rasante en la pared?",
+      "answer": "Sirve para un apuro puntual en un parche pequeño, pero no para revisar una pared entera. El LED del teléfono tiene poca potencia y un haz muy estrecho, por lo que no genera sombras largas uniformes y cansa mucho la vista. Un foco LED de obra de 2.000–3.000 lúmenes y haz ancho de 120° tarda diez veces menos y es mucho más preciso."
+    },
+    {
+      "question": "¿Por qué se ven marcas de lija tras pintar si con la luz rasante parecía liso?",
+      "answer": "Suele ocurrir por usar grano demasiado grueso (80 o 120) en masillas blandas de acabado o por no aspirar el polvo antes de pintar. Además, si la luz natural de la ventana entra más rasante que el ángulo con el que inspeccionaste, sacará relieves nuevos. Usa siempre grano 180–220 para rematar y pasa el foco tras la primera mano de pintura."
+    },
+    {
+      "question": "¿Qué temperatura de color es mejor para detectar fallos en masilla blanca: cálida o fría?",
+      "answer": "Siempre luz fría de 5.000 a 6.500 K. La luz cálida (2.700–3.000 K) suaviza los contrastes y tiende a disimular las irregularidades sobre el yeso blanco, mientras que la luz fría marca con total nitidez el borde entre la zona iluminada y la sombra del defecto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lijadoras-pared-techo-jirafa",
+    "mejores-masillas-alisar-paredes-quitar-gotele",
+    "bosch-gtr-550-vs-einhell-te-dw-225-x",
+    "mejores-herramientas-pintura-einhell-catalogo"
+  ]
+}

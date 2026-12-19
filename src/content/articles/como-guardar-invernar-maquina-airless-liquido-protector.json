@@ -1,0 +1,185 @@
+{
+  "id": 236,
+  "slug": "como-guardar-invernar-maquina-airless-liquido-protector",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pistolas-de-pintar-y-equipos-airless",
+  "title": "Cómo Invernar y Conservar una Máquina Airless Sin Averías",
+  "metaDescription": "Uso de líquido protector de bomba (Pump Armor), purgado anticongelante y cuidado de válvulas de bolas para que arranque tras meses guardada.",
+  "primaryKeyword": "como guardar maquina airless mantenimiento bomba",
+  "secondaryKeywords": [
+    "como guardar maquina airless mantenimiento bomba paso a paso",
+    "como guardar maquina airless mantenimiento bomba guia practica",
+    "consejos pistolas de pintar y equipos airless"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "8 min de lectura",
+  "wordCount": 1663,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Bombas de pistón y diafragma airless (Graco, Wagner, Titan)",
+    "coveragePerLiter": "200 – 350 ml de protector por ciclo de hibernación",
+    "coatsRecommended": "Purgado completo antes de almacenar >7 días",
+    "dryingTime": "Protección activa hasta 12 meses sin oxidación",
+    "keyAlert": "Nunca guardes la bomba solo con agua; oxida el vástago y congela"
+  },
+  "directAnswer": "Para guardar una máquina airless sin que se agarrote la bomba ni se rompan los sellos, debes limpiar primero el circuito con agua o disolvente según la pintura usada y después cebar el equipo con líquido protector específico (tipo Pump Armor) hasta que salga por la pistola o el tubo de retorno. Este fluido lubrica empaquetaduras, evita la corrosión de las válvulas de bola y protege frente a heladas hasta -34 °C.",
+  "sections": [
+    {
+      "id": "por-que-se-agarrota-airless",
+      "heading": "Por qué se bloquea una bomba airless cuando la guardas meses",
+      "level": 2,
+      "paragraphs": [
+        "El error más caro al terminar una obra con equipo airless es limpiar la máquina únicamente con agua limpia y guardarla en el trastero o la furgoneta pensando que ya está lista para la próxima temporada. Aunque el agua arrastra los restos visibles de pintura plástica, deja humedad atrapada en el cilindro del pistón, en los asientos de las válvulas de bola y en las empaquetaduras de cuero o PTFE.",
+        "Con el paso de las semanas, esa agua residual provoca oxidación microscópica en las bolas de acero inoxidable y seca las juntas tóricas. Además, las pequeñas partículas de resina acrílica que quedan adheridas en la válvula de entrada actúan como pegamento: la bola inferior queda sellada contra su asiento. Cuando vuelves a encender la máquina meses después, el motor gira pero la bomba no succiona ni genera presión."
+      ],
+      "bullets": [
+        "Corrosión galvánica: el agua del grifo contiene sales minerales que pican el cromado del vástago.",
+        "Sequedad de empaquetaduras: los sellos sin lubricación pierden elasticidad y se rajan en los primeros golpes de pistón.",
+        "Heladas invernales: si la temperatura del garaje baja de 0 °C, el agua retenida se expande y fisura el bloque de aluminio o los manómetros."
+      ]
+    },
+    {
+      "id": "que-liquido-usar-segun-tiempo",
+      "heading": "Qué líquido usar según el tiempo de parada y el tipo de pintura",
+      "level": 2,
+      "paragraphs": [
+        "No todas las paradas requieren el mismo protocolo. Si vas a volver a pintar al día siguiente con la misma pintura plástica, basta con dejar la boquilla y el filtro sumergidos en un bote con agua y envolver la pistola en plástico hermético. Sin embargo, en cuanto el equipo vaya a estar parado más de una semana, necesitas desplazar el agua o el disolvente del interior de la bomba.",
+        "La siguiente tabla resume qué fluido de conservación conviene utilizar según la duración del almacenamiento y la base química del último producto pulverizado."
+      ],
+      "table": {
+        "caption": "Protocolo de líquidos de conservación para equipos airless",
+        "headers": [
+          "Tiempo de parada",
+          "Última pintura usada",
+          "Fluido de almacenamiento",
+          "Notas técnicas"
+        ],
+        "rows": [
+          [
+            "1 a 2 días",
+            "Plástica al agua",
+            "Agua limpia + tapa hermética",
+            "Sumergir boquilla y filtro en agua; no dejar secar el pico"
+          ],
+          [
+            "3 a 7 días",
+            "Plástica o esmalte al agua",
+            "Agua destilada + unas gotas de Pump Armor",
+            "Evita depósitos calcáreos en las válvulas de bola"
+          ],
+          [
+            "Más de 7 días / Invierno",
+            "Pinturas al agua",
+            "Líquido protector puro (Pump Armor / TSL)",
+            "Protege contra oxidación y heladas hasta -34 °C"
+          ],
+          [
+            "Más de 7 días / Invierno",
+            "Esmalte sintético / Poliuretano",
+            "Aguarrás mineral o aceite ligero de máquina",
+            "Nunca mezclar disolvente directo con Pump Armor sin aclarar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-invernado-pump-armor",
+      "heading": "Paso a paso para invernar tu airless con líquido protector",
+      "level": 2,
+      "paragraphs": [
+        "El procedimiento completo de invernado apenas consume entre 200 y 350 ml de líquido protector y dura menos de diez minutos. Antes de empezar, desenchufa la máquina cada vez que vayas a desmontar la boquilla o el filtro de la pistola, y libera siempre la presión residual apuntando a un cubo metálico o de plástico.",
+        "Sigue esta secuencia exacta para garantizar que el protector rellene tanto el circuito de cebado (retorno) como la manguera de alta presión y la pistola:"
+      ],
+      "bullets": [
+        "1. Limpieza previa: haz circular agua limpia (si usaste pintura al agua) o disolvente compatible (si usaste esmalte sintético) en modo cebado y luego por la manguera sin boquilla hasta que el líquido salga totalmente transparente.",
+        "2. Desmontaje de filtros: retira el filtro de la culata de la pistola, el filtro principal de la bomba y la boquilla reversible; límpialos aparte con un cepillo de cerdas blandas y sécalos.",
+        "3. Carga del protector: introduce el tubo de aspiración en la botella de líquido protector (como Graco Pump Armor) y coloca el tubo de retorno en un cubo vacío.",
+        "4. Purgado en modo cebado: gira la válvula a posición Prime/Cebado, sube la presión al mínimo-medio y enciende el equipo hasta que salga líquido protector de color azul o rosa uniforme por el tubo de retorno.",
+        "5. Sellado de manguera y pistola: cambia la válvula a Spray, aprieta el gatillo apuntando al cubo de recogida hasta que el líquido protector salga por la pistola (sin boquilla instalada) y apaga de inmediato la máquina.",
+        "6. Alivio de presión: vuelve a girar la válvula a Prime para dejar el circuito sin presión, desenrosca la botella, limpia el exterior con un paño seco y tapa la boquilla de aspiración con una bolsa de plástico y goma elástica."
+      ],
+      "callout": {
+        "label": "Truco para la válvula de entrada",
+        "text": "En modelos de pistón como Graco Magnum o Wagner Control Pro, aplica 3 o 4 gotas de aceite lubricante TSL en la copa superior del vástago (throat seal) antes de guardar el equipo. Mantendrá húmeda la empaquetadura superior durante todo el invierno."
+      }
+    },
+    {
+      "id": "errores-tipicos-al-guardar-airless",
+      "heading": "Errores típicos que arruinan la bomba en el trastero",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios improvisan sustituyendo el protector comercial por anticongelante de radiador de coche. Aunque el etilenglicol evita la congelación, ciertos aditivos anticorrosivos diseñados para motores de automoción atacan las juntas de vitón, poliuretano o cuero de las bombas de pintura, provocando hinchamiento y pérdidas de presión al arrancar.",
+        "Tampoco conviene dejar el equipo guardado con la válvula en posición Spray y la manguera presurizada. Mantener 150 o 200 bares de presión estática durante meses fatiga los muelles internos, deforma las juntas de asiento del transductor electrónico y dificulta el desbloqueo del gatillo."
+      ]
+    },
+    {
+      "id": "desinvernado-arranque-primavera",
+      "heading": "Cómo volver a poner en marcha la máquina tras el invierno",
+      "level": 2,
+      "paragraphs": [
+        "Cuando llegue el momento de pintar de nuevo, no metas el tubo de succión directamente en la cubeta de pintura sin purgar antes el líquido protector. Si mezclas Pump Armor con pintura plástica o esmalte, contaminarás los primeros litros alterando el brillo y la adherencia.",
+        "Conecta la máquina en modo cebado con el tubo de succión en un cubo de agua limpia (o disolvente si vas a aplicar sintético) y recoge el líquido protector que sale por el retorno en un bote aparte; si está limpio y sin grumos, puedes reutilizarlo. Antes de encender el motor en modelos que llevan más de seis meses parados, presiona con el dedo el pin de desbloqueo de la válvula de entrada (si tu equipo lo incluye) o da un golpe suave con el mango de un destornillador en la carcasa de la válvula inferior para asegurar que la bola está suelta."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Graco Pump Armor 1 L (243104)",
+      "badge": "Estándar de Taller",
+      "bestFor": "Invernar bombas airless de cualquier marca (Graco, Wagner, Titan)",
+      "surfaceType": "Circuitos internos, pistones, válvulas de bola y mangueras",
+      "coverage": "1 litro rinde para 3 a 4 ciclos completos de almacenamiento",
+      "finishOrPower": "Fluido azul anticorrosivo y anticongelante hasta -34 °C",
+      "priceRange": "18 € – 26 € / $16 – $24 USD",
+      "keySpecs": [
+        "Fórmula lista para usar sin dilución previa",
+        "Compatible con juntas de PTFE, cuero, vitón y goma de equipos airless",
+        "Protege frente a congelación extrema hasta -34 °C (-30 °F)"
+      ],
+      "pros": [
+        "Evita que las bolas de acero queden pegadas en el asiento tras meses paradas",
+        "El color azul intenso permite ver exactamente cuándo ha purgado todo el agua",
+        "Compatible tanto con bombas de pistón como de membrana"
+      ],
+      "cons": [
+        "Requiere aclarado previo con agua o disolvente antes de volver a pintar",
+        "No sustituye al aceite TSL externo en la copa del vástago"
+      ],
+      "analysis": "El Graco Pump Armor en formato de 1 litro (aproximadamente 1 cuarto de galón) es el fluido de referencia entre pintores profesionales para proteger cualquier equipo airless entre obras o durante el invierno. Su formulación específica desplaza la humedad residual sin resecar los sellos de alta presión, formando una película protectora sobre el acero inoxidable de las válvulas de entrada y salida. Gracias a su tinte azul característico, resulta muy fácil comprobar visualmente en el cubo de retorno el momento exacto en que el circuito queda lleno de protector puro. Aunque lo fabrica Graco, es totalmente seguro para máquinas Wagner Control Pro, Titan o equipos genéricos de pistón y diafragma. Con un uso racional de unos 250 ml por hibernación, una sola botella cubre varias temporadas y evita averías de válvulas que superan fácilmente los 120 euros en servicio técnico.",
+      "queryES": "Graco Pump Armor liquido protector airless",
+      "queryUS": "Graco Pump Armor fluid 1 quart"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar anticongelante de coche en lugar de Pump Armor en mi máquina airless?",
+      "answer": "No es recomendable. Muchos anticongelantes de automoción contienen silicatos y aditivos que deterioran las juntas de cuero, poliuretano o goma de las bombas airless. El líquido protector específico como Pump Armor o Wagner Pump Guard está formulado para lubricar empaquetaduras y proteger contra heladas sin dañar los sellos."
+    },
+    {
+      "question": "¿Cuánto tiempo se puede quedar la pintura dentro de la máquina airless?",
+      "answer": "Con pintura plástica al agua puedes dejar el equipo parado de 12 a 24 horas si sumerges la boquilla en agua y envuelves la pistola en plástico sin entrada de aire. Si vas a parar más de 48 horas, es obligatorio limpiar el circuito; y si superas los 7 días de inactividad, debes purgar con líquido protector."
+    },
+    {
+      "question": "¿Qué hago si la bomba airless no chupa pintura después del invierno?",
+      "answer": "Lo más habitual es que la bola de la válvula de entrada haya quedado adherida a su asiento por restos secos o ligera oxidación. Pulsa el botón rojo de desbloqueo (si tu equipo lo lleva, como los Graco Magnum) o desenrosca la carcasa inferior de succión, limpia la bola y el asiento con agua tibia o disolvente y vuelve a montar."
+    },
+    {
+      "question": "¿Se puede reutilizar el líquido protector Pump Armor después de purgarlo?",
+      "answer": "Sí, siempre que hayas realizado una limpieza previa impecable y el líquido protector salga de color azul limpio y sin restos ni grumos de pintura al desinvernar la máquina. Recógelo en una botella limpia bien cerrada y podrás reutilizarlo en la siguiente parada larga."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pistolas-de-pintar-electricas",
+    "mejores-maquinas-pintar-airless",
+    "bosch-pfs-5000-e-opiniones-analisis",
+    "wagner-control-pro-250-m-analisis"
+  ]
+}

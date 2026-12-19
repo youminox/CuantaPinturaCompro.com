@@ -1,0 +1,172 @@
+{
+  "id": 170,
+  "slug": "como-pintar-sillas-mesas-plastico-resina-jardin",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "esmaltes-madera-metal-y-muebles",
+  "title": "Cómo Pintar Sillas y Mesas de Plástico o Resina Exterior",
+  "metaDescription": "Preparación antiestática con alcohol, imprimación para plásticos difíciles y sprays de adherencia directa para que no se descascarille al sol.",
+  "primaryKeyword": "como pintar sillas de plastico jardin",
+  "secondaryKeywords": [
+    "como pintar sillas de plastico jardin paso a paso",
+    "como pintar sillas de plastico jardin guia practica",
+    "consejos esmaltes madera metal y muebles"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1261,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Polipropileno (PP), polietileno (PE), PVC rígido y resina trenzada",
+    "coveragePerLiter": "8–10 m²/L a brocha (2–2,5 m² por bote de spray de 400 ml)",
+    "coatsRecommended": "1 mano de imprimación para plástico + 2 manos finas de acabado",
+    "dryingTime": "15–30 min al tacto en spray; 7 días de curado total antes de apilar",
+    "keyAlert": "Nunca pintes bajo sol directo ni superando los 28 °C: el plástico dilata, el disolvente hierve y la película se ampolla"
+  },
+  "directAnswer": "Para pintar sillas y mesas de plástico o resina exterior sin que se descascarillen, lava con desengrasante, mata el brillo con estropajo abrasivo fino (grano 240–320), elimina la carga estática con alcohol isopropílico, aplica una imprimación promotora de adherencia para polipropileno y termina con dos capas finas de spray acrílico-alquídico o esmalte poliuretano al agua.",
+  "sections": [
+    {
+      "id": "por-que-se-desconcha-pintura-en-plastico",
+      "heading": "Por qué falla la pintura convencional en muebles de jardín de resina",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de sillas monobloque y mesas de terraza económicas están inyectadas en polipropileno (PP) o polietileno de alta densidad (HDPE). Estos polímeros poseen una energía superficial muy baja (por debajo de 32 dinas/cm), lo que significa que los líquidos tienden a retraerse formando gotas en lugar de mojar y anclarse en el poro.",
+        "Además, los plásticos de exterior contienen agentes desmoldeantes de fábrica y aditivos anti-UV que migran lentamente hacia la superficie. Si aplicas un esmalte acrílico estándar directamente sobre la silla sin preparación química ni mecánica, la película se secará formando una cáscara rígida que se levantará en tiras enteras con la primera lluvia o al flexar el respaldo."
+      ],
+      "callout": {
+        "label": "Prueba rápida de la gota de agua",
+        "text": "Antes de empezar, echa unas gotas de agua sobre el asiento limpio. Si el agua forma bolitas redondas que resbalan sin mojar, el plástico es de baja adherencia (PP o PE) y exige sí o sí lijado suave y promotor de adherencia. Si se extiende en lámina plana, probablemente sea PVC o ABS."
+      }
+    },
+    {
+      "id": "preparacion-y-limpieza-antiestatica",
+      "heading": "Limpieza desengrasante, matizado y control de estática paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "La preparación representa el 80 % del éxito en carpintería plástica. Un mueble que lleva años a la intemperie acumula grasa solar, polen, hollín y polvo incrustado en la microtextura de la resina.",
+        "Sigue esta secuencia en orden estricto para garantizar el anclaje:"
+      ],
+      "bullets": [
+        "Lavado alcalino: frota con agua tibia y un desengrasante tipo jabón amoniacal o fosfato trisódico (TSP). En muebles con moho negro en juntas, añade un chorro de lejía diluida, aclara con manguera y deja secar 24 horas al aire.",
+        "Matizado uniforme: pasa un estropajo abrasivo tipo Scotch-Brite granate o lija al agua de grano 240 a 320. No busques arrancar plástico ni uses grano 80 o 120, porque dejarás surcos y pelillos imposibles de cubrir.",
+        "Limpieza antiestática con alcohol: al lijar plástico se genera electricidad estática que atrae motas de polvo del aire como un imán. Pasa un paño de microfibra humedecido en alcohol isopropílico (o alcohol de quemar) justo antes de pintar para neutralizar la carga y retirar residuos."
+      ]
+    },
+    {
+      "id": "elegir-imprimacion-y-acabado-segun-plastico",
+      "heading": "Qué imprimación y pintura elegir según el tipo de plástico",
+      "level": 2,
+      "paragraphs": [
+        "No todas las resinas reaccionan igual. La siguiente tabla resume el sistema de pintado óptimo para cada material habitual en terraza y jardín:"
+      ],
+      "table": {
+        "caption": "Sistemas de pintado recomendados por tipo de plástico de jardín",
+        "headers": [
+          "Material del mueble",
+          "Código de reciclaje",
+          "Imprimación necesaria",
+          "Pintura de acabado ideal"
+        ],
+        "rows": [
+          [
+            "Polipropileno (silla monobloque)",
+            "PP (5)",
+            "Promotor de adherencia transparente para plásticos",
+            "Spray adhesión directa a plástico o esmalte poliuretano"
+          ],
+          [
+            "Polietileno (mesas plegables)",
+            "HDPE (2)",
+            "Imprimación todoterreno base disolvente o promotor PP/PE",
+            "Aerosol acrílico modificado flexible (capas muy finas)"
+          ],
+          [
+            "PVC rígido (tumbonas blancas)",
+            "PVC (3)",
+            "Opcional tras matizado; recomendada en zonas de roce",
+            "Esmalte acrílico-poliuretano al agua con filtro UV"
+          ],
+          [
+            "Resina trenzada (ratán sintético)",
+            "PE / Ratán",
+            "Promotor en spray (penetra mejor en la trama)",
+            "Spray multisuperficie 2X en 3 pasadas cruzadas ligeras"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "aplicacion-spray-vs-rodillo-flocado",
+      "heading": "Cómo aplicar la pintura: técnica en spray frente a rodillo flocado",
+      "level": 2,
+      "paragraphs": [
+        "Para sillas con rejilla, patas torneadas o imitación ratán, el aerosol es la herramienta más rápida y la que mejor acabado de fábrica deja. Agita el bote durante dos minutos completos después de oír la bola mezcladora. Aplica siempre una primera mano de 'niebla' muy ligera a 25–30 cm de distancia: no intentes cubrir el color original en la primera pasada o provocarás descuelgues.",
+        "Respeta la ventana de repintado del fabricante (normalmente entre 15 y 45 minutos entre capas finas, o pasado el curado completo de 48 horas si se supera ese margen). Si prefieres pintar una mesa grande de tablero liso con bote y ahorrar material, utiliza un rodillo flocado de poro cero y un esmalte de poliuretano al agua, peinando la superficie sin repasar cuando empiece a tirar."
+      ]
+    },
+    {
+      "id": "errores-tipicos-y-tiempo-de-curado",
+      "heading": "Errores típicos y el mito del secado al tacto antes de usar las sillas",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente ocurre al día siguiente de pintar: como la pintura está seca al tacto en una hora, el usuario se sienta o apila las sillas una encima de otra. La pintura sobre plástico tarda entre 5 y 7 días en reticular por completo y alcanzar su dureza máxima frente al peso corporal y la fricción.",
+        "Otro error grave es pintar a pleno sol de verano. Una silla oscura al sol supera los 50 °C; el aerosol se seca en el aire antes de tocar la superficie dejando un tacto áspero de papel de lija, o bien el disolvente queda atrapado bajo una piel seca y forma ampollas. Trabaja siempre a la sombra entre 15 °C y 25 °C."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Rust-Oleum Painter's Touch 2X Ultra Cover Spray (Adhesión Plástico)",
+      "badge": "Más fiable en spray",
+      "bestFor": "Sillas monobloque, resina trenzada y muebles de terraza con formas complejas",
+      "keySpecs": [
+        "Fórmula pintura + imprimación integrada apta para plástico, PVC y resina",
+        "Rendimiento aproximado: 2 a 2,5 m² por bote de 400 ml (340 g)",
+        "Boquilla ergonómica pulverizable en cualquier ángulo (360°)"
+      ],
+      "pros": [
+        "Excelente poder de cubrición en 2 capas finas gracias a su alta carga de pigmento",
+        "Disponible en acabado mate, satinado y brillante en múltiples colores",
+        "Resiste la intemperie y el lavado suave tras su curado completo"
+      ],
+      "cons": [
+        "Necesitas al menos 1 bote por silla estándar y 2–3 botes para una mesa grande",
+        "Olor intenso a disolvente: imprescindible aplicar en exterior ventilado"
+      ],
+      "analysis": "Para renovar cuatro sillas de jardín de polipropileno o ratán sintético sin complicarse con compresores, la gama Painter's Touch 2X ofrece la mejor relación entre adherencia directa y nivelación. Aunque incluye imprimación en la fórmula, sobre polipropileno virgen o muy brillante conviene matizar previamente con Scotch-Brite y limpiar con alcohol para que la primera capa de niebla muerda de verdad y no se levante en las esquinas de los reposabrazos.",
+      "queryES": "Rust Oleum Painters Touch 2X spray plastico",
+      "queryUS": "Rust Oleum Painters Touch 2X Ultra Cover spray paint plastic"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos botes de spray necesito para pintar cuatro sillas de plástico y una mesa?",
+      "answer": "Calcula aproximadamente un bote de 400 ml por cada silla estándar de plástico (dos manos finas por ambas caras) y entre dos y tres botes para una mesa rectangular de cuatro a seis plazas. Para un conjunto completo de mesa y cuatro sillas necesitarás entre 6 y 7 botes de aerosol."
+    },
+    {
+      "question": "¿Puedo usar pintura a la tiza (chalk paint) en sillas de jardín de resina?",
+      "answer": "No es lo más recomendable para muebles expuestos al sol y la lluvia. La chalk paint es muy porosa y requiere sellado con barniz exterior de poliuretano, pero incluso barnizada tiene menor flexibilidad que un esmalte específico para plásticos cuando la silla flexa al sentarse."
+    },
+    {
+      "question": "¿Qué hago si el plástico está quemado y polvoriento por el sol?",
+      "answer": "Ese polvo blanco es polímero degradado por la radiación ultravioleta. Debes eliminarlo por completo lijando con grano 220 o usando un cepillo de cerdas duras con agua y desengrasante hasta llegar a plástico sano; si pintas encima del polvo blanquecino, la pintura se caerá al instante."
+    },
+    {
+      "question": "¿Se pueden apilar las sillas recién pintadas para guardarlas?",
+      "answer": "Nunca durante la primera semana. Aunque la pintura parezca seca en dos horas, los polímeros tardan entre 5 y 7 días en endurecer del todo. Si las apilas antes, el peso hará que se peguen entre sí (efecto blocking) y arrancarás la pintura al separarlas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-chalk-paint-muebles",
+    "mejores-esmaltes-antioxido-hierro-metal",
+    "rust-oleum-painters-touch-2x-spray-analisis",
+    "bona-mega-barniz-parquet-agua-analisis"
+  ]
+}

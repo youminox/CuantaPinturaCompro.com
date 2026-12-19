@@ -1,0 +1,181 @@
+{
+  "id": 220,
+  "slug": "compresor-aire-vs-turbina-electrica-hvlp-litros-minuto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pistolas-de-pintar-y-equipos-airless",
+  "title": "Compresor de Aire vs Turbina HVLP: Litros/Minuto Reales",
+  "metaDescription": "Por qué un compresor doméstico de 24 L se queda sin aire a los 15 segundos y cuándo una turbina eléctrica autónoma es mejor inversión.",
+  "primaryKeyword": "cuantos litros compresor para pintar con pistola",
+  "secondaryKeywords": [
+    "cuantos litros compresor para pintar con pistola paso a paso",
+    "cuantos litros compresor para pintar con pistola guia practica",
+    "consejos pistolas de pintar y equipos airless"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1624,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Puertas, muebles, rejas, paredes y techos con pistola neumática o turbina HVLP",
+    "coveragePerLiter": "8–11 m²/L por mano (30–42 m²/galón de 3,785 L) según boquilla y dilución",
+    "coatsRecommended": "2 manos finas cruzadas con 10–15 % de dilución en pintura plástica o esmalte",
+    "dryingTime": "15–30 min al tacto en HVLP gracias al aire templado de la turbina",
+    "keyAlert": "Una pistola HVLP de compresor consume 250–380 L/min efectivos (FAD): un compresor de 24 L y 1,5 HP cae de presión a los 15–20 segundos de gatillo continuo"
+  },
+  "directAnswer": "Para pintar con pistola neumática continua necesitas un compresor que entregue al menos 250 a 350 litros por minuto de aire efectivo (FAD) y un calderín mínimo de 50 a 100 litros (2,5–3 HP). Si solo buscas pintar paredes, puertas o muebles en casa sin comprar un compresor industrial, una turbina eléctrica HVLP autónoma ofrece caudal constante sin caídas de presión.",
+  "sections": [
+    {
+      "id": "por-que-falla-compresor-24-litros",
+      "heading": "Por qué un compresor doméstico de 24 litros se queda sin aire a los 15 segundos",
+      "level": 2,
+      "paragraphs": [
+        "El error más repetido al comprar equipo para pintar es fijarse únicamente en el tamaño del depósito (24 litros o 50 litros) y olvidar el dato que manda en obra: el caudal real de aire comprimido que el cabezal es capaz de reponer cada minuto.",
+        "Un compresor portátil típico de 24 L y 1,5 o 2 HP suele anunciar unos 180 a 220 L/min de aire aspirado, pero su caudal efectivo en boquilla (FAD, Free Air Delivery) ronda apenas los 100–130 L/min a 2 o 3 bares. Mientras tanto, una pistola aerográfica HVLP convencional demanda entre 250 y 380 L/min de forma ininterrumpida. Al apretar el gatillo, el aire sale tres veces más rápido de lo que el pistón logra comprimirlo.",
+        "En 15 o 20 segundos la presión del calderín cae por debajo de 2 bares, la pistola empieza a escupir goterones gruesos en lugar de pulverizar en niebla fina y el motor arranca sin descanso, recalentándose y condensando agua dentro de la manguera."
+      ],
+      "callout": {
+        "label": "Regla del aire aspirado vs. aire efectivo (FAD)",
+        "text": "Los fabricantes baratos suelen imprimir en grande el aire aspirado (teórico), que es entre un 30 % y un 40 % superior al aire efectivo entregado. Si una pistola pide 280 L/min, exige un compresor con al menos 380 L/min aspirados (o 280 L/min FAD reales) y motor mínimo de 3 HP."
+      }
+    },
+    {
+      "id": "calculo-litros-minuto-segun-pistola",
+      "heading": "Caudal necesario según el tipo de pistola y trabajo de pintura",
+      "level": 2,
+      "paragraphs": [
+        "No todas las pistolas neumáticas consumen igual. Una pistola de retoques con depósito de 125 ml y paso de 0,8 mm puede trabajar con 140–170 L/min efectivos, suficiente para lacar un mueble pequeño a ráfagas cortas. En cambio, una pistola estándar con paso de 1,4 a 1,8 mm para puertas, vallas o imprimaciones supera fácilmente los 300 L/min.",
+        "Además del caudal, el tamaño del calderín actúa como pulmón amortiguador. Un depósito de 50 litros te da margen para pintar un paño completo de puerta sin que el motor arranque cada diez segundos, mientras que uno de 100 litros permite trabajar con esmaltes y barnices de forma fluida sin fluctuaciones de presión en el manómetro."
+      ],
+      "table": {
+        "caption": "Comparativa real de compresores de pistón frente a turbina eléctrica HVLP",
+        "headers": [
+          "Equipo",
+          "Caudal efectivo aproximado",
+          "Tiempo de gatillo continuo",
+          "Uso recomendado en pintura"
+        ],
+        "rows": [
+          [
+            "Compresor 24 L (1,5–2 HP)",
+            "100–130 L/min",
+            "15–20 segundos",
+            "Solo retoques puntuales con aerógrafo o pistola mini (0,8 mm)"
+          ],
+          [
+            "Compresor 50 L (2,5–3 HP)",
+            "190–240 L/min",
+            "45–60 segundos",
+            "Muebles, rejas y puertas con pausas breves entre pasadas"
+          ],
+          [
+            "Compresor 100 L (3 HP bicilíndrico)",
+            "280–360 L/min",
+            "Continuo (con pistola HVLP)",
+            "Taller profesional, lacado continuo y carrocería"
+          ],
+          [
+            "Turbina eléctrica HVLP (800–1.200 W)",
+            "1.500–2.500 L/min a baja presión",
+            "Ilimitado (flujo continuo)",
+            "Paredes, techos, puertas, zócalos/rodapiés y madera en obra"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-funciona-turbina-electrica-hvlp",
+      "heading": "Cómo funciona una turbina eléctrica HVLP y por qué supera al compresor pequeño",
+      "level": 2,
+      "paragraphs": [
+        "Una turbina eléctrica HVLP (High Volume Low Pressure) no comprime aire en un calderín a 8 bares para luego estrangularlo a 2 bares. En su lugar, un motor de turbinas multietapa genera un volumen altísimo de aire (más de 1.500 L/min) a una presión muy baja (0,15 a 0,45 bares).",
+        "Al no depender de un tanque acumulador, la presión en la boquilla es totalmente estable desde el primer segundo hasta que vacías el bote/cubeta de pintura. Otra ventaja técnica decisiva en obra es que la turbina genera aire seco y ligeramente templado (unos 10–15 °C por encima de la temperatura ambiente). Ese aire caliente acelera la evaporación del disolvente o del agua y evita que entre humedad condensada en la capa de esmalte, algo habitual cuando pintas con compresor sin filtro decantador.",
+        "Por contra, los equipos eléctricos HVLP tienen mangueras más gruesas y menos manejables que una manguera neumática de 8 mm, y no sirven para hinchar ruedas ni clavar puntas. Si ya tienes un taller con herramienta neumática, un compresor grande de 100 L te da polivalencia; si solo quieres pintar tu casa o renovar carpintería, la turbina eléctrica ofrece mejor acabado por cada euro invertido."
+      ]
+    },
+    {
+      "id": "viscosidad-boquilla-y-preparacion-pintura",
+      "heading": "Ajuste de boquilla, dilución y filtro de aire antes de empezar",
+      "level": 2,
+      "paragraphs": [
+        "Tanto en compresor como en turbina HVLP, la pintura plástica de pared o el esmalte al agua vienen formulados para brocha y rodillo, no para boquilla. Si intentas pulverizar pintura espesa sin diluir, la pistola fallará aunque tengas un compresor de 200 litros.",
+        "Mide siempre la viscosidad con un vaso DIN-4 (incluido en casi todas las turbinas): para barnices y lacas busca un tiempo de vaciado de 18 a 25 segundos; para pintura plástica mate de interior en turbina potente de 1.200 W, diluye entre un 10 % y un 15 % con agua limpia hasta lograr 30–40 segundos."
+      ],
+      "bullets": [
+        "Boquilla de 1,3–1,5 mm: ideal para lacas, barnices, lasures y esmaltes sintéticos o al agua en puertas y muebles.",
+        "Boquilla de 1,8–2,2 mm: necesaria para pintura plástica de pared, imprimaciones selladoras y esmaltes espesos.",
+        "Regulador y trampa de agua (en compresor): monta siempre un filtro separador de humedad y aceite a la salida del calderín para que no salgan cráteres ('ojos de pez') sobre la laca.",
+        "Distancia y velocidad de muñeca: mantén la boquilla perpendicular a 15–20 cm de la superficie; si te acercas demasiado salen descuelgues, y si te alejas queda piel de naranja seca."
+      ]
+    },
+    {
+      "id": "errores-tipicos-al-pintar-con-aire",
+      "heading": "Errores típicos que arruinan el acabado con compresor o turbina",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con el equipo bien dimensionado, hay tres fallos frecuentes que estropean puertas y tabiques de pladur/drywall. El primero es usar un alargador de cable fino o enrollado con la turbina eléctrica: provoca caída de tensión, el motor pierde revoluciones y la atomización se vuelve gruesa.",
+        "El segundo error es no filtrar la pintura con un colador de malla cónica (125–190 micras) antes de llenar el depósito. Un solo grumo de piel seca del borde del bote tapona la aguja y obliga a desmontar el cabezal a mitad de paño. El tercero es olvidar enmascarar con plástico electrostático y cinta de carrocero/pintor al menos un metro alrededor de la zona de trabajo, porque toda pistola HVLP genera algo de niebla flotante."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Bosch PFS 5000 E Sistema de Pulverización HVLP",
+      "badge": "Turbina HVLP recomendada",
+      "bestFor": "Pintar paredes, techos, puertas y muebles sin caídas de presión ni calderín",
+      "surfaceType": "Paredes interiores/exteriores, madera, metal y pladur/drywall",
+      "coverage": "Hasta 3 m²/min con depósito de 1.000 ml (2 depósitos incluidos)",
+      "finishOrPower": "Motor de 1.200 W con tecnología ALLPaint (pintura mural, esmaltes y barnices)",
+      "priceRange": "150–185 €",
+      "keySpecs": [
+        "Potencia de 1.200 W con regulación electrónica de caudal de aire",
+        "Incluye 3 boquillas (blanca para pared, gris para madera, negra para esmalte)",
+        "Manguera de 4 metros y carro con ruedas para mover la turbina por la estancia",
+        "Depósito ConstantFeed de 1.000 ml que pulveriza incluso inclinado"
+      ],
+      "pros": [
+        "Flujo de aire continuo e ilimitado sin esperar a que recargue ningún depósito",
+        "Mueve pintura plástica ligeramente diluida (5–10 %) sin atascos gracias a sus 1.200 W",
+        "Aire seco y limpio sin riesgo de humedad o aceite en la mezcla"
+      ],
+      "cons": [
+        "Nivel sonoro elevado en interiores cerrados (conviene usar protección auditiva)",
+        "La manguera corrugada es algo rígida en huecos estrechos"
+      ],
+      "analysis": "Para quien duda entre comprar un compresor barato de 24 L o una turbina eléctrica, la Bosch PFS 5000 E resuelve el problema de raíz: sus 1.200 W entregan caudal continuo suficiente para pulverizar pintura plástica de pared, imprimaciones y esmaltes al agua sin quedarse sin presión a los quince segundos. Frente a compresores domésticos que exigen filtros de agua, mangueras neumáticas y pausas constantes para que el pistón recupere bares, aquí enchufas, regulas el caudal en la empuñadura y pintas una habitación entera de forma uniforme. El sistema de tres boquillas codificadas por color simplifica el cambio entre pared y carpintería, y el vaso de 1.000 ml con toma ConstantFeed permite inclinar la pistola hacia arriba al pintar techos o hacia abajo en rodapiés/zócalos sin que tome aire.",
+      "queryES": "Bosch PFS 5000 E pistola pintar",
+      "queryUS": "Bosch PFS 5000 E HVLP paint sprayer"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo pintar una puerta o un coche con un compresor de 24 litros?",
+      "answer": "Una puerta con pausas sí, aunque es incómodo; un coche completo no. Con 24 litros y 1,5–2 HP tendrás que pintar por tramos de 15 segundos y esperar medio minuto a que el calderín recupere presión, lo que genera cortes secos y pulverización irregular en paños grandes."
+    },
+    {
+      "question": "¿Cuántos litros de calderín y HP necesito para una pistola HVLP neumática?",
+      "answer": "Para trabajar fluido con una pistola HVLP estándar de 1,4 mm necesitas un compresor de al menos 50 litros (mejor 100 L) con motor de 3 HP y un caudal efectivo real igual o superior a 250–300 L/min a 2,5 bares."
+    },
+    {
+      "question": "¿Qué diferencia hay entre una turbina HVLP y un equipo Airless?",
+      "answer": "La turbina HVLP atomiza con aire a baja presión y es ideal para muebles, puertas y pisos habitados con poco exceso de niebla, aunque exige diluir la pintura. El equipo Airless bombea la pintura a altísima presión sin aire (150–200 bares) y permite pintar fachadas o naves con pintura sin diluir a mucha mayor velocidad."
+    },
+    {
+      "question": "¿La turbina eléctrica HVLP sirve para pintura plástica de pared sin diluir?",
+      "answer": "En la mayoría de turbinas domésticas de 400 a 650 W no; necesitarás diluir entre un 15 % y un 25 % de agua. En turbinas potentes de 1.200 W (como la Bosch PFS 5000 E o Wagner W 950) basta con diluir un 5–10 % para que la boquilla de pared pulverice sin grumos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pistolas-de-pintar-electricas",
+    "mejores-maquinas-pintar-airless",
+    "bosch-pfs-5000-e-opiniones-analisis",
+    "wagner-control-pro-250-m-analisis"
+  ]
+}

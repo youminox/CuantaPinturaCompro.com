@@ -1,0 +1,174 @@
+{
+  "id": 256,
+  "slug": "como-quitar-silicona-vieja-marcos-antes-pintar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lijadoras-decapadores-y-preparacion",
+  "title": "Por Qué la Pintura No Agarra Sobre Silicona y Cómo Quitarla",
+  "metaDescription": "Retirada mecánica y con eliminador de silicona, limpieza del rastro aceitoso y sustitución por sellador acrílico o polímero MS pintable.",
+  "primaryKeyword": "por que no agarra pintura sobre silicona solucion",
+  "secondaryKeywords": [
+    "por que no agarra pintura sobre silicona solucion paso a paso",
+    "por que no agarra pintura sobre silicona solucion guia practica",
+    "consejos lijadoras decapadores y preparacion"
+  ],
+  "paintSpecBadge": {
+    "surfaceType": "Marcos de ventanas, rodapiés/zócalos, juntas de yeso y carpintería",
+    "coveragePerLiter": "N/A (sellador lineal: 1 cartucho de 300 ml rinde 10 – 12 m lineales)",
+    "coatsRecommended": "Retirada total + limpieza química + sellador pintable antes de pintar",
+    "dryingTime": "1 – 2 h piel en masilla acrílica; 24 h curado antes de esmaltar",
+    "keyAlert": "Jamás lijes sobre silicona: el polvo aceitoso contamina la pared alrededor y provoca ojos de pez en toda la pintura."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1304,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La pintura no agarra sobre la silicona porque su base de polidimetilsiloxano genera una tensión superficial extremadamente baja que repele tanto el agua como los disolventes, formando cráteres llamados 'ojos de pez'. La única solución definitiva es cortar el cordón con cúter, disolver el residuo aceitoso con un eliminador enzimático y re-sellar con masilla acrílica o polímero MS pintable.",
+  "products": [
+    {
+      "name": "HG Eliminador de Silicona en Gel (100 ml)",
+      "badge": "Solución química eficaz",
+      "bestFor": "Disolver la película microscópica aceitosa que queda en marcos, aluminio y azulejos tras pasar el cúter",
+      "keySpecs": [
+        "Fórmula en gel tixotrópico que no descuelga en juntas verticales de ventanas",
+        "Actúa en 15 minutos ablandando restos de silicona acética y neutra",
+        "Apto para aluminio, PVC, madera barnizada, cerámica y acero inoxidable",
+        "Incluye pincel aplicador y espátula plástica de arrastre"
+      ],
+      "pros": [
+        "Elimina el rastro graso invisible que el cúter jamás consigue arrancar",
+        "No raya ni marca los marcos lacados de aluminio o madera",
+        "Perfume suave cítrico sin vapores cáusticos agresivos"
+      ],
+      "cons": [
+        "Envase pequeño (100 ml): alcanza para unos 10-15 metros lineales de junta",
+        "No sustituye el corte previo con cuchilla en cordones gruesos"
+      ],
+      "analysis": "Muchos pintores cortan el cordón grueso de silicona con una cuchilla pensando que la junta ya está lista para recibir masilla acrílica o pintura plástica, y al día siguiente descubren que la pintura se abre en pequeños cráteres a lo largo de todo el marco. Ese fallo ocurre por la película microscópica de aceite de silicona que permanece adherida al poro de la madera, el aluminio o el yeso. HG Eliminador de Silicona resuelve exactamente ese segundo paso: su gel se aplica con el pincel integrado sobre los restos finos tras raspar lo grueso, rompe los enlaces del siloxano en 15 minutos y permite retirarlo con la espátula incluida y un paño humedecido en alcohol isopropílico. Es una inversión mínima que evita tener que rascar pintura fresca arruinada en todo el perímetro de una ventana o un rodapié.",
+      "queryES": "HG eliminador de silicona",
+      "queryUS": "HG Silicone Sealant Remover"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-repulsion-silicona-pintura",
+      "heading": "Por qué la pintura se abre en cráteres sobre la silicona",
+      "level": 2,
+      "paragraphs": [
+        "Cuando pasas la brocha o el rodillo sobre un cordón de silicona vieja —incluso si ya está curada desde hace diez años—, la pintura se recoge formando gotas aisladas o pequeños círculos abiertos conocidos en taller como 'ojos de pez' o cráteres. Este fenómeno no es un defecto de tu pintura ni falta de limpieza superficial: responde a la física de la tensión superficial.",
+        "La silicona sanitaria o de acristalamiento está formulada con polímeros de siloxano que poseen una energía superficial inferior a 22 mN/m, mucho más baja que la de la pintura plástica al agua (35-45 mN/m) o un esmalte sintético (28-32 mN/m). Para que un recubrimiento moje y se adhiera a un soporte, la energía superficial del soporte debe ser mayor que la de la pintura líquida; sobre silicona ocurre lo contrario y el líquido se retrae como agua sobre teflón."
+      ],
+      "callout": {
+        "label": "Advertencia crítica de taller",
+        "text": "Nunca intentes lijar un cordón de silicona para crear rugosidad. La lija se emboza en segundos y arrastra partículas microscópicas de silicona por toda la pared o el marco de madera, contaminando una franja de 15 cm donde tampoco agarrará la pintura nueva."
+      }
+    },
+    {
+      "id": "protocolo-retirada-mecanica-quimica",
+      "heading": "Paso a paso para quitar silicona vieja de marcos y rodapiés",
+      "level": 2,
+      "paragraphs": [
+        "Retirar la silicona por completo exige combinar acción mecánica en seco con limpieza química. Si dejas un milímetro de película aceitosa, el problema volverá a brotar en cuanto apliques la primera mano de imprimación."
+      ],
+      "bullets": [
+        "1. Corte paralelo al soporte: Usa una cuchilla nueva de cúter o un rascador de ángulo recto apoyando la hoja plana contra el marco de madera o aluminio, nunca inclinada hacia el yeso para no hacer surcos.",
+        "2. Tracción continua: Tira del cordón cortado suavemente con unos alicates de punta plana para sacar tiras largas sin desgarrar la pintura contigua.",
+        "3. Aplicación de eliminador químico: Extiende un gel eliminador de silicona sobre el rastro fino que quedó pegado y deja actuar entre 15 y 20 minutos.",
+        "4. Arrastre y desengrasado final: Retira el gel blando con una espátula de plástico y limpia dos veces toda la junta con un trapo limpio empapado en alcohol isopropílico o disolvente antisiliconas de carrocería."
+      ]
+    },
+    {
+      "id": "comparativa-selladores-pintables",
+      "heading": "Con qué sustituir la silicona antes de pintar: acrílico vs polímero MS",
+      "level": 2,
+      "paragraphs": [
+        "Una vez limpia y seca la junta entre el marco de la puerta o ventana y la pared, necesitas volver a sellar la grieta para que no entre aire ni se marque una línea negra de dilatación. Jamás vuelvas a usar silicona convencional si vas a pintar encima; elige un sellador formulado específicamente para recibir pintura."
+      ],
+      "table": {
+        "caption": "Comparativa de selladores de juntas para obra de pintura",
+        "headers": [
+          "Tipo de sellador",
+          "¿Se puede pintar?",
+          "Elasticidad en junta",
+          "Tiempo hasta pintar",
+          "Dónde usarlo"
+        ],
+        "rows": [
+          [
+            "Silicona acética / neutra",
+            "No (repele pintura)",
+            "Muy alta (25 %)",
+            "No pintable",
+            "Solo vidrio, aluminio o sanitarios sin pintar encima"
+          ],
+          [
+            "Masilla acrílica (pintor)",
+            "Sí (agua y sintético)",
+            "Media-baja (7 – 12 %)",
+            "1 – 2 horas",
+            "Rodapiés/zócalos, molduras y grietas interiores secas"
+          ],
+          [
+            "Polímero MS híbrido",
+            "Sí (acrílicas y esmaltes)",
+            "Alta (20 – 25 %)",
+            "2 – 4 horas (o húmedo)",
+            "Marcos de ventanas exteriores, madera y juntas con dilatación"
+          ],
+          [
+            "Poliuretano en cartucho",
+            "Sí (con imprimación)",
+            "Alta (25 %)",
+            "24 horas",
+            "Juntas de dilatación en fachadas y hormigón"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "solucion-emergencia-si-ya-pintaste",
+      "heading": "Qué hacer si ya pintaste sobre silicona y salieron ojos de pez",
+      "level": 2,
+      "paragraphs": [
+        "Si te encontraste el problema después de haber dado la primera mano, no sigas dando capas encima intentando tapar los cráteres: cada mano nueva volverá a abrirse en el mismo punto y acumularás un reborde grueso antiestético.",
+        "Cuando no es viable arrancar toda la junta —por ejemplo, en un cordón oculto tras un mueble fijo—, los pintores profesionales recurren a dos salidas técnicas: aislar la zona con un aerosol de imprimación de goma laca (como Zinsser B-I-N) en pasadas muy secas pulverizadas, o añadir gotas de aditivo antisilicona en un esmalte sintético de poliuretano. Aun así, en marcos de ventanas y rodapiés visibles, el método más rápido y limpio sigue siendo cortar la tira contaminada, limpiar con disolvente antisiliconas y re-sellar con polímero MS."
+      ]
+    },
+    {
+      "id": "reglas-tiempo-curado-selladores",
+      "heading": "Errores al pintar demasiado pronto sobre masilla acrílica",
+      "level": 2,
+      "paragraphs": [
+        "Incluso usando un sellador acrílico pintable de buena calidad, si aplicas la pintura plástica antes de que forme piel firme, la pintura seca más rápido que la masilla inferior. Como la masilla sigue evaporando agua y contrayéndose durante 24 horas, acaba cuarteando la película de pintura en finas grietas longitudinales conocidas como 'piel de cocodrilo'.",
+        "Respeta al menos 2 horas en cordones finos de 3 mm y hasta 12 horas en juntas anchas de 8-10 mm antes de pasar la brocha. Si trabajas con esmalte laca brillante sobre rodapiés, espera 24 horas completas o utiliza polímero MS de curado neutro, que no encoge al secar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve pintar con imprimación todoterreno encima de la silicona sin quitarla?",
+      "answer": "No de forma fiable. Aunque algunas imprimaciones de goma laca o resinas al disolvente consiguen mojar ligeramente la superficie si se aplican en niebla fina, la silicona sigue siendo blanda y elástica debajo. Al mínimo roce o cambio térmico del marco, la pintura rígida se descascarillará en tiras enteras."
+    },
+    {
+      "question": "¿Qué disolvente casero quita el rastro aceitoso de la silicona?",
+      "answer": "La acetona pura y el alcohol isopropílico ayudan a arrastrar restos superficiales, pero no ablandan la silicona curada. Para eliminar el residuo microscópico tras cortar con cúter, lo más seguro es aplicar un gel eliminador de silicona específico o un desengrasante antisiliconas de carrocería."
+    },
+    {
+      "question": "¿Cuánto tarda en secar el sellador acrílico antes de pintar?",
+      "answer": "En condiciones normales (20 °C y 50 % de humedad), un cordón estándar de 4 mm forma piel en 30-45 minutos y se puede pintar con pintura plástica al agua tras 1 a 2 horas. Si vas a aplicar esmalte sintético o laca de poliuretano, espera 24 horas para evitar cuarteamientos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lijadoras-pared-techo-jirafa",
+    "mejores-masillas-alisar-paredes-quitar-gotele",
+    "mejores-herramientas-pintura-einhell-catalogo",
+    "mejores-masillas-aguaplast-beissier-cual-usar"
+  ]
+}

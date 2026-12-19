@@ -1,0 +1,173 @@
+{
+  "id": 76,
+  "slug": "tecnica-solapamiento-50-movimiento-brazo-pistola",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pistolas-de-pintar-y-equipos-airless",
+  "title": "Técnica Profesional para Pintar con Pistola Sin Rayas",
+  "metaDescription": "Movimiento de brazo paralelo (nunca muñequeo en arco), solapamiento del 50% y disparo fuera de los bordes para un acabado uniforme.",
+  "primaryKeyword": "como pintar paredes con pistola electrica tecnica",
+  "secondaryKeywords": [
+    "como pintar paredes con pistola electrica tecnica paso a paso",
+    "como pintar paredes con pistola electrica tecnica guia practica",
+    "consejos pistolas de pintar y equipos airless"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1427,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Paredes lisas, pladur/drywall, techos y carpintería",
+    "coveragePerLiter": "8 - 11 m²/L (según dilución y boquilla)",
+    "coatsRecommended": "2 manos finas con solapamiento del 50%",
+    "dryingTime": "30 - 60 min al tacto (entre pasadas rápidas)",
+    "keyAlert": "Mantén la boquilla perpendicular a 15-25 cm y suelta el gatillo al final de cada pasada"
+  },
+  "directAnswer": "Para pintar paredes con pistola eléctrica sin dejar rayas ni zonas cebreadas, mantén la boquilla siempre paralela a la pared a 15-25 cm de distancia, bloquea la muñeca y mueve todo el brazo en línea recta. Aplica cada nueva franja solapando exactamente el 50% sobre el borde húmedo de la pasada anterior y dispara siempre en movimiento.",
+  "sections": [
+    {
+      "id": "por-que-salen-rayas-al-pintar-con-pistola",
+      "heading": "Por qué aparecen franjas oscuras y zonas transparentes al pulverizar",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un usuario estrena una pistola HVLP o un equipo airless, el defecto más frustrante al secar la pared es el efecto cebra: franjas verticales muy cubiertas alternadas con bandas traslúcidas. Este fallo no suele ser culpa de la pintura ni de la máquina, sino de la geometría del abanico.",
+        "Ninguna boquilla deposita la misma cantidad de micras en toda su altura. En un abanico ovalado o plano, la zona central concentra alrededor del 60-70% del caudal, mientras que los extremos superior e inferior se difuminan para permitir una transición suave. Si colocas una pasada justo pegada al borde de la anterior sin montarte encima, los bordes finos quedan con la mitad de espesor de película."
+      ]
+    },
+    {
+      "id": "regla-del-solapamiento-al-50",
+      "heading": "La regla del solapamiento al 50% (y cómo calcular la franja real)",
+      "level": 2,
+      "paragraphs": [
+        "El solapamiento al 50% consiste en apuntar la boquilla justo al borde inferior (en pasadas horizontales) o al borde lateral (en pasadas verticales) de la franja que acabas de pintar. De ese modo, la mitad superior del nuevo abanico cae sobre pintura fresca y deposita las micras exactas que faltaban en el borde difuminado de la primera pasada.",
+        "En términos prácticos, si tu abanico mide 24 cm de ancho a 20 cm de distancia, cada desplazamiento útil avanza solo 12 cm. Así garantizas que toda la superficie recibe dos medias capas idénticas en una sola vuelta, logrando un espesor húmedo uniforme que nivela sin descuelgues ni sombreados."
+      ],
+      "callout": {
+        "label": "Truco visual en obra",
+        "text": "Antes de atacar el paño principal, haz una prueba rápida de un segundo sobre un cartón pegado a la pared. Mide el ancho del óvalo uniforme sin contar las gotas sueltas de los extremos: la mitad exacta de esa medida será tu paso de avance."
+      }
+    },
+    {
+      "id": "movimiento-del-brazo-sin-munequeo",
+      "heading": "Movimiento paralelo del brazo: por qué debes bloquear la muñeca",
+      "level": 2,
+      "paragraphs": [
+        "El instinto natural cuando sujetamos una pistola es girar la muñeca de izquierda a derecha como si barriéramos con una escoba. Ese movimiento dibuja un arco frente a la pared: en el centro del recorrido la boquilla se acerca a 12 cm y en los extremos se aleja a 35 cm.",
+        "Cuando te acercas demasiado, la presión concentra exceso de material y provoca chorretones; cuando te alejas, las gotas de pintura llegan medio secas al soporte generando textura áspera (pulverizado seco o 'overspray') y escasa adherencia. Para evitarlo, bloquea el codo y la muñeca en un ángulo fijo de 90 grados respecto al muro y desplaza todo el hombro y el cuerpo en paralelo a la superficie, como si la pistola corriera sobre un raíl invisible."
+      ]
+    },
+    {
+      "id": "tecnica-del-gatillo-y-velocidad-de-pasada",
+      "heading": "Disparo en movimiento y control de la velocidad de barrido",
+      "level": 2,
+      "paragraphs": [
+        "Apretar el gatillo con la pistola parada descarga un charco instantáneo en el punto de arranque. El procedimiento correcto sigue una secuencia rítmica en cuatro tiempos: inicia el desplazamiento del brazo unos 15 cm fuera del borde o antes de la zona a cubrir, presiona el gatillo cuando la mano ya lleva velocidad constante, suelta el gatillo justo al superar el límite opuesto y frena el brazo después.",
+        "La velocidad estándar en paredes con pintura plástica diluida al 5-10% ronda los 50 a 70 cm por segundo. Si vas demasiado lento, la película supera las 120-150 micras en húmedo y descuelga; si corres demasiado, la pared queda porosa y sin brillo homogéneo."
+      ],
+      "table": {
+        "caption": "Parámetros de referencia según el equipo y el soporte",
+        "headers": [
+          "Variable de ajuste",
+          "Pistola HVLP (turbina)",
+          "Equipo Airless",
+          "Efecto si te pasas de rango"
+        ],
+        "rows": [
+          [
+            "Distancia a la pared",
+            "15 - 20 cm",
+            "25 - 30 cm",
+            "Lejos: polvo seco / Cerca: descuelgues"
+          ],
+          [
+            "Solapamiento",
+            "50% exacto",
+            "50% exacto",
+            "Menos del 40%: efecto cebra visible"
+          ],
+          [
+            "Velocidad de mano",
+            "40 - 60 cm/s",
+            "60 - 80 cm/s",
+            "Lento: chorretones / Rápido: falta de cubrición"
+          ],
+          [
+            "Dilución pintura plástica",
+            "10 - 15% agua",
+            "0 - 5% agua",
+            "Exceso: pérdida de opacidad y goteo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "secuencia-practica-de-un-pano-completo",
+      "heading": "Orden de trabajo en una habitación: recortes, paños y manos cruzadas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la pistola ahorra mucho tiempo en paños abiertos, siempre conviene proteger rodapiés, marcos y ventanas con cinta de carrocero y papel con film electrostático. Empieza recortando los ángulos interiores de las esquinas con una pasada vertical suave o con brocha si no quieres saturar el rincón de rebote de aire.",
+        "Para las paredes principales, trabaja en tramos verticales cómodos de 1 a 1,2 metros de ancho de arriba abajo, o en franjas horizontales de izquierda a derecha manteniendo siempre el solapamiento del 50%. Si aplicas una segunda mano tras respetar el tiempo de repintado del fabricante (habitualmente 2 a 4 horas en acrílicas al agua), puedes cruzar el sentido de las pasadas respecto a la primera mano para garantizar una cubrición impecable incluso en colores oscuros o techos bajo luz rasante."
+      ],
+      "bullets": [
+        "Limpia la punta de la boquilla cada 10-15 minutos con un trapo húmedo para evitar escupitajos de pintura seca.",
+        "No inclines la pistola hacia arriba o abajo al llegar al techo o al rodapié; agáchate o usa una extensión para mantenerla perpendicular.",
+        "En techos, orienta las pasadas en dirección paralela a la entrada principal de luz natural de la ventana."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Wagner Universal Sprayer W 590 Flexio",
+      "badge": "Ideal para dominar la técnica",
+      "bestFor": "Paredes interiores, techos y carpintería con ajuste fino de abanico horizontal y vertical",
+      "keySpecs": [
+        "Turbina X-Boost de 630 W con caudal regulable de 0 a 500 ml/min",
+        "Incluye dos cabezales: Wall Extra I-Spray (paredes, 1.300 ml) y Standard (lacas, 800 ml)",
+        "Boquilla giratoria en 3 posiciones (horizontal, vertical y chorro puntual)"
+      ],
+      "pros": [
+        "Su boquilla I-Spray atomiza pintura plástica poco diluida con un abanico muy uniforme",
+        "Permite regular el ancho del chorro y el caudal directamente desde el gatillo y la ruleta",
+        "Ligera y manejable para mantener el brazo paralelo sin fatiga excesiva"
+      ],
+      "cons": [
+        "El depósito de 1.300 ml requiere rellenar con frecuencia en habitaciones grandes",
+        "Exige limpieza cuidadosa del conducto de aire y boquilla nada más terminar"
+      ],
+      "analysis": "La Wagner W 590 Flexio (comercializada en América como Flexio 590) es una de las pistolas eléctricas más agradecidas para practicar el movimiento paralelo y el solapamiento al 50%. Su cabezal Wall Extra I-Spray está diseñado específicamente para pinturas plásticas de pared, generando un abanico plano bien definido cuyos bordes se difuminan de forma progresiva. Esto facilita enormemente ver en tiempo real dónde cae la mitad de la pasada anterior. Además, el regulador de caudal en el gatillo permite bajar el flujo si notas que tu velocidad de brazo aún es lenta, evitando descuelgues mientras coges ritmo.",
+      "queryES": "Wagner W 590 Flexio pistola pintar",
+      "queryUS": "Wagner Flexio 590 paint sprayer"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor pintar las paredes en pasadas horizontales o verticales con pistola?",
+      "answer": "Ambos sentidos funcionan igual de bien si respetas el solapamiento del 50%, pero en paredes altas suele resultar más ergonómico trabajar en franjas horizontales de unos 120 cm de ancho avanzando de arriba hacia abajo, o en franjas verticales si usas un equipo airless con alargador. Lo más importante es no cambiar de ángulo de muñeca al final del recorrido."
+    },
+    {
+      "question": "¿Qué hago si veo que la pared queda rugosa como piel de naranja?",
+      "answer": "La textura de piel de naranja o polvo seco suele deberse a dos causas: estás alejando la pistola más de 25-30 cm o la pintura está demasiado espesa para la presión de tu equipo. Acerca la boquilla a 15-20 cm en pistolas HVLP, añade un 5% extra de agua (sin pasarte del máximo del fabricante) y reduce ligeramente la velocidad de mano."
+    },
+    {
+      "question": "¿Hay que diluir siempre la pintura plástica para usar la regla del 50%?",
+      "answer": "En pistolas eléctricas de turbina (HVLP), casi siempre es necesario diluir la pintura plástica entre un 10% y un 15% con agua limpia para que atomice en abanico fino y no escupa gotas gruesas en los bordes. En equipos airless de alta presión (200 bar), la mayoría de pinturas plásticas estándar se pulverizan sin diluir o con un máximo del 5%."
+    },
+    {
+      "question": "¿Cuánto se tarda en gastar menos pintura o igual que con rodillo?",
+      "answer": "Al principio es habitual gastar entre un 10% y un 15% más de pintura que con rodillo debido a la niebla de pulverización (overspray) y al aprendizaje del gatillo. Una vez dominas el disparo en movimiento fuera de los bordes y la distancia constante de 20 cm, el rendimiento se iguala prácticamente al del rodillo de pelo medio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pistolas-de-pintar-electricas",
+    "mejores-maquinas-pintar-airless",
+    "bosch-pfs-5000-e-opiniones-analisis",
+    "wagner-control-pro-250-m-analisis"
+  ]
+}

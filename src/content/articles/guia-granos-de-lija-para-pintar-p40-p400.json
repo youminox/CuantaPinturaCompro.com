@@ -1,0 +1,189 @@
+{
+  "id": 51,
+  "slug": "guia-granos-de-lija-para-pintar-p40-p400",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lijadoras-decapadores-y-preparacion",
+  "title": "Guía de Granos de Lija para Pintar (P40 a P400)",
+  "metaDescription": "Tabla completa del grano exacto para decapar, alisar masilla, preparar puertas de madera, matizar barniz y lijar entre capas de esmalte.",
+  "primaryKeyword": "tabla granos de lija para madera yeso pintura",
+  "secondaryKeywords": [
+    "tabla granos de lija para madera yeso pintura paso a paso",
+    "tabla granos de lija para madera yeso pintura guia practica",
+    "consejos lijadoras decapadores y preparacion"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1203,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Yeso, masilla, pladur/drywall, madera maciza, barnices y esmaltes",
+    "coveragePerLiter": "Progresión recomendada: nunca saltes más de 50 % entre granos",
+    "coatsRecommended": "P80–P120 para desbaste; P150–P220 para acabado; P320–P400 entre lacas",
+    "dryingTime": "Lijar solo cuando la masilla o pintura haya curado por completo",
+    "keyAlert": "Lijar yeso con P40 o P60 destruye el cartón del pladur y deja surcos permanentes"
+  },
+  "directAnswer": "Para decapar pintura vieja o madera muy basta usa grano P40–P60; para rebajar masilla gruesa y madera sin tratar pasa a P80–P120; para alisar paredes de yeso, pladur/drywall y preparar madera antes de imprimar emplea P150–P180; para matizar barnices viejos usa P220–P240; y para lijar suavemente entre capas de laca o esmalte elige P320–P400.",
+  "sections": [
+    {
+      "id": "que-significa-escala-fepa-p40-p400",
+      "heading": "Qué significa la escala FEPA (P40 a P400) y por qué no debes saltarte granos",
+      "level": 2,
+      "paragraphs": [
+        "La letra «P» seguida de un número responde al estándar europeo FEPA e indica el tamaño calibrado de las partículas minerales: cuanto más bajo es el número, más gruesos son los granos; cuanto más alto, más finas son las aristas de corte.",
+        "El fallo habitual en obra es saltar de P60 a P220 para ahorrar tiempo. Un grano fino no borra los surcos profundos de un P60: solo redondea los bordes y la luz lateral delatará los arañazos al pintar. No dupliques el grano entre pasos consecutivos (ejemplo: P80 → P120 → P180)."
+      ]
+    },
+    {
+      "id": "granos-gruesos-p40-p80-decapado",
+      "heading": "Granos gruesos (P40 a P80): decapado, gotelé plástico y madera basta",
+      "level": 2,
+      "paragraphs": [
+        "Los granos P40 y P60 son herramientas de desbaste severo. En carpintería eliminan barnices envejecidos, pintura descascarillada o madera alabeada; en albañilería descabezan gotelé plástico duro o rebajan cemento mal fratasado.",
+        "El grano P80 marca la transición hacia la preparación real. Es el punto de partida sobre puertas de madera con esmalte grueso antiguo o para igualar el primer tendido de masilla de relleno en paredes irregulares."
+      ],
+      "callout": {
+        "label": "Alerta en pladur / drywall",
+        "text": "Jamás acerques una lija P40, P60 ni P80 al cartón visto de las placas de pladur/drywall. Deshilacharás la celulosa exterior en dos segundos y al pintar se levantarán pelos imposibles de disimular sin masillar."
+      }
+    },
+    {
+      "id": "granos-medios-p100-p150-masilla-madera",
+      "heading": "Granos medios (P100 a P150): paredes enlucidas, pladur y madera vista",
+      "level": 2,
+      "paragraphs": [
+        "Este es el rango de trabajo diario del pintor profesional. Los granos P100 y P120 sirven para lijar la primera mano de pasta de juntas en tabiques de pladur, igualar emplastes de renovación sobre paredes y preparar madera nueva de pino o roble antes de dar la selladora tapaporos.",
+        "El grano P150 (y su hermano P180 en masillas extrafinas) es el estándar indiscutible para el lijado final de paredes antes de imprimir y pintar con pintura plástica mate o lavable. Deja un poro uniforme que favorece el anclaje mecánico de la pintura sin marcar líneas circulares bajo el foco rasante."
+      ]
+    },
+    {
+      "id": "granos-finos-p180-p400-barniz-lacado",
+      "heading": "Granos finos y superfinos (P180 a P400): matizado de barniz y entre capas de laca",
+      "level": 2,
+      "paragraphs": [
+        "Cuando vas a repintar una puerta barnizada o un mueble lacado de fábrica que está en buen estado, no necesitas decapar hasta la madera: basta con matar el brillo (matizar) para que la imprimación todoterreno muerda sin pelarse. Para ese matizado previo usa grano P220 o P240 a mano o con esponja abrasiva suave.",
+        "Los granos P320 y P400 se reservan exclusivamente para el lijado intermedio entre mano y mano de esmalte al agua, laca de poliuretano o barniz satinado. Se pasan muy suavemente —apenas acariciando la superficie ya seca— para cortar las motas de polvo atrapadas y dejar un tacto sedoso antes de la última capa de acabado."
+      ]
+    },
+    {
+      "id": "tabla-maestra-granos-de-lija",
+      "heading": "Tabla maestra de granos de lija según soporte y fase de trabajo",
+      "level": 2,
+      "paragraphs": [
+        "Consulta esta matriz rápida antes de montar el disco en la lijadora o cortar un pliego manual para no quedarte corto de mordiente ni pasarte de agresividad."
+      ],
+      "table": {
+        "caption": "Guía de granos FEPA recomendados para pintura, yeso y carpintería",
+        "headers": [
+          "Grano FEPA",
+          "Categoría",
+          "Aplicación en paredes / yeso",
+          "Aplicación en madera / esmalte"
+        ],
+        "rows": [
+          [
+            "P40 – P60",
+            "Muy grueso",
+            "Descabezar gotelé plástico duro",
+            "Decapar pintura gruesa en vigas o verjas"
+          ],
+          [
+            "P80",
+            "Grueso",
+            "Rebajar rebabas gruesas de masilla",
+            "Primer desbaste en madera basta"
+          ],
+          [
+            "P100 – P120",
+            "Medio",
+            "Lijar 1.ª mano de masilla y juntas",
+            "Preparar madera nueva antes de sellar"
+          ],
+          [
+            "P150 – P180",
+            "Medio-fino",
+            "Acabado final de paredes antes de pintar",
+            "Suavizar madera tras el primer tapaporos"
+          ],
+          [
+            "P220 – P240",
+            "Fino",
+            "Masillas extrafinas y retoques",
+            "Matizar barniz viejo o melamina antes de imprimar"
+          ],
+          [
+            "P320 – P400",
+            "Superfino",
+            "No necesario en pintura plástica",
+            "Lijado suave entre capas de laca o esmalte"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mineral-y-soporte-papel-vs-malla",
+      "heading": "Óxido de aluminio, carburo de silicio o malla abrasiva: qué formato no se emboza",
+      "level": 2,
+      "paragraphs": [
+        "Igual de importante que el número de grano es el soporte del abrasivo. El papel corriente de óxido de aluminio marrón se emboza en treinta segundos al lijar yeso húmedo o pintura plástica blanda, formando bolas duras que rayan la pared. El papel estearado blanco o dorado (con recubrimiento antiadherente) resiste mucho mejor en madera pintada y esmaltes.",
+        "Para paredes con lijadora jirafa o taco manual sobre masilla, la malla abrasiva (tipo rejilla abierta) ha desplazado al papel tradicional: deja pasar el polvo a través de toda la superficie hacia el aspirador, dura hasta cuatro veces más y reduce drásticamente las marcas de embozamiento."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "3M Xtract Cubitron II 710W Discos de Malla Abrasiva (Surtido)",
+      "badge": "Rendimiento sin embozo",
+      "bestFor": "Lijado limpio de masilla, pladur/drywall, madera y barnices con extracción de polvo",
+      "surfaceType": "Masilla de pared, yeso, madera maciza, lacas y metal",
+      "coverage": "Hasta 4 veces más vida útil que discos de papel perforado",
+      "finishOrPower": "Grano cerámico triangular de precisión sobre malla abierta",
+      "priceRange": "18 € – 26 € / 20 – 29 USD (caja surtida o 25 uds)",
+      "keySpecs": [
+        "Estructura de malla integral que permite aspirar más del 95 % del polvo",
+        "Grano cerámico autoafilable que corta sin calentar la pintura vieja",
+        "Disponible en diámetros de 125 mm, 150 mm y 225 mm para jirafa",
+        "Sistema de fijación rápida tipo velcro (Hookit) compatible con cualquier plato"
+      ],
+      "pros": [
+        "No se emboza ni forma grumos duros al lijar masilla o esmaltes al agua",
+        "Corta rápido con muy poca presión manual, evitando fatiga en techos",
+        "Compatible con cualquier patrón de agujeros del plato de la lijadora"
+      ],
+      "cons": [
+        "Precio por disco superior al papel abrasivo convencional",
+        "Conviene usar plato protector (pad saver) para no desgastar los ganchos de la lijadora"
+      ],
+      "analysis": "Los discos de malla 3M Xtract Cubitron II 710W resuelven el mayor dolor de cabeza al preparar paredes y carpintería: el embozamiento instantáneo del abrasivo. Su red abierta evacua el polvo de yeso o laca por toda la superficie del disco y su mineral cerámico mantiene el corte constante sin dejar rayas erráticas.",
+      "queryES": "3M Xtract Cubitron II 710W discos malla 150 mm",
+      "queryUS": "3M Xtract Cubitron II net disc 710W assorted"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede lijar una pared recién pintada con pintura plástica mate usando P150?",
+      "answer": "No. Si lijas pintura plástica recién aplicada con P150 dejarás arañazos visibles y levantarás película. Entre capas de pintura plástica de pared normalmente no se lija; solo si ha caído alguna mota o pelusa puntual, pasa suavemente una lija P240 o P320 únicamente sobre el bulto antes de la segunda mano."
+    },
+    {
+      "question": "¿Qué diferencia hay entre lija al agua y lija en seco?",
+      "answer": "La lija al agua lleva soporte impermeable (generalmente de carburo de silicio negro) y se usa mojada en granos altos (P400 a P2000) para pulir lacas de automoción o barnices muy duros sin levantar polvo. En paredes de yeso o madera cruda nunca se lija con agua porque hincharía la fibra."
+    },
+    {
+      "question": "¿Cómo sé cuándo debo cambiar el disco o pliego de lija?",
+      "answer": "Cuando notes que tienes que apretar más fuerte con el brazo para conseguir el mismo avance o cuando veas zonas brillantes y endurecidas de pintura derretida pegadas al grano. Un abrasivo gastado bruñe la superficie en lugar de abrir poro, lo que empeora la adherencia de la pintura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lijadoras-pared-techo-jirafa",
+    "mejores-masillas-alisar-paredes-quitar-gotele",
+    "bosch-gtr-550-lijadora-pared-jirafa-analisis",
+    "einhell-te-dw-225-x-lijadora-jirafa-analisis"
+  ]
+}

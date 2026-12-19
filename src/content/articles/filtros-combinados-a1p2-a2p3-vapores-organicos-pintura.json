@@ -1,0 +1,306 @@
+{
+  "id": 185,
+  "slug": "filtros-combinados-a1p2-a2p3-vapores-organicos-pintura",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "cintas-proteccion-y-seguridad",
+  "title": "Filtros Combinados A1P2 y A2P3 para Pintura",
+  "metaDescription": "Guía comercial de cartuchos de carbón activo y prefiltros de partículas (3M 6055 A2, 6051 A1, 5925 P2, Dräger A2P3) compatibles con mascarillas.",
+  "primaryKeyword": "filtros a1p2 a2p3 mascarilla pintura",
+  "secondaryKeywords": [
+    "filtros a1p2 a2p3 mascarilla pintura amazon",
+    "filtros a1p2 a2p3 mascarilla pintura opiniones",
+    "comparativa filtros a1p2 a2p3 mascarilla pintura",
+    "guia cintas proteccion y seguridad"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "14 min de lectura",
+  "wordCount": 2860,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Pistola HVLP/airless, esmaltes al disolvente, barnices poliuretano, epoxi y lijado",
+    "coveragePerLiter": "Protección A1/A2 (vapores orgánicos >65 °C) + P2/P3 (94 % a 99,95 % partículas)",
+    "coatsRecommended": "Sistema modular: cartucho de carbón activo + prefiltro P2/P3 sujeto con retenedor",
+    "dryingTime": "Vida útil carbón activo: 25–40 h de exposición activa o 6 meses tras desprecintar",
+    "keyAlert": "Si percibes olor a disolvente o resina dentro de la mascarilla, el carbón activo está saturado: sustitúyelo al instante"
+  },
+  "directAnswer": "Para pintar con pistola o aplicar esmaltes al disolvente, resinas epoxi y barnices, necesitas filtros combinados A1P2 o A2P3: la letra A (banda marrón) retiene vapores orgánicos mediante carbón activo, mientras la P (banda blanca) bloquea la niebla pulverizada y el polvo de lijado. Un cartucho A2 con prefiltro P2 o P3 ofrece mayor capacidad de absorción y alarga la vida útil frente a un A1 básico.",
+  "comparisonTable": {
+    "caption": "Comparativa de filtros combinados y sistemas modulares para pintura en Amazon",
+    "headers": [
+      "Modelo",
+      "Normativa EN 14387",
+      "Tipo de protección",
+      "Compatibilidad",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "3M 6055 Filtros A2 (par)",
+        "A2 (Clase 2, hasta 5000 ppm)",
+        "Vapores orgánicos (>65 °C); requiere 5925+501 para partículas",
+        "Mascarillas 3M bayoneta (6000, 6500, 7500)",
+        "14 - 20 EUR / USD"
+      ],
+      [
+        "3M 5925 P2 + Retenedor 501",
+        "P2 R (94 % eficiencia)",
+        "Prefiltro partículas sólidas y niebla líquida sobre 6051/6055",
+        "Cartuchos 3M serie 6000",
+        "12 - 18 EUR / USD (pack)"
+      ],
+      [
+        "3M 6099 A2B2E2K2P3",
+        "ABEK2P3 R (99,95 % partículas)",
+        "Multigás + partículas integrado en un solo bloque",
+        "Máscaras completas 3M 6000/7000 (alto peso)",
+        "28 - 38 EUR / USD"
+      ],
+      [
+        "Dräger X-plore Bayoneta A2P3",
+        "A2P3 R D (99,95 % partículas)",
+        "Vapores orgánicos + partículas integrado compacto",
+        "Semimáscaras Dräger X-plore 3300/3500/5500",
+        "20 - 26 EUR / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "3M 6055 Filtros A2 para Vapores Orgánicos",
+      "badge": "Estándar profesional",
+      "bestFor": "Esmaltes sintéticos, barnices, imprimaciones al disolvente y resinas epoxi",
+      "surfaceType": "Vapores orgánicos con punto de ebullición superior a 65 °C",
+      "coverage": "Clase 2: hasta 5000 ppm (doble lecho de carbón activo frente a 6051 A1)",
+      "finishOrPower": "Conexión bayoneta 3M de cuarto de vuelta",
+      "priceRange": "14 - 20 EUR / USD",
+      "keySpecs": [
+        "Norma EN 14387:2004+A1:2008 Clase A2",
+        "Perfil trapezoidal inclinado hacia atrás para mejorar el campo visual",
+        "Baja resistencia respiratoria frente a filtros cilíndricos antiguos",
+        "Admite acoplamiento directo de prefiltros 5925 (P2) o 5935 (P3)"
+      ],
+      "pros": [
+        "Dura prácticamente el doble que un filtro 6051 A1 en trabajos continuos con aguarrás o xileno",
+        "Repuesto universal fácil de encontrar en packs de 1, 2 o 4 pares",
+        "Peso contenido (unos 110 g por filtro) que no fatiga el puente nasal"
+      ],
+      "cons": [
+        "Por sí solo NO filtra niebla de pistola ni polvo de lijado: obliga a montar prefiltro",
+        "No protege contra disolventes de bajo punto de ebullición (<65 °C) como metanol o acetona pura en altas dosis"
+      ],
+      "analysis": "El cartucho 3M 6055 es la referencia más equilibrada cuando pasas de retoques puntuales a jornadas completas pintando puertas, rejas o suelos con resinas. Frente al hermano menor 6051 (Clase A1, límite de 1000 ppm), el 6055 incorpora mayor masa de carbón activo microporoso, lo que retrasa de forma notable el momento en que empiezas a notar el olor dulce del disolvente dentro de la mascarilla. Su diseño trapezoidal desplazado hacia atrás evita que el filtro choque con la pantalla facial o tape la vista al recortar rodapiés y techos. Un detalle clave en obra es que nunca debe usarse desnudo si pulverizas con airless o HVLP: la microgota líquida sellaría los poros del carbón en menos de veinte minutos. Combinado con la tapa retenedora 3M 501 y un disco 5925, obtienes un conjunto A2P2 modular muy económico por hora de trabajo.",
+      "queryES": "3M 6055 filtros A2 vapores organicos",
+      "queryUS": "3M 6055 A2 organic vapor cartridges"
+    },
+    {
+      "name": "3M 5925 Prefiltros P2 + Retenedor 501 (Kit Combinado)",
+      "badge": "Imprescindible para pistola",
+      "bestFor": "Capturar niebla de pintura pulverizada y polvo fino antes de que llegue al carbón",
+      "surfaceType": "Aerosoles líquidos (pintura acrílica y sintética) y polvo de lijado de pladur/drywall",
+      "coverage": "Eficiencia de filtración mínima del 94 % según EN 143",
+      "finishOrPower": "Se encaja a presión sobre los cartuchos 3M 6051 o 6055",
+      "priceRange": "12 - 18 EUR / USD",
+      "keySpecs": [
+        "Normativa EN 143:2000 P2 R (reutilizable más de un turno mientras no se sature)",
+        "Incluye par de retenedores plásticos 3M 501 de cierre por clic",
+        "Material electrostático de fibra soplada de muy baja pérdida de carga",
+        "Sustitución independiente del cartucho químico inferior"
+      ],
+      "pros": [
+        "Multiplica la vida útil del cartucho A2 al frenar el 94 % de las gotículas de pintura en suspensión",
+        "Cambiar el prefiltro blanco cuando se tiñe de pintura cuesta una fracción de lo que vale el cartucho de carbón",
+        "Permite ver visualmente cuándo está saturado por acumulación de pigmento"
+      ],
+      "cons": [
+        "Para polvo ultrafino cancerígeno o decapado con plomo es mejor subir al prefiltro 5935 (P3)",
+        "Los retenedores 501 son rígidos: si se fuerzan al abrir con pintura seca pueden partir una pestaña"
+      ],
+      "analysis": "Muchos aficionados compran una semimáscara con filtros 6055 creyendo que ya están protegidos para pintar con pistola eléctrica o equipo airless. El error es grave: el carbón activo absorbe moléculas de gas, no gotas líquidas ni partículas sólidas de pigmento y masilla. Ahí entra el conjunto de prefiltros 3M 5925 (P2) con sus retenedores 501. Al colocarse por delante del cartucho químico, el tejido electrostático atrapa la nube de overspray y el polvo de lijado antes de que taponen el carbón. En una jornada intensa pulverizando pintura plástica o esmalte, notarás que los discos blancos se van tiñendo del color de la pared y cuesta algo más inspirar; en ese punto solo tiras el disco 5925, pones uno nuevo y conservas intacto el cartucho A2 debajo. Recuerda colocar siempre el lado impreso mirando hacia el cartucho de carbón y la cara lisa hacia el exterior.",
+      "queryES": "3M 5925 prefiltros P2 retenedor 501",
+      "queryUS": "3M 5N11 5925 P2 particulate filters 501 retainer"
+    },
+    {
+      "name": "3M 6099 Filtros Combinados A2B2E2K2P3",
+      "badge": "Máxima protección química",
+      "bestFor": "Cabinas, decapantes agresivos, poliuretanos bicomponente y máscaras completas",
+      "surfaceType": "Vapores orgánicos, gases inorgánicos, ácidos, amoníaco y partículas P3 (99,95 %)",
+      "coverage": "Protección combinada ABEK2 + P3 en bloque sellado de fábrica",
+      "finishOrPower": "Peso elevado (~360 g el par); recomendado para máscara facial completa",
+      "priceRange": "28 - 38 EUR / USD",
+      "keySpecs": [
+        "Normativa EN 14387 A2B2E2K2P3 R (nivel máximo en filtros pasivos de bayoneta)",
+        "Filtro P3 integrado (retiene el 99,95 % de partículas de hasta 0,3 micras)",
+        "Cubre compuestos ácidos y amoniacales presentes en limpiadores previos y decapantes",
+        "Carcasa rígida resistente a salpicaduras directas"
+      ],
+      "pros": [
+        "Cubre prácticamente cualquier contaminante habitual en restauración industrial, decapado químico y resinas",
+        "No requiere montar retenedores ni prefiltros adicionales para alcanzar nivel P3",
+        "Sellado estanco de fábrica ideal cuando alternas entre disolventes y ácidos desincrustantes"
+      ],
+      "cons": [
+        "Demasiado pesado para una semimáscara ligera como la 3M 6200 (tiende a tirar hacia abajo)",
+        "Cuando se satura la capa P3 por niebla de pintura hay que desechar todo el cartucho completo"
+      ],
+      "analysis": "El 3M 6099 juega en otra liga respecto a un A2P2 convencional. Además de ofrecer clase 2 para vapores orgánicos (A2) y filtración P3 del 99,95 %, añade protección contra gases inorgánicos como cloro (B2), dióxido de azufre y gases ácidos (E2), y amoníaco (K2). En pintura doméstica estándar es excesivo, pero resulta insustituible si vas a decapar barnices antiguos con productos ácidos o alcalinos fuertes, neutralizar óxidos o aplicar imprimaciones industriales en garajes cerrados con ventilación forzada. Por normativa y ergonomía, su peso combinado supera el límite cómodo para una semimáscara de goma blanda, por lo que rinde mucho mejor montado en una máscara facial completa 3M Serie 6800, que además protege los ojos frente a salpicaduras cáusticas y vapores irritantes.",
+      "queryES": "3M 6099 filtros A2B2E2K2P3",
+      "queryUS": "3M 6099 ABEK2P3 bayoneta filters"
+    },
+    {
+      "name": "Dräger X-plore Bayoneta A2P3 R D",
+      "badge": "Alternativa todo en uno",
+      "bestFor": "Pintores con mascarilla Dräger X-plore 3300/3500 que buscan bloque compacto A2P3",
+      "surfaceType": "Esmaltes sintéticos, barnices, pintura con pistola y lijado fino de maderas duras",
+      "coverage": "Clase A2 vapores orgánicos + P3 R D (99,95 % partículas con ensayo de dolomita)",
+      "finishOrPower": "Bayoneta específica Dräger con cierre por giro seguro",
+      "priceRange": "20 - 26 EUR / USD",
+      "keySpecs": [
+        "Certificación EN 14387 A2P3 R D (marcado D: resistencia superior al taponamiento por polvo)",
+        "Construcción compacta todo en uno sin necesidad de retenedor externo",
+        "Envasados por pares en bolsa hermética aluminizada de larga conservación",
+        "Excelente equilibrio de peso sobre semimáscaras Dräger 3300 y 3500"
+      ],
+      "pros": [
+        "Alcanza nivel P3 real sin añadir piezas plásticas sueltas ni retenedores",
+        "El marcado 'D' garantiza que tarda más en obstruirse al lijar masillas y pintura vieja",
+        "Diseño lateral bajo que permite usar gafas de seguridad sin empañamientos ni golpes"
+      ],
+      "cons": [
+        "No es compatible con mascarillas 3M ni Honeywell (usa bayoneta exclusiva de Dräger)",
+        "Al ir integrado el P3 con el A2, no puedes cambiar solo la capa de partículas si pintas mucho con pistola"
+      ],
+      "analysis": "Si utilizas semimáscaras Dräger X-plore 3300 o 3500 —muy apreciadas por su ajuste en el puente nasal y correas suaves—, el cartucho combinado A2P3 R D de la marca es la opción más limpia y directa. A diferencia del sistema por capas de 3M, aquí la etapa de carbón activo A2 y el plisado de partículas P3 vienen encapsulados en un único cuerpo sellado. La gran ventaja técnica es la letra 'D' de su homologación: indica que ha superado la prueba de polvo de dolomita, manteniendo una resistencia respiratoria baja incluso cuando alternas el lijado de vigas o pladur con la aplicación de esmalte o lasur al disolvente. Es una solución compacta y muy fiable para el pintor que no quiere gestionar múltiples referencias de prefiltros y tapas, siempre que no pulverices grandes volúmenes diarios con airless.",
+      "queryES": "Drager X-plore filtros bayoneta A2P3",
+      "queryUS": "Drager X-plore bayonet filter A2P3"
+    }
+  ],
+  "sections": [
+    {
+      "id": "significado-siglas-a1-a2-p2-p3",
+      "heading": "Qué significan exactamente A1, A2, P2 y P3 en filtros de pintura",
+      "level": 2,
+      "paragraphs": [
+        "Las siglas impresas en la etiqueta de un cartucho siguen la norma europea EN 14387 y te indican qué contaminante frena cada capa y hasta qué concentración ambiental soporta antes de saturarse. Confundir letras o rebajar la clase por ahorrar unos euros acaba provocando dolores de cabeza, irritación de garganta o inhalación directa de pigmentos.",
+        "La letra A (identificada con una banda de color marrón) corresponde a vapores orgánicos cuyo punto de ebullición supera los 65 °C: aquí entran el aguarrás mineral, el xileno, el tolueno, los disolventes universales y los compuestos volátiles de barnices y esmaltes sintéticos. El número 1 o 2 marca la capacidad del lecho de carbón activo: A1 está probado hasta 1.000 ppm (0,1 % en volumen) y sirve para brocha o rodillo en estancias ventiladas; A2 sube hasta 5.000 ppm (0,5 %), imprescindible en interiores poco ventilados o al pulverizar.",
+        "Por su parte, la letra P (banda blanca) mide la retención mecánica de partículas sólidas y aerosoles líquidos. Un filtro P2 retiene al menos el 94 % de partículas de prueba, suficiente para polvo de yeso, lijado de pintura plástica convencional y niebla ligera de rodillo o pistola HVLP. Un P3 eleva esa barrera al 99,95 %, necesario cuando lijas barnices de poliuretano, maderas tropicales, imprimaciones epoxi o pinturas antiguas con posible plomo."
+      ],
+      "table": {
+        "caption": "Filtro combinado recomendado según el tipo de pintura y herramienta",
+        "headers": [
+          "Trabajo de pintura / obra",
+          "Riesgo principal",
+          "Filtro mínimo recomendado",
+          "Observación práctica"
+        ],
+        "rows": [
+          [
+            "Pintura plástica al agua con rodillo",
+            "COV bajos y salpicaduras leves",
+            "P2 desechable o A1P2 ligero",
+            "Ventilación cruzada suele bastar en látex COV <1 g/L"
+          ],
+          [
+            "Pintura plástica con pistola airless",
+            "Nube densa de microgotas (overspray)",
+            "A1P2 o A2P2 con prefiltro cambiable",
+            "El prefiltro P2 evita taponar el carbón en 15 minutos"
+          ],
+          [
+            "Esmaltes sintéticos y lasures al disolvente",
+            "Vapores orgánicos pesados (aguarrás/nafta)",
+            "A2P2 (ej. 3M 6055 + 5925)",
+            "Usa A2 si pintas puertas o armarios dentro de casa"
+          ],
+          [
+            "Resinas epoxi 2K y suelos de garaje",
+            "Vapores de aminas y disolventes reactivos",
+            "A2P3 o ABEK1P3",
+            "Desecha el carbón tras acabar la aplicación del epoxi"
+          ],
+          [
+            "Lijado de pladur/drywall y decapado viejo",
+            "Polvo ultrafino en suspensión",
+            "P3 (o A2P3 si usas decapante químico)",
+            "Prioriza sellado facial perfecto en el tabique nasal"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-nunca-usar-a2-solo-con-pistola",
+      "heading": "Por qué nunca debes usar un cartucho A2 sin prefiltro al pintar con pistola",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico al estrenar una mascarilla de pintor es montar únicamente los cartuchos marrones A1 o A2 para rociar con pistola eléctrica HVLP o airless. Aunque el carbón activo detiene los gases del disolvente, no está diseñado para frenar aerosoles sólidos ni gotículas atomizadas de resina y dióxido de titanio.",
+        "Cuando la nube de pulverización impacta contra la rejilla del cartucho sin protección previa, las microgotas de pintura se depositan sobre los gránulos de carbón activo, polimerizan y forman una costra impermeable. En menos de media hora de trabajo el filtro sigue pesando igual, pero su capacidad de adsorción cae en picado y aumenta la resistencia al respirar. Colocar un prefiltro P2 (como el 3M 5925) sujeto con el retenedor 501 actúa como escudo de sacrificio: atrapa la niebla húmeda por fuera y deja pasar únicamente el vapor limpio hacia el carbón inferior."
+      ],
+      "callout": {
+        "label": "Consejo de montaje en obra",
+        "text": "Al acoplar prefiltros 5925 o 5935 dentro del retenedor 501 sobre un cartucho 3M 6055, asegúrate de que la cara con letras mire hacia el cartucho (hacia tu cara) y la cara blanca lisa quede hacia fuera. Si los montas al revés, la capa protectora exterior no trabaja en el orden correcto y se saturan antes."
+      }
+    },
+    {
+      "id": "vida-util-saturacion-y-almacenamiento",
+      "heading": "Cuándo caducan los filtros de carbón activo y cómo conservarlos entre jornadas",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un filtro mecánico P2/P3 —que avisa cuando se tapona porque te cuesta más coger aire—, un cartucho de carbón activo A1 o A2 nunca se endurece ni frena el flujo cuando se agota. Simplemente deja de retener moléculas orgánicas y permite que atraviesen hasta tus pulmones.",
+        "La vida útil depende de la concentración de disolvente, la temperatura y la humedad relativa, situándose entre 25 y 40 horas de uso real. Sin embargo, el carbón activo sigue absorbiendo humedad y gases del ambiente aunque la mascarilla esté colgada en la pared del garaje. Por eso, al terminar la jornada debes limpiar la goma de la mascarilla, guardar los cartuchos en una bolsa hermética tipo zip expulsando el aire y anotar con rotulador la fecha de apertura. Pasados seis meses desde que abriste el envase sellado de fábrica, sustitúyelos aunque solo los hayas usado un par de tardes."
+      ],
+      "bullets": [
+        "Señal de cambio inmediato en capa A1/A2: percibir olor a pintura, aguarrás o sabor dulce dentro de la máscara.",
+        "Señal de cambio inmediato en capa P2/P3: notar esfuerzo claro al inhalar o ver el prefiltro completamente cubierto de pintura seca.",
+        "Prohibición crítica: ningún filtro pasivo A2P3 protege frente a isocianatos libres de barnices industriales 2K de automoción (requieren suministro de aire) ni en depósitos cerrados con menos del 19,5 % de oxígeno."
+      ]
+    },
+    {
+      "id": "compatibilidad-bayoneta-3m-frente-a-drager",
+      "heading": "Compatibilidad de enganches: por qué no puedes mezclar marcas",
+      "level": 2,
+      "paragraphs": [
+        "Antes de añadir cartuchos al carrito, comprueba siempre la marca y serie exacta de tu semimáscara. Aunque las bayonetas de 3M y Dräger parecen similares a simple vista, sus pestañas de anclaje, diámetros de junta tórica y ángulos de giro son incompatibles entre sí.",
+        "Los cartuchos 3M de la serie 6000 (como el 6051, 6055 y 6099) encajan en todas las semimáscaras 3M 6100/6200/6300, 6500QL y 7501/7502/7503, así como en las máscaras completas de la serie 6800. Por su parte, los filtros Dräger X-plore Bayoneta solo sellan correctamente en las series X-plore 3300, 3500 y 5500. Forzar un filtro de otro fabricante deja una microfuga lateral por la que entra exactamente el aire contaminado que intentas evitar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu combinación de filtros sin gastar de más",
+    "paragraphs": [
+      "La decisión más inteligente pasa por adaptar la clase de filtro al disolvente real de tu proyecto y separar la etapa de partículas de la etapa química siempre que uses pistola. Si únicamente vas a pintar habitaciones con pintura plástica al agua mediante rodillo y brocha, no necesitas cargar con bloques pesados A2P3: un prefiltro P2 ligero o una mascarilla FFP2 con válvula cubre las salpicaduras y el polvo de lijado previo con total comodidad.",
+      "En cuanto entres en el terreno de los esmaltes sintéticos, barnices al aguarrás, lasures al disolvente o pinturas epoxi de dos componentes, da el salto al sistema modular A2 + P2 (por ejemplo, 3M 6055 con prefiltros 5925 y retenedores 501). Aunque la inversión inicial ronda los 30 euros contando la semimáscara, el coste de reposición baja mucho porque cambiarás los prefiltros blancos cada dos o tres días de pistola mientras los cartuchos de carbón aguantan semanas enteras.",
+      "Reserva los filtros integrados A2P3 de bloque único (como Dräger X-plore A2P3) si valoras la rapidez de montaje y trabajas principalmente con brocha, rodillo y lijadora orbital sin grandes nubes de pulverización. Por último, verifica siempre que la bolsa aluminio original llegue intacta y sin fecha de caducidad vencida."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve un filtro A1P2 para pintar con esmalte sintético en una habitación?",
+      "answer": "Sirve para trabajos breves a brocha con ventanas abiertas de par en par, pero se satura rápido en interiores cerrados. Para pintar puertas, radiadores o muebles dentro de casa con esmalte al disolvente es mucho más seguro y rentable usar un cartucho A2 (como el 3M 6055) con prefiltro P2, ya que quintuplica la capacidad de prueba frente a vapores orgánicos."
+    },
+    {
+      "question": "¿Cuántas horas duran unos filtros 3M 6055 A2 antes de tener que tirarlos?",
+      "answer": "En condiciones normales de pintura y ventilación suelen rendir entre 25 y 40 horas de exposición activa. Sin embargo, debes sustituirlos de inmediato en cuanto notes el más mínimo olor a disolvente dentro de la mascarilla, o si han pasado más de 6 meses desde que abriste la bolsa precintada de fábrica aunque apenas los hayas utilizado."
+    },
+    {
+      "question": "¿Se pueden lavar los prefiltros P2 o los cartuchos de carbón con agua o aire comprimido?",
+      "answer": "Nunca. Mojar un cartucho de carbón activo destruye su capacidad de adsorción química, y soplar un prefiltro P2 o P3 con pistola de aire comprimido rompe las fibras electrostáticas microscópicas dejando pasar el polvo fino. Cuando el prefiltro se satura de pintura o yeso, se desecha y se coloca uno nuevo."
+    },
+    {
+      "question": "¿Qué diferencia hay entre usar prefiltro P2 o P3 encima del cartucho A2?",
+      "answer": "El P2 retiene el 94 % de las partículas y ofrece menor resistencia al respirar, siendo suficiente para pintura plástica, esmaltes a pistola y lijado normal de pladur o drywall. El P3 retiene el 99,95 % y es obligatorio si lijas maderas duras, decapantes viejos, pinturas con plomo o resinas epoxi."
+    }
+  ],
+  "relatedSlugs": [
+    "como-proteger-bisagras-manillas-gomas-ventanas-pintar",
+    "que-significan-etiquetas-cov-voc-certificacion-a-plus",
+    "cuanto-tiempo-ventilar-habitacion-recien-pintada-dormir",
+    "como-quitar-pegamento-seco-cinta-carrocero-vieja"
+  ]
+}

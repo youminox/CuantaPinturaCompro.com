@@ -1,0 +1,174 @@
+{
+  "id": 222,
+  "slug": "como-pintar-detras-radiadores-tuberias-huecos-estrechos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodillos-brochas-y-extensores",
+  "title": "Cómo Pintar Detrás de Radiadores y Tuberías Sin Desmontar",
+  "metaDescription": "Uso de mini rodillo largo ('pata de conejo'), cartón protector tras el radiador y orden de ejecución para no manchar los laterales.",
+  "primaryKeyword": "como pintar detras de un radiador sin quitarlo",
+  "secondaryKeywords": [
+    "como pintar detras de un radiador sin quitarlo paso a paso",
+    "como pintar detras de un radiador sin quitarlo guia practica",
+    "consejos rodillos brochas y extensores"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1492,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "paintSpecBadge": {
+    "surfaceType": "Pared de yeso, pladur/drywall y rodapié/zócalo tras radiadores, bajantes y tuberías",
+    "coveragePerLiter": "10–12 m²/L por mano (38–45 m²/galón de 3,785 L) en pintura plástica mate",
+    "coatsRecommended": "2 manos finas (escurriendo bien el mini rodillo en la rejilla)",
+    "dryingTime": "2–4 h entre manos con la calefacción apagada y el radiador completamente frío",
+    "keyAlert": "Apaga la calefacción al menos 4 horas antes: pintar detrás de un radiador caliente seca la pintura al instante y deja marcas ásperas de rodillo"
+  },
+  "directAnswer": "Para pintar detrás de un radiador sin desmontarlo necesitas un mini rodillo de varilla larga (40–60 cm, conocido como 'pata de conejo') con recambio de pelo corto o medio (8–11 mm), una brocha acodada de radiador para los soportes, y una lámina de cartón o plástico fino pegada a la trasera del radiador para deslizarlo sin manchar las aletas metálicas.",
+  "sections": [
+    {
+      "id": "preparacion-y-temperatura-radiador",
+      "heading": "Regla previa: radiador frío y limpieza de pelusas ocultas",
+      "level": 2,
+      "paragraphs": [
+        "Antes de acercar la brocha, asegúrate de que el radiador esté completamente frío al tacto (apaga la caldera o cierra el detentor al menos 4 horas antes). Si el metal está a 40 o 50 °C, el aire ascendente reseca la pintura plástica en el aire y sobre el rodillo en segundos, creando grumos y velos irregulares imposibles de disimular.",
+        "Además, el hueco detrás de un radiador acumula telarañas y polvo fino por convección térmica. Pasa una boquilla estrecha de aspirador y envuelve un palo plano con un trapo húmedo ligeramente jabonoso para limpiar la pared oculta. Si pintas sobre esa pelusa, se pegará al rodillo y la arrastrarás hacia la zona visible de la pared."
+      ],
+      "callout": {
+        "label": "Truco del cartón o plástico protector",
+        "text": "Recorta una pieza de cartón fino (como una caja de cereales abierta) o plástico rígido del ancho del radiador. Deslízala entre la pared y el radiador, sujetándola arriba con dos trozos de cinta de carrocero/pintor pegados a la parte trasera del radiador. Así el dorso del rodillo rozará contra el cartón y nunca manchará las aletas."
+      }
+    },
+    {
+      "id": "herramientas-segun-holgura-pared",
+      "heading": "Qué herramienta usar según los centímetros de hueco libre",
+      "level": 2,
+      "paragraphs": [
+        "No todos los radiadores dejan el mismo espacio respecto al tabique. En viviendas antiguas con radiadores de hierro fundido apenas hay 2 centímetros de margen; en instalaciones modernas de aluminio suele haber entre 3,5 y 5 centímetros. Medir esa holgura antes de ir a la tienda evita comprar un rodillo que luego no entra."
+      ],
+      "table": {
+        "caption": "Elección de herramienta según la separación entre pared y radiador o tubería",
+        "headers": [
+          "Holgura disponible",
+          "Herramienta ideal",
+          "Técnica de aplicación recomendada"
+        ],
+        "rows": [
+          [
+            "4 a 6 cm (radiador estándar)",
+            "Mini rodillo varilla larga (45–60 cm) + recambio 10 cm",
+            "Pasadas verticales desde arriba y laterales; descarga siempre el exceso"
+          ],
+          [
+            "2 a 3,5 cm (hueco estrecho)",
+            "Mini rodillo fino (diámetro 15–18 mm) o almohadilla plana",
+            "Deslizar de lado a lado con presión suave sin apoyar la varilla metálica"
+          ],
+          [
+            "Menos de 2 cm (tuberías pegadas)",
+            "Brocha acodada de radiador (25–40 mm) o esponja en varilla",
+            "Recorte por ambos lados de la tubería y peinado vertical final"
+          ],
+          [
+            "Esquinas y soportes a la pared",
+            "Brocha angular acodada de cerda sintética",
+            "Rodear primero las escuadras antes de meter el rodillo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "orden-ejecucion-paso-a-paso",
+      "heading": "Orden exacto de ejecución para no manchar los laterales ni el rodapié",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común al pintar alrededor de radiadores y tuberías vistas es pintar primero el paño grande de la pared con el rodillo de 22 cm y dejar el hueco trasero para el final. Cuando haces eso y luego metes el mini rodillo largo, es muy fácil rozar los bordes recién pintados o dejar un escalón de textura visible alrededor del radiador.",
+        "Sigue siempre esta secuencia de trabajo:"
+      ],
+      "bullets": [
+        "Paso 1: Protege con cinta de carrocero/pintor las llaves de paso, los tubos de cobre o multicapa que salen de la pared y el rodapié/zócalo inferior; cubre el suelo bajo el radiador con cartón o fieltro.",
+        "Paso 2: Con la brocha acodada, recorta alrededor de los soportes metálicos anclados a la pared y por detrás de los tubos de entrada y salida.",
+        "Paso 3: Carga el mini rodillo de mango largo y escúrrelo muy bien en la rejilla de la cubeta. Un rodillo sobrecargado goteeará al inclinarlo y manchará el borde inferior del radiador.",
+        "Paso 4: Pinta primero la franja central detrás del radiador de arriba abajo, metiendo la varilla desde los dos laterales y desde arriba.",
+        "Paso 5: Retira el cartón protector con cuidado antes de que la pintura seque del todo (si la pintura une el cartón a la pared, al tirar arrancará película) y funde los bordes exteriores del radiador con el paño general usando el rodillo grande."
+      ]
+    },
+    {
+      "id": "como-pintar-detras-tuberias-y-esquinas",
+      "heading": "Técnica para tuberías vistas, bajantes y huecos tras muebles fijos",
+      "level": 2,
+      "paragraphs": [
+        "Las tuberías de calefacción o agua que bajan paralelas a la pared a apenas un centímetro de distancia no admiten rodillo ni siquiera fino. Para no manchar el tubo, envuélvelo previamente con papel de enmascarar o cinta ancha de carrocero/pintor, dejando libre solo la pared.",
+        "Después usa una brocha acodada (cuyo mango forma un ángulo de 45 grados) o un pincel plano de mango largo y entra alternativamente desde la izquierda y la derecha de la tubería. Carga solo la punta de las cerdas (1,5 cm) y peina verticalmente para que no queden rebabas de pintura acumuladas justo detrás del tubo. En huecos estrechos junto a armarios empotrados o muebles de cocina, un paletín o almohadilla de recorte atornillada a un extensor corto logra llegar a 30–40 cm de profundidad con acabado liso sin marcas."
+      ]
+    },
+    {
+      "id": "errores-que-delatan-un-mal-recorte",
+      "heading": "Errores frecuentes que delatan un mal acabado alrededor del radiador",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es dejar la pintura visiblemente más oscura o con distinto brillo alrededor del radiador porque se aplicó a brocha en esa zona y a rodillo en el resto de la pared. Para evitar ese cambio de textura (efecto marco), llega lo más cerca posible del radiador con el mini rodillo del mismo pelo que el rodillo grande y difumina el encuentro mientras la pintura sigue húmeda.",
+        "El segundo error es no revisar la pared con una linterna de mano rasante tras la primera mano. Detrás del radiador la luz natural apenas entra y es fácil dejar zonas sin cubrir que luego se ven al mirar en diagonal desde el pasillo o la puerta."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Nespoli Mini Rodillo Radiador Mango Largo (Varilla 45–50 cm)",
+      "badge": "Imprescindible para huecos estrechos",
+      "bestFor": "Pintar detrás de radiadores, tuberías y recovecos sin desmontar",
+      "surfaceType": "Paredes interiores de yeso, pladur/drywall y hormigón",
+      "coverage": "Compatible con recambios estándar de 10–11 cm de ancho",
+      "finishOrPower": "Varilla metálica galvanizada extralarga con mango ergonómico y recambio antigoteo",
+      "priceRange": "8–15 €",
+      "keySpecs": [
+        "Varilla de acero de 45–50 cm que alcanza el centro completo de radiadores estándar",
+        "Compatible con recambios mini de poliamida antigoteo o microfibra (10–11 cm)",
+        "Rosca universal en el mango para acoplar alargador telescópico si el hueco es profundo",
+        "Diámetro compacto que entra en separaciones de 3,5 cm o más"
+      ],
+      "pros": [
+        "Evita tener que vaciar el circuito de agua y descolgar radiadores pesados",
+        "Permite igualar el punteado del rodillo grande sin dejar marcas de brochazos",
+        "Muy económico y reutilizable cambiando solo el rulo de espuma o poliamida"
+      ],
+      "cons": [
+        "En radiadores de hierro fundido pegados a menos de 2,5 cm de la pared no cabe y obliga a usar brocha acodada",
+        "Si presionas demasiado fuerte, la varilla larga flexa ligeramente"
+      ],
+      "analysis": "El mini rodillo de mango largo tipo 'pata de conejo' de Nespoli es una de esas herramientas baratas que ahorran horas de trabajo y evitan vaciar llaves de calefacción o purgar radiadores. Su varilla de casi medio metro llega cómodamente al centro de cualquier radiador estándar trabajando desde ambos laterales y desde la parte superior. Al montar un recambio de poliamida de pelo corto (8–10 mm) o microfibra de 10 cm, replica prácticamente la misma textura que el rodillo antigoteo de 22 cm que usas en el resto de la habitación, evitando ese cerco feo de brochazos alrededor del radiador. Un consejo clave de uso: escurre el rulo dos veces en la rejilla antes de meterlo por detrás y no lo sumerjas hasta el eje metálico en el bote/cubeta, así no goteará sobre el rodapié/zócalo al girarlo.",
+      "queryES": "mini rodillo radiador mango largo Nespoli",
+      "queryUS": "long handle radiator mini paint roller"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor desmontar el radiador o pintarlo puesto?",
+      "answer": "Si vas a pintar de un color muy parecido o blanco, usar un mini rodillo de mango largo y cartón protector te ahorra vaciar agua, purgar y arriesgar fugas en las tuercas. Solo compensa desmontar el radiador si vas a hacer un cambio radical de color oscuro a claro o si la separación a la pared es inferior a 2 cm."
+    },
+    {
+      "question": "¿Se puede usar la misma pintura plástica de pared detrás del radiador?",
+      "answer": "Sí, la pintura plástica acrílica o vinílica de buena calidad resiste sin problema temperaturas de hasta 60–70 °C sin amarillear ni despegarse. Eso sí, asegúrate de aplicarla con el radiador completamente frío para que cure bien."
+    },
+    {
+      "question": "¿Cuánto tiempo debo esperar para encender la calefacción después de pintar?",
+      "answer": "Espera al menos 24 horas tras la segunda mano antes de volver a encender el radiador, y hazlo de forma gradual. El calor prematuro puede provocar microampollas si queda humedad retenida en la capa de pintura."
+    },
+    {
+      "question": "¿Qué hago si el rodillo no cabe detrás de un radiador muy pegado a la pared?",
+      "answer": "Cuando la holgura es menor de 2,5 cm, utiliza una brocha acodada de radiador o una almohadilla plana de recorte atornillada a un mango fino. Pinta solo los 15–20 cm visibles desde los bordes, arriba y abajo, que es hasta donde llega la vista desde cualquier ángulo de la habitación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rodillos-antigoteo-paredes-techos",
+    "mejores-brochas-profesionales-recorte-lacado",
+    "cubetas-pintura-rejilla-forros-desechables",
+    "recortadores-pintura-ruedas-techos-esquinas-rodapies"
+  ]
+}

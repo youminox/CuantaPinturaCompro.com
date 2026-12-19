@@ -1,0 +1,174 @@
+{
+  "id": 232,
+  "slug": "como-quitar-verdin-musgo-muros-exteriores-pintar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "humedades-imprimaciones-e-impermeabilizantes",
+  "title": "Cómo Quitar Verdín y Musgo de Muros Exteriores",
+  "metaDescription": "Limpieza con hidrolimpiadora controlada, tratamiento biocida de choque y elección de revestimiento algicida en fachadas orientadas al norte.",
+  "primaryKeyword": "como quitar verdin muros exteriores antes pintar",
+  "secondaryKeywords": [
+    "como quitar verdin muros exteriores antes pintar paso a paso",
+    "como quitar verdin muros exteriores antes pintar guia practica",
+    "consejos humedades imprimaciones e impermeabilizantes"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para responder como quitar verdin muros exteriores antes pintar con datos reales de obra y enlace contextual a producto Amazon.",
+  "amazonBrandsModels": [],
+  "paintSpecBadge": {
+    "surfaceType": "Fachadas de mortero, monocapa, ladrillo, piedra y muros de hormigón",
+    "coveragePerLiter": "Limpiador biocida: 6 - 10 m²/L | Revestimiento fachada: 5 - 8 m²/L",
+    "coatsRecommended": "1 - 2 aplicaciones biocidas + 1 fijador + 2 manos de pintura algicida",
+    "dryingTime": "24 - 48 h de secado del muro tras lavado antes de imprimar",
+    "keyAlert": "Nunca pintes sobre verdín seco ni uses solo lejía doméstica sin aclarado y biocida residual"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1282,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar el verdín y el musgo antes de pintar un muro exterior debes rascar en seco las placas gruesas, lavar con hidrolimpiadora a presión controlada (máximo 100-120 bares a 40 cm), aplicar un limpiador biocida algicida específico hasta la raíz y esperar 48 horas de secado total antes de dar imprimación fijadora y pintura de fachada con conservante antimoho.",
+  "sections": [
+    {
+      "id": "por-que-vuelve-verdin-si-solo-pintas",
+      "heading": "Por qué vuelve a salir el verdín si solo lavas con agua o pintas encima",
+      "level": 2,
+      "paragraphs": [
+        "El verdín (microalgas verdes), el musgo y los líquenes grises que colonizan muros orientados al norte o bajo aleros sombríos no son simple suciedad superficial. Sus rizoides y esporas penetran entre los poros del mortero de cemento, el revestimiento monocapa o la pintura antigua envejecida.",
+        "Si te limitas a pasar un cepillo o pintar directamente con pintura plástica exterior encima, las esporas quedan encapsuladas en un ambiente húmedo ideal para seguir creciendo. En menos de seis meses, las manchas negras y verdes atraviesan la película nueva desde dentro o provocan que la pintura se despegue en láminas."
+      ]
+    },
+    {
+      "id": "hidrolimpiadora-controlada-sin-danar-mortero",
+      "heading": "Limpieza mecánica e hidrolimpiadora sin destrozar el revoco",
+      "level": 2,
+      "paragraphs": [
+        "El primer paso en obra es retirar la masa vegetal voluminosa. Si el musgo tiene grosor, pásale una rasqueta metálica o un cepillo de cerdas duras de nylon (evita púas de acero sobre piedra caliza o monocapa porque dejan óxido) para desprender lo más grueso.",
+        "Después llega el turno de la hidrolimpiadora, pero con cabeza: usar una boquilla rotativa turbo a 160 bares pegada a la pared arranca el árido del mortero y abre cráteres que luego costará el doble de pintura rellenar. Trabaja con boquilla de abanico plano (25° o 40°), manteniendo la lanza a 35-50 cm de distancia y moviéndola en barridos horizontales de arriba hacia abajo."
+      ],
+      "callout": {
+        "label": "Cuidado con el agua inyectada",
+        "text": "Si el muro tiene grietas abiertas o fisuras en el encuentro con la albardilla, séllalas o ten presente que el chorro a presión inyectará litros de agua dentro del tabique. Tras hidrolavar, espera al menos 48 a 72 horas de sol y aire antes de aplicar cualquier revestimiento."
+      }
+    },
+    {
+      "id": "lejia-vs-biocida-profesional",
+      "heading": "Lejía doméstica frente a tratamiento biocida profesional",
+      "level": 2,
+      "paragraphs": [
+        "Muchos tutoriales caseros recomiendan rociar lejía rebajada con agua para blanquear la pared. Aunque el hipoclorito sódico oxida y mata las algas superficiales al instante, se evapora rápido, no deja efecto residual en el poro, ataca metales cercanos (rejas, canalones de zinc o aluminio) y deja sales que pueden provocar eflorescencias bajo la pintura nueva."
+      ],
+      "table": {
+        "caption": "Comparativa de métodos de desinfección previa en muros exteriores",
+        "headers": [
+          "Método",
+          "Poder de erradicación",
+          "Efecto residual",
+          "Impacto en pintura posterior"
+        ],
+        "rows": [
+          [
+            "Solo agua a presión",
+            "Medio (arranca superficie, deja esporas)",
+            "Nulo",
+            "Alto riesgo de rebrote en 3-6 meses"
+          ],
+          [
+            "Lejía doméstica (hipoclorito 1:4)",
+            "Alto inmediato en superficie",
+            "Muy bajo (horas)",
+            "Exige aclarado exhaustivo o genera sales"
+          ],
+          [
+            "Biocida algicida base amonio cuaternario",
+            "Muy alto (penetra en el poro)",
+            "Largo (semanas/meses)",
+            "Compatible directo tras secado sin aclarar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-paso-a-paso-antes-de-pintar",
+      "heading": "Protocolo paso a paso hasta dejar el muro listo para el rodillo",
+      "level": 2,
+      "paragraphs": [
+        "Sigue esta secuencia exacta para asegurarte de que la fachada queda esterilizada, consolidada y seca antes de abrir el bote o cubeta de pintura."
+      ],
+      "bullets": [
+        "1. Protección del entorno: cubre con plástico y cinta de pintor las plantas del jardín, focos metálicos y carpinterías cercanas antes de pulverizar productos químicos.",
+        "2. Lavado previo y secado: limpia el polvo, telas de araña y musgo suelto con agua a presión moderada y deja orear el muro 24 horas.",
+        "3. Choque biocida: pulveriza el tratamiento algicida con mochila sulfatadora o brocha ancha de abajo hacia arriba (para evitar chorretones desiguales) hasta saturar el poro y déjalo actuar según ficha (habitualmente 24 h).",
+        "4. Cepillado de restos muertos: los líquenes y algas muertas cambian a tono marrón o blanquecino; retíralos con cepillo de raíces seco.",
+        "5. Fijador acrílico al agua o al disolvente: si el mortero suelta polvillo al pasar la mano (caleo), aplica una mano de imprimación fijadora penetrante para consolidar el soporte y unificar la absorción."
+      ]
+    },
+    {
+      "id": "eleccion-pintura-algicida-fachadas-norte",
+      "heading": "Qué pintura elegir en fachadas norte para que no vuelva a salir musgo",
+      "level": 2,
+      "paragraphs": [
+        "Una vez saneado el soporte, el error final sería aplicar una pintura plástica estándar de interior o un revestimiento acrílico barato sin aditivos antimoho. En orientaciones norte, muros próximos a setos o zonas de costa con niebla nocturna, necesitas un revestimiento de fachadas formulado con conservantes algicidas y fungicidas encapsulados de liberación lenta.",
+        "Si el muro además recibe humedad del terreno por capilaridad desde el zócalo o rodapié exterior, descarta los revestimientos elásticos plásticos muy cerrados (tipo caucho) porque formarán ampollas por presión de vapor. En esos casos, elige una pintura mineral al silicato o una pintura acrílica con resinas de silicona (siloxánica): son altamente impermeables al agua de lluvia pero dejan respirar el vapor interior, manteniendo el muro seco y hostil para el musgo."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Sika Sikagard-715 W Limpiador Antimoho y Verdín",
+      "badge": "Biocida de choque sin lejía",
+      "bestFor": "Eliminar algas, verdín, musgo y líquenes en fachadas, muros de piedra, tejas y terrazas antes de pintar",
+      "surfaceType": "Mortero, hormigón, ladrillo, piedra natural, cerámica y madera exterior",
+      "coverage": "5 - 10 m²/L (listo al uso) según absorción del soporte",
+      "finishOrPower": "Solución acuosa transparente sin disolventes ni cloro",
+      "priceRange": "18 - 32 EUR / USD (garrafa 5 L)",
+      "keySpecs": [
+        "Fórmula base agua sin cloro: no decolora ni oxida metales cercanos",
+        "Acción preventiva prolongada en el poro del material",
+        "Listo al uso para aplicar con pulverizador de jardín o brocha",
+        "Compatible con pinturas posteriores de fachada e hidrofugantes"
+      ],
+      "pros": [
+        "No requiere aclarado en muchos soportes antes de pintar tras secar",
+        "Penetra profundamente en la raíz del musgo sin dañar ladrillo ni piedra",
+        "Seguro para aplicar junto a carpinterías de aluminio o rejas pintadas"
+      ],
+      "cons": [
+        "No blanquea al instante como la lejía: tarda 24-48 h en secar y matar el brote",
+        "En costras de musgo muy gruesas exige cepillado mecánico previo"
+      ],
+      "analysis": "Sika Sikagard-715 W es un limpiador biocida técnico diseñado específicamente para obra exterior, muy superior a los remedios caseros con hipoclorito cuando vas a pintar después. Al no contener lejía ni ácidos corrosivos, no altera el pH superficial del mortero ni deja sales residuales que comprometan el anclaje de la imprimación fijadora. Se pulveriza directamente sobre el muro seco hasta saturar la zona afectada y se deja actuar: en 24 a 48 horas destruye la estructura celular de algas verdes y líquenes, dejando el soporte desinfectado y listo para recibir el revestimiento antimoho.",
+      "queryES": "Sika Sikagard 715 W limpiador verdin musgo",
+      "queryUS": "Wet and Forget outdoor moss mold algae remover"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar lejía para quitar el verdín de una fachada antes de pintar?",
+      "answer": "Puedes usarla para una limpieza puntual si aclaras con muchísima agua limpia después, pero no es lo ideal antes de pintar. La lejía no deja efecto residual contra las esporas ocultas en el poro, puede manchar o corroer marcos metálicos y sus sales residuales debilitan la adherencia de la primera mano de pintura."
+    },
+    {
+      "question": "¿Cuánto tiempo hay que esperar para pintar después de lavar el muro con hidrolimpiadora?",
+      "answer": "Como mínimo entre 48 y 72 horas con clima seco y aireado. Aunque la superficie parezca seca a las pocas horas, el mortero absorbe agua varios milímetros hacia dentro; si pintas sobre humedad retenida, el vapor atrapado acabará formando ampollas en cuanto dé el sol."
+    },
+    {
+      "question": "¿Es obligatorio dar imprimación fijadora antes de pintar un muro exterior limpio?",
+      "answer": "Es obligatorio si el soporte presenta caleo (suelta polvo blanco al pasar la mano), si has lavado con mucha presión dejando el árido visto o si es un mortero muy absorbente. La imprimación consolidante fija el polvo residual y evita que la primera mano de pintura pierda adherencia."
+    },
+    {
+      "question": "¿Qué pintura evita mejor que vuelva a salir verdín en una pared sombría?",
+      "answer": "Busca un revestimiento de fachadas con etiqueta específica antimoho/algicida y buena transpirabilidad, preferiblemente acrílico-siloxánico o al silicato. Evita pinturas demasiado elásticas y cerradas en muros con humedad de cimientos, ya que retienen humedad dentro del paramento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pinturas-antimoho-anticondensacion",
+    "mejores-impermeabilizantes-terrazas-caucho-liquido",
+    "zinsser-bin-imprimacion-goma-laca-analisis",
+    "hidrofugos-transparentes-ladrillo-visto-piedra"
+  ]
+}
