@@ -16,8 +16,11 @@ export default function Footer() {
             <p className="mt-4 text-sm leading-relaxed text-slate-400">
               Guía independiente en español para calcular litros y galones de pintura, elegir acabados, resolver humedades y comparar pinturas, pistolas y herramientas en Amazon para España y Latinoamérica.
             </p>
-            <p className="mt-4 font-mono text-[11px] text-slate-500">
-              Titular: {LEGAL_OWNER.name} · {LEGAL_OWNER.address} · {LEGAL_OWNER.email}
+            <p className="mt-4 font-mono text-[11px] text-slate-400">
+              Contacto oficial:{" "}
+              <a href="mailto:info@charlielingan.com" className="underline hover:text-white">
+                info@charlielingan.com
+              </a>
             </p>
           </div>
 
@@ -72,6 +75,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/carlos-eden-lingan-borja/" className="hover:text-white">
+                  Titular y Dirección Editorial
+                </Link>
+              </li>
+              <li>
                 <Link href="/aviso-legal/" className="hover:text-white">
                   Aviso Legal y Contacto
                 </Link>
@@ -95,7 +103,14 @@ export default function Footer() {
             En calidad de Afiliado de Amazon, {SITE_DOMAIN} obtiene ingresos por las compras adscritas que cumplen los requisitos aplicables a través de enlaces hacia Amazon.es y Amazon.com, sin coste adicional para el usuario.
           </p>
           <p className="mt-2">
-            © {new Date().getFullYear()} {SITE_DOMAIN} — Propiedad de {LEGAL_OWNER.name} ({LEGAL_OWNER.address}). Todos los derechos reservados.
+            © {new Date().getFullYear()} {SITE_DOMAIN}. Esta web es Propiedad de{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-[#f6e4c4] underline decoration-[#d9913b] underline-offset-4 hover:text-white"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            . Todos los derechos reservados.
           </p>
         </div>
       </div>
