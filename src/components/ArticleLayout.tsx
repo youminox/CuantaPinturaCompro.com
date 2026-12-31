@@ -1,5 +1,5 @@
 import Link from "next/link";
-import AmazonButton from "@/components/AmazonButton";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
 import AmazonProductCard from "@/components/AmazonProductCard";
 import ReadingProgress from "@/components/ReadingProgress";
 import { FEATURED_AMAZON_CATALOG } from "@/lib/amazon";
@@ -12,7 +12,21 @@ import {
   type ArticleTable,
 } from "@/lib/types";
 
-function DataTable({ table }: { table: ArticleTable }) {
+function DataTable({
+  table,
+  stripPriceColumns = false,
+}: {
+  table: ArticleTable;
+  stripPriceColumns?: boolean;
+}) {
+  const visibleIndices = table.headers
+    .map((h, idx) => ({ h, idx }))
+    .filter(({ h }) => !stripPriceColumns || !/precio/i.test(h))
+    .map(({ idx }) => idx);
+
+  const headers = visibleIndices.map((idx) => table.headers[idx]);
+  const rows = table.rows.map((row) => visibleIndices.map((idx) => row[idx] ?? ""));
+
   return (
     <div className="my-6 overflow-x-auto rounded-2xl border border-[#e4e2da] bg-white shadow-sm">
       <table className="w-full border-collapse text-left text-sm">
@@ -23,7 +37,7 @@ function DataTable({ table }: { table: ArticleTable }) {
         )}
         <thead className="bg-[#171a1e] text-xs uppercase tracking-wider text-[#f6e4c4]">
           <tr>
-            {table.headers.map((h) => (
+            {headers.map((h) => (
               <th key={h} className="whitespace-nowrap px-4 py-3 font-mono font-bold">
                 {h}
               </th>
@@ -31,7 +45,7 @@ function DataTable({ table }: { table: ArticleTable }) {
           </tr>
         </thead>
         <tbody className="divide-y divide-slate-100">
-          {table.rows.map((row, ri) => (
+          {rows.map((row, ri) => (
             <tr key={ri} className={ri % 2 === 1 ? "bg-[#faf9f5]" : "bg-white"}>
               {row.map((cell, ci) => (
                 <td
@@ -316,120 +330,26 @@ export default function ArticleLayout({
             </nav>
           )}
 
-          {/* Transactional Top Comparison Table */}
+          {/* Transactional Top Comparison Table (static price columns stripped per Amazon Associates compliance) */}
           {article.type === "transactional" && article.comparisonTable && (
             <section id="tabla-comparativa" className="mt-8 scroll-mt-24">
               <h2>Tabla comparativa rápida de modelos reales</h2>
-              <DataTable table={article.comparisonTable} />
+              <DataTable table={article.comparisonTable} stripPriceColumns />
             </section>
           )}
 
-          {/* Transactional Detailed Product Cards */}
+          {/* Transactional Live Amazon Creators API Comparison Block (Cards / Table + Variations + Stock) */}
           {article.type === "transactional" && article.products && article.products.length > 0 && (
-            <section id="modelos-analizados" className="mt-8 scroll-mt-24 space-y-6">
-              <h2>
-                {article.transactionalSubtype === "single-product"
+            <AmazonLiveComparisonBlock
+              products={article.products}
+              heading={
+                article.transactionalSubtype === "single-product"
                   ? "Análisis técnico del modelo protagonista y alternativas en Amazon"
                   : article.transactionalSubtype === "vs-comparison"
                   ? "Análisis detallado de los modelos comparados"
-                  : "Análisis individual de los mejores modelos en Amazon"}
-              </h2>
-
-              {article.products.map((prod, idx) => (
-                <div
-                  key={`${prod.name}-${idx}`}
-                  className="rounded-2xl border border-[#e4e2da] bg-white p-5 shadow-sm sm:p-6"
-                >
-                  <div className="flex flex-wrap items-start justify-between gap-3">
-                    <div>
-                      {prod.badge && (
-                        <span className="inline-flex rounded-full bg-[#171a1e] px-3 py-1 font-mono text-[10px] font-bold uppercase tracking-wider text-[#f6e4c4]">
-                          {prod.badge}
-                        </span>
-                      )}
-                      <h3 className="!mt-2 !mb-1 font-display !text-xl font-extrabold !text-[#12151a]">
-                        {idx + 1}. {prod.name}
-                      </h3>
-                      <p className="!mb-0 !text-xs font-semibold !text-[#a5641a]">
-                        Ideal para: {prod.bestFor}
-                      </p>
-                    </div>
-                    {prod.priceRange && (
-                      <span className="rounded-xl bg-[#f7f6f2] px-3 py-1.5 font-mono text-xs font-bold text-[#12151a]">
-                        {prod.priceRange}
-                      </span>
-                    )}
-                  </div>
-
-                  {/* Mini Technical Strip */}
-                  {(prod.surfaceType || prod.coverage || prod.finishOrPower) && (
-                    <div className="mt-4 flex flex-wrap gap-2 font-mono text-[11px] text-slate-600">
-                      {prod.surfaceType && (
-                        <span className="rounded-lg bg-[#f7f6f2] px-2.5 py-1">
-                          Uso: <strong>{prod.surfaceType}</strong>
-                        </span>
-                      )}
-                      {prod.coverage && (
-                        <span className="rounded-lg bg-[#f7f6f2] px-2.5 py-1">
-                          Rendimiento/Capacidad: <strong>{prod.coverage}</strong>
-                        </span>
-                      )}
-                      {prod.finishOrPower && (
-                        <span className="rounded-lg bg-[#f7f6f2] px-2.5 py-1">
-                          Clave: <strong>{prod.finishOrPower}</strong>
-                        </span>
-                      )}
-                    </div>
-                  )}
-
-                  <p className="mt-4">{prod.analysis}</p>
-
-                  {prod.keySpecs?.length > 0 && (
-                    <ul className="my-4 space-y-1.5 rounded-xl bg-[#faf9f5] p-4 text-sm text-slate-700">
-                      {prod.keySpecs.map((spec) => (
-                        <li key={spec} className="flex items-start gap-2">
-                          <span className="font-bold text-[#a5641a]">•</span>
-                          <span>{spec}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  )}
-
-                  <div className="grid gap-4 sm:grid-cols-2">
-                    <div className="rounded-xl border border-emerald-200/80 bg-emerald-50/50 p-4">
-                      <p className="!mb-2 font-mono !text-[11px] font-bold uppercase !text-emerald-900">
-                        Puntos fuertes
-                      </p>
-                      <ul className="space-y-1 text-xs leading-relaxed text-emerald-950">
-                        {prod.pros.map((pro) => (
-                          <li key={pro}>✓ {pro}</li>
-                        ))}
-                      </ul>
-                    </div>
-                    <div className="rounded-xl border border-rose-200/80 bg-rose-50/50 p-4">
-                      <p className="!mb-2 font-mono !text-[11px] font-bold uppercase !text-rose-900">
-                        Aspectos a mejorar
-                      </p>
-                      <ul className="space-y-1 text-xs leading-relaxed text-rose-950">
-                        {prod.cons.map((con) => (
-                          <li key={con}>✕ {con}</li>
-                        ))}
-                      </ul>
-                    </div>
-                  </div>
-
-                  <div className="mt-5 border-t border-slate-100 pt-4">
-                    <AmazonButton
-                      queryES={prod.queryES}
-                      queryUS={prod.queryUS}
-                      asinES={prod.asinES}
-                      asinUS={prod.asinUS}
-                      label={`Ver ${prod.name.split("—")[0].trim()} en Amazon`}
-                    />
-                  </div>
-                </div>
-              ))}
-            </section>
+                  : "Análisis individual de los mejores modelos en Amazon"
+              }
+            />
           )}
 
           {/* Editorial Sections */}
@@ -451,7 +371,7 @@ export default function ArticleLayout({
                     ))}
                   </ul>
                 )}
-                {sec.table && <DataTable table={sec.table} />}
+                {sec.table && <DataTable table={sec.table} stripPriceColumns />}
                 {sec.callout && (
                   <div className="my-5 rounded-2xl border border-[#d9913b]/35 bg-[#fdf8ee] p-5">
                     <p className="!mb-1 font-mono !text-[11px] font-bold uppercase tracking-wider !text-[#a5641a]">

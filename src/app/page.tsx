@@ -3,8 +3,7 @@ import Link from "next/link";
 import SolarDuskHero from "@/components/SolarDuskHero";
 import PaintCalculator from "@/components/PaintCalculator";
 import FinishCompareBlock from "@/components/FinishCompareBlock";
-import AmazonProductCard from "@/components/AmazonProductCard";
-import { FEATURED_AMAZON_CATALOG } from "@/lib/amazon";
+import AmazonHomeShowcase from "@/components/AmazonHomeShowcase";
 import {
   getFeaturedInformationalArticles,
   getFeaturedTransactionalArticlesWithImages,
@@ -324,7 +323,7 @@ export default function HomePage() {
           </div>
         </div>
 
-        <AmazonProductCard product={FEATURED_AMAZON_CATALOG["pistolas-de-pintar-y-equipos-airless"]} />
+        <AmazonHomeShowcase />
       </section>
 
       {/* 7. FEATURED INFORMATIONAL GUIDES + FAQS */}
