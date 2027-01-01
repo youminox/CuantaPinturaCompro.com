@@ -208,7 +208,7 @@ export default function ArticleLayout({
               hasPhoto ? "lg:grid-cols-12 lg:items-center" : "max-w-4xl"
             }`}
           >
-            <div className={hasPhoto ? "lg:col-span-7" : ""}>
+            <div className={hasPhoto ? "min-w-0 lg:col-span-7" : ""}>
               <div className="flex flex-wrap items-center gap-2">
                 <span className="rounded-full border border-[#d9913b]/50 bg-[#d9913b]/15 px-3 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-[#f6e4c4]">
                   {article.type === "transactional" && article.transactionalSubtype
@@ -264,7 +264,7 @@ export default function ArticleLayout({
             </div>
 
             {hasPhoto && article.image && (
-              <div className="lg:col-span-5">
+              <div className="min-w-0 lg:col-span-5">
                 <figure className="overflow-hidden rounded-2xl border border-white/15 bg-[#12151a] shadow-2xl">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
@@ -283,7 +283,7 @@ export default function ArticleLayout({
 
       {/* Main Content + Sticky Sidebar */}
       <div className="wrap mt-8 grid gap-10 lg:grid-cols-12">
-        <article className="prose-cpc lg:col-span-8">
+        <article className="min-w-0 prose-cpc lg:col-span-8">
           {/* Transparent Affiliate Disclosure near Top */}
           <p className="!mb-5 rounded-xl border border-[#e4e2da] bg-white px-4 py-2.5 font-mono !text-[11px] !leading-relaxed !text-slate-500">
             Transparencia de afiliados: {SITE_DOMAIN} participa en el Programa de Afiliados de Amazon (España y USA/Latam). Si compras desde nuestras recomendaciones verificadas, recibimos una pequeña comisión sin coste adicional para ti.
@@ -464,7 +464,7 @@ export default function ArticleLayout({
         </article>
 
         {/* RIGHT SIDEBAR: Calculator CTA + Related Published Cluster Articles */}
-        <aside className="space-y-6 lg:col-span-4">
+        <aside className="min-w-0 space-y-6 lg:col-span-4">
           <div className="sticky top-24 space-y-6">
             <div className="rounded-2xl border border-[#d9913b]/40 bg-[#171a1e] p-6 text-white shadow-lg">
               <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-[#f6e4c4]">
